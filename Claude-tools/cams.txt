@@ -24,3 +24,5 @@
 24-hall-mirror-from-seat 146 648 115 0 0 85
 25-laundry-from-door 565 925 160 225 6 85
 26-laundry-from-terrace-door 812 905 160 80 6 85
+27-bedroom-from-bed 570 420 120 90 6 80
+28-sara-from-south-door 694 1336 160 180 6 80

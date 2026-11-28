@@ -16,10 +16,13 @@ RULES = [  # prefix, set, role
     ('Light: spot – laundry', 'ceiling', 'gu10'), ('Light: spot – hall', 'hallspots', 'spot'), ('Light: spot – corridor', 'corrspots', 'spot'), ('Light: spot', 'ceiling', 'spot'),
     ('Light: ceiling lamp', 'ceiling', 'ceiling'),
     ('Light: mirror', 'other', 'mirror'), ('Light: terrace', 'other', 'terrace'), ('Desk lamp', 'other', 'desk')]
+def classify(name):
+    """(set, role) of a light name, or None."""
+    return next(((s, r) for p, s, r in RULES if name.startswith(p)), None)
 out = []
-for l in ET.parse(sys.argv[1]).getroot().iter('light'):
+for l in (ET.parse(sys.argv[1]).getroot().iter('light') if __name__ == '__main__' else []):
     a = l.attrib; name = a.get('name', '')
-    hit = next(((s, r) for p, s, r in RULES if name.startswith(p)), None)
+    hit = classify(name)
     if hit is None: print('unclassified light:', name); continue
     st, role = hit
     if role == 'ceiling' and 'IP44' in name: role = 'bath'
@@ -48,5 +51,6 @@ for l in ET.parse(sys.argv[1]).getroot().iter('light'):
             d = dict(name=name, set=st, role=role, x=round(p[0], 1), y=round(p[1], 1), z=round(p[2], 1), dir=[round(c, 4) for c in dr])
             if lampdata: d['lamp'] = lampdata
             out.append(d)
-json.dump(out, open(sys.argv[2], 'w'), indent=0, ensure_ascii=False)
-from collections import Counter; print(len(out), 'lights', dict(Counter((o['set'], o['role']) for o in out)))
+if __name__ == '__main__':
+    json.dump(out, open(sys.argv[2], 'w'), indent=0, ensure_ascii=False)
+    from collections import Counter; print(len(out), 'lights', dict(Counter((o['set'], o['role']) for o in out)))

@@ -153,7 +153,7 @@
  "groups": [
   {
    "id": "ambient",
-   "label": "1 Ambient: wall lights, picture lights, TV pucks and shelf up-light, wardrobe-top up-lights, kitchen bar, dining pendant, floor/table lamps, hall bar, niche (dimmed per area: living + kitchen + hall, bedroom, Sara, guest room)",
+   "label": "1 Ambient: wall lights, picture lights, TV pucks and shelf up-light, wardrobe-top up-lights, kitchen bar, dining pendant, floor/table lamps, hall bar, niche, laundry wall light (dimmed per area: living + kitchen + hall, bedroom, Sara, guest room; the laundry light has its own switch)",
    "members": [
     "wall",
     "artE",
@@ -168,20 +168,20 @@
     "tvshelf",
     "artD",
     "xamb",
-    "wardtop"
+    "wardtop",
+    "laundrywall"
    ]
   },
   {
    "id": "ceiling",
-   "label": "2 Ceiling lights: room lamps, spots, mirror border lights, desk lamp; terrace and laundry wall lamps (own switches)",
+   "label": "2 Ceiling lights: room lamps, spots, mirror border lights, desk lamp; terrace lamps (own switch)",
    "members": [
     "ceiling",
     "hallspots",
     "corrspots",
     "desk",
     "other",
-    "xceil",
-    "laundrywall"
+    "xceil"
    ]
   },
   {
@@ -313,12 +313,28 @@
     "ensuite"
    ]
   },
+  "27-bedroom-from-bed": {
+   "area": "Bedroom",
+   "rooms": [
+    "bedroom",
+    "ensuite",
+    "outside"
+   ]
+  },
   "11-sara": {
    "area": "Sara, room 5, laundry",
    "rooms": [
     "sara",
     "outside",
     "corridor"
+   ]
+  },
+  "28-sara-from-south-door": {
+   "area": "Sara, room 5, laundry",
+   "rooms": [
+    "sara",
+    "corridor",
+    "outside"
    ]
   },
   "18-room5-desk-wall": {

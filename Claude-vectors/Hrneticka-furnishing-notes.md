@@ -389,3 +389,12 @@ Built by `Claude-tools/build_v22.py` from v21. File names lose the "S15" prefix 
 | 17 Room 5 | A13 and A14 → one light over the desk centre (east wall, y 1265, 175); Gnijezdo print removed | Zel |
 
 Dimming (Zel, 2026-11-28): four ambient dimmers (A living + kitchen + hall + corridor, B bedroom, C Sara, D guest room); wired push buttons at the beds. The renders still show ambient as one group.
+
+## v23 (2026-11-28): bedroom light 1 on the drywall, room 5 desk light higher, two new views
+
+| Item | Change | Source |
+|---|---|---|
+| a Bedroom light 1 (A01) | North wall (concrete) → west wall, the drywall to the ensuite, north of the ensuite door: y 343 (37 from the NW corner, 37 from the door frame), still 205 high. The clothes hooks stay on the north wall. | Zel: easier to install in drywall |
+| b Room 5 desk light 13 | It already matched Sara 16 (centre 175, wide-beam 60° down lamp). The room 5 desk is 160×75, Sara's 120×50, so the lamp goes up to centre 200: the 60° beam spans about 150 cm on the desk instead of about 120. | Zel asked; Claude's choice of height |
+| c Laundry light 10 | Rendered in the ambient group, so the laundry views can show it; in the flat it keeps its own switch (S10). | Zel |
+| d, e Views | New views 27 bedroom from the bed (north side, eyes 120, looking west) and 28 Sara from the south door (looking north). | Zel |

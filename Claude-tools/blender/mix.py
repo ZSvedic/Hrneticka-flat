@@ -2,13 +2,16 @@
 """Builds everything Zel looks at from the per-group renders of s15_blender.py (light adds up, so a mix = a sum):
  compare_<view>.jpg sheets, luxmaps.png, lux_table.md and light-mixer.html (switches + dimmers, self-contained).
 Usage: mix.py <out dir with one folder per group> <result dir> [title] [version tag, e.g. v16]
-With a version tag the files are compare-v16_<view>.jpg, luxmaps-v16.png, lux_table-v16.md and light-mixer-v16.html."""
+With a version tag the files are compare-v16_<view>.jpg, luxmaps-v16.png, lux_table-v16.md and light-mixer.html (fixed name from v23, Zel; the version is in the page title; a branch tag such as v21-lighting-expert
+keeps light-mixer-<tag>.html)."""
 import sys, os, json, re, io, base64, numpy as np, cv2, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from matplotlib.colors import BoundaryNorm
 from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); from tm import WB, EV, tone
 OUT, RES = sys.argv[1], sys.argv[2]; TITLE = sys.argv[3] if len(sys.argv) > 3 else 'Hrnetička lighting'
 TAG = '-' + sys.argv[4] if len(sys.argv) > 4 else ''
+import re as _re
+MIX = 'light-mixer.html' if _re.fullmatch(r'-v\d+', TAG) else 'light-mixer' + TAG + '.html'   # main mixer: fixed URL from v23 (Zel); branches keep their tag
 os.makedirs(RES, exist_ok=True)
 cfg = json.load(open(os.path.join(HERE, 'groups.json'))); GID = [g['id'] for g in cfg['groups']]; GL = {g['id']: g['label'] for g in cfg['groups']}
 DAYG = next((g['id'] for g in cfg['groups'] if g.get('day')), None)
@@ -42,7 +45,7 @@ for view in cfg['views']:
         x, y = (i % cols) * w, (i // cols) * (h + 30)
         sh.paste(Image.fromarray(tone(sum(imgs[g] * wt / 100 for g, wt in on.items()))).resize((w, h), Image.LANCZOS), (x, y + 30)); d.text((x + 8, y + 4), label, fill='black', font=f)
     i = len(panels); x, y = (i % cols) * w + 20, (i // cols) * (h + 30) + 40
-    for k, t in enumerate([view, 'Same camera exposure in the night pictures;', 'the day picture has its own (×%.4f).' % DAYK, 'Real lamp data: IKEA LEDARE GU10 (345 lm, 36°),', 'PILSKOTT pendant (1,100 lm) and floor lamp (700 lm).', 'Other lamp data is assumed (see groups.json).', 'Try any other mix in light-mixer' + TAG + '.html.']): d.text((x, y + 30 * k), t, fill='black', font=f)
+    for k, t in enumerate([view, 'Same camera exposure in the night pictures;', 'the day picture has its own (×%.4f).' % DAYK, 'Real lamp data: IKEA LEDARE GU10 (345 lm, 36°),', 'PILSKOTT pendant (1,100 lm) and floor lamp (700 lm).', 'Other lamp data is assumed (see groups.json).', 'Try any other mix in ' + MIX + '.']): d.text((x, y + 30 * k), t, fill='black', font=f)
     sh.save(os.path.join(RES, 'compare' + TAG + '_' + view + '.jpg'), quality=86)
 
 # ---- lux maps and table ----------------------------------------------------------------------------------------------
@@ -92,4 +95,4 @@ data = {'title': TITLE, 'groups': [{'id': g['id'], 'label': g['label'], 'lm': lu
         'wb': [float(v) for v in WB], 'ev': EV, 'gamma': GAMMA, 'levels': levels, 'pal': pal, 'rect': [x0, y0, x1, y1], 'zones': {k: list(v) for k, v in ROOMS.items()},
         'lamp': cfg['lamps']['gu10']['source']}
 html = open(os.path.join(HERE, 'mixer_template.html')).read().replace('/*DATA*/null', json.dumps(data))
-open(os.path.join(RES, 'light-mixer' + TAG + '.html'), 'w').write(html); print('light-mixer' + TAG + '.html', round(len(html) / 1e6, 1), 'MB,', len(views), 'views')
+open(os.path.join(RES, MIX), 'w').write(html); print(MIX, round(len(html) / 1e6, 1), 'MB,', len(views), 'views')

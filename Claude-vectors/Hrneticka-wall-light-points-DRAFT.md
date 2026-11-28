@@ -7,7 +7,7 @@ Numbers 1–17 are Zel's red circles from the plan sent to the electrician on 20
 ## Fixed lights
 | No. | Room, wall | Position | Height | Fixture | Status |
 |---|---|---|---|---|---|
-| 1 | Bedroom, north wall | 32 from the NW corner | 205 | up/down | above the clothes hooks |
+| 1 | Bedroom, **west wall** (drywall to the ensuite) | 37 from the NW corner, north of the ensuite door | 205 | up/down | v23: moved from the north wall (concrete) to the drywall, easier to install (Zel) |
 | 2 | Bedroom, east wall (bed) | 47 from the north wall | 158 | wide shielded bedside light | v18: 25 north with the bed (bed centred between the bedside sockets). v22: turned, base on the wall |
 | 3 | Bedroom, east wall (bed) | 78 from the south wall | 158 | wide shielded bedside light | v18: 25 north with the bed. v22: turned, base on the wall |
 | 4 | Bedroom, west wall | – | – | **wardrobe interior light** that switches on when the door opens; power from the existing double socket behind the wardrobe (57 south of the ensuite door, 39 high) | v18: Zel – no separate feed needed |
@@ -17,10 +17,10 @@ Numbers 1–17 are Zel's red circles from the plan sent to the electrician on 20
 | 7a | Living, north wall, TV shelf top | feed at the shelf (east end, near L2's socket) for the strip behind the lip; strip over the full 250 | 189 (shelf top), lip to 194 | **LED up-light bar** behind a raised 5 cm lip on the shelf's front edge, 150 lm/m (dimmer than the niche) | new in v20 (Zel) |
 | 8 | Living, east wall | centre 102 from the south wall | 217 (12 above the painting) | **picture light** 60 wide on an 18 cm arm | v18: painting 10 higher (bottom 135), clear of the switch below it. Painting assumed 150×70. Don't drill before the real painting is chosen |
 | 9 | Living, south wall (Canadair picture 210×60, 140–200) | feed at the drywall, 17 west of where it meets the concrete (258 from the corner at the hall door); wall strip from 5 west of the feed to 127 east of it (132 long); light centred on the picture (325 from that corner) | strip 213, tube 210 (16 under the AC) | **picture light 100** on two arms, 18 cm overhang, fixed to a horizontal wall strip that carries the cable from the drywall | v18: replaces the 3 ceiling spots (the AC would shade the wall) |
-| 10 | Laundry, **south wall** | 120 from the west wall (opposite Sara's socket) | 175 | up/down | v16: moved from the east wall. v22: **own switch** (laundry), not ambient (row 9) |
+| 10 | Laundry, **south wall** | 120 from the west wall (opposite Sara's socket) | 175 | up/down | v16: moved from the east wall. v22: **own switch** (laundry), not ambient (row 9). v23: rendered in the ambient group, so it can be switched on in the mixer; in the flat it keeps its own switch |
 | 11 | Corridor niche | one feed in the niche plus a place for the 24 V driver | – | LED profile with opal cover under the front edge of 4 shelves and the niche ceiling (5 × 58 cm), 200 lm/m | v16. v22: 350 → 200 lm/m (row 1) |
 | 12 | Room 5, west wall | 173 from the south wall | 148 | wide shielded reading light | v22: turned, base on the wall |
-| 13 | Room 5, east wall | 83 from the south wall (over the desk centre) | 175 | up/down, **wide-beam GU10 (60°) down** | v22: one light over the desk replaces 13 and 14; Gnijezdo print removed (rows 11, 17) |
+| 13 | Room 5, east wall | 83 from the south wall (over the desk centre) | **200** | up/down, **wide-beam GU10 (60°) down** | v22: one light over the desk replaces 13 and 14; Gnijezdo print removed (rows 11, 17). v23: 25 higher than Sara 16 (same lamp), because the desk is 160×75 (Sara's 120×50) |
 | 14 | – | – | – | – | v22: removed (row 17) |
 | 15 | Sara, west wall (bed) | **98 from the south wall** (288 from the north wall), above the pillow at the bed's south end | 128 | wide shielded reading light | v22: moved south, base on the wall (row 16). 2 cm south of the end of the wall shelf (at 200), 47 south of the poster |
 | 16 | Sara, east wall | 174 from the south wall (over the desk centre) | 175 | up/down (white), **wide-beam GU10 (60°) down** | v18: moved over the desk. v19: pinboard below it (91–151), desk lamp removed. v22: wide beam (row 11) |
