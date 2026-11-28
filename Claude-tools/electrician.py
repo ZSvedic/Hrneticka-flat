@@ -78,7 +78,7 @@ def node_for(x, y, room):
 # no, room, side, pos (x for N/S walls, y for E/W), height, type, wall (GK/AB/?), circuit, status (ok/wait/exist), note
 WL = 'izvod za zidnu svjetiljku'
 POINTS = [
-    ('1', 'bedroom', 'N', 265, 205, WL + ' (gore/dolje, 2× GU10)', 'AB', 'ambijent B', 'ok', 'iznad vješalica'),
+    ('1', 'bedroom', 'W', 343, 205, WL + ' (gore/dolje, 2× GU10)', 'GK', 'ambijent B', 'ok', 'sjeverno od vrata kupaonice 1, u gips-kartonskom zidu (v23: premješteno sa sjevernog betonskog zida)'),
     ('2', 'bedroom', 'E', 353.8, 158, WL + ' (uz krevet, zasjenjena)', 'GK', 'ambijent B + tipkalo TB1', 'ok', 'sjeverna strana kreveta'),
     ('3', 'bedroom', 'E', 571.2, 158, WL + ' (uz krevet, zasjenjena)', 'GK', 'ambijent B + tipkalo TB2', 'ok', 'južna strana kreveta'),
     ('20', 'bedroom', 'W', 565, 255, 'napajanje LED trake i mjesto za driver (traka 160 cm na vrhu ormara, iza ruba)', '?', 'ambijent B', 'ok', 'iznad ormara (vrh ormara 236); izvod skriven iza ruba'),
@@ -104,7 +104,7 @@ POINTS = [
     ('TC', 'sara', 'W', 1228, 80, 'tipkalo uz krevet (kutija, žica do dimera C)', '?', 'dimer C', 'ok', 'ispod svjetiljke 15'),
     ('DC', 'sara', 'W', 1068, 110, 'kutija za pametni dimer (duboka, s nulvodičem) – ambijent C', '?', 'dimer C', 'exist', 'umjesto postojeće kutije prekidača uz vrata'),
     ('12', 'room5', 'W', 1175.3, 149, WL + ' (za čitanje, zasjenjena)', 'AB', 'ambijent D + tipkalo TD', 'ok', 'iznad kauča'),
-    ('13', 'room5', 'E', 1265, 175, WL + ' (gore/dolje, dolje široki snop 60°)', '?', 'ambijent D', 'ok', 'iznad sredine stola; zamjenjuje stare točke 13 i 14'),
+    ('13', 'room5', 'E', 1265, 200, WL + ' (gore/dolje, dolje široki snop 60°)', '?', 'ambijent D', 'ok', 'iznad sredine stola (stol 160 cm, zato 200 visoko); zamjenjuje stare točke 13 i 14'),
     ('TD', 'room5', 'W', 1155, 80, 'tipkalo uz krevet (kutija, žica do dimera D)', 'AB', 'dimer D', 'ok', 'ispod svjetiljke 12'),
     ('DD', 'room5d', 'N', 442, 110, 'kutija za pametni dimer (duboka, s nulvodičem) – ambijent D', '?', 'dimer D', 'exist', 'umjesto postojeće kutije prekidača uz vrata'),
     ('TB1', 'bedroom', 'E', 356, 80, 'tipkalo uz krevet (kutija, žica do dimera B)', 'GK', 'dimer B', 'ok', 'iznad postojeće utičnice uz krevet'),

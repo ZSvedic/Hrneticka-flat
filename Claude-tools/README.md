@@ -4,7 +4,7 @@ Everything needed to edit, draw and render the Sweet Home 3D model without the G
 
 | File | What it does |
 |---|---|
-| `build_vNN.py` | previous Home.xml → version NN (one script per version; the last two are kept: v21, v22) |
+| `build_vNN.py` | previous Home.xml → version NN (one script per version; the last two are kept: v22, v23) |
 | `make_sh3d.py` | packs a Home.xml into a new `.sh3d` using the models of an existing one; extra files as `entry=path` (e.g. `v19/beanbag.obj=Claude-tools/models/beanbag.obj`, only when the model is new) |
 | `models/` | own models: `quarter_round.obj` (v15), `beanbag.obj` (v19) |
 | `S15Tool.java` | `check` (loads a .sh3d with SH3D's own reader), `plan`, `render` (SunFlow, LOW/HIGH) |
@@ -33,7 +33,7 @@ Java on the Mac: `/opt/homebrew/opt/openjdk/bin/java --add-exports java.desktop/
 | `mix.py`, `tm.py`, `mixer_template.html` | sums group renders into comparison sheets, lux maps, lux table and the self-contained light mixer |
 | `calib.py` | unit check of the lux values against a scene with a known answer |
 
-A new version: `Claude-tools/blender/render_version.sh v21 v22 64` → wait for `S15 done` in `render/blender/out/run-v22.log` → `mix.py render/blender/out Renders/blender-lighting "Hrnetička lighting – v22" v22` → `python3 Claude-tools/make_site.py v22`. Models are `Hrneticka-vNN.sh3d` from v21 on (the `S15` prefix was dropped on 2026-11-28; internal code names such as `S15Tool.java`, `s15_blender.py`, `S15_TAG` and the log line `S15 done` stay).
+A new version: `Claude-tools/blender/render_version.sh v22 v23 64` → wait for `S15 done` in `render/blender/out/run-v23.log` → `mix.py render/blender/out Renders/blender-lighting "Hrnetička lighting – v23" v23` → `python3 Claude-tools/make_site.py v23`. The main mixer is always `Renders/blender-lighting/light-mixer.html` (fixed URL from v23, Zel); its title shows the version. `rerender.py` works per view and per light group (v23): a changed light re-renders only its own group in the views that see its room; a moved piece, door or room re-renders all groups; a small piece (≤ 20 cm, a lamp body) moved with its lights adds nothing; a lamp set moved to another group re-renders the old and new group where its lamps are. Room boxes are grown by 8 cm (was 20), so a lamp on a wall face no longer counts for the room behind the wall. Use `--full` before a final version. On v22 → v23 this gives 24 renders instead of 45. Models are `Hrneticka-vNN.sh3d` from v21 on (the `S15` prefix was dropped on 2026-11-28; internal code names such as `S15Tool.java`, `s15_blender.py`, `S15_TAG` and the log line `S15 done` stay).
 
 Day pictures use one fixed exposure, `DAYK = 0.0234` in `mix.py` (v22 on), so they compare between versions.
 

@@ -66,7 +66,7 @@ footer{{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:
 <body><main>
 <h1>Hrnetička flat: lighting study</h1>
 <p class="lede">Where should the wall lights go before the electrician drills? The flat is rendered with real light units and compared room by room, at night and by day.</p>
-<a class="cta" href="{B}light-mixer-{TAG}.html">Open the light mixer</a>
+<a class="cta" href="{B}light-mixer.html">Open the light mixer</a>
 <p class="note">The mixer switches and dims the light groups in every view. It is a large page, so give it a moment to load.</p>
 <div class="hero"><a href="{hero}"><img src="{hero}" alt="Living room from the sofa corner: the four scenes"></a></div>
 
@@ -95,5 +95,5 @@ footer{{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:
 </main></body></html>
 '''
 open(os.path.join(R, 'index.html'), 'w').write(page)
-missing = [v for v in cfg['views'] if not ex(B + 'compare-%s_%s.jpg' % (TAG, v))] + [p for p in (hero, plan, B + 'light-mixer-%s.html' % TAG, B + 'luxmaps-%s.png' % TAG) if not ex(p)]
+missing = [v for v in cfg['views'] if not ex(B + 'compare-%s_%s.jpg' % (TAG, v))] + [p for p in (hero, plan, B + 'light-mixer.html', B + 'luxmaps-%s.png' % TAG) if not ex(p)]
 print('index.html written;', 'missing: ' + ', '.join(missing) if missing else 'all links present')
