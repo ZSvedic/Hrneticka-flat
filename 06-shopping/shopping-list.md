@@ -1,4 +1,4 @@
-# Hrnetička shopping list: lights, switches, smart home (draft 2, 2026-11-29)
+# Hrnetička shopping list: lights, switches, smart home (draft 3, 2026-11-29)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
@@ -114,14 +114,66 @@ Lengths:
 | | | | | **339** | | |
 
 ## 8 Picture lights (wait until the pictures are chosen)
-| Picture | Item | Qty | € each | € | Shop | Note |
-|---|---|---|---|---|---|---|
-| <a href="https://uk.paulmann.com/detail/d6a6a63fe7ea422a9d127cf5a5989cb2"><img src="https://content.paulmann.com/media/4c/05/7a/1601091879/99895fr01.jpg" width="90" alt="Paulmann Galeria Beam Fifty"></a> | [Paulmann Galeria Beam Fifty](https://uk.paulmann.com/detail/d6a6a63fe7ea422a9d127cf5a5989cb2) (99895): 45 cm, 580 lm, 2700 K, **not dimmable**, CRI not published | 2 (5, 18) | 80.11 | 160 | [Amazon.de](https://www.amazon.de/dp/B01DOOPH9M) | free delivery to Croatia |
-| <a href="https://uk.paulmann.com/detail/a23577ee2cc14896babcbe39d9454c57"><img src="https://content.paulmann.com/media/9d/b5/c7/1601091882/99896fr01.jpg" width="90" alt="Paulmann Galeria Beam Sixty"></a> | [Paulmann Galeria Beam Sixty](https://uk.paulmann.com/detail/a23577ee2cc14896babcbe39d9454c57) (99896): 58.5 cm, 1,050 lm | 1 (8) | 96.44 | 96 | [Amazon.de](https://www.amazon.de/dp/B01DOOPHOM) | |
-| <a href="https://vs-manufaktur.de/kollektionen/angulus-betec-kollektion/"><img src="https://vs-manufaktur.de/wp-content/uploads/2026/03/Angulus-03.jpeg" width="90" alt="Betec Angulus picture light"></a> | [Betec Angulus 100 cm](https://vs-manufaktur.de/kollektionen/angulus-betec-kollektion/), type 20: CRI > 90, 2700 K | 1 (9) | 761.34 | 761 | [Wunschlicht](https://www.wunschlicht.com/de-de/betec-angulus-100cm-typ20.html) | **far above the 300 € estimate in draft 1**; keep looking for a 100 cm light |
-| | | | | **1,018** | | |
+The four paintings and the light each needs (`05-works/light-points.md`):
 
-None found has CRI ≥ 95, the target for the pictures. The Paulmann lights can't be dimmed, so the smart home can only switch them on and off.
+| Painting | Wall | Painting size | Light width |
+|---|---|---|---|
+| 5 | living N, bicycle | 72×91 | about 45 cm |
+| 18 | hall T | about 90×140 | about 45 cm |
+| 8 | living E | about 150×70 | about 60 cm |
+| 9 | living S, Canadair | 210×60 | 80–120 cm, or two shorter lights |
+
+**Wishes:**
+- 2700 K;
+- CRI ≥ 90 (95 for paintings);
+- dimmable by the smart home;
+- mains powered;
+- arm 15–20 cm.
+
+**No product meets all of them.** Real picture lights from shops that deliver to Croatia aren't dimmable, and the dimmable, high-CRI picture lights are UK-only or expensive. Light bars made for other jobs come closer.
+
+**Choose a plan (A/B/C):**
+
+| Plan | What | 5 | 18 | 8 | 9 | € (4 paintings) | Dimmable | CRI |
+|---|---|---|---|---|---|---|---|---|
+| **A** local picture lights | Paulmann Galeria at Bauhaus HR, one look everywhere | Beam Fifty | Beam Fifty | Beam Sixty | 2 × Beam Sixty (117 cm) | 5 × 99 + 6.95 = **502** (Amazon.de about 410) | no (on/off by Shelly) | not published |
+| **B** smart IKEA bars | IKEA SKYDRAG strips on angled brackets, TRÅDFRI driver each | 40 cm | 40 cm | 60 cm | 2 × 60 cm | strips 86 + 4 drivers 120 + brackets 40 est. = **about 250** | yes, Zigbee | > 90, 2700 K |
+| **C** DIY bar | One Light Ra97 strip in a 45° profile on two arms, Gledopto Zigbee dimmer | 45 cm | 45 cm | 60 cm | 100 cm | **about 125–180** | yes, Zigbee | 97, but 3000 K |
+
+Mixes also work, for example plan A for 5, 18 and 8, plus IKEA FLASKPOST 82 cm (L4, 34.99, CRI > 90, 2700 K, tilting head, not dimmable) for painting 9. Draft 2's Betec Angulus 100 cm (761 €) is dropped.
+
+**All options (20):**
+
+| Picture | Option | Width cm | lm | K | CRI | Dim | € each | Shop | Fits | Note |
+|---|---|---|---|---|---|---|---|---|---|---|
+| <a href="https://uk.paulmann.com/indoor-lighting/wall-lights/picture-lights/"><img src="https://media.cdn.bauhaus/m/512178/15.webp" width="90" alt="Paulmann Galeria Beam Fifty"></a> | P1 [Paulmann Galeria Beam Fifty](https://uk.paulmann.com/indoor-lighting/wall-lights/picture-lights/) | 45 | 580–850 | 2700 | n/a | no | 99 | [Bauhaus HR](https://www.bauhaus.hr/svjetiljke-za-slike/paulmann-galeria-led-svjetiljka-za-slike-beam-fifty/p/24777368) | 5, 18 | arm 19 cm; 80.11 at [Amazon.de](https://www.amazon.de/dp/B01DOOPH9M) |
+| <a href="https://uk.paulmann.com/detail/7c9a77031066462691bba7f80f65e7f1"><img src="https://media.cdn.bauhaus/m/290497/15.webp" width="90" alt="Paulmann Galeria Beam Sixty"></a> | P2 [Paulmann Galeria Beam Sixty](https://uk.paulmann.com/detail/7c9a77031066462691bba7f80f65e7f1) | 58.5 | 1,050 | 2700 | n/a | no | 99 | [Bauhaus HR](https://www.bauhaus.hr/svjetiljke-za-slike/paulmann-galeria-led-svjetiljka-za-slike-beam-sixty/p/24777377) | 8; 2× for 9 | nickel or white; external driver |
+| <a href="https://www.amazon.de/dp/B01DOOPEZE"><img src="https://m.media-amazon.com/images/I/71-RiTVXtwL._AC_SL1500_.jpg" width="90" alt="Paulmann Galeria Beam Sixty chrome"></a> | P3 [Paulmann Galeria Beam Sixty, chrome](https://www.amazon.de/dp/B01DOOPEZE) | 58.5 | 1,050 | 2700 | n/a | no | 82.99 | [Amazon.de](https://www.amazon.de/dp/B01DOOPEZE) | 8; 2× for 9 | free delivery to Croatia |
+| <a href="https://uk.paulmann.com/p/led-picture-light-mingo-3000k-810lm-230v-11w-black/95565"><img src="https://content.paulmann.com/media/9d/c1/bc/1633072725/95565fr01.jpg?ts=1793727778" width="90" alt="Paulmann Mingo"></a> | P4 [Paulmann Mingo 61.5](https://uk.paulmann.com/p/led-picture-light-mingo-3000k-810lm-230v-11w-black/95565) | 61.5 | 810 | 3000 | > 80 | no | 154.90 | [Lampenwelt.at](https://www.lampenwelt.at/p/paulmann-mingo-led-bilderleuchte-61-5-cm-alu-geb-7602863.html) | 8 | delivers in Austria only |
+| <a href="https://www.lampenwelt.at/p/lucande-led-bilderleuchte-thibaud-84-cm-nickel-aluminium-9626110.html"><img src="https://lw-cdn.com/images/307D188E9DCC/k_ca2ff1f09d81f33646478d9a4f5d76f5;w_535;h_535;q_90/9626110.jpg" width="90" alt="Lucande Thibaud 84"></a> | P5 [Lucande Thibaud 84](https://www.lampenwelt.at/p/lucande-led-bilderleuchte-thibaud-84-cm-nickel-aluminium-9626110.html) | 83.4 | 1,393 | 3000 | 80 | no | 129.90 | [Lampenwelt.at](https://www.lampenwelt.at/p/lucande-led-bilderleuchte-thibaud-84-cm-nickel-aluminium-9626110.html) | 9 | the brightest single bar found for 9; Austria only |
+| <a href="https://www.lampenwelt.at/p/lucande-thibaud-led-bilderleuchte-nickel-51-4-cm-9626109.html"><img src="https://lw-cdn.com/images/E6FB62CA58FA/k_b2a167d2611272e8dad5c540a3a5b909;w_535;h_535;q_90/9626109.jpg" width="90" alt="Lucande Thibaud 51"></a> | P6 [Lucande Thibaud 51.4](https://www.lampenwelt.at/p/lucande-thibaud-led-bilderleuchte-nickel-51-4-cm-9626109.html) | 51.4 | 920 | 3000 | 80 | no | 99.90 | [Lampenwelt.at](https://www.lampenwelt.at/p/lucande-thibaud-led-bilderleuchte-nickel-51-4-cm-9626109.html) | 5, 18 | Austria only |
+| <a href="https://www.lampenwelt.at/p/lucande-led-bilderleuchte-dimitrij-nickel-metall-54cm-9626111.html"><img src="https://lw-cdn.com/images/5F9D3CAC0146/k_528c09b62250fed976532379b79d118c;w_535;h_535;q_90/9626111.jpg" width="90" alt="Lucande Dimitrij"></a> | P7 [Lucande Dimitrij 54](https://www.lampenwelt.at/p/lucande-led-bilderleuchte-dimitrij-nickel-metall-54cm-9626111.html) | 54.1 | 960 | 3000 | 80 | no | 89.90 | [Lampenwelt.at](https://www.lampenwelt.at/p/lucande-led-bilderleuchte-dimitrij-nickel-metall-54cm-9626111.html) | 5, 18 | curved arm 24 cm; switch on the lamp; Austria only |
+| <a href="https://www.lampenwelt.at/p/lindby-led-bilderleuchte-mailine-69-cm-nickel-schalter-9624434.html"><img src="https://lw-cdn.com/images/7BE0D09B0C59/k_1f35493d6d9d5f9d05367f5207511ff9;w_535;h_535;q_90/9624434.jpg" width="90" alt="Lindby Mailine"></a> | P8 [Lindby Mailine 69](https://www.lampenwelt.at/p/lindby-led-bilderleuchte-mailine-69-cm-nickel-schalter-9624434.html) | 69 | 678 | 3000 | 80 | no | 64.90 | [Lampenwelt.at](https://www.lampenwelt.at/p/lindby-led-bilderleuchte-mailine-69-cm-nickel-schalter-9624434.html) | 8 | the cheapest proper picture light; Austria only |
+| <a href="https://www.lampenwelt.at/p/piktura-led-bilderleuchte-mit-schalter-silber-8570216.html"><img src="https://lw-cdn.com/images/1A6EE370F725/k_d8927e382d26be7a4e9c658b40e39214;w_535;h_535;q_90/8570216.jpg" width="90" alt="Searchlight Piktura"></a> | P9 [Searchlight Piktura](https://www.lampenwelt.at/p/piktura-led-bilderleuchte-mit-schalter-silber-8570216.html) | 68 | 600 | 3000 | n/a | no | 111.36 | [Lampenwelt.at](https://www.lampenwelt.at/p/piktura-led-bilderleuchte-mit-schalter-silber-8570216.html) | 8 | switch on the lamp; Austria only |
+| <a href="https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry"><img src="https://www.lightingstyles.co.uk/pics/100/Contemporary-Picture-Lights-matt-brushed-brass-not-too-fancy-.jpg" width="90" alt="Astro Renoir"></a> | P10 [Astro Renoir 35 / 52 / 68](https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry) | 35–68 | 367 (68) est. | 2700 | **90+** | **yes**, wall dimmer | about 480 est. (68, brass); nickel £110–170 (end of line) | [Lighting Styles (UK)](https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry) | all (2 × 68 for 9) | the only picture light that meets the CRI, colour and dimming wishes; dim, arm 24.5 cm, UK shop (delivery to Croatia not confirmed) |
+| <a href="https://www.pooky.com/products/dimmable-larger-blake-picture-light-in-antique-brass-finish"><img src="https://cdn.shopify.com/s/files/1/0550/1075/4765/files/PIBLZ101ALUBRA_AI_L_1.jpg?v=1769435102" width="90" alt="Pooky Larger Blake"></a> | P11 [Pooky Dimmable Larger Blake](https://www.pooky.com/products/dimmable-larger-blake-picture-light-in-antique-brass-finish) | 75.5 | 390 | 2700 | 80 | yes | about 125 est. (£108) | [Pooky (UK)](https://www.pooky.com/products/dimmable-larger-blake-picture-light-in-antique-brass-finish) | 8 | the Pooky look you liked; delivers to Europe, but you pay import tax and duty |
+| <a href="https://www.mi.com/hu/product/mi-computer-monitor-light-bar/"><img src="https://www.links.hr/images/thumbs/0305899_svjetiljka-xiaomi-mi-computer-monitor-light-bar-740505006_550.jpg" width="90" alt="Xiaomi monitor light bar"></a> | L1 [Xiaomi Mi Computer Monitor Light Bar](https://www.mi.com/hu/product/mi-computer-monitor-light-bar/) | 44.8 | 270 | 2700–6500 | **95** | yes, dial (not smart) | 58.99 | [Links](https://www.links.hr/hr/svjetiljka-xiaomi-mi-computer-monitor-light-bar-740505006) | 5, 18 | asymmetric beam meant for a desk; turn the head to the wall; needs USB power at the wall; weak |
+| <a href="https://www.anodas.lt/en/yeelight-screen-light-bar-pro-libra-2-monitor-lamp"><img src="https://www.anodas.lt/image/cache/catalog/data/yeelight-screen-light-bar-pro-libra-2-monitoriaus-lempa-443606-500x500.jpg" width="90" alt="Yeelight Libra 2"></a> | L2 [Yeelight Screen Light Bar Pro Libra 2](https://www.anodas.lt/en/yeelight-screen-light-bar-pro-libra-2-monitor-lamp) | 48.6 | 350 | 2700–6000 | **95+** | yes, **Matter** | 79.90 | [Anodas (LT)](https://www.anodas.lt/en/yeelight-screen-light-bar-pro-libra-2-monitor-lamp) | 5, 18 | smart and high CRI; USB-C power at the wall; delivery to Croatia not confirmed |
+| <a href="https://www.benq.eu/en-eu/lighting/monitor-light/screenbar-halo-2.html"><img src="https://www.nabava.net/slike/artikli/512/BenQ-ScreenBar-Halo-2-monitor-light-Grey_106ab49b.jpeg" width="90" alt="BenQ ScreenBar Halo 2"></a> | L3 [BenQ ScreenBar Halo 2](https://www.benq.eu/en-eu/lighting/monitor-light/screenbar-halo-2.html) | 50 | n/a | 2700–6500 | **96** | yes, puck (not smart) | 202 | [Croatian shops (nabava.net)](https://www.nabava.net/svjetiljke-za-monitore/benq-screenbar-halo-2-cijena-1015872311) | 5, 18 | best optics of the monitor bars; expensive, not smart |
+| <a href="https://www.ikea.com/hr/hr/p/flaskpost-led-rasvjeta-za-element-zid-kromirano-20591087/"><img src="https://www.ikea.com/hr/hr/images/products/flaskpost-led-rasvjeta-za-element-zid-kromirano__1334601_pe946848_s5.jpg?f=u" width="90" alt="IKEA FLASKPOST"></a> | L4 [IKEA FLASKPOST](https://www.ikea.com/hr/hr/p/flaskpost-led-rasvjeta-za-element-zid-kromirano-20591087/), chrome, hardwired | 82 (56: 24.99) | 1,100 | 2700 | > 90 | no | 34.99 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/flaskpost-led-rasvjeta-za-element-zid-kromirano-20591087/) | 9 (82); 8 (56) | over-mirror light with a tilting head; cheap, local, high CRI; chrome look; on/off only |
+| <a href="https://www.nordlux.com/product/251035/2510351003"><img src="https://nordluxpimdata.blob.core.windows.net/nordlux-product-images/M%20Marlee%202510351003_1.jpg" width="90" alt="Nordlux Marlee 80"></a> | L5 [Nordlux Marlee 80, black](https://www.nordlux.com/product/251035/2510351003) (also 50 cm, 800 lm) | 80 | 1,000 | 3000 | 90 | no | 59.95 | [Nordlux](https://www.nordlux.com/product/251035/2510351003) | 9; 50 cm for 5, 18 | black bar on a 14 cm arm; ask Art Rasvjeta to order it (they stock Nordlux) |
+| <a href="https://art-rasvjeta.hr/led-svjetiljka-10w3000k750lm9024v-dc-1000x25x9mm/2949/product/"><img src="https://art-rasvjeta.hr/slike/velike/led-svjetiljka-10w3000k750lm9024v-dc-1000x25x9mm-48966-02090801.webp" width="90" alt="One Light linear bar 100 cm"></a> | L6 [One Light linear bar 100 cm, 24 V](https://art-rasvjeta.hr/led-svjetiljka-10w3000k750lm9024v-dc-1000x25x9mm/2949/product/) | 100 | 750 | 3000 | n/a | with a 24 V dimmer | 29.60 | [Art Rasvjeta](https://art-rasvjeta.hr/led-svjetiljka-10w3000k750lm9024v-dc-1000x25x9mm/2949/product/) | 9 | needs angled brackets; marked unavailable |
+| <a href="https://www.ikea.com/hr/hr/p/-60529376/"><img src="https://www.ikea.com/hr/hr/images/products/skydrag-led-rasvj-traka-za-rad-plc-orm-senz-prigusivo-bijela__0812910_pe772205_s5.jpg?f=u" width="90" alt="IKEA SKYDRAG"></a> | L7 [IKEA SKYDRAG strip 40 / 60 / 80](https://www.ikea.com/hr/hr/p/-60529376/) + [TRÅDFRI driver](https://www.ikea.com/hr/hr/p/tradfri-transformator-za-bezicn-upravljanj-pametno-siva-60342656/) 29.99 | 40 / 60 / 80 | 190 / 350 / 500 | 2700 | > 90 | yes, **Zigbee** | 12.99 / 19.99 / 24.99 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/-60529376/) | all (plan B) | flat white strip: needs a 30–45° bracket to aim it at the picture; has a motion sensor |
+| <a href="https://www.ikea.com/hr/hr/p/silverglans-led-rasvjetna-traka-za-kupaonicu-prigusivo-bijela-10529227/"><img src="https://www.ikea.com/hr/hr/images/products/silverglans-led-rasvjetna-traka-za-kupaonicu-prigusivo-bijela__0869954_pe781547_s5.jpg?f=u" width="90" alt="IKEA SILVERGLANS"></a> | L8 [IKEA SILVERGLANS 40 / 60](https://www.ikea.com/hr/hr/p/silverglans-led-rasvjetna-traka-za-kupaonicu-prigusivo-bijela-10529227/) + smart driver 39.99 | 40 / 60 | 320–360 (60) | 2700 | > 90 | yes, IKEA smart | 14.99 (60) | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/silverglans-led-rasvjetna-traka-za-kupaonicu-prigusivo-bijela-10529227/) | 5, 18, 8 | like L7, IP44 (bathroom); dearer driver |
+| <a href="https://art-rasvjeta.hr/led-traka-24vdc-144wm-60ledm-950lmm-3000k-ip20-10mm-ra97-5m/4336/product/"><img src="https://art-rasvjeta.hr/slike/velike/led-traka-24vdc-144wm-60ledm-950lmm-3000k-ip20-10mm-ra95-51204-02091493.webp" width="90" alt="One Light Ra97 strip"></a> | L9 DIY: [One Light strip Ra97, 950 lm/m, 5 m](https://art-rasvjeta.hr/led-traka-24vdc-144wm-60ledm-950lmm-3000k-ip20-10mm-ra97-5m/4336/product/) (40.50) + [45° profile with opal cover, 2 m](https://art-rasvjeta.hr/alu-profil-za-led-traku-2mopal-difuzor-kutni/4899/product/) (10.20) + [Gledopto GL-C-009P](https://www.gledopto.eu/zigbee-controller-thin-gledopto-gl-c-009p-mini-eng) (18.99) + 24 V driver + arms | any | 950/m | **3000** | **97** | yes, **Zigbee** | about 125–180 for all four | [Art Rasvjeta](https://art-rasvjeta.hr/led-traka-24vdc-144wm-60ledm-950lmm-3000k-ip20-10mm-ra97-5m/4336/product/) | all (plan C) | best colour rendering found; arms home-made; strip and profile marked unavailable, Gledopto out of stock |
+| <a href="https://uk.paulmann.com/detail/7c9a77031066462691bba7f80f65e7f1"><img src="https://media.cdn.bauhaus/m/290497/15.webp" width="90" alt="Two Beam Sixty side by side"></a> | L10 two shorter lights side by side | 2 × 51–60 | 2 × 900–1,050 | 2700–3000 | – | – | 2 × 82–99 | P2, P3, P6 | 9 | one way to light the wide painting with a matching pair; the gap in the middle shows less light |
+
+**Not found:**
+- "Prigine Rasvjeta": no shop by that name or a similar one (Prigo, Pragma, Prima, Prigorje, Prizma); the nearest lighting shops in Zagreb are Interlamp (Savska 159) and Art Rasvjeta. What is the shop's exact name?
+- IKEA HR, Pevex and Emmezeta sell no picture lights. Art Rasvjeta has only a 4000 K Rabalux and bulb-type ones.
+- Not checked (blocked or unreachable): mall.hr, lampe.hr, lampandlight.eu, Elipso, Lumenart, Lampa.hr.
+
+Lampenwelt.at prices include a Black Friday discount.
 
 ## 9 Sensor and other
 | Picture | Item | Qty | € each | € | Shop | Note |
@@ -133,19 +185,19 @@ None found has CRI ≥ 95, the target for the pictures. The Paulmann lights can'
 Not priced yet: terrace lamps (2, type unknown), ceiling fittings for the 7 room ceiling points, closet light fittings.
 
 ## Total (estimate)
-| Section | Draft 1 € | Draft 2 € |
-|---|---|---|
-| 1 Hub and network | 249 | 260 |
-| 2 Switches and modules | 408 | 397 |
-| 3 Shutters [5] | 458 | 374 |
-| 4 Bulbs | 288 | 288 |
-| 5 Wall lights | 225 | 225 |
-| 6 LED strips | 501 | 507 |
-| 7 Bathrooms | 402 | 339 |
-| 8 Picture lights (later) | 630 | 1,018 |
-| 9 Sensor and other | 96 | 113 |
-| **Total** | **about 3,260** | **about 3,520** |
+| Section | Draft 1 € | Draft 2 € | Draft 3 € |
+|---|---|---|---|
+| 1 Hub and network | 249 | 260 | 260 |
+| 2 Switches and modules | 408 | 397 | 397 |
+| 3 Shutters [5] | 458 | 374 | 374 |
+| 4 Bulbs | 288 | 288 | 288 |
+| 5 Wall lights | 225 | 225 | 225 |
+| 6 LED strips | 501 | 507 | 507 |
+| 7 Bathrooms | 402 | 339 | 339 |
+| 8 Picture lights (later) | 630 | 1,018 | 502 (plan A); B about 250, C about 125–180 |
+| 9 Sensor and other | 96 | 113 | 113 |
+| **Total** | **about 3,260** | **about 3,520** | **about 3,005** (plan A) |
 
-What changed: the 2PM is cheaper at iPoncomp (26.74, was 32.70) and so is the mirror (REA 109, was estimated at 130). The 100 cm picture light is the only one found, at 761 €.
+Draft 3: picture lights by plan A (5 × Paulmann Galeria at Bauhaus HR) instead of the 761 € Betec bar. Draft 2: the 2PM is cheaper at iPoncomp (26.74, was 32.70) and so is the mirror (REA 109, was estimated at 130).
 
 **Buy now** (no open point in the way): sections 1, 4 (after the sample), 5 (after the samples), 6 and 9. The rest waits for the site checks (2, 3), a check of the mirror (7), or the pictures (8).
