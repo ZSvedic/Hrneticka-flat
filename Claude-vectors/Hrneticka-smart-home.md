@@ -35,6 +35,7 @@ Zel's decisions of 2026-11-29. Model `Hrneticka-v24.sh3d`. Electrician files (Cr
 **Desk lights (Zel, same day; built in v24)**
 - Sara: back to two wall lights left and right of the desk, as in v15–v17 (16 north, 17 south, 45 cm either side of the desk centre, 175 high, LEDARE 36°). Her other lights stay.
 - Guest room: only the wall light left (north) of the desk, as in v15–v21 (13, 62 north of the desk centre, 175 high, LEDARE 36°). The one right (south) of the desk (old 14) does not come back.
+- v25 (Zel, same day): guest-room 13 moves to y 1166, halfway between the open door leaf and the desk; the sofa-bed light 12 moves straight across (west wall, y 1166, 175). Bathroom mirrors become square 70×70 mirrors with an LED border and count as **ambient** (S1); the basins become oval vessel basins on black floating vanities (ensuite 2 basins, guest bathroom 1).
 
 **How the places are read here:** "the corridor" = the corridor to the rooms (central, x 435–537); "the exit corridor" = the entrance hall by the front door.
 
@@ -50,7 +51,7 @@ Zel's decisions of 2026-11-29. Model `Hrneticka-v24.sh3d`. Electrician files (Cr
 |---|---|---|---|
 | F1 | B10 | lighting living room + kitchen; plan also shows the laundry ceiling, the terrace lamps and the living-room shutter outlets on it | ceiling lights, shutters (living) |
 | F2 | B10 | lighting hall + rooms; shutter outlets in bedroom, laundry, Sara, guest room | ceiling lights, shutters (rooms) |
-| F3 | B10 | bathroom lighting + fans | bathroom ceiling lights, mirrors M1, M2 |
+| F3 | B10 | bathroom lighting + fans | bathroom ceiling lights, mirrors M1, M1b, M2 |
 | F14 | B16 | kitchen worktop sockets | kitchen bar K |
 | F15 | B16 | living-room sockets | wall lights 5, 7a (+ pucks 6, 7), 8, 9 |
 | F16 | B16 | room sockets: Sara, guest room | 10, 11, 12, 13, 15, 16, 17, 21, hub |
@@ -92,6 +93,10 @@ Circuit numbers come from the plan. Check each one with a tester before connecti
    - **A:** IKEA RODRET (1× AAA, rechargeable LADDA);
    - **B:** battery-free kinetic switches (EnOcean or Zigbee Green Power, for example Friends of Hue);
    - **C:** keep looking.
+10. **New (v25): feed of the second ensuite mirror (M1b).** The existing mirror outlet M1 (x 95, 200) sits behind the west mirror; the east mirror (x 137–207) needs its own feed. The tiles go floor to ceiling. Options:
+   - **A:** short chase from M1 to M1b at about 200 high (tiles cut and replaced behind the mirrors, 10 cm visible between them);
+   - **B:** one driver behind the west mirror, thin low-voltage cable to the east mirror hidden in a joint or behind a back panel joining both mirrors;
+   - **C:** go back to one wide mirror over both basins.
 
 ## 4 Switch positions and modules
 
@@ -106,7 +111,7 @@ All boxes exist (as-built switch positions from the site photos). "Buttons" = mo
 | DB | bedroom S wall by the door, 110 | F2 | up, down | buttons only | bedroom scenes |
 | R4 | bedroom E wall, NE corner, 109 | F2 | shutter up/down | shutter module(s) (5) | bedroom window (plan: 3 shutters) |
 | TB1, TB2 | bedroom, at each bed side, 80 | from 2, 3 | one button each | input of the module of light 2 / 3 (8) | own bedside light on/off, hold dims |
-| KU1 | bedroom W wall south of the ensuite door, 110 | F3 | up, down | **switches plain lamps**: ensuite ceiling (IP44) + mirror M1, two channels | ensuite scenes |
+| KU1 | bedroom W wall south of the ensuite door, 110 | F3 | up, down | **switches plain lamps**: ensuite ceiling (IP44) + mirrors M1 and M1b, two channels | ensuite scenes |
 | KU2 | bathroom E wall north of the basin, 130 | F3 | up, down | **switches plain lamps**: ceiling + mirror M2, two channels | bathroom scenes |
 | S10 | laundry W wall by the door, 110 | F1 | up, down | buttons only (smart ceiling spots and wall light 10) or dimmer for plain spots (8) | laundry scenes |
 | DC | Sara W wall by the door, 110 | F2 | up, down | buttons only | Sara scenes |
@@ -166,12 +171,12 @@ Percentages are starting values.
 **En-suite** (buttons KU1)
 | Light | Fed from | Protocol | Controlled from | S1 | S2 | S3 |
 |---|---|---|---|---|---|---|
-| M1 mirror border light | F3, existing mirror outlet | Shelly channel 1 (plain lamp) | KU1 | on | on | on |
+| M1, M1b mirrors 70×70 with LED border (ambient, v25) | F3, existing mirror outlet M1 (M1b: open point 10) | Shelly channel 1 (plain lamp) | KU1 | on | on | on |
 | ceiling lamp IP44 | F3 | Shelly channel 2 (plain lamp) | KU1 | off | on | on |
 
 S2 and S3 are the same here unless a dimmable channel is chosen.
 
-**Guest bathroom** (buttons KU2): the same as the en-suite, with M2 and its ceiling lamp.
+**Guest bathroom** (buttons KU2): the same as the en-suite, with one mirror M2 (70×70, v25) and its ceiling lamp.
 
 **Laundry** (buttons S10)
 | Light | Fed from | Protocol | Controlled from | S1 | S2 | S3 |
@@ -188,12 +193,12 @@ S2 and S3 are the same here unless a dimmable channel is chosen.
 | 15 reading light (bed) | F16, socket by the door (same wall) | 8 | DC; TC own | follows sensor | 100 % | 100 % |
 | 21 wardrobe-top up-light | F16, north-wall socket | Zigbee LED controller | DC | follows sensor | 100 % | 100 % |
 
-**Guest room / room 5** (buttons DD; bed button TD)
+**Guest room** (buttons DD; bed button TD)
 | Light | Fed from | Protocol | Controlled from | S1 | S2 | S3 |
 |---|---|---|---|---|---|---|
 | ceiling lamp | F2, ceiling point | Zigbee (smart lamp) | DD | off | 60 % | 100 % |
-| 13 up/down left (north) of the desk (v24) | F16, double socket under the desk | 8 | DD | follows sensor | 100 % | 100 % |
-| 12 reading light (sofa bed) | F16, west-wall socket | 8 | DD; TD own | follows sensor | 100 % | 100 % |
+| 13 up/down, east wall halfway between the open door and the desk (v25) | F16, double socket under the desk | 8 | DD | follows sensor | 100 % | 100 % |
+| 12 reading light over the sofa bed, straight across from 13 (v25) | F16, west-wall socket | 8 | DD; TD own | follows sensor | 100 % | 100 % |
 
 **Master "all off" (MS)** turns off every light above, including the kitchen bar K, the wardrobe-top bars 20 and 21, the hall niche bar 19, both closet interior lights, the terrace lamps and the PILSKOTT lamps.
 
@@ -208,7 +213,7 @@ Quantities are from the model and the plan. **[n]** = depends on open point n. C
 | 3 | Second ZBT-2 set to Thread (only if Thread devices are bought, for example IKEA BILRESA) | 0–1 | Thread radio | [6] |
 | 4 | CAT6 cable + RJ45 socket + socket box at the hub | 1 set | hub network | [7] |
 | 5 | Shelly i4 Gen4 (4 inputs, no relay) behind up/down buttons, if it fits | 7 (DA, MS, HB, DB, DC, DD, S10) | scene buttons | [1] [4] |
-| 6 | Shelly 2PM Gen4 (37×42×16, two channels) | 2 (KU1, KU2) | bathroom ceiling + mirror | [1] [4] |
+| 6 | Shelly 2PM Gen4 (37×42×16, two channels) | 2 (KU1, KU2) | bathroom ceiling + mirrors | [1] [4] |
 | 7 | Momentary push-button inserts in the existing switch range (2 buttons; MS 3; DA 3 with the terrace lamps) | 9 positions | DA, MS, HB, DB, KU1, KU2, S10, DC, DD | [1] |
 | 8 | Fallback if no module fits: battery remotes (single AA not found; RODRET 1× AAA, or kinetic) | up to 9 | same positions | [1] [9] |
 | 9 | Shelly 2PM Gen4 in shutter mode, one per shutter motor | about 14 (plan: 14 outlets) | shutters | [5] [1] [4] |
@@ -242,3 +247,14 @@ Quantities are from the model and the plan. **[n]** = depends on open point n. C
 | Hub | none | Home Assistant Green in the corridor; place open (7, proposal A = shelf niche) | Zel |
 | Shutters | not in the project files | 7 shutter switch boxes (R1–R7) + laundry from the plan; smart via modules or new motors (5) | Zel |
 | Electrician files | `Hrneticka-elektricar-v23.*`: 34 points, circuits "ambient A–D" | `Hrneticka-elektricar-v24.*`: 44 points; circuit = feeding socket; module boxes DA–DD, MS, HB, S10, KU1, KU2, R1–R7; HUB; Sara 16 + 17; guest room 13 | this decision |
+
+**v25 (2026-11-29)**
+
+| Item | Before (v24) | After (v25) | Why |
+|---|---|---|---|
+| Name | "room 5" | "guest room" everywhere (model, views, files) | Zel |
+| Guest room 13 (east) | y 1203, 175 | y 1166 (halfway between the open door leaf, 1147, and the desk, 1185), 175 | Zel |
+| Guest room 12 (west) | y 1175, centre about 149 | y 1166, 175: straight across from 13 | Zel |
+| Bathroom mirrors | ensuite 140×95, guest bathroom 55×95; border light in the ceiling group | ensuite two 70×70 (135–205), guest bathroom one 70×70; border light in the **ambient** group, 1,000 lm per mirror, 2700 K | Zel |
+| Basins | catalogue washbasins on pedestals | oval vessel basins, black outside, white inside, on black floating vanities (top 78): ensuite 160×46 with 2 basins 50×35, guest bathroom 90×46 with 1 basin 60×40 | Zel |
+| Electrician files | v24, 44 points | v25, 45 points: 12, 13 at y 1166; new M1b (waits, open point 10) | follows |

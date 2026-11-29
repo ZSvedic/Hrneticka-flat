@@ -408,3 +408,15 @@ Dimming (Zel, 2026-11-28): four ambient dimmers (A living + kitchen + hall + cor
 | Smart home | Decisions, open points, feeds from the nearest socket, scenes and devices: `Hrneticka-smart-home.md`. No model change. | Zel |
 
 Render note: the day pictures still show the lamp bodies at the v23 places (`rerender.py` re-renders only the ambient group for a small lamp body moved with its lights). A `--full` render fixes that.
+
+## v25 (2026-11-29): guest room, bathroom vanities and mirrors
+
+| Item | Change | Source |
+|---|---|---|
+| Name | "Room 5" → "guest room" in the model, views (`18-guest-room-desk-wall`), files and docs. Older sections above keep "room 5". | Zel (ii) |
+| Guest room 13 (east wall) | y 1203 → 1166: halfway between the open door leaf (south edge 1147) and the desk (north edge 1185); centre 175. | Zel (iii) |
+| Guest room 12 (west wall) | y 1175, centre about 149 → y 1166, centre 175: straight across from 13, over the north end of the sofa bed, 49 from the picture. | Zel (iv) |
+| Bathroom mirrors | Ensuite 140×95 → two square mirrors 70×70 (135–205) over the basins; the west one covers the mirror outlet M1. Guest bathroom 55×95 → one 70×70 at y 860–930, clear of the switch (y 849). LED border, 1,000 lm per mirror, 2700 K, **ambient group** (was ceiling). | Zel (viii) |
+| Basins | Catalogue washbasins → oval vessel basins, black outside, white inside (own model `v25/basin_out.obj`, `basin_in.obj`, `Claude-tools/models/make_basin.py`), tall mixer behind each. Floating vanities, black (option A), 45 high, top 78: ensuite one 160×46 with two basins 50×35; guest bathroom 90×46 (y 845–935) with one basin 60×40. | Zel (ix), picture |
+| Views | New 29 ensuite vanity, 30 guest-bathroom vanity. | Claude |
+| Mixer | One top bar: view, ‹ ›, a dropdown per group (100/75/50/25/off), exposure; ← → keys and swipe; ▴ collapses it to the dropdowns; picture fits the screen; no presets or lamp texts. | Zel (v–vii) |

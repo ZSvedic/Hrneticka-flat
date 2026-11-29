@@ -8,7 +8,7 @@ RULES = [  # prefix, set, role
     ('XA:', 'xamb', 'custom'), ('XC:', 'xceil', 'custom'),   # fixtures from build_lightset.py: lamp data in the name, {lm=.. beam=.. k=.. r=..}
     ('AmbA up', 'wall', 'gu10'), ('AmbA down', 'wall', 'gu10'), ('AmbW down', 'wall', 'gu10wide'),   # AmbW: wide-beam GU10 over the desks (v22)
     ('AmbL up', 'laundrywall', 'gu10'), ('AmbL down', 'laundrywall', 'gu10'),                           # laundry light 10 on its own switch (v22)
-    ('Top bar', 'wardtop', 'topup'), ('Mirror bar', 'other', 'mirrorbar'),                               # wardrobe-top up-light, mirror border light (v22)
+    ('Top bar', 'wardtop', 'topup'), ('Mirror bar', 'mirrorbar', 'mirrorbar'),                               # wardrobe-top up-light, mirror border light (v22; ambient from v25)
     ('White light source', 'wall', 'shield'),
     ('ArtE bar', 'artE', 'piclight'), ('ArtH bar', 'artH', 'piclight'), ('ArtS aim', 'artS', 'gu10'), ('ArtS bar', 'artS', 'piclight'), ('ArtD bar', 'artD', 'piclight'), ('Desk aim', 'desk', 'gu10'),
     ('TV puck', 'tv', 'puck'), ('Kitchen bar', 'kitchen', 'bar'), ('Niche bar', 'niche', 'profile'), ('Shelf bar', 'tvshelf', 'shelfup'), ('HallBench bar', 'hallbench', 'hbar'),

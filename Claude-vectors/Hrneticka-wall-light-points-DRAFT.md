@@ -1,6 +1,6 @@
 # Hrnetička light points: DRAFT for review (not yet for the electrician)
 
-Model: `Hrneticka-v24.sh3d` (2026-11-29; changed rows say v18–v24). Smart home (2026-11-29): `Hrneticka-smart-home.md` (decisions, open points, feeds, scenes, devices); new wall lights are fed from the nearest socket. Heights are to the centre of the fixture above the finished floor. Distances are along the wall, ±10 cm until checked on site. "Up/down" = cylinder wall light with two GU10 lamps (IKEA LEDARE LED1931R5, 345 lm, 2700 K, 36°).
+Model: `Hrneticka-v25.sh3d` (2026-11-29; changed rows say v18–v25). Smart home (2026-11-29): `Hrneticka-smart-home.md` (decisions, open points, feeds, scenes, devices); new wall lights are fed from the nearest socket. Heights are to the centre of the fixture above the finished floor. Distances are along the wall, ±10 cm until checked on site. "Up/down" = cylinder wall light with two GU10 lamps (IKEA LEDARE LED1931R5, 345 lm, 2700 K, 36°).
 
 Numbers 1–17 are Zel's red circles from the plan sent to the electrician on 2026-11-18. Other entries were added in v15 and v16.
 
@@ -19,8 +19,8 @@ Numbers 1–17 are Zel's red circles from the plan sent to the electrician on 20
 | 9 | Living, south wall (Canadair picture 210×60, 140–200) | feed at the drywall, 17 west of where it meets the concrete (258 from the corner at the hall door); wall strip from 5 west of the feed to 127 east of it (132 long); light centred on the picture (325 from that corner) | strip 213, tube 210 (16 under the AC) | **picture light 100** on two arms, 18 cm overhang, fixed to a horizontal wall strip that carries the cable from the drywall | v18: replaces the 3 ceiling spots (the AC would shade the wall) |
 | 10 | Laundry, **south wall** | 120 from the west wall (opposite Sara's socket) | 175 | up/down | v16: moved from the east wall. v22: **own switch** (laundry), not ambient (row 9). v23: rendered in the ambient group, so it can be switched on in the mixer; in the flat it keeps its own switch |
 | 11 | Corridor niche | one feed in the niche plus a place for the 24 V driver | – | LED profile with opal cover under the front edge of 4 shelves and the niche ceiling (5 × 58 cm), 200 lm/m | v16. v22: 350 → 200 lm/m (row 1) |
-| 12 | Room 5, west wall | 173 from the south wall | 148 | wide shielded reading light | v22: turned, base on the wall |
-| 13 | Room 5, east wall | **145 from the south wall** (62 north of the desk centre, left of the desk) | **175** | up/down, LEDARE 36° | v22: one light over the desk (rows 11, 17). v23: centre 200. **v24: back to the v21 position (north one of the old pair), 36° (Zel)** |
+| 12 | Guest room, west wall | **182 from the south wall** (straight across from 13) | **175** | wide shielded reading light | v22: turned, base on the wall. **v25: across from 13, 175 (Zel)** |
+| 13 | Guest room, east wall | **182 from the south wall** (halfway between the open door leaf and the desk) | 175 | up/down, LEDARE 36° | v22: one light over the desk (rows 11, 17). v23: centre 200. v24: back to the v21 position. **v25: halfway between the open door and the desk (Zel)** |
 | 14 | – | – | – | – | v22: removed (row 17); v24: stays out (Zel) |
 | 15 | Sara, west wall (bed) | **98 from the south wall** (288 from the north wall), above the pillow at the bed's south end | 128 | wide shielded reading light | v22: moved south, base on the wall (row 16). 2 cm south of the end of the wall shelf (at 200), 47 south of the poster |
 | 16 | Sara, east wall | **219 from the south wall** (45 north of the desk centre, left of the desk) | 175 | up/down (white), LEDARE 36° | v18: moved over the desk. v22: wide beam (row 11). **v24: back to the v17 position, 36° (Zel)** |
@@ -29,8 +29,9 @@ Numbers 1–17 are Zel's red circles from the plan sent to the electrician on 20
 | 19 | Hall, wardrobe niche | feed at the niche, cabinet underside at 190 | 190 | LED light bar 140 hidden behind the front of the top cabinet, 300 lm/m, 2700 K | new in v16. v22: 600 → 300 lm/m (row 2) |
 | 20 | Bedroom, wardrobe top (west wall) | feed on the west wall above the wardrobe (top 236), for the strip and its driver | 236–241 | **LED up-light bar** 160 behind a raised 5 cm lip on the east (front) edge, 300 lm/m, lights the west wall | new in v22 (row 13) |
 | 21 | Sara, wardrobe top (north wall) | feed on the north wall above the wardrobe (top 236) | 236–241 | **LED up-light bar** 150 behind a raised 5 cm lip on the south (front) edge, 300 lm/m, lights the north wall | new in v22 (row 15) |
-| M1 | En-suite, north wall, over the basins | existing mirror-light outlet (54 from the west wall, 200), behind the mirror | mirror 115–210 | **mirror 140×95 with border light**, about 1,000 lm, 3000 K | new in v22 (row 5); ceiling-light switch |
-| M2 | Guest bathroom, east wall, over the basin | feed behind the mirror, centred over the basin | mirror 115–210 | **mirror 55×95 with border light**, about 1,000 lm, 3000 K | new in v22 (row 5); ceiling-light switch |
+| M1 | En-suite, north wall, over the west basin | existing mirror-light outlet (54 from the west wall, 200), behind the west mirror | mirrors 135–205 | **two mirrors 70×70 with LED border** (v25), about 1,000 lm each, 2700 K, **ambient** | new in v22 (row 5); v25: square mirrors, ambient (Zel) |
+| M1b | En-suite, north wall, over the east basin | 131 from the west wall, 200, behind the east mirror | 135–205 | feed for the second mirror | v25: new; how the cable gets there is open (smart-home open point 10) |
+| M2 | Guest bathroom, east wall, over the basin | feed behind the mirror (y 860–930) | mirror 135–205 | **mirror 70×70 with LED border** (v25), about 1,000 lm, 2700 K, **ambient** | new in v22 (row 5); v25: square mirror, ambient (Zel) |
 | K | Kitchen, under the wall cabinets | LED bars 12 from the wall (1/3 of the cabinet depth): north 56 + 78, west 168 | 150 | LED light bar, 900 lm/m, 2700 K | v16: moved from the back edge. v22: 600 → 900 lm/m (row 4) |
 | D | Dining, ceiling | the existing dining ceiling point | ceiling | IKEA PILSKOTT LED pendant, 97 long, 1,100 lm, higher end towards the kitchen | v16: replaces the two pendants |
 | T | Laundry, north wall | inside the planned closets; point to agree with the carpenter | about 210 | **feed for closet interior light** that switches on when the door opens | new in v16 (Zel) |
@@ -53,9 +54,9 @@ Sockets at normal socket height (about 30). Check the electrical plan first: an 
    - A: living room + kitchen + hall + corridor (5–9, 11, 18, 19, K, D, L1–L3);
    - B: master bedroom (1–3, 20, L4);
    - C: Sara (15, 16, 21);
-   - D: guest room / room 5 (12, 13).
+   - D: guest room (12, 13).
    In the renders they are still one group (one slider).
-2. **Ceiling**: all ceiling lamps and spots, desk work light, mirror border lights (M1, M2). On/off; scene 2 = ambient + ceiling. Laundry wall light 10 and the terrace lamps have their own switches; the renders put them in this group.
+2. **Ceiling**: all ceiling lamps and spots, desk work light (from v25 the mirror border lights M1, M2 are ambient). On/off; scene 2 = ambient + ceiling. Laundry wall light 10 and the terrace lamps have their own switches; the renders put them in this group.
 3. **Bed switches** (Zel, 2026-11-28): a wired push button in a box at each bed side, for local off of 2, 3 (bedroom), 12 (guest room) and 15 (Sara).
 3. **Day**: no lamps.
 
@@ -109,5 +110,5 @@ Measured from photos IMG_2455–2488 by scaling from door and window openings; h
 | Ensuite | north wall: mirror-light outlet 200, 54 from the west wall (above the west basin) · east wall, between corner and door: switch and thermostat (~120–130, ±20) |
 | Bathroom | north wall, west of the door: thermostat 140 · east wall: switch ~130, 36 north of the basin centre |
 | Laundry | west wall, north of the door: switch 110, round cover 150 (covered outlet or planned floor-heating control) · north wall: tap 88, drain 36, sockets 100 at 126 and 187 from the west wall · south wall: floor-heating manifold box 90×55, west end, 5–60 high |
-| Room 5 | south wall: switch 105, 25 east of the window · east wall: double socket 40 under the desk (62 from the south wall) · face west of the door: thermostat 140, switch 110, socket 30 · west wall: socket 30 near the north end |
+| Guest room | south wall: switch 105, 25 east of the window · east wall: double socket 40 under the desk (62 from the south wall) · face west of the door: thermostat 140, switch 110, socket 30 · west wall: socket 30 near the north end |
 | Sara | west wall, just south of the door: thermostat 139, switch 110, socket 39 · north wall: socket 30, 110 from the west wall · east wall: switch ~100 (15 south of the terrace door), double socket 40 under the desk · south wall: switch 110 west of the double door |
