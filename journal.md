@@ -282,3 +282,7 @@ Newest entries at the bottom. Each entry covers: what was done, files produced, 
 - **Render v24:** `render_version.sh v23 v24 64`: 6 ambient renders (11, 14, 18, 22, 28, top), the rest linked. Mixed, `make_site.py v24`. Lux scene 1, v23 → v24: Sara 63 → 107, Sara desk 449 → 450, room 5 60 → 67, **room 5 desk 205 → 64** (one light at the north end of the 160 desk), corridor 71 → 75; others ±1. Day pictures still show the v23 lamp bodies (small-piece rule in `rerender.py`).
 - **Updated:** draft (rows 13, 14, 16, 17; switching section and row 12 marked superseded), furnishing notes v24, AGENTS.md (state, smart home, board fact, folder map), README.
 - **Not done:** v23 files kept until Zel has seen v24 (to delete then: `Hrneticka-v23.sh3d`, `Claude-vectors/Hrneticka-v23-plan.*`, `Hrneticka-elektricar-v23*`, `Renders/blender-lighting/*-v23*`, raw v23 renders). Open points 1–9 are Zel's.
+
+## 2026-11-29 (b): v23 files deleted
+- Zel approved ("Yes, delete v23"). `git rm`: `Hrneticka-v23.sh3d`, `Claude-vectors/Hrneticka-v23-plan.*`, `Claude-vectors/Hrneticka-elektricar-v23*` (md, html, pdf, shema svg/png/pdf, zidovi png), `Renders/blender-lighting/compare-v23_*.jpg` (18), `luxmaps-v23.png`, `lux_table-v23.md` (29 files). Raw renders removed from `render/` (`obj23/`, `Home-v23.xml`, `*-v23.npy`, state, log, blend, lumens); the v24 renders that were hard links stay valid. `build_v23.py` kept (build scripts stay, as with v22).
+- AGENTS.md: v23 note and `render/` row updated.
