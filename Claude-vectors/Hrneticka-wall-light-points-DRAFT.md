@@ -36,7 +36,7 @@ Numbers 1–17 are Zel's red circles from the plan sent to the electrician on 20
 | D | Dining, ceiling | the existing dining ceiling point | ceiling | IKEA PILSKOTT LED pendant, 97 long, 1,100 lm, higher end towards the kitchen | v16: replaces the two pendants |
 | T | Laundry, north wall | inside the planned closets; point to agree with the carpenter | about 210 | **feed for closet interior light** that switches on when the door opens | new in v16 (Zel) |
 
-## Switched sockets for low lamps (new in v16)
+## Sockets for the floor and table lamps (v16; 2026-11-29: plain, always-on sockets, the lamps are smart)
 | No. | Room | Socket position | Lamp in the model |
 |---|---|---|---|
 | L1 | Living, SE corner behind the sofa | south wall, 25 from the east wall | IKEA PILSKOTT LED floor lamp, 112 high, 700 lm |
@@ -44,23 +44,11 @@ Numbers 1–17 are Zel's red circles from the plan sent to the electrician on 20
 | L3 | Living, east wall under the window | 186 from the north wall | table lamp on the side table |
 | L4 | Bedroom, SE corner | south wall, 11 from the east wall | IKEA PILSKOTT floor lamp |
 
-Sockets at normal socket height (about 30). Check the electrical plan first: an existing socket nearby can be rewired to a switch instead of adding one.
+L1–L3 use existing sockets; L4 is a new socket (electrician list). No socket is switched: the PILSKOTT lamps are dimmed and switched by the smart home.
 
-## Switching and dimming (Zel, 2026-11-26: three groups; 2026-11-28: four ambient dimmers; **2026-11-29: replaced by the smart home**)
+## Switching and dimming
 
-**From 2026-11-29 the smart-home decisions apply: `Hrneticka-smart-home.md`** (every light smart, Home Assistant scenes per room with up/down buttons, wall lights fed from the nearest socket, master "all off" in the hall). The four wired ambient dimmers below are superseded; how the wall lights are controlled is open point 8 there. The text below is kept as history.
-
-1. **Ambient**: all wall lights, picture lights, TV pucks and shelf up-light, wardrobe-top up-lights, kitchen bar, dining pendant, low-lamp sockets, hall seat bar, niche. **Four dimmers** (Zel, 2026-11-28):
-   - A: living room + kitchen + hall + corridor (5–9, 11, 18, 19, K, D, L1–L3);
-   - B: master bedroom (1–3, 20, L4);
-   - C: Sara (15, 16, 21);
-   - D: guest room (12, 13).
-   In the renders they are still one group (one slider).
-2. **Ceiling**: all ceiling lamps and spots, desk work light (from v25 the mirror border lights M1, M2 are ambient). On/off; scene 2 = ambient + ceiling. Laundry wall light 10 and the terrace lamps have their own switches; the renders put them in this group.
-3. **Bed switches** (Zel, 2026-11-28): a wired push button in a box at each bed side, for local off of 2, 3 (bedroom), 12 (guest room) and 15 (Sara).
-3. **Day**: no lamps.
-
-Dimming is by smart dimmers in the wall boxes (decided 2026-11-28, row 12 below). Ask for a neutral wire and a deep box at each dimmer position. Test the dimmer with the real LEDARE lamps first: small LED loads can flicker. The PILSKOTT lamps are dimmed by their own IKEA remote, not by the wall dimmer.
+Replaced on 2026-11-29 by `Hrneticka-smart-home.md` (every light smart, Home Assistant scenes per room with up/down buttons, wall lights fed from the nearest socket, master "all off", bed buttons). The renders keep three groups: ambient, ceiling, day.
 
 ## Decided for the next version (Zel, 2026-11-27, from the lighting-expert review)
 | # | Change | Note |
@@ -75,24 +63,18 @@ Dimming is by smart dimmers in the wall boxes (decided 2026-11-28, row 12 below)
 | 8 | **Ambient lights all 2700 K**; ceiling lights may be 3000 K | the model still has TV pucks, kitchen bar and hall bar at an assumed 3000 K |
 | 9 | Laundry wall light (10) **off the ambient circuit**, on the laundry's own switch | ambient = rooms you live in; an empty laundry shouldn't light up with it |
 | 10 | Terrace facade lamps **on their own switch**, not in either group | same reason |
-| 11 | **Wide-beam GU10 (about 60°)** for the down lamps over the desks: Sara 16 and room 5 (13, 14, which become one light, row 17); height stays 175, the same as the other wall lights | softer pool on the desk and pinboard, less glare (expert point 8; Zel 2026-11-28) |
-| 12 | ~~Dimming: smart dimmers in the wall~~ (Zel, 2026-11-28; **superseded 2026-11-29 by `Hrneticka-smart-home.md`**). A smart dimmer module (Matter, for example Shelly) in the box behind each normal push-button switch; plain dimmable lamps (LEDARE GU10) and phase-dimmable drivers for strips and picture lights. The PILSKOTT lamps stay IKEA smart. Everything meets in one Matter app (Apple Home, Google Home or Home Assistant) | no batteries; the switch works for everyone; scenes and timers still work. Needs a neutral wire and a deep box (60 mm) at each dimmer; test one dimmer with the real lamps first |
 | 13 | **Bedroom wardrobe top: LED up-light bar** behind a raised lip on the east (front) edge, lighting the west wall above the wardrobe (wardrobe top 236, ceiling 280); ambient | Zel, 2026-11-28 (v22 i) |
 | 14 | **Wall lights turned so the base sits on the wall**: the "Wall light – up/down – 3dwarehouse" model at bedroom 2, 3, Sara 15 (and room 5 12 if the same) stands rotated 90° | Zel, 2026-11-28 (v22 ii); model only |
 | 15 | **Sara wardrobe top: LED up-light bar** behind a raised lip on the south (front) edge, lighting the north wall above the wardrobe; ambient | Zel, 2026-11-28 (v22 iii) |
 | 16 | **Sara: 3 ambient lights, not 4**: keep 16 (desk) and the new wardrobe bar (15 above); **remove 17** (south wall); **move 15** south to above the pillow at the bed's south end, about 100 from the south wall, height 128, so it reads for both the bed and the corner chair | Zel, 2026-11-28 (v22 iv) |
-| 17 | **Room 5: one wall light centred over the desk** instead of 13 and 14, as in Sara's room: east wall, about 83 from the south wall (desk centre y 1265), 175 high, wide-beam GU10 (row 11) | Zel, 2026-11-28 (v22 x). The Gnijezdo print 45×90 that hung there is removed from room 5 altogether (Zel: he won't have it) |
 
 Still open from that review: switches at the bed (see Open points).
 
 ## Open points
 - **Dimming / switching:** smart home decided 2026-11-29, see `Hrneticka-smart-home.md` (open points 1–9 there).
 - **Bed switches: decided** (Zel, 2026-11-28): A, a wired push button in a box at each bed side.
-- **Ambient dimmers: decided** (Zel, 2026-11-28): four, see "Switching and dimming".
 - **C9 (v18): solved in v19.** The balcony door is the west panel (photo IMG_1956), so it misses the bed; lights 2 and 3 stay where v18 put them.
-- **Switched sockets L1, L3** (a socket that a wall switch turns on, for a floor or table lamp): existing sockets at living south wall x 1364 (101 from the east wall, 44 high) and east wall 301 from the north wall (35 high) can be rewired as switched sockets instead of new ones.
 - **Art lights 8 and 18:** heights follow the picture: tube about 10 above the top edge. Width rule (Pooky guide): one third to one half of a landscape picture's width, about half for a portrait one.
-- **Room 5 13/14:** superseded by row 17 (one light over the desk; the Gnijezdo print is removed).
 - **Low-lamp positions** are my choice of corners; move them freely.
 - Real lamp data: GU10 (IKEA LEDARE), pendant and floor lamps (IKEA PILSKOTT; both are dimmed wirelessly with IKEA's own remote, so their sockets and ceiling point need a plain switch, not a wall dimmer). Everything else is assumed.
 
