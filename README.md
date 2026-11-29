@@ -6,15 +6,15 @@ Where should the wall lights go before the electrician drills? This project rend
 
 The page has the comparison sheets, the lux table and an interactive light mixer with three light groups (ambient, ceiling, day) in every view. It works on a phone too.
 
-![Living room from the sofa corner in the four scenes](Renders/blender-lighting/compare-v23_19-living-from-sofa-corner.jpg)
+![Living room from the sofa corner in the four scenes](Renders/blender-lighting/compare-v24_19-living-from-sofa-corner.jpg)
 
 ## What is in here
 
 | Path | What |
 |---|---|
-| `Renders/blender-lighting/` | Current results (v23): 18 comparison sheets, `light-mixer.html` (fixed name; the version is in its title), `luxmaps-v23.png`, `lux_table-v23.md`. Earlier rounds are in the git history. |
-| `Hrneticka-v23.sh3d` | The Sweet Home 3D model (open with Sweet Home 3D 7) |
-| `Claude-vectors/` | Floor plan, the wall-light points draft, design notes, and the files for the electrician in Croatian (`Hrneticka-elektricar-v23.*`: outlet list and a schematic with cable routes) |
+| `Renders/blender-lighting/` | Current results (v24): 18 comparison sheets, `light-mixer.html` (fixed name; the version is in its title), `luxmaps-v24.png`, `lux_table-v24.md`. Earlier rounds are in the git history. |
+| `Hrneticka-v24.sh3d` | The Sweet Home 3D model (open with Sweet Home 3D 7) |
+| `Claude-vectors/` | Floor plan, the wall-light points draft, design notes, and the files for the electrician in Croatian (`Hrneticka-elektricar-v24.*`: outlet list and a schematic with cable routes), and `Hrneticka-smart-home.md` (smart-home decisions, open points, device list) |
 | `Claude-tools/` | Scripts that build each model version and export it |
 | `Claude-tools/blender/` | The Blender pipeline: lamp data, scene builder, comparison sheets, light mixer |
 | `journal.md`, `AGENTS.md` | Work journal and working rules; the project was built with Claude |

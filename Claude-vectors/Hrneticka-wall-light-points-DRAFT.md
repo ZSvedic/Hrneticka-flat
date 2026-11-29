@@ -1,6 +1,6 @@
 # Hrnetička light points: DRAFT for review (not yet for the electrician)
 
-Model: `Hrneticka-v22.sh3d` (2026-11-28; changed rows say v18–v22). Heights are to the centre of the fixture above the finished floor. Distances are along the wall, ±10 cm until checked on site. "Up/down" = cylinder wall light with two GU10 lamps (IKEA LEDARE LED1931R5, 345 lm, 2700 K, 36°).
+Model: `Hrneticka-v24.sh3d` (2026-11-29; changed rows say v18–v24). Smart home (2026-11-29): `Hrneticka-smart-home.md` (decisions, open points, feeds, scenes, devices); new wall lights are fed from the nearest socket. Heights are to the centre of the fixture above the finished floor. Distances are along the wall, ±10 cm until checked on site. "Up/down" = cylinder wall light with two GU10 lamps (IKEA LEDARE LED1931R5, 345 lm, 2700 K, 36°).
 
 Numbers 1–17 are Zel's red circles from the plan sent to the electrician on 2026-11-18. Other entries were added in v15 and v16.
 
@@ -20,11 +20,11 @@ Numbers 1–17 are Zel's red circles from the plan sent to the electrician on 20
 | 10 | Laundry, **south wall** | 120 from the west wall (opposite Sara's socket) | 175 | up/down | v16: moved from the east wall. v22: **own switch** (laundry), not ambient (row 9). v23: rendered in the ambient group, so it can be switched on in the mixer; in the flat it keeps its own switch |
 | 11 | Corridor niche | one feed in the niche plus a place for the 24 V driver | – | LED profile with opal cover under the front edge of 4 shelves and the niche ceiling (5 × 58 cm), 200 lm/m | v16. v22: 350 → 200 lm/m (row 1) |
 | 12 | Room 5, west wall | 173 from the south wall | 148 | wide shielded reading light | v22: turned, base on the wall |
-| 13 | Room 5, east wall | 83 from the south wall (over the desk centre) | **200** | up/down, **wide-beam GU10 (60°) down** | v22: one light over the desk replaces 13 and 14; Gnijezdo print removed (rows 11, 17). v23: 25 higher than Sara 16 (same lamp), because the desk is 160×75 (Sara's 120×50) |
-| 14 | – | – | – | – | v22: removed (row 17) |
+| 13 | Room 5, east wall | **145 from the south wall** (62 north of the desk centre, left of the desk) | **175** | up/down, LEDARE 36° | v22: one light over the desk (rows 11, 17). v23: centre 200. **v24: back to the v21 position (north one of the old pair), 36° (Zel)** |
+| 14 | – | – | – | – | v22: removed (row 17); v24: stays out (Zel) |
 | 15 | Sara, west wall (bed) | **98 from the south wall** (288 from the north wall), above the pillow at the bed's south end | 128 | wide shielded reading light | v22: moved south, base on the wall (row 16). 2 cm south of the end of the wall shelf (at 200), 47 south of the poster |
-| 16 | Sara, east wall | 174 from the south wall (over the desk centre) | 175 | up/down (white), **wide-beam GU10 (60°) down** | v18: moved over the desk. v19: pinboard below it (91–151), desk lamp removed. v22: wide beam (row 11) |
-| 17 | – | – | – | – | v22: removed (row 16) |
+| 16 | Sara, east wall | **219 from the south wall** (45 north of the desk centre, left of the desk) | 175 | up/down (white), LEDARE 36° | v18: moved over the desk. v22: wide beam (row 11). **v24: back to the v17 position, 36° (Zel)** |
+| 17 | Sara, east wall | **129 from the south wall** (45 south of the desk centre, right of the desk) | 175 | up/down (white), LEDARE 36° | v18: to the south wall; v22: removed (row 16). **v24: back to the v17 position beside the desk (Zel)**; pinboard 91–151 between 16 and 17 |
 | 18 | Hall, north wall at the T | centre 77 east of the bedroom door opening | 207 (12 above the artwork) | **picture light** 45 wide | v16: replaces the two lights by the front door. Artwork assumed 90×140, bottom at 55 |
 | 19 | Hall, wardrobe niche | feed at the niche, cabinet underside at 190 | 190 | LED light bar 140 hidden behind the front of the top cabinet, 300 lm/m, 2700 K | new in v16. v22: 600 → 300 lm/m (row 2) |
 | 20 | Bedroom, wardrobe top (west wall) | feed on the west wall above the wardrobe (top 236), for the strip and its driver | 236–241 | **LED up-light bar** 160 behind a raised 5 cm lip on the east (front) edge, 300 lm/m, lights the west wall | new in v22 (row 13) |
@@ -45,7 +45,10 @@ Numbers 1–17 are Zel's red circles from the plan sent to the electrician on 20
 
 Sockets at normal socket height (about 30). Check the electrical plan first: an existing socket nearby can be rewired to a switch instead of adding one.
 
-## Switching and dimming (Zel, 2026-11-26: three groups; 2026-11-28: four ambient dimmers)
+## Switching and dimming (Zel, 2026-11-26: three groups; 2026-11-28: four ambient dimmers; **2026-11-29: replaced by the smart home**)
+
+**From 2026-11-29 the smart-home decisions apply: `Hrneticka-smart-home.md`** (every light smart, Home Assistant scenes per room with up/down buttons, wall lights fed from the nearest socket, master "all off" in the hall). The four wired ambient dimmers below are superseded; how the wall lights are controlled is open point 8 there. The text below is kept as history.
+
 1. **Ambient**: all wall lights, picture lights, TV pucks and shelf up-light, wardrobe-top up-lights, kitchen bar, dining pendant, low-lamp sockets, hall seat bar, niche. **Four dimmers** (Zel, 2026-11-28):
    - A: living room + kitchen + hall + corridor (5–9, 11, 18, 19, K, D, L1–L3);
    - B: master bedroom (1–3, 20, L4);
@@ -72,7 +75,7 @@ Dimming is by smart dimmers in the wall boxes (decided 2026-11-28, row 12 below)
 | 9 | Laundry wall light (10) **off the ambient circuit**, on the laundry's own switch | ambient = rooms you live in; an empty laundry shouldn't light up with it |
 | 10 | Terrace facade lamps **on their own switch**, not in either group | same reason |
 | 11 | **Wide-beam GU10 (about 60°)** for the down lamps over the desks: Sara 16 and room 5 (13, 14, which become one light, row 17); height stays 175, the same as the other wall lights | softer pool on the desk and pinboard, less glare (expert point 8; Zel 2026-11-28) |
-| 12 | **Dimming: smart dimmers in the wall** (Zel, 2026-11-28). A smart dimmer module (Matter, for example Shelly) in the box behind each normal push-button switch; plain dimmable lamps (LEDARE GU10) and phase-dimmable drivers for strips and picture lights. The PILSKOTT lamps stay IKEA smart. Everything meets in one Matter app (Apple Home, Google Home or Home Assistant) | no batteries; the switch works for everyone; scenes and timers still work. Needs a neutral wire and a deep box (60 mm) at each dimmer; test one dimmer with the real lamps first |
+| 12 | ~~Dimming: smart dimmers in the wall~~ (Zel, 2026-11-28; **superseded 2026-11-29 by `Hrneticka-smart-home.md`**). A smart dimmer module (Matter, for example Shelly) in the box behind each normal push-button switch; plain dimmable lamps (LEDARE GU10) and phase-dimmable drivers for strips and picture lights. The PILSKOTT lamps stay IKEA smart. Everything meets in one Matter app (Apple Home, Google Home or Home Assistant) | no batteries; the switch works for everyone; scenes and timers still work. Needs a neutral wire and a deep box (60 mm) at each dimmer; test one dimmer with the real lamps first |
 | 13 | **Bedroom wardrobe top: LED up-light bar** behind a raised lip on the east (front) edge, lighting the west wall above the wardrobe (wardrobe top 236, ceiling 280); ambient | Zel, 2026-11-28 (v22 i) |
 | 14 | **Wall lights turned so the base sits on the wall**: the "Wall light – up/down – 3dwarehouse" model at bedroom 2, 3, Sara 15 (and room 5 12 if the same) stands rotated 90° | Zel, 2026-11-28 (v22 ii); model only |
 | 15 | **Sara wardrobe top: LED up-light bar** behind a raised lip on the south (front) edge, lighting the north wall above the wardrobe; ambient | Zel, 2026-11-28 (v22 iii) |
@@ -82,7 +85,7 @@ Dimming is by smart dimmers in the wall boxes (decided 2026-11-28, row 12 below)
 Still open from that review: switches at the bed (see Open points).
 
 ## Open points
-- **Dimming: decided** (row 12 above): smart dimmers in the wall boxes.
+- **Dimming / switching:** smart home decided 2026-11-29, see `Hrneticka-smart-home.md` (open points 1–9 there).
 - **Bed switches: decided** (Zel, 2026-11-28): A, a wired push button in a box at each bed side.
 - **Ambient dimmers: decided** (Zel, 2026-11-28): four, see "Switching and dimming".
 - **C9 (v18): solved in v19.** The balcony door is the west panel (photo IMG_1956), so it misses the bed; lights 2 and 3 stay where v18 put them.

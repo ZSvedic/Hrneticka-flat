@@ -398,3 +398,13 @@ Dimming (Zel, 2026-11-28): four ambient dimmers (A living + kitchen + hall + cor
 | b Room 5 desk light 13 | It already matched Sara 16 (centre 175, wide-beam 60° down lamp). The room 5 desk is 160×75, Sara's 120×50, so the lamp goes up to centre 200: the 60° beam spans about 150 cm on the desk instead of about 120. | Zel asked; Claude's choice of height |
 | c Laundry light 10 | Rendered in the ambient group, so the laundry views can show it; in the flat it keeps its own switch (S10). | Zel |
 | d, e Views | New views 27 bedroom from the bed (north side, eyes 120, looking west) and 28 Sara from the south door (looking north). | Zel |
+
+## v24 (2026-11-29): desk lights back to an earlier version, smart home
+
+| Item | Change | Source |
+|---|---|---|
+| Sara desk lights | One up/down light over the desk centre (A16, 60° wide beam) → two up/down lights left and right of the desk, as in v15–v17: A16 45 north of the desk centre (y 1128.7, 219 from the south wall) and A17 45 south (y 1218.7, 129 from the south wall), east wall, centre 175, LEDARE 36°. Pinboard 91–151 stays centred between them. A16 sits 75 above the shutter switch (y 1120, 100 high). Her other lights (15, 21, ceiling) stay. | Zel |
+| Room 5 desk light | A13 over the desk centre (y 1265, centre 200, 60°) → north of the desk, as in v15–v21: y 1203 (62 north of the desk centre, 145 from the south wall), centre 175, LEDARE 36°. The south light A14 stays out. | Zel |
+| Smart home | Decisions, open points, feeds from the nearest socket, scenes and devices: `Hrneticka-smart-home.md`. No model change. | Zel |
+
+Render note: the day pictures still show the lamp bodies at the v23 places (`rerender.py` re-renders only the ambient group for a small lamp body moved with its lights). A `--full` render fixes that.
