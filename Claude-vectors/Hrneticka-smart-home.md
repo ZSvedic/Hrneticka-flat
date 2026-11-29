@@ -79,7 +79,7 @@ Circuit numbers come from the plan. Check each one with a tester before connecti
 3. **Master switch wiring:** it probably cuts power to the ceiling-light circuits. If so, smart ceiling lights lose power and drop off the network each time it is used. The alternative is to bridge it and put a button there that sends "all off". To be checked on site. Proposed place: the existing hall switch box under the distribution board (MS, 220 from the front door), the exit end of the two-way hall switch pair.
 4. **Neutral wire at the switch boxes:** unknown; the project does not say (checked 2026-11-29). Mapa III, p. 22: single P conductors in plastic conduits (NYM-J cable in the bathrooms); the neutral and the protective conductor run "to every consumer", i.e. to the light points; switches at 1.2 m, ordinary and two-gang in the rooms, two-way in the hall. The plan (p. 56) shows only switch symbols, no conductor counts. Usual practice here: the switch box gets only the phase and the switched wire(s), the neutral stays in the junction or ceiling box. Most Shelly modules (1 Mini, 1PM Mini, 2PM, i4) need a neutral. No-neutral types (Shelly Dimmer Gen4; Shelly 1L/2L type) draw their power through the lamp: they need a minimum load or a bypass and do not suit smart bulbs. Check on site: power off, open one switch box per room: two wires (one for a two-gang: three) and no blue wire = no neutral. Because the wires are single conductors in conduits, a blue 1.5 mm² neutral can usually be pulled from the nearest junction box into the switch box (device row 22).
 5. **Shutters:** replace the motors, or put a smart module behind each existing shutter switch.
-6. **Radios for the Home Assistant Green:** it has none built in. Either add Zigbee and Thread dongles, or keep the DIRIGERA as a bridge.
+6. **Radios for the Home Assistant Green:** it has none built in. Either add Zigbee and Thread dongles, or keep the DIRIGERA as a bridge. Found 2026-11-29: IKEA's current smart range (KAJPLATS, BILRESA, MYGGSPRAY, DUBBELKISEL) is Matter over Thread. Proposal in `Hrneticka-shopping-list.md`: the DIRIGERA for the IKEA parts, one ZBT-2 as Zigbee radio for the rest.
 7. **Corridor position of the Home Assistant Green:** needs a socket and a network cable to the router, and should sit centrally for radio range. Options to choose from:
    - **A:** in the corridor shelf niche above the top shelf (HUB in the electrician list; same feed as niche light 11; CAT6 from the HD box, about 6 m);
    - **B:** in or beside the HD box on the hall south wall (network already there, less central);
@@ -203,6 +203,8 @@ S2 and S3 are the same here unless a dimmable channel is chosen.
 **Master "all off" (MS)** turns off every light above, including the kitchen bar K, the wardrobe-top bars 20 and 21, the hall niche bar 19, both closet interior lights, the terrace lamps and the PILSKOTT lamps.
 
 ## 6 Devices to buy
+
+Products, prices and shops: `Hrneticka-shopping-list.md` (2026-11-29).
 
 Quantities are from the model and the plan. **[n]** = depends on open point n. Choose models after the open points; the names are examples that were checked on the web.
 
