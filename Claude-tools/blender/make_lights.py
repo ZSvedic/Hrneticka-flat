@@ -5,7 +5,7 @@ Name rules (prefix -> set, role):  a name ending in "-> x,y,z" is aimed at that 
 Bars and strips: each SH3D source stands for 20 cm of LED strip and becomes 4 sources 5 cm apart along the named axis."""
 import sys, json, math, re, xml.etree.ElementTree as ET
 RULES = [  # prefix, set, role
-    ('XA:', 'xamb', 'custom'), ('XC:', 'xceil', 'custom'),   # fixtures from build_lightset.py: lamp data in the name, {lm=.. beam=.. k=.. r=..}
+    ('XA:', 'xamb', 'custom'), ('XC:', 'xceil', 'custom'),   # fixtures from build_lightset.py (removed 2026-11-29, in git history): lamp data in the name, {lm=.. beam=.. k=.. r=..}
     ('AmbA up', 'wall', 'gu10'), ('AmbA down', 'wall', 'gu10'), ('AmbW down', 'wall', 'gu10wide'),   # AmbW: wide-beam GU10 over the desks (v22)
     ('AmbL up', 'laundrywall', 'gu10'), ('AmbL down', 'laundrywall', 'gu10'),                           # laundry light 10 on its own switch (v22)
     ('Top bar', 'wardtop', 'topup'), ('Mirror bar', 'mirrorbar', 'mirrorbar'),                               # wardrobe-top up-light, mirror border light (v22; ambient from v25)

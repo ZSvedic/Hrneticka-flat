@@ -4,7 +4,7 @@ Everything needed to edit, draw and render the Sweet Home 3D model without the G
 
 | File | What it does |
 |---|---|
-| `build_vNN.py` | previous Home.xml → version NN (one script per version; the last two are kept: v22, v23) |
+| `build_vNN.py` | previous Home.xml → version NN (one script per version; the last two are kept: v24, v25; older ones are in the git history) |
 | `make_sh3d.py` | packs a Home.xml into a new `.sh3d` using the models of an existing one; extra files as `entry=path` (e.g. `v19/beanbag.obj=Claude-tools/models/beanbag.obj`, only when the model is new) |
 | `models/` | own models: `quarter_round.obj` (v15), `beanbag.obj` (v19), vessel basin `basin_out.obj` + `basin_in.obj` (v25, from `make_basin.py`; outer shell black, inner bowl white, two pieces) |
 | `S15Tool.java` | `check` (loads a .sh3d with SH3D's own reader), `plan`, `render` (SunFlow, LOW/HIGH) |
@@ -13,9 +13,7 @@ Everything needed to edit, draw and render the Sweet Home 3D model without the G
 | `cams.txt` | **the one camera list** (SH3D and Blender): x y z(eye) yaw pitch fov; yaw 0 = looking south, 90 = west, 180 = north, 270 = east |
 | `make_site.py` | writes `index.html` for one version from `blender/groups.json` and the result files; `REPO` at the top is the GitHub repository the page links to |
 | `electrician.py` | files for the electrician in Croatian from one point table: outlet list (`Claude-vectors/Hrneticka-elektricar-vNN.md/.html`, PDF via headless Chrome) and a schematic (`…-shema.svg/.png/.pdf`: plan with cable routes, then one elevation per wall). Distances to the nearest corner or opening edge come from the model |
-| `build_lightset.py` | fixture list → fixtures and lights with lamp data in the name (`XA:`/`XC:`), used for the v21 expert branches |
 | `run_render_mac.sh` | SH3D render on the Mac, `ENGINE=yafaray` or `sunflow` |
-| `lights_off.py` | day copy of a Home.xml for SH3D previews (kept for SH3D day previews) |
 | `nano_banana.py` | SH3D previews → photoreal mood images via OpenRouter (never for lighting) |
 | `overlay_architect.py`, `electrical_grid.py` | model over the architect plan / the electrical plan with a model grid (kept: needed when checking positions and wall materials) |
 | `jars/` | Sweet Home 3D jars (git-ignored; copy from a Sweet Home 3D 7 installation) |
