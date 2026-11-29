@@ -6,25 +6,31 @@ Where should the wall lights go before the electrician drills? This project rend
 
 The page has the comparison sheets, the lux table and an interactive light mixer with three light groups (ambient, ceiling, day) in every view. It works on a phone too.
 
-![Living room from the sofa corner in the four scenes](Renders/blender-lighting/compare-v25_19-living-from-sofa-corner.jpg)
+![Living room from the sofa corner in the four scenes](08-renders/compare-v25_19-living-from-sofa-corner.jpg)
 
 ## What is in here
 
-| Path | What |
+The repo is split into modules by project phase (2026-11-29). Each folder has its own README and journal.
+
+| Folder | What |
 |---|---|
-| `Renders/blender-lighting/` | Current results (v25): 20 comparison sheets, `light-mixer.html` (fixed name; the version is in its title), `luxmaps-v25.png`, `lux_table-v25.md`. Earlier rounds are in the git history. |
-| `Hrneticka-v25.sh3d` | The Sweet Home 3D model (open with Sweet Home 3D 7) |
-| `Claude-vectors/` | Floor plan, the wall-light points draft, design notes, and the files for the electrician in Croatian (`Hrneticka-elektricar-v25.*`: outlet list and a schematic with cable routes), and `Hrneticka-smart-home.md` (smart-home decisions, open points, device list) |
-| `Claude-tools/` | Scripts that build each model version and export it |
-| `Claude-tools/blender/` | The Blender pipeline: lamp data, scene builder, comparison sheets, light mixer |
-| `journal.md`, `AGENTS.md` | Work journal and working rules; the project was built with Claude |
+| `01-building/` | What the architect and engineer documents say, and where the flat as built differs (the documents themselves are private) |
+| `02-as-built/` | The flat today: confirmed facts and the existing switches, sockets and outlets |
+| `03-design/` | The owner's wishes and the design decisions per model version |
+| `04-model/` | The Sweet Home 3D model `Hrneticka-v25.sh3d` (open with Sweet Home 3D 7), its plan and the scripts that build each version |
+| `05-works/` | Planned installation work: light points, smart-home decisions, and the files for the electrician in Croatian (`Hrneticka-elektricar-v25.md` and `.pdf`) |
+| `06-shopping/` | Shopping list for fixtures, switches and smart-home devices |
+| `07-blender/` | The Blender pipeline: lamp data, cameras, scene builder, incremental renders |
+| `08-renders/` | Current results (renders of v25): 20 comparison sheets, lux maps, lux table, the light mixer's data |
+| `09-mixer/` | The light mixer (`light-mixer.html`) and the site index generator |
+| `AGENTS.md`, `journal-archive.md` | Working rules and the work journal up to 2026-11-29; the project was built with Claude |
 
 ## How it works
 
 1. The flat is modelled in Sweet Home 3D. That model is the only source of truth: walls, furniture and every lamp position live there.
-2. `Claude-tools/ExportObj.java` exports the model, and `blender/make_lights.py` reads the lamp positions from it.
-3. `blender/s15_blender.py` rebuilds a Blender scene from scratch, gives each lamp its lumens, colour temperature and beam angle, adds sun and sky for the day scene, and renders each light group with Cycles. `blender/rerender.py` re-renders only the views a model change affects.
-4. `blender/mix.py` turns the renders into comparison sheets, lux maps and the light mixer page; `make_site.py` writes the landing page.
+2. `04-model/ExportObj.java` exports the model, and `07-blender/make_lights.py` reads the lamp positions from it.
+3. `07-blender/s15_blender.py` rebuilds a Blender scene from scratch, gives each lamp its lumens, colour temperature and beam angle, adds sun and sky for the day scene, and renders each light group with Cycles. `07-blender/rerender.py` re-renders only the views a model change affects.
+4. `07-blender/mix.py` turns the renders into comparison sheets, lux maps and the light mixer's data; `09-mixer/make_site.py` writes the landing page.
 
 Nothing in Blender is edited by hand, so a change in the model is one rebuild away from new pictures.
 
@@ -36,4 +42,4 @@ Nothing in Blender is edited by hand, so a change in the model is one rebuild aw
 
 ## Running it yourself
 
-The scripts expect Sweet Home 3D's own `.jar` files in `Claude-tools/jars/`. They are not included here; copy them from a Sweet Home 3D 7 installation. Rendering needs Blender 5 and was run on an Apple M4, at about 30 seconds per view and light group (64 samples).
+The scripts expect Sweet Home 3D's own `.jar` files in `04-model/jars/`. They are not included here; copy them from a Sweet Home 3D 7 installation. Rendering needs Blender 5 and was run on an Apple M4, at about 30 seconds per view and light group (64 samples).

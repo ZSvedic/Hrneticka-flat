@@ -1,6 +1,6 @@
 .DS_Store
 __pycache__/
-Claude-tools/jars/
+04-model/jars/
 *.exr
 *.blend
 *.blend1
@@ -8,6 +8,6 @@ render/
 private/
 
 # generated
-Claude-tools/blender/lights.json
+07-blender/lights.json
 __pycache__/
 .claude/
