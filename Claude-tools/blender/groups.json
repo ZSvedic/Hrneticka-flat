@@ -144,16 +144,16 @@
   },
   "mirrorbar": {
    "lumens": 10,
-   "kelvin": 3000,
+   "kelvin": 2700,
    "beam": 120,
    "radius": 1,
-   "source": "mirror border light: the lumens per source are in each light name, about 1,000 lm per mirror (Zel, 2026-11-27, row 5)"
+   "source": "mirror border light: the lumens per source are in each light name, about 1,000 lm per mirror (Zel, 2026-11-27, row 5); v25: 70×70 bathroom mirrors, 2700 K, ambient group"
   }
  },
  "groups": [
   {
    "id": "ambient",
-   "label": "1 Ambient: wall lights, picture lights, TV pucks and shelf up-light, wardrobe-top up-lights, kitchen bar, dining pendant, floor/table lamps, hall bar, niche, laundry wall light (dimmed per area: living + kitchen + hall, bedroom, Sara, guest room; the laundry light has its own switch)",
+   "label": "1 Ambient: wall lights, picture lights, TV pucks and shelf up-light, wardrobe-top up-lights, kitchen bar, dining pendant, floor/table lamps, hall bar, niche, laundry wall light, bathroom mirror border lights (v25) (dimmed per area: living + kitchen + hall, bedroom, Sara, guest room; the laundry light has its own switch)",
    "members": [
     "wall",
     "artE",
@@ -169,12 +169,13 @@
     "artD",
     "xamb",
     "wardtop",
-    "laundrywall"
+    "laundrywall",
+    "mirrorbar"
    ]
   },
   {
    "id": "ceiling",
-   "label": "2 Ceiling lights: room lamps, spots, mirror border lights, desk lamp; terrace lamps (own switch)",
+   "label": "2 Ceiling lights: room lamps, spots, desk lamp; terrace lamps (own switch)",
    "members": [
     "ceiling",
     "hallspots",
@@ -252,7 +253,7 @@
    822,
    1348
   ],
-  "room5": [
+  "guest": [
    225,
    1011,
    537,
@@ -322,7 +323,7 @@
    ]
   },
   "11-sara": {
-   "area": "Sara, room 5, laundry",
+   "area": "Sara, guest room, laundry",
    "rooms": [
     "sara",
     "outside",
@@ -330,29 +331,29 @@
    ]
   },
   "28-sara-from-south-door": {
-   "area": "Sara, room 5, laundry",
+   "area": "Sara, guest room, laundry",
    "rooms": [
     "sara",
     "corridor",
     "outside"
    ]
   },
-  "18-room5-desk-wall": {
-   "area": "Sara, room 5, laundry",
+  "18-guest-room-desk-wall": {
+   "area": "Sara, guest room, laundry",
    "rooms": [
-    "room5",
+    "guest",
     "outside"
    ]
   },
   "25-laundry-from-door": {
-   "area": "Sara, room 5, laundry",
+   "area": "Sara, guest room, laundry",
    "rooms": [
     "laundry",
     "outside"
    ]
   },
   "26-laundry-from-terrace-door": {
-   "area": "Sara, room 5, laundry",
+   "area": "Sara, guest room, laundry",
    "rooms": [
     "laundry",
     "corridor",
@@ -374,7 +375,7 @@
     "corridor",
     "hall",
     "bathroom",
-    "room5",
+    "guest",
     "laundry",
     "sara"
    ]
@@ -385,7 +386,7 @@
     "corridor",
     "hall",
     "bathroom",
-    "room5",
+    "guest",
     "laundry",
     "sara",
     "bedroom"
@@ -405,6 +406,18 @@
     "hall",
     "corridor"
    ]
+  },
+  "29-ensuite-vanity": {
+   "area": "Bathrooms",
+   "rooms": [
+    "ensuite"
+   ]
+  },
+  "30-bathroom-vanity": {
+   "area": "Bathrooms",
+   "rooms": [
+    "bathroom"
+   ]
   }
  },
  "top": "TOP:20,300,1470,1360",
@@ -415,14 +428,19 @@
    105
   ],
   [
-   123,
+   92,
    309,
-   150
+   170
+  ],
+  [
+   172,
+   309,
+   170
   ],
   [
    424,
-   885,
-   160
+   895,
+   170
   ]
  ],
  "sheets": [

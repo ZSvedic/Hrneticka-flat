@@ -52,7 +52,8 @@ for view in cfg['views']:
 top = cfg['top']; x0, y0, x1, y1 = [float(t) for t in top[4:].split(',')]
 ROOMS = {'Living room (all)': (613, 1465, 306, 774), 'Kitchen worktop N (front edge)': (680, 870, 347, 368), 'Dining table': (780, 960, 535, 635), 'Sofa area': (1150, 1450, 520, 750),
          'Desk (living)': (1085, 1158, 310, 450), 'Bedroom': (233, 603, 306, 650), 'Hall entrance part': (41, 435, 660, 766), 'Corridor to the rooms': (435, 537, 766, 1061),
-         'Sara': (547, 822, 962, 1348), 'Sara desk': (772, 822, 1114, 1234), 'Room 5': (225, 537, 1071, 1348), 'Room 5 desk': (462, 537, 1185, 1345), 'Laundry': (547, 822, 784, 950)}
+         'Sara': (547, 822, 962, 1348), 'Sara desk': (772, 822, 1114, 1234), 'Guest room': (225, 537, 1071, 1348), 'Guest room desk': (462, 537, 1185, 1345), 'Laundry': (547, 822, 784, 950),
+         'Ensuite vanity': (52, 212, 307, 352), 'Guest bathroom vanity': (378, 424, 845, 935)}
 levels = [0, 5, 10, 20, 30, 50, 75, 100, 150, 200, 300, 500, 1000, 2000, 5000]
 luxg = {}
 for g in GID:

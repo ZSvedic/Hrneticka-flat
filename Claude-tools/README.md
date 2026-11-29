@@ -6,7 +6,7 @@ Everything needed to edit, draw and render the Sweet Home 3D model without the G
 |---|---|
 | `build_vNN.py` | previous Home.xml → version NN (one script per version; the last two are kept: v22, v23) |
 | `make_sh3d.py` | packs a Home.xml into a new `.sh3d` using the models of an existing one; extra files as `entry=path` (e.g. `v19/beanbag.obj=Claude-tools/models/beanbag.obj`, only when the model is new) |
-| `models/` | own models: `quarter_round.obj` (v15), `beanbag.obj` (v19) |
+| `models/` | own models: `quarter_round.obj` (v15), `beanbag.obj` (v19), vessel basin `basin_out.obj` + `basin_in.obj` (v25, from `make_basin.py`; outer shell black, inner bowl white, two pieces) |
 | `S15Tool.java` | `check` (loads a .sh3d with SH3D's own reader), `plan`, `render` (SunFlow, LOW/HIGH) |
 | `ExportObj.java` | headless OBJ export of a `.sh3d` for Blender |
 | `plan_svg.py` | Home.xml → vector plan (`.svg` + `.png`): walls, openings, door swings, furniture, as-built points (red), ceiling lamps (amber ⊗) |

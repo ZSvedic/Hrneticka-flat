@@ -58,7 +58,7 @@ NOTES = {
     '09-bathroom': 'Bathroom seen from its door: tiled floor to ceiling in large-format beige stone-look porcelain tiles (see reference photo). White built-in bathtub across the back wall with a chrome shower set, white washbasin with chrome tap on the left wall, a narrow tiled pipe box between basin and bath. The bathtub and the washbasin MUST stay clearly visible in the same places as in image 1. Do not add a WC, shower glass or shower tray.',
     '10-ensuite': 'En-suite bathroom tiled floor to ceiling in large-format beige stone-look porcelain tiles (as in the reference photo): two white washbasins with chrome taps under a mirror, wall-hung WC on a tiled ledge, walk-in shower with a frameless glass panel and rain shower head. There is NO bidet and NO extra basin: the only sanitary items are the ones visible in image 1 (one wall-hung WC on a tiled ledge, one washbasin on the right, the walk-in shower on the left). Do not mirror or rearrange them.',
     '11-sara': "Teenage girl's (17) bedroom with two doors to the terrace: a narrow tall terrace door (anthracite frame) and a tall double French door (anthracite frame) on a 10 cm sill. Light oak floor, single bed with cushions against a dusty-rose accent wall, white desk with chair, wardrobe, two small tub chairs by the French door. Colourful rug.",
-    '12-room5': 'Small home office / guest room: light oak floor, blue accent wall behind a grey sofa bed, desk with monitor and office chair, double window with anthracite frame, framed picture.',
+    '12-guest-room': 'Small home office / guest room: light oak floor, blue accent wall behind a grey sofa bed, desk with monitor and office chair, double window with anthracite frame, framed picture.',
 }
 REF = {
     '03-living-terrace-door': 'Terrace/IMG_2483.jpeg',
@@ -69,7 +69,7 @@ REF = {
     '09-bathroom': 'Other/IMG_2475.jpeg',
     '10-ensuite': 'Master-bedroom/IMG_2470.jpeg',
     '11-sara': 'Saras-room/IMG_2463.jpeg',
-    '12-room5': 'Guest-room/IMG_2460.jpeg',
+    '12-guest-room': 'Guest-room/IMG_2460.jpeg',
 }
 
 def run(name):

@@ -2,63 +2,52 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hrnetička light mixer</title>
 <style>
-:root{--bg:#15171a;--panel:#1e2125;--line:#2e3238;--text:#e8e6e1;--dim:#9a9a94;--accent:#f2b561}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
-.wrap{display:grid;grid-template-columns:340px 1fr;gap:16px;padding:16px;max-width:1700px;margin:0 auto}
-.mtitle{display:none}
-@media(max-width:900px){.wrap{grid-template-columns:1fr}}
-h1{font-size:17px;margin:0 0 4px}h2{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--dim);margin:16px 0 6px}
-.side{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;align-self:start}
-.note{color:var(--dim);font-size:12px}
-button{font:inherit;color:var(--text);background:#2a2e34;border:1px solid var(--line);border-radius:6px;padding:5px 9px;cursor:pointer;text-align:left}
-button:hover{border-color:#555}button.on{background:var(--accent);color:#1a1205;border-color:var(--accent)}
-.views{margin-bottom:10px}.views button{margin:0 6px 6px 0}.views .area{display:inline-block;min-width:150px}.views .vr{display:block}.presets button{display:block;width:100%;margin:3px 0}
-.area{color:var(--dim);font-size:12px;margin:8px 0 2px}
-.g{display:grid;grid-template-columns:20px 1fr 78px 38px;gap:6px;align-items:center;padding:4px 0;border-top:1px solid var(--line)}
-.g.na{opacity:.35}.g label{cursor:pointer}.g small{display:block;color:var(--dim);font-size:11px}
-.g input[type=range]{width:100%}.g output{font-size:12px;color:var(--dim);text-align:right}
-input[type=checkbox]{width:16px;height:16px;accent-color:var(--accent)}input[type=range]{accent-color:var(--accent)}
-.main canvas{width:100%;height:auto;border-radius:10px;background:#000;display:block}
-.cap{margin:8px 2px;color:var(--dim)}table{border-collapse:collapse;margin-top:10px}td,th{padding:3px 12px 3px 0;text-align:left;font-variant-numeric:tabular-nums}th{color:var(--dim);font-weight:500}
-.legend{display:flex;flex-wrap:wrap;gap:0;margin-top:10px}.legend span{padding:2px 8px;font-size:12px;color:#000}
-.row{display:flex;gap:8px;align-items:center}.row input{flex:1}
-.mbar{display:none}
-select{font:inherit;color:var(--text);background:#2a2e34;border:1px solid var(--line);border-radius:8px;padding:0 10px}
-/* phone (iPhone 15 Plus: 430 px wide, about 740 px tall with the browser bars): dropdowns on top, picture next, groups below */
+/* v25 (Zel, 2026-11-29): one compact top bar instead of the side panel; dropdowns per light group; prev/next by keys and swipe; the picture fits the screen */
+:root{--bg:#15171a;--panel:#1e2125;--line:#2e3238;--text:#e8e6e1;--dim:#9a9a94;--accent:#f2b561;--top:120px}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.top{position:sticky;top:0;z-index:2;background:var(--panel);border-bottom:1px solid var(--line);padding:8px 12px}
+.head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+h1{font-size:15px;margin:0;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctl{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:end}
+.ctl label{display:flex;flex-direction:column;font-size:11px;color:var(--dim);gap:2px;min-width:0}
+select,button{font:inherit;color:var(--text);background:#2a2e34;border:1px solid var(--line);border-radius:8px;height:34px;padding:0 8px;cursor:pointer}
+select:disabled{opacity:.35;cursor:default}button:hover,select:hover{border-color:#555}
+.nav{display:flex;gap:4px;align-items:end}.nav button{width:34px;padding:0;font-size:18px;line-height:1}
+#selView{max-width:300px}
+#fold{width:34px;padding:0}
+.views{margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.views .vr{display:flex;flex-wrap:wrap;gap:4px;align-items:center}.views .area{color:var(--dim);font-size:11px;margin-right:2px}
+.views button{height:26px;font-size:12px;padding:0 7px}.views button.on{background:var(--accent);color:#1a1205;border-color:var(--accent)}
+.folded .head,.folded .views{display:none}
+.main{padding:8px 12px 16px}
+canvas{display:block;margin:0 auto;max-width:100%;max-height:calc(100dvh - var(--top) - 44px);border-radius:8px;background:#000;touch-action:pan-y}
+.cap{margin:6px 2px;color:var(--dim);font-size:13px;text-align:center}
+table{border-collapse:collapse;margin:10px auto 0}td,th{padding:3px 12px 3px 0;text-align:left;font-variant-numeric:tabular-nums}th{color:var(--dim);font-weight:500}
+.legend{display:flex;flex-wrap:wrap;justify-content:center;margin-top:10px}.legend span{padding:2px 8px;font-size:12px;color:#000}
+.note{color:var(--dim);font-size:12px;text-align:center;margin-top:6px}
+@media(max-width:900px){.views{display:none}}
 @media(max-width:700px){
- .wrap{display:flex;flex-direction:column;gap:10px;padding:8px}
- .main{order:-1;min-width:0}.side{padding:10px}
- .mtitle{display:block;font-size:13px;font-weight:600;margin:0 2px 6px}
- .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
- .mbar label{font-size:11px;color:var(--dim);display:flex;flex-direction:column;gap:2px;min-width:0}
- .mbar select{min-height:44px;font-size:16px;width:100%;min-width:0}
- .views,#presets,#presetsH{display:none}
- .main canvas{max-height:calc(100dvh - 150px);object-fit:contain}
- .cap{font-size:12px;margin:6px 2px}
- .g{grid-template-columns:28px 1fr 96px 40px;min-height:48px}.g input[type=checkbox]{width:24px;height:24px}.g input[type=range]{height:44px}
- .row input[type=range]{height:44px}
- h1{font-size:15px}.gd{display:none}
- table{font-size:13px}td,th{padding:3px 8px 3px 0}
+ .top{padding:6px 8px}.ctl{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+ .ctl .nav{grid-column:1/-1}.nav label{flex:1}#selView{max-width:none;width:100%}
+ select,button{height:40px;font-size:16px}.nav button{width:40px}#fold{width:40px}
+ .ctl label select{width:100%}
+ .main{padding:6px 4px 12px}
 }
 </style></head><body>
-<div class="wrap">
- <div class="side">
-  <h1 id="title"></h1>
-  <div class="note">Pick a view, then switch light groups on and off or dim them. Every picture is the exact sum of one render per group, at one fixed camera exposure.</div>
-  <h2 id="presetsH">Presets</h2><div class="presets" id="presets"></div>
-  <h2>Light groups</h2><div id="groups"></div>
-  <div class="note" style="margin-top:6px">The day picture uses its own, shorter camera exposure and a neutral white balance, so switch the lamps off when you look at it. Lux values are always real.</div>
-  <h2>Camera exposure</h2><div class="row"><input type="range" id="ev" min="-2" max="2" step="0.1" value="0"><output id="evo">0</output></div>
-  <div class="note" id="lamp" style="margin-top:12px"></div>
+<div class="top" id="top">
+ <div class="head"><h1 id="title"></h1></div>
+ <div class="ctl" id="ctl">
+  <div class="nav"><button id="prev" title="Previous view (←)" aria-label="Previous view">‹</button><label>View<select id="selView"></select></label><button id="next" title="Next view (→)" aria-label="Next view">›</button><button id="fold" title="Collapse or expand the top bar" aria-label="Collapse or expand the top bar">▴</button></div>
  </div>
- <div class="main"><div class="mtitle" id="mtitle"></div><div class="mbar"><label>Scene<select id="selScene"></select></label><label>View<select id="selView"></select></label></div><div class="views" id="views"></div><canvas id="cv" width="1024" height="768"></canvas><div class="cap" id="cap"></div><div id="extra"></div></div>
+ <div class="views" id="views"></div>
 </div>
+<div class="main"><canvas id="cv" width="1024" height="768"></canvas><div class="cap" id="cap"></div><div id="extra"></div></div>
 <script>
 const D = /*DATA*/null;
 const $ = id => document.getElementById(id);
-const state = {view: 0, w: {}, on: {}, ev: 0};
-D.groups.forEach(g => { state.w[g.id] = 100; state.on[g.id] = false; });
-D.presets[0].on.forEach(id => state.on[id] = true);
+const NAME = {ambient: 'Ambient', ceiling: 'Ceiling', day: 'Day'}, LEVELS = [100, 75, 50, 25, 0], START = {ambient: 100};
+const state = {view: 0, w: {}, ev: 0};
+D.groups.forEach(g => { state.w[g.id] = START[g.id] || 0; });
 const cache = {};            // view id -> {gid: {data: Uint8ClampedArray, w, h, m}}
 function loadImg(src) { return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = rej; im.src = src; }); }
 async function loadView(v) {
@@ -78,7 +67,7 @@ const DEC = new Float32Array(256); for (let i = 0; i < 256; i++) DEC[i] = Math.p
 let token = 0;
 async function draw() {
   const my = ++token, v = D.views[state.view], layers = await loadView(v); if (my !== token) return;
-  const ids = Object.keys(layers).filter(id => state.on[id] && state.w[id] > 0);
+  const ids = Object.keys(layers).filter(id => state.w[id] > 0);
   const any = layers[Object.keys(layers)[0]], W = any.w, H = any.h, cv = $('cv'); if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
   const ctx = cv.getContext('2d'), out = ctx.createImageData(W, H), o = out.data, n = W * H;
   if (v.kind === 'photo') {
@@ -101,36 +90,46 @@ async function draw() {
     $('extra').innerHTML = h + '</table><div class="note">Lux on floors and furniture tops, seen from above. Guide values: 20–50 lx evening ambience, 100–200 lx general room light, 300–500 lx for desk and worktop.</div>';
   }
   const lm = ids.reduce((s, id) => s + D.groups.find(g => g.id === id).lm * state.w[id] / 100, 0);
-  $('cap').textContent = v.area + ': ' + v.label + '. Lamps on in the shown groups: about ' + Math.round(lm / 10) * 10 + ' lm.';
+  $('cap').textContent = (state.view + 1) + '/' + D.views.length + '  ' + v.area + ': ' + v.label + (lm ? ' · lamps on: about ' + Math.round(lm / 10) * 10 + ' lm' : '');
 }
 function ui() {
   const v = D.views[state.view];
   document.querySelectorAll('#views button').forEach((b, i) => b.classList.toggle('on', i === state.view));
-  $('selView').value = state.view; $('selScene').value = state.preset == null ? '' : state.preset;
-  D.groups.forEach(g => { const r = $('g_' + g.id); r.classList.toggle('na', !(g.id in v.g)); r.querySelector('input[type=checkbox]').checked = state.on[g.id]; r.querySelector('input[type=range]').value = state.w[g.id]; r.querySelector('output').textContent = state.w[g.id] + '%'; });
+  $('selView').value = state.view;
+  D.groups.forEach(g => { const s = $('w_' + g.id); s.value = state.w[g.id]; s.disabled = !(g.id in v.g); });
+  history.replaceState(null, '', '#view=' + v.id);
   draw();
 }
-$('title').textContent = D.title; $('mtitle').textContent = D.title; document.title = D.title; $('lamp').textContent = 'Real lamp data: IKEA LEDARE GU10 (345 lm, 2700 K, 36°, 600 cd), IKEA PILSKOTT pendant (97 cm, 1,100 lm) and floor lamp (112 cm, 700 lm). All other lamps use assumed values.';
-function preset(i) { const p = D.presets[i]; D.groups.forEach(g => { state.on[g.id] = p.on.includes(g.id); state.w[g.id] = p.w || 100; }); state.preset = i; ui(); }
-D.presets.forEach((p, i) => { const b = document.createElement('button'); b.textContent = p.id + '  ' + p.label; b.onclick = () => preset(i); $('presets').appendChild(b);
-  const o = document.createElement('option'); o.value = i; o.textContent = p.id + ' ' + p.label; $('selScene').appendChild(o); });
-{ const o = document.createElement('option'); o.value = ''; o.textContent = 'Own mix'; o.hidden = true; $('selScene').appendChild(o); }
-$('selScene').onchange = e => { if (e.target.value !== '') preset(+e.target.value); };
-state.preset = 0;
-D.groups.forEach(g => { const r = document.createElement('div'); r.className = 'g'; r.id = 'g_' + g.id;
-  r.innerHTML = '<input type="checkbox" id="c_' + g.id + '"><label for="c_' + g.id + '">' + (g.label.includes(': ') ? g.label.split(': ')[0] + '<span class="gd">: ' + g.label.slice(g.label.indexOf(': ') + 2) + '</span>' : g.label) + '<small>' + (g.day ? 'sun + sky' : g.lm + ' lm') + '</small></label><input type="range" min="0" max="100" step="5" aria-label="dim ' + g.label + '"><output></output>';
-  r.querySelector('input[type=checkbox]').onchange = e => { state.on[g.id] = e.target.checked; state.preset = null; ui(); };
-  r.querySelector('input[type=range]').oninput = e => { state.w[g.id] = +e.target.value; r.querySelector('output').textContent = e.target.value + '%'; state.preset = null; $('selScene').value = ''; draw(); };
-  $('groups').appendChild(r); });
-let area = '';
-let vrow = null;
-let og = null;
+function go(d) { state.view = (state.view + d + D.views.length) % D.views.length; ui(); }
+$('title').textContent = D.title; document.title = D.title;
+// one dropdown per light group, then exposure
+D.groups.forEach(g => { const l = document.createElement('label'); l.textContent = NAME[g.id] || g.label.replace(/^\d+ /, '').split(':')[0];
+  const s = document.createElement('select'); s.id = 'w_' + g.id; s.title = g.label;
+  LEVELS.forEach(p => { const o = document.createElement('option'); o.value = p; o.textContent = p ? p + ' %' : 'off'; s.appendChild(o); });
+  s.onchange = e => { state.w[g.id] = +e.target.value; draw(); }; l.appendChild(s); $('ctl').appendChild(l); });
+{ const l = document.createElement('label'); l.textContent = 'Exposure'; const s = document.createElement('select'); s.id = 'ev';
+  [2, 1, 0.5, 0, -0.5, -1, -2].forEach(e => { const o = document.createElement('option'); o.value = e; o.textContent = (e > 0 ? '+' : '') + e + ' EV'; s.appendChild(o); });
+  s.value = 0; s.onchange = e => { state.ev = +e.target.value; draw(); }; l.appendChild(s); $('ctl').appendChild(l); }
+let area = '', vrow = null, og = null;
 D.views.forEach((v, i) => { if (v.area !== area) { area = v.area; vrow = document.createElement('div'); vrow.className = 'vr'; const a = document.createElement('span'); a.className = 'area'; a.textContent = area; vrow.appendChild(a); $('views').appendChild(vrow);
     og = document.createElement('optgroup'); og.label = area; $('selView').appendChild(og); }
   { const o = document.createElement('option'); o.value = i; o.textContent = v.label; og.appendChild(o); }
   const b = document.createElement('button'); b.textContent = v.label; b.onclick = () => { state.view = i; ui(); }; vrow.appendChild(b); });
 $('selView').onchange = e => { state.view = +e.target.value; ui(); };
-$('ev').oninput = e => { state.ev = +e.target.value; $('evo').textContent = (state.ev > 0 ? '+' : '') + state.ev; draw(); };
+$('prev').onclick = () => go(-1); $('next').onclick = () => go(1);
+// keys: ← → (also when a dropdown has focus)
+document.addEventListener('keydown', e => { if (e.altKey || e.ctrlKey || e.metaKey) return;
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); go(e.key === 'ArrowLeft' ? -1 : 1); } });
+// swipe on the picture: left = next, right = previous
+let t0 = null;
+$('cv').addEventListener('touchstart', e => { if (e.touches.length === 1) t0 = [e.touches[0].clientX, e.touches[0].clientY]; }, {passive: true});
+$('cv').addEventListener('touchend', e => { if (!t0) return; const t = e.changedTouches[0], dx = t.clientX - t0[0], dy = t.clientY - t0[1]; t0 = null;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > 1.5 * Math.abs(dy)) go(dx < 0 ? 1 : -1); }, {passive: true});
+// collapse the top bar to the dropdowns; the picture always fits under it
+function fit() { document.documentElement.style.setProperty('--top', $('top').offsetHeight + 'px'); }
+$('fold').onclick = () => { const f = $('top').classList.toggle('folded'); $('fold').textContent = f ? '▾' : '▴'; try { localStorage.setItem('mixerFolded', f ? '1' : ''); } catch (e) {} fit(); };
+try { if (localStorage.getItem('mixerFolded')) { $('top').classList.add('folded'); $('fold').textContent = '▾'; } } catch (e) {}
+new ResizeObserver(fit).observe($('top')); fit();
 const hp = new URLSearchParams(location.hash.slice(1)); if (hp.get('view')) state.view = Math.max(0, D.views.findIndex(v => v.id === hp.get('view')));
 ui();
 </script></body></html>
