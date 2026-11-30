@@ -33,6 +33,7 @@ Last update: 2026-11-30.
 | 16 | Buy samples: KAJPLATS GU10, NYMÅNE (black enough? cable entry?), Explore Long |
 | 17 | REA 70×70 mirror: colour temperature, IP44, hardwired, light at the edge (`06-shopping` section 7) |
 | 18 | The exact name of the "Prigine Rasvjeta" shop |
+| 19 | Tidy the Drive folder (Claude was not allowed to delete there): move to Drive trash `Hrneticka-photos/`, `Interior-design-OLD/`, `S15-tlocrt-povrsine-soba.png`, the images in `Hrneticka-shopping/` and everything in `Building-docs/` except `ZK-1665-…pdf` and the two untrimmed `Mapa` PDFs (all are now in the repo) |
 
 ## Waiting on the above
 - **Electrician (v25):** 7 points marked "don't drill": 5, 9, 8, 18 (items 2–3), T (carpenter), HUB (item 11), M1b (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar-v25.pdf`.

@@ -10,8 +10,8 @@
 ## Modules (reorg 2026-11-29, Zel: option A, numbered by phase)
 | Folder | What | Reads | Writes |
 |---|---|---|---|
-| `01-building/` | Architect and engineer documents: what they say, known errors, coordinate mappings (the PDFs stay on Drive) | Drive | notes |
-| `02-as-built/` | The flat today: fixed facts, as-built wall points | Drive photos | `as-built.md` |
+| `01-building/` | Architect and engineer documents: what they say, known errors, coordinate mappings (the PDFs are in `private/building-docs/`, never public) | `private/building-docs/` | notes |
+| `02-as-built/` | The flat today: fixed facts, as-built wall points, site photos | `photos/` | `as-built.md` |
 | `03-design/` | Zel's wishes, design decisions per version | 01, 02 | notes |
 | `04-model/` | Sweet Home 3D model (the source of truth), build scripts, plan | 01–03 | `Hrneticka-vNN.sh3d`, plan PNG |
 | `05-works/` | Planned installation work: light points, smart home, electrician files | 02, 04 | `light-points.md`, `smart-home.md`, `Hrneticka-elektricar-vNN.md/.pdf` |
@@ -40,8 +40,8 @@
 ## Owner rules (Zel)
 - Ask for confirmation before any drastic change to models or files. Propose a before → after list with the evidence for each item, then wait.
 - **When sources conflict, trust them in this order:**
-  1. Zel's latest site photos with measurements (`02-as-built`; Drive `Hrneticka-photos/`);
-  2. architect and engineer drawings (`01-building`; Drive `Building-docs/`);
+  1. Zel's latest site photos with measurements (`02-as-built/photos/`);
+  2. architect and engineer drawings (`01-building`; files in `private/building-docs/`);
   3. old files, the marketing catalogue and screenshots.
 - If a conflict can't be settled by evidence, list it and ask. Never pick silently.
 - Short answers, metric units, options labelled A/B/C, steps 1/2/3.
@@ -53,16 +53,16 @@
 
 ## Environment
 - Everything runs on the Mac in Claude Code's Bash: Java (`/opt/homebrew/opt/openjdk`), Blender 5.3 (Metal GPU, Apple M4), git, `gh` (logged in as ZSvedic), `pdftoppm`/`pdfunite`, ImageMagick, headless Chrome.
-- The repo is `~/LOCAL/CODE-2026/Hrneticka-flat/`. The Drive root `My Drive/Zeljko/Real estate/Hrneticka/` holds the private inputs; its `Interior-design` shortcut points to the repo.
+- The repo is `~/LOCAL/CODE-2026/Hrneticka-flat/` and holds everything the design needs (2026-11-30). The Drive root `My Drive/Zeljko/Real estate/Hrneticka/` keeps only private matters that the design doesn't use (contracts, land registry, prices, the untrimmed building PDFs, the shopping-links Google Doc); its `Interior-design` shortcut points to the repo.
+- Every `.py` file you create or edit starts with one comment line: `# One-time file, converts X to Y, last modified by <model> on yyyy-mm-dd hh:mm` (Zel, 2026-11-30).
 - System `python3` has no libraries. `plan_svg.py`, `electrician.py` and `mix.py` need a venv with matplotlib, pillow, numpy and opencv-python-headless (make one in the session scratchpad).
 - Long jobs: run Blender in the background with `caffeinate -i` and wait for the task notification.
-- Google Drive sync can serve a stale copy of a file; check the content before using it.
 - Place: Zagreb, Stenjevec. Plan north (up, −y) points to bearing 25°.
 
 ## Publishing (GitHub, public)
 - Repo `github.com/ZSvedic/Hrneticka-flat`, branch `main`; GitHub Pages at `https://zsvedic.github.io/Hrneticka-flat/`. Zel sends that link to people.
 - Everything that `.gitignore` doesn't list becomes public on push, journals included. Keep private matters out (no lock hardware, keys, e-mail addresses).
-- **Never publish:** `render/`, `private/`, `04-model/jars/`, `07-blender/lights.json`, `*.exr`, `*.blend`, anything from the Drive root (building documents, photos, contracts).
+- **Never publish:** `render/`, `private/`, `04-model/jars/`, `07-blender/lights.json`, `*.exr`, `*.blend`, building documents (they go in `private/building-docs/`), anything from the Drive root (contracts, prices). Photos are public only with the GPS removed.
 - **To update:**
   1. `git status`: check nothing private is listed.
   2. `git add -A && git commit && git push`.

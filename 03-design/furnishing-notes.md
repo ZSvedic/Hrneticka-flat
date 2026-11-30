@@ -173,7 +173,7 @@ The renders in `S15-renders-v9/` show v9. The sofa, shower and lamp changes are 
 
 ## v12 (2026-10-21): v10 + shell fixes confirmed by Zel
 `Interior-design/S15-Hrneticka-v12.sh3d`, plan `Claude-vectors/S15-v12-plan.svg/.png`, built by `Claude-tools/build_v12.py`.
-Sources, in trust order: site photos with measurements > architect plan (`Building-docs/S15-architect-plan.pdf`) > old files.
+Sources, in trust order: site photos with measurements > architect plan (`private/building-docs/S15-architect-plan.pdf`) > old files.
 
 | Item | v10 → v12 | Evidence |
 |---|---|---|
