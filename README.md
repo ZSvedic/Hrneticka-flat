@@ -16,19 +16,19 @@ The repo is split into modules by project phase (2026-11-29). Each folder has it
 |---|---|
 | `01-building/` | What the architect and engineer documents say, and where the flat as built differs (the documents themselves are private) |
 | `02-as-built/` | The flat today: confirmed facts and the existing switches, sockets and outlets |
-| `03-design/` | The owner's wishes and the design decisions per model version |
-| `04-model/` | The Sweet Home 3D model `Hrneticka-v25.sh3d` (open with Sweet Home 3D 7), its plan and the scripts that build each version |
-| `05-works/` | Planned installation work: light points, smart-home decisions, and the files for the electrician in Croatian (`Hrneticka-elektricar-v25.md` and `.pdf`) |
+| `03-design/` | The owner's wishes and the design decisions |
+| `04-model/` | The Sweet Home 3D model `Hrneticka.sh3d` (open with Sweet Home 3D 7; read-only unzipped copy in `Hrneticka/`), its plan `Hrneticka-plan.png` and the scripts that build it |
+| `05-works/` | Planned installation work: light points, smart-home decisions, and the files for the electrician in Croatian (`Hrneticka-elektricar.md` and `.pdf`) |
 | `06-shopping/` | Shopping list for fixtures, switches and smart-home devices |
 | `07-blender/` | The Blender pipeline: lamp data, cameras, scene builder, incremental renders |
-| `08-renders/` | Current results (renders of v25): 20 comparison sheets, lux maps, lux table, the light mixer's data |
+| `08-renders/` | Current results (render set v25): 20 comparison sheets, lux maps, lux table, the light mixer's data |
 | `09-mixer/` | The light mixer (`light-mixer.html`) and the site index generator |
 | `AGENTS.md`, `journal-archive.md` | Working rules and the work journal up to 2026-11-29; the project was built with Claude |
 
 ## How it works
 
 1. The flat is modelled in Sweet Home 3D. That model is the only source of truth: walls, furniture and every lamp position live there.
-2. `04-model/ExportObj.java` exports the model, and `07-blender/make_lights.py` reads the lamp positions from it.
+2. `04-model/ExportObj.java` exports the model, and `07-blender/make_lights.py` reads the lamps from it. Every lamp and electrical point has a code such as `kid-wall-light-2` (room, what, number).
 3. `07-blender/s15_blender.py` rebuilds a Blender scene from scratch, gives each lamp its lumens, colour temperature and beam angle, adds sun and sky for the day scene, and renders each light group with Cycles. `07-blender/rerender.py` re-renders only the views a model change affects.
 4. `07-blender/mix.py` turns the renders into comparison sheets, lux maps and the light mixer's data; `09-mixer/make_site.py` writes the landing page.
 
