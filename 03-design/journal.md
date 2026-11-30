@@ -3,3 +3,9 @@
 Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-11-29: module created (reorg, Zel option A)
+
+## 2026-11-30: codes and canonical names (plan v3.1)
+- `interior-spec.md` (Zel's first brief) and `furnishing-notes.md` (version log v8–v25) merged into one `design.md`: whole-flat rules, then per room Wishes / Decided / Open, with canonical room names and light codes; no coordinates.
+- Both old files deleted; their full text (headings one level lower) appended to `../journal-archive.md`, section "03-design version log".
+- Terrace and Balcony floor (decking / tiles / grass) and the sails' co-owner approval are listed as open in `design.md`, but are not yet in `OPEN-DECISIONS.md`.
+- Next: keep `design.md` current when the model changes; reasons go here.
