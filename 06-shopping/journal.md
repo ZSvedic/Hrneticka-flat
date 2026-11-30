@@ -40,3 +40,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - "draft 4" → **v26 (2026-11-30)** (Zel: versions inside files, format "v23 (date)").
 - GU10 count block under section 4, counted in the model: 27 with Explore Long at the four reading lights (as listed), 31 with NYMÅNE up/down (item 4 B). The test reader's "18 vs 27" was smart-home counting the model (2 bulbs per reading light) vs this list counting Explore Long (1 bulb).
 - [n] references renumbered to the OPEN-DECISIONS numbers (smart-home 1–10 → 5–14).
+
+## 2026-11-30 (late): open point 12 decided B
+- Bulbs: KAJPLATS GU10 (27 × 7.99 = 216) → SOLHETTA GU10 dimmable, 31 × 2.49 = 77 (31 covers item 4 either way). Section 4: 288 → 149.
+- Section 2: + 12 Shelly Dimmer Gen4 × 39.90 (shelly.com, 2026-11-30) = 479 (9 wall lights, 2 spot circuits, 1 terrace); i4 7 → 5 (the two spot boxes take a dimmer instead). 397 → 842.
+- Total about 3,005 → **about 3,310** € (6,100 with Renoir). v27.
