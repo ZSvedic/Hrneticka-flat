@@ -17,3 +17,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-11-30: lock photos back, as-built.md shortened (Zel)
 - Zel moved IMG_2486–2488 back to `photos/Other/`: door and lock photos are not private. README rule updated.
 - `as-built.md` shortened (7.1 → 5.4 KB): facts grouped as shell, electrics, lamps and preferences; the wall-point table is unchanged. Dropped only what other files already hold: Blender as the light tool (`07-blender/README.md`), PILSKOTT lamps, picture lights, closet-light feeds (`05-works/light-points.md`, `03-design/furnishing-notes.md`), the board circuit list (`05-works/smart-home.md` section 2).
+
+## 2026-11-30: codes and canonical names (plan v3.1)
+- `as-built.md`: every wall-point item now carries its code (e.g. switch (living-switch-1)), matched to the model's "– as built:" items by room and order; canonical room names (Kid room, Bedroom bathroom, Bathroom, Living room). Measured distances and heights kept.
+- Model coordinates removed (dining point (908, 537) vs pendant (872, 585), intercom x 710, AC x 853–937); the model holds them, and the dining offset (36 E, 48 N) stays in the entry above. "v18" and "v13" tags dropped from the hinge and ceiling-point facts.
+- README: photo folders are named by canonical room (`Bedroom`, `Kid-room`, `Laundry`).

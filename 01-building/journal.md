@@ -17,3 +17,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - His Mac alias to the private folder was replaced by a relative symlink `private-building-docs`: git stores only the pointer, and the alias held his username and disk ID.
 - README halved. Coordinate formula rechecked on the cropped architect PDF: the anchor still falls on the living NE inner corner.
 - Journal restored (Zel had deleted it, then chose to keep one).
+
+## 2026-11-30: codes and canonical names (plan v3.1)
+- README: table "Architect's name → canonical name" (Spavaća soba 3 → Kid room, Kupaonica 2 → Bedroom bathroom, Praonica → Laundry, Terasa 9/10 → Terrace/Balcony, …). "Guest bathroom" → Bathroom.
+- Coordinate formulas kept: they map PDF points to model cm (tool data, not item positions).
