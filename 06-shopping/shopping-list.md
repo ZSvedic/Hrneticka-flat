@@ -148,9 +148,9 @@ Estimate: 40–60 % of a lamp's light lands on the painting (beam 100°, arm 19 
 ### Second choice: Astro Renoir (if Paulmann is too bright)
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| <a href="https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry"><img src="https://prismalighting.co.uk/cdn/shop/files/1f9cf8e53903b4095575b039cbc95e865be77d47_fe1291b6-416d-4383-814b-37b72df3c21c.jpg?v=1747925666" width="90" alt="Astro Renoir"></a> | [Astro Renoir 520](https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry), bronze: 52 cm, 261 lm, 2700 K, CRI 90+, dimmable | 1 (5) | 623.00 | 623 | [Nedgis (FR)](https://www.nedgis.com/en/products/wall-lamp-for-paintings-renoir-520-bronze-led-2700k-261lm-h6cm-l52cm-astro) | delivery 7–14 days, shipping extra |
-| <a href="https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry"><img src="https://prismalighting.co.uk/cdn/shop/files/1f9cf8e53903b4095575b039cbc95e865be77d47_fe1291b6-416d-4383-814b-37b72df3c21c.jpg?v=1747925666" width="90" alt="Astro Renoir"></a> | [Astro Renoir 680](https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry), bronze: 68 cm, 367 lm | 4 (18, 8, 2 for 9) | 753.00 | 3,012 | [Nedgis (FR)](https://www.nedgis.com/en/products/wall-painting-light-renoir-680-bronze-led-2700k-367lm-l68cm-h5-5cm-astro) | 667 at [MOHD (IT)](https://shop.mohd.it/it/lampada-da-parete-renoir-680.html) |
-| | | | | **about 3,635** | | dimmed by a Shelly Dimmer Gen4 (trailing edge) |
+| <a href="https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry"><img src="https://prismalighting.co.uk/cdn/shop/files/1f9cf8e53903b4095575b039cbc95e865be77d47_fe1291b6-416d-4383-814b-37b72df3c21c.jpg?v=1747925666" width="90" alt="Astro Renoir"></a> | [Astro Renoir 520](https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry), bronze: 52 cm, 261 lm, 2700 K, CRI 90+, dimmable | 1 (5) | 623 est. | 623 | [Nedgis (FR)](https://www.nedgis.com/en/products/wall-lamp-for-paintings-renoir-520-bronze-led-2700k-261lm-h6cm-l52cm-astro) | delivery 7–14 days, shipping extra; price from a search snippet (the page blocks scripts) |
+| <a href="https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry"><img src="https://prismalighting.co.uk/cdn/shop/files/1f9cf8e53903b4095575b039cbc95e865be77d47_fe1291b6-416d-4383-814b-37b72df3c21c.jpg?v=1747925666" width="90" alt="Astro Renoir"></a> | [Astro Renoir 680](https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry), bronze: 68 cm, 367 lm | 4 (18, 8, 2 for 9) | 667.00 | 2,668 | [MOHD (IT)](https://shop.mohd.it/it/lampada-da-parete-renoir-680.html) | 3–4 weeks; 753 est. at [Nedgis (FR)](https://www.nedgis.com/en/products/wall-painting-light-renoir-680-bronze-led-2700k-367lm-l68cm-h5-5cm-astro) |
+| | | | | **about 3,290** | | dimmed by a Shelly Dimmer Gen4 (trailing edge) |
 
 UK shops are far cheaper (Renoir 680 bronze £324, matt nickel £146 on sale at [Amos Lighting](https://amoslighting.co.uk/products/astro-renoir-680-bronze-interior-picture-light)), but Amos ships within the UK only; a UK order would also add import VAT and duty.
 
@@ -200,9 +200,9 @@ Not priced yet: terrace lamps (2, type unknown), ceiling fittings for the 7 room
 | 5 Wall lights | 225 | 225 | 225 | 225 |
 | 6 LED strips | 501 | 507 | 507 | 507 |
 | 7 Bathrooms | 402 | 339 | 339 | 339 |
-| 8 Picture lights (later) | 630 | 1,018 | 502 (plan A) | 502 (plan A, chosen); Renoir about 3,635 |
+| 8 Picture lights (later) | 630 | 1,018 | 502 (plan A) | 502 (plan A, chosen); Renoir about 3,290 |
 | 9 Sensor and other | 96 | 113 | 113 | 113 |
-| **Total** | **about 3,260** | **about 3,520** | **about 3,005** | **about 3,005** (about 6,140 with Renoir) |
+| **Total** | **about 3,260** | **about 3,520** | **about 3,005** | **about 3,005** (about 5,795 with Renoir) |
 
 Draft 4: Zel chose plan A; the lux check says Paulmann is too bright on 3 of 4 paintings, so Renoir is the second choice. Draft 3: picture lights by plan A (5 × Paulmann Galeria at Bauhaus HR) instead of the 761 € Betec bar. Draft 2: the 2PM is cheaper at iPoncomp (26.74, was 32.70) and so is the mirror (REA 109, was estimated at 130).
 
