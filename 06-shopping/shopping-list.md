@@ -1,6 +1,6 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v27 (2026-11-30)
+**Version:** v28 (2026-11-30)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
@@ -26,10 +26,10 @@
    - NYMÅNE up/down light: is anthracite black enough? Where does the cable enter?
    - Explore Long.
 2. **Site checks**, about 15 minutes with the power off:
-   - box depth (open point 5);
+   - ~~box depth~~: done, about 50–80 mm in the Living room (Zel, 2026-11-30): the modules fit behind the switches;
    - neutral in the switch box (open point 8);
    - number of shutter motors (open point 9);
-   - the brand on the switch carriers. hall-switch-2 (IMG_1958) has **no cover plate yet**, so the push buttons and plates are still to buy.
+   - ~~the brand~~: **VIMAR Neve Up** (IMG_2541). No cover plates are fitted yet, so the push buttons and plates are still to buy, in that range.
 3. **Radios** (open point 10): IKEA's current smart range is **Matter over Thread**, not Zigbee: KAJPLATS, BILRESA, DUBBELKISEL. Your DIRIGERA serves these (to confirm on it) and shares them with Home Assistant. Proposal: **DIRIGERA for the IKEA parts, one ZBT-2 as a Zigbee radio** for the rest (Hue sensor, Gledopto controllers).
 
 ## 1 Hub and network
@@ -43,13 +43,15 @@
 ## 2 Switches and modules
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| <a href="https://www.shelly.com/products/shelly-i4-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466" width="90" alt="Shelly i4 Gen4"></a> | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4): 4 inputs, 37×42×15, **needs a neutral** | 5: living-switch-1, hall-switch-2, bedroom-switch-2, kid-switch-1, guest-switch-2 (hall-switch-1 and laundry-switch-1 get a Dimmer Gen4) | 16.90 | 85 | [Shelly EU store](https://www.shelly.com/products/shelly-i4-gen4) | [5] [8] |
+| <a href="https://www.shelly.com/products/shelly-i4-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466" width="90" alt="Shelly i4 Gen4"></a> | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4): 4 inputs, 37×42×15, **needs a neutral** | 5: living-switch-1, hall-switch-2, bedroom-switch-2, kid-switch-1, guest-switch-2 (hall-switch-1 and laundry-switch-1 get a Dimmer Gen4) | 16.90 | 85 | [Shelly EU store](https://www.shelly.com/products/shelly-i4-gen4) | [8] |
 | <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4): 2 channels, 37×42×16, needs a neutral | 2: bedroom-switch-3 (Bedroom bathroom), bath-switch-1 (Bathroom) | 26.74 | 53 | [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) | bathroom ceiling light + mirror; shipping €15 per order |
 | | Blue 1.5 mm² wire, for the neutral in the switch boxes | 30 m | – | 15 est. | local | [8] |
-| | Momentary push-button inserts + cover plates in the chosen range | 9 positions (2 buttons each; hall-switch-2 and living-switch-1: 3) | – | 150 est. | local | range to choose (plates not fitted yet) |
+| | VIMAR Neve Up momentary push-button modules + cover plates | 9 positions (2 buttons each; hall-switch-2 and living-switch-1: 3) | – | 150 est. | local (VIMAR dealer) | same range as the as-built carriers (IMG_2541); plates not fitted yet |
+| | Bigger box for living-switch-1 (drywall, room for the module behind 4 buttons) | 1 | – | 10 est. | electrician | Zel: the box is too small (IMG_2540) |
+| | Double socket: VIMAR Neve Up, 2 universal sockets, 4-module box, carrier, plate | 2: living-socket-1 (replaces the single one), hall-socket-1 (new, fed from bedroom-socket-3) | 20 est. | 40 est. | local (VIMAR dealer) | for the night lights (section 9) |
 | | Push button in its own box at the beds | 4: bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1 | – | 60 est. | local | wired to their light's dimmer |
 | | [Shelly Dimmer Gen4](https://www.shelly.com/products/shelly-dimmer-gen4): dimmer for plain lamps, 2 inputs, works without a neutral (bypass under 20 W) | 12: 9 wall lights + 2 spot circuits (hall-switch-1 box: Hall + Corridor; laundry-switch-1 box) + 1 terrace (terrace-wall-light-1, -2) | 39.90 | 479 | [Shelly EU store](https://www.shelly.com/products/shelly-dimmer-gen4) | open point 12 B (Zel, 2026-11-30). In the two spot boxes it replaces the i4 (its inputs take the up/down buttons). Price on shelly.com 2026-11-30; no Croatian shop found yet |
-| | | | | **842** | | |
+| | | | | **892** | | |
 
 **If there is no neutral and none can be pulled:** the i4 can't be used. The only Gen4 modules without a neutral are the 1L, 2L and Dimmer Gen4; they work only with a plain lamp behind them, not a smart bulb.
 
@@ -185,23 +187,24 @@ Lampenwelt.at prices include a Black Friday discount.
 |---|---|---|---|---|---|---|
 | <a href="https://www.philips-hue.com/de-at/p/hue-outdoor-sensor/8719514342262"><img src="https://www.assets.signify.com/is/image/Signify/8718699625474%20EU-Carousel-MainProduct-RTP_01" width="90" alt="Philips Hue outdoor sensor"></a> | [Philips Hue outdoor sensor](https://www.philips-hue.com/de-at/p/hue-outdoor-sensor/8719514342262): lux + motion, 2× AA, IP54, Zigbee | 1 | 65.00 | 65 | [Art Rasvjeta](https://art-rasvjeta.hr/outdoor-philips-hue-vanjski-senzor-pokreta/5771/product/) | terrace or balcony; scenes follow the outdoor light |
 | <a href="https://www.shelly.com/products/shelly-1pm-mini-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-1PM-Mini-Gen4-main-image.png?v=1739957664" width="90" alt="Shelly 1PM Mini Gen4"></a> | [Shelly 1PM Mini Gen4](https://www.shelly.com/products/shelly-1pm-mini-gen4): 29×34×16, needs a neutral | 2: Bedroom wardrobe interior, Laundry closet (laundry-cable-end-1) | 23.99 | 48 | [Conrad.hr](https://www.conrad.hr/hr/p/shelly-1pm-mini-gen4-bezicni-prekidac-wi-fi-3450579.html) | "coming soon" at Conrad |
-| | | | | **113** | | |
+| <a href="https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/"><img src="https://www.ikea.com/hr/hr/images/products/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela__0546092_pe655892_s5.jpg?f=u" width="90" alt="IKEA MÖRKRÄDD"></a> | [IKEA MÖRKRÄDD LED night light with sensor, white](https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/): plug-in, 0.45 W, 5 lm, 2700 K, light sensor (on when dark, off at dawn), no motion sensor | 1 pack of 2: living-socket-1, hall-socket-1 | 4.99 | 5 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/) | Zel, 2026-11-30; replaces the Xiaomi battery night lights |
+| | | | | **118** | | |
 
 Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for the 7 room ceiling lights of section 4, closet light fittings.
 
-## Total (estimate, v27)
+## Total (estimate, v28)
 | Section | € |
 |---|---|
 | 1 Hub and network | 260 |
-| 2 Switches and modules | 842 |
+| 2 Switches and modules | 892 |
 | 3 Shutters [9] | 374 |
 | 4 Bulbs | 149 |
 | 5 Wall lights | 225 |
 | 6 LED strips | 507 |
 | 7 Bathrooms | 339 |
 | 8 Picture lights (plan A, chosen) | 502 (Renoir: about 3,290) |
-| 9 Sensor and other | 113 |
-| **Total** | **about 3,310** (about 6,100 with Renoir) |
+| 9 Sensor and other | 118 |
+| **Total** | **about 3,370** (about 6,150 with Renoir) |
 
 Totals of earlier drafts and what changed: `journal.md`.
 
