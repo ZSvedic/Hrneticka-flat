@@ -12,3 +12,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-11-30 (evening): versions inside files, one open-point numbering
 - `design.md`: version line v26 (2026-11-30) (Zel: versions inside files, not in file names; format "v23 (2026-11-30)").
+
+## 2026-11-30 (late): open point 12 decided B
+- design.md v27: wall lights use plain GU10 bulbs, each with its own smart dimmer module (Zel).

@@ -1,6 +1,6 @@
 # Hrnetička: design
 
-**Version:** v26 (2026-11-30)
+**Version:** v27 (2026-11-30)
 
 What Zel wants and what is decided, room by room. Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`). Light and electrical points, with their codes: `05-works/light-points.md`. Smart home: `05-works/smart-home.md`. What still waits for Zel: `../OPEN-DECISIONS.md` (numbers below as "OD 1" etc.). History: `journal.md`, and the version log v8–v25 in `../journal-archive.md`.
 
@@ -15,7 +15,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - **Floors:** Pozga Arctic oak parquet in the living spaces and bedrooms; grey ceramic tiles in the laundry. Both bathrooms (as built): beige stone-look tiles, floor to ceiling.
 - **Materials:** oak for all wooden pieces, all new surfaces matte. No curtains.
 - **Doors:** interior doors 80×210; the hinge is on the side away from the switch.
-- **Lights:** warm white, 2700 K. "Up/down" wall light = cylinder with two GU10 lamps (IKEA LEDARE, 345 lm, 36°). Every light is smart (Home Assistant scenes per room, master "all off", buttons at the beds); new wall lights are fed from the nearest socket. Floor lamps are IKEA PILSKOTT LED (112 high, 700 lm, smart) on plain sockets. No cuts in the ceiling.
+- **Lights:** warm white, 2700 K. "Up/down" wall light = cylinder with two GU10 lamps (IKEA LEDARE, 345 lm, 36°): plain bulbs, each wall light with its own smart dimmer module (Zel, 2026-11-30). Every light is smart (Home Assistant scenes per room, master "all off", buttons at the beds); new wall lights are fed from the nearest socket. Floor lamps are IKEA PILSKOTT LED (112 high, 700 lm, smart) on plain sockets. No cuts in the ceiling.
 - **Renders** use three groups: ambient, ceiling, day.
 
 **Open:** smart-home points OD 5–14; site checks OD 15–18.
