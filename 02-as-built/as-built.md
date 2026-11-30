@@ -1,6 +1,6 @@
 # Hrnetička as built: the flat today
 
-What the finished flat is, from Zel's site photos (Drive `Hrneticka-photos/<room>/`) and his confirmations. This file outranks the building documents (`01-building`). Don't re-litigate these facts; change them only with new photos or Zel's word.
+What the finished flat is, from Zel's site photos (`photos/<room>/`) and his confirmations. This file outranks the building documents (`01-building`). Don't re-litigate these facts; change them only with new photos or Zel's word.
 
 ## Fixed facts (confirmed by Zel)
 - **Hallway → living room:** a door 82×210 after all (Zel, 2026-11-25); in the model hinged on the south jamb, opening into the living room.
