@@ -1,10 +1,12 @@
-# Hrnetička shopping list: lights, switches, smart home (draft 4, 2026-11-30)
+# Hrnetička shopping list: lights, switches, smart home
+
+**Version:** v26 (2026-11-30) (was "draft 4")
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
 - **Shop** links to the product at a shop in Zagreb or Croatia, or one that ships to Croatia.
 - Prices are from the shop pages on 2026-11-29. "est." = not seen on the shop's own page.
-- **[n]** = waits for smart-home open point n (`05-works/smart-home.md`).
+- **[n]** = waits for open point n (`OPEN-DECISIONS.md`, same numbers in `05-works/smart-home.md`).
 - Quantities come from `05-works/smart-home.md` (section 6) and `05-works/light-points.md`.
 - Codes (`kid-wall-light-2` …) are the light and point codes of the model; see `05-works/light-points.md`.
 
@@ -24,28 +26,28 @@
    - NYMÅNE up/down light: is anthracite black enough? Where does the cable enter?
    - Explore Long.
 2. **Site checks**, about 15 minutes with the power off:
-   - box depth (point 1);
-   - neutral in the switch box (point 4);
-   - number of shutter motors (point 5);
+   - box depth (open point 5);
+   - neutral in the switch box (open point 8);
+   - number of shutter motors (open point 9);
    - the brand on the switch carriers. hall-switch-2 (IMG_1958) has **no cover plate yet**, so the push buttons and plates are still to buy.
-3. **Radios** (open point 6): IKEA's current smart range is **Matter over Thread**, not Zigbee: KAJPLATS, BILRESA, DUBBELKISEL. Your DIRIGERA serves these (to confirm on it) and shares them with Home Assistant. Proposal: **DIRIGERA for the IKEA parts, one ZBT-2 as a Zigbee radio** for the rest (Hue sensor, Gledopto controllers).
+3. **Radios** (open point 10): IKEA's current smart range is **Matter over Thread**, not Zigbee: KAJPLATS, BILRESA, DUBBELKISEL. Your DIRIGERA serves these (to confirm on it) and shares them with Home Assistant. Proposal: **DIRIGERA for the IKEA parts, one ZBT-2 as a Zigbee radio** for the rest (Hue sensor, Gledopto controllers).
 
 ## 1 Hub and network
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
 | <a href="https://www.home-assistant.io/green/"><img src="https://www.home-assistant.io/images/blog/2023-09-ha10/green-intro.png" width="90" alt="Home Assistant Green"></a> | [Home Assistant Green](https://www.home-assistant.io/green/) | 1 | 188.03 | 188 | [reichelt HR](https://www.reichelt.com/hr/en/shop/product/home_assistant_green-441682) | out of stock on 2026-11-29; no radio built in |
-| <a href="https://www.home-assistant.io/connect/zbt-2/"><img src="https://www.home-assistant.io/images/connect/zbt-2/og.jpg" width="90" alt="Home Assistant Connect ZBT-2"></a> | [Home Assistant Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/) + 1 m USB extension cable | 1 | 47.27 | 47 | [reichelt HR](https://www.reichelt.com/hr/en/shop/product/home_assistant_connect_zbt-2-441685) | out of stock; Zigbee [6] |
-| | CAT6 cable, RJ45 socket, box | 1 set | – | 25 est. | local | hub place (corridor-hub-1) [7] |
+| <a href="https://www.home-assistant.io/connect/zbt-2/"><img src="https://www.home-assistant.io/images/connect/zbt-2/og.jpg" width="90" alt="Home Assistant Connect ZBT-2"></a> | [Home Assistant Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/) + 1 m USB extension cable | 1 | 47.27 | 47 | [reichelt HR](https://www.reichelt.com/hr/en/shop/product/home_assistant_connect_zbt-2-441685) | out of stock; Zigbee [10] |
+| | CAT6 cable, RJ45 socket, box | 1 set | – | 25 est. | local | hub place (corridor-hub-1) [11] |
 | | | | | **260** | | |
 
 ## 2 Switches and modules
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| <a href="https://www.shelly.com/products/shelly-i4-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466" width="90" alt="Shelly i4 Gen4"></a> | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4): 4 inputs, 37×42×15, **needs a neutral** | 7: living-switch-1, hall-switch-2, hall-switch-1, bedroom-switch-2, kid-switch-1, guest-switch-2, laundry-switch-1 | 16.90 | 118 | [Shelly EU store](https://www.shelly.com/products/shelly-i4-gen4) | [1] [4] |
+| <a href="https://www.shelly.com/products/shelly-i4-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466" width="90" alt="Shelly i4 Gen4"></a> | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4): 4 inputs, 37×42×15, **needs a neutral** | 7: living-switch-1, hall-switch-2, hall-switch-1, bedroom-switch-2, kid-switch-1, guest-switch-2, laundry-switch-1 | 16.90 | 118 | [Shelly EU store](https://www.shelly.com/products/shelly-i4-gen4) | [5] [8] |
 | <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4): 2 channels, 37×42×16, needs a neutral | 2: bedroom-switch-3 (Bedroom bathroom), bath-switch-1 (Bathroom) | 26.74 | 53 | [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) | bathroom ceiling light + mirror; shipping €15 per order |
-| | Blue 1.5 mm² wire, for the neutral in the switch boxes | 30 m | – | 15 est. | local | [4] |
+| | Blue 1.5 mm² wire, for the neutral in the switch boxes | 30 m | – | 15 est. | local | [8] |
 | | Momentary push-button inserts + cover plates in the chosen range | 9 positions (2 buttons each; hall-switch-2 and living-switch-1: 3) | – | 150 est. | local | range to choose (plates not fitted yet) |
-| | Push button in its own box at the beds | 4: bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1 | – | 60 est. | local | [8] |
+| | Push button in its own box at the beds | 4: bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1 | – | 60 est. | local | [12] |
 | | | | | **397** | | |
 
 **If there is no neutral and none can be pulled:** the i4 can't be used. The only Gen4 modules without a neutral are the 1L, 2L and Dimmer Gen4; they work only with a plain lamp behind them, not a smart bulb.
@@ -55,7 +57,7 @@
 | <a href="https://sonoff.tech/en-eu/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminil2"><img src="https://cdn.shopify.com/s/files/1/0742/9963/8001/files/sonoff-zbminil2-extreme-zigbee-smart-switch-no-neutral-required-1.jpg?v=1774343804" width="90" alt="Sonoff ZBMINI-L2"></a> | [Sonoff ZBMINI-L2](https://sonoff.tech/en-eu/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminil2): Zigbee, no neutral, 40×32×19 | 21.10 | [Protis](https://www.protis.hr/products/details/sonoff-zigbee-smart-switch-zbminil2/226159) | for plain lamps only, like the 1L/2L |
 | <a href="https://www.ikea.com/hr/hr/p/bilresa-daljinski-upravljac-bijela-pametno-dvije-tipke-70617872/"><img src="https://www.ikea.com/hr/hr/images/products/bilresa-daljinski-upravljac-bijela-pametno-dvije-tipke__1402959_pe969197_s5.jpg" width="90" alt="IKEA BILRESA remote"></a> | [IKEA BILRESA remote, 2 buttons](https://www.ikea.com/hr/hr/p/bilresa-daljinski-upravljac-bijela-pametno-dvije-tipke-70617872/): 2× AAA, Thread | 4.99 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/bilresa-daljinski-upravljac-bijela-pametno-dvije-tipke-70617872/) | battery option 3. RODRET (1× AAA) is discontinued; [BILRESA scroll wheel](https://www.ikea.com/hr/hr/p/bilresa-daljinski-upravljac-bijela-pametno-pokretni-kotacic-90617456/) 7.99 replaces it. No single-AA remote exists |
 
-## 3 Shutters [5]
+## 3 Shutters [9]
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
 | <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4) in cover mode, one per motor | 14 (plan; count on site) | 26.74 | 374 | [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) | no Gen4 "Shutter" model exists; the 2PM does it |
@@ -63,9 +65,14 @@
 ## 4 Bulbs
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| <a href="https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-gu10-575-lumena-pametno-bijeli-spektar-50611442/"><img src="https://www.ikea.com/hr/hr/images/products/kajplats-led-zarulja-gu10-575-lumena-pametno-bijeli-spektar__1452573_pe991092_s5.jpg" width="90" alt="IKEA KAJPLATS GU10"></a> | [IKEA KAJPLATS GU10, 575 lm, white spectrum](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-gu10-575-lumena-pametno-bijeli-spektar-50611442/): **CRI 90**, Matter over Thread | 27: 14 for the wall lights of section 5 (5 up/down × 2 + 4 reading × 1) + 13 spots: hall-spot-1–5, corridor-spot-1–2, laundry-spot-1–6 | 7.99 | 216 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-gu10-575-lumena-pametno-bijeli-spektar-50611442/) | [8] A. The only smart GU10 found with CRI ≥ 90. Brighter than LEDARE (345 lm): about 60 % gives the rendered light. Beam not published, so buy a sample first |
+| <a href="https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-gu10-575-lumena-pametno-bijeli-spektar-50611442/"><img src="https://www.ikea.com/hr/hr/images/products/kajplats-led-zarulja-gu10-575-lumena-pametno-bijeli-spektar__1452573_pe991092_s5.jpg" width="90" alt="IKEA KAJPLATS GU10"></a> | [IKEA KAJPLATS GU10, 575 lm, white spectrum](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-gu10-575-lumena-pametno-bijeli-spektar-50611442/): **CRI 90**, Matter over Thread | 27 = 14 wall lights + 13 ceiling spots (see "GU10 count" below) | 7.99 | 216 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-gu10-575-lumena-pametno-bijeli-spektar-50611442/) | [12] A. The only smart GU10 found with CRI ≥ 90. Brighter than LEDARE (345 lm): about 60 % gives the rendered light. Beam not published, so buy a sample first |
 | <a href="https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/"><img src="https://www.ikea.com/hr/hr/images/products/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela__1452572_pe991091_s5.jpg" width="90" alt="IKEA KAJPLATS E27"></a> | [IKEA KAJPLATS E27, 1,055 lm, opal](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | 8: living-ceiling-light-1–3, bedroom-ceiling-light-1, kid-ceiling-light-1–2, guest-ceiling-light-1, living-table-lamp-1 | 8.99 | 72 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | the ceiling fittings themselves are not chosen yet |
 | | | | | **288** | | |
+
+**GU10 count** (counted in the model, 2026-11-30):
+- Ambient wall lights, 9: five up/down (bedroom-wall-light-1, laundry-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3) take 2 bulbs each = 10; the four reading lights (bedroom-wall-light-2, -3, guest-wall-light-1, kid-wall-light-1) take 2 each as modelled (up/down) = 8, or 1 each with the Explore Long of section 5 = 4.
+- Ceiling spots, 13: hall-spot-1–5, corridor-spot-1–2, laundry-spot-1–6.
+- Total: **27** with the Explore Long (`OPEN-DECISIONS.md` item 4 A, as listed), **31** with NYMÅNE up/down at the beds (item 4 B).
 
 ## 5 Wall lights
 | Picture | Item | Qty | € each | € | Shop | For |
@@ -181,12 +188,12 @@ Lampenwelt.at prices include a Black Friday discount.
 
 Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for the 7 room ceiling lights of section 4, closet light fittings.
 
-## Total (estimate, draft 4)
+## Total (estimate, v26)
 | Section | € |
 |---|---|
 | 1 Hub and network | 260 |
 | 2 Switches and modules | 397 |
-| 3 Shutters [5] | 374 |
+| 3 Shutters [9] | 374 |
 | 4 Bulbs | 288 |
 | 5 Wall lights | 225 |
 | 6 LED strips | 507 |
