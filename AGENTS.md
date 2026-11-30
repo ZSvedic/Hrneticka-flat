@@ -32,7 +32,7 @@
 - **Render set v25** (full); mixer `09-mixer/light-mixer.html`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map.
 - **Electrician (v25, Croatian):** `05-works/Hrneticka-elektricar-v25.pdf`. 7 points wait.
 - **Smart home:** decided 2026-11-29, `05-works/smart-home.md`. Open points 1–10: box depth, constant power, master-switch wiring, neutral, shutters, radios, hub place, smart bulb vs module, no single-AA remote, second ensuite mirror feed.
-- **Shopping list:** draft 1, `06-shopping/shopping-list.md`, about 3,260 €.
+- **Shopping list:** draft 4, `06-shopping/shopping-list.md`, about 3,005 €. Picture lights: plan A (Paulmann Galeria); the lux check says it is too bright on 3 of 4 paintings, second choice Astro Renoir (about 3,635 €).
 - **Next:**
   1. Zel's site checks: box depth, neutral, shutter count, switch brand (plates not fitted yet).
   2. Buy samples (KAJPLATS GU10, NYMÅNE, Explore Long).
