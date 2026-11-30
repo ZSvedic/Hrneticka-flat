@@ -30,3 +30,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - 8 photos added: Living room IMG_2534–2537, 2540, 2541; Hall IMG_2538, 2539 in `photos/Other/` (where the Hall photos are). GPS blanked with a byte-level script (no exiftool on the Mac); the paper on the floor in IMG_2538 blurred. Zel afterwards: GPS removal is not needed (memory saved; the README rule still says remove it, so ask Zel before changing it).
 - `as-built.md` v27: switch range VIMAR Neve Up; box depths read from the tape photos (about 5–8 cm, ±1, oblique views; Zel to correct); blue + green-yellow wires in living-switch-1 and -3 (neutral likely); living-socket-1 is single; Hall north wall is drywall on metal studs (IMG_2538); no socket in Hall or Corridor (IMG_2539).
 - Why: the depth decides the switch option (smart-home open point 5 → option 1).
+
+## 2026-11-30 (night): GPS rule dropped
+- README: new photos keep their GPS (Zel: removal not needed); the check for people and readable papers stays. Photos already in the repo stay as they are.
