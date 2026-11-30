@@ -95,7 +95,7 @@ Decisions are written once, in their current state, in the file that owns them. 
 ## Publishing (GitHub, public)
 - Repo `github.com/ZSvedic/Hrneticka-flat`, branch `main`; GitHub Pages at `https://zsvedic.github.io/Hrneticka-flat/`. Zel sends that link to people.
 - Everything that `.gitignore` doesn't list becomes public on push, journals included. Keep private matters out (no keys, e-mail addresses). Door and lock photos are fine (Zel, 2026-11-30).
-- **Never publish:** `render/`, `private/`, `04-model/jars/`, `07-blender/lights.json`, `*.exr`, `*.blend`, building documents (they go in `private/building-docs/`), anything from the Drive root (contracts, prices). Photos are public only with the GPS removed.
+- **Never publish:** `render/`, `private/`, `04-model/jars/`, `07-blender/lights.json`, `*.exr`, `*.blend`, building documents (they go in `private/building-docs/`), anything from the Drive root (contracts, prices). Photos may keep their GPS (Zel, 2026-11-30); check that they show no people or readable papers.
 - **To update:**
   1. `git status`: check nothing private is listed.
   2. `git add -A && git commit && git push`.
