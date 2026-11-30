@@ -2,9 +2,10 @@
 
 **Start of a session:**
 1. Read this file.
-2. Read the `README.md` and `journal.md` of the module you will work in. Read other modules only as far as the task needs them.
+2. Read `OPEN-DECISIONS.md`: everything that waits for Zel.
+3. Read the `README.md` and `journal.md` of the module you will work in. Read other modules only as far as the task needs them.
 
-**End of a session:** add an entry to the `journal.md` of every module you changed (newest at the bottom: date, what, why, what's next). `journal-archive.md` is the full history up to the 2026-11-29 reorg; read it only when you need the background.
+**End of a session:** update `OPEN-DECISIONS.md` (add new open items, remove settled ones), and add an entry to the `journal.md` of every module you changed (newest at the bottom: date, what, why, what's next). `journal-archive.md` is the full history up to the 2026-11-29 reorg; read it only when you need the background.
 
 ## Modules (reorg 2026-11-29, Zel: option A, numbered by phase)
 | Folder | What | Reads | Writes |
@@ -18,7 +19,7 @@
 | `07-blender/` | Lighting pipeline (renders on request only) | 04 | 08 |
 | `08-renders/` | Render results (written by 07) | – | – |
 | `09-mixer/` | Web app: light mixer and site index | 08 | `light-mixer.html`, `../index.html` |
-| root | `AGENTS.md`, `README.md` (public landing), `index.html`, `.nojekyll`, `Renders/blender-lighting/light-mixer.html` (forwarding page for the old mixer link; keep), `render/` (ignored raw work), `private/` (ignored) | | |
+| root | `AGENTS.md`, `OPEN-DECISIONS.md` (what waits for Zel), `README.md` (public landing), `index.html`, `.nojekyll`, `Renders/blender-lighting/light-mixer.html` (forwarding page for the old mixer link; keep), `render/` (ignored raw work), `private/` (ignored) | | |
 
 **Working in parallel:**
 - One agent per module. It edits only its own folder and reads other modules' outputs.
@@ -27,16 +28,14 @@
 
 **Renders only on request.** A model, works, shopping or mixer change never starts Blender (a full render takes about 32 min).
 
-## Current state (2026-11-29)
+## Current state (2026-11-30)
 - **Model `04-model/Hrneticka-v25.sh3d`.** Guest room (was "room 5"; light-group key `guest`): lights 13 (east) and 12 (west) at y 1166, height 175. Bathrooms: black floating vanities with oval vessel basins, and 70×70 mirrors with an LED border in the ambient group.
 - **Render set v25** (full); mixer `09-mixer/light-mixer.html`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map.
 - **Electrician (v25, Croatian):** `05-works/Hrneticka-elektricar-v25.pdf`. 7 points wait.
 - **Smart home:** decided 2026-11-29, `05-works/smart-home.md`. Open points 1–10: box depth, constant power, master-switch wiring, neutral, shutters, radios, hub place, smart bulb vs module, no single-AA remote, second ensuite mirror feed.
 - **Shopping list:** draft 4, `06-shopping/shopping-list.md`, about 3,005 €. Picture lights: plan A (Paulmann Galeria); the lux check says it is too bright on 3 of 4 paintings, second choice Astro Renoir (about 3,290 €).
-- **Next:**
-  1. Zel's site checks: box depth, neutral, shutter count, switch brand (plates not fitted yet).
-  2. Buy samples (KAJPLATS GU10, NYMÅNE, Explore Long).
-  3. The drill sheet for the electrician.
+- **Dining ceiling point** measured (295 from W, 232 from N; matches the electrical plan): 60 cm off the model's pendant; fix deferred.
+- **Next:** the open decisions in `OPEN-DECISIONS.md` (site checks, samples, dining, picture lights, smart-home points 1–10), then the drill sheet for the electrician.
 
 ## Owner rules (Zel)
 - Ask for confirmation before any drastic change to models or files. Propose a before → after list with the evidence for each item, then wait.
