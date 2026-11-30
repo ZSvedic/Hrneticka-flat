@@ -29,3 +29,9 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-11-30: product photos moved into the repo (Zel)
 - Drive `Hrneticka-shopping/` images → `images/` (GPS removed). The Google Docs (shopping links with contractor contacts, flat changes) stay on Drive.
 - Black boxes over the salesman's name, mobile, e-mail and QR code on the parquet business card (`images/Parketi/IMG_2324.jpeg`); the company lines stay.
+
+## 2026-11-30: codes and canonical names (plan v3.1)
+- `shopping-list.md`: old labels (DA, MS, KU1, TB1, M1b, 1–21, 7a, K, L3, T, HUB, paintings 5/8/9/18) replaced by codes; "Sara" → Kid room; "model v25" removed. Section numbers 0–9 unchanged (OPEN-DECISIONS points to them). README says items carry codes, not positions.
+- Lux check moved here from section 8 (estimate: 40–60 % of the light lands on the painting, beam 100°, arm 19 cm; lux = share × lm ÷ area; target 150–250 lx = 3–4× the living room median 65 lx at ambient 100 % (20 lx dimmed, `08-renders/lux_table-v25.md`), near the museum limit of 200 lx for oils; the model assumed 600 lm/m, `07-blender/groups.json`). Paulmann / Renoir at full power: living-picture-light-1 (0.66 m²) Fifty 580 lm 350–530 lx / 520 261 lm 160–240; hall-picture-light-1 (1.26 m²) Fifty 185–275 / 680 367 lm 115–175; living-picture-light-2 (1.05 m²) Sixty 1,050 lm 400–600 / 680 140–210; living-picture-light-3 (1.26 m²) 2 × Sixty 665–1,000 / 2 × 680 235–350. Paulmann data sheet "Dimmable: No"; a buyer review on its page says far too bright.
+- Draft history moved here from the total table (€, sections 1–9, total): draft 1 249, 408, 458, 288, 225, 501, 402, 630, 96 = 3,260; draft 2 260, 397, 374, 288, 225, 507, 339, 1,018, 113 = 3,520; draft 3 as draft 4 (picture lights 502, plan A instead of the 761 € Betec bar) = 3,005. Draft 2 changes: 2PM 26.74 at iPoncomp (was 32.70), REA mirror 109 (was est. 130).
+- Next: unchanged (Zel: Paulmann vs Renoir; site checks and samples).
