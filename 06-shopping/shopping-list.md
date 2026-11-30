@@ -137,8 +137,17 @@ The four paintings and the light each needs (`05-works/light-points.md`):
 | Plan | What | 5 | 18 | 8 | 9 | € (4 paintings) | Dimmable | CRI |
 |---|---|---|---|---|---|---|---|---|
 | **A** local picture lights | Paulmann Galeria at Bauhaus HR, one look everywhere | Beam Fifty | Beam Fifty | Beam Sixty | 2 × Beam Sixty (117 cm) | 5 × 99 + 6.95 = **502** (Amazon.de about 410) | no (on/off by Shelly) | not published |
-| **B** smart IKEA bars | IKEA SKYDRAG strips on angled brackets, TRÅDFRI driver each | 40 cm | 40 cm | 60 cm | 2 × 60 cm | strips 86 + 4 drivers 120 + brackets 40 est. = **about 250** | yes, Zigbee | > 90, 2700 K |
+| **B** smart IKEA bars | IKEA SKYDRAG strips under an IKEA MOSSLANDA ledge (the "arm"), TRÅDFRI driver each | 40 cm | 40 cm | 60 cm | 2 × 60 cm | strips 86 + 4 drivers 120 + ledges 32 = **about 240** | yes, Zigbee | > 90, 2700 K |
 | **C** DIY bar | One Light Ra97 strip in a 45° profile on two arms, Gledopto Zigbee dimmer | 45 cm | 45 cm | 60 cm | 100 cm | **about 125–180** | yes, Zigbee | 97, but 3000 K |
+
+**Plan B mount (no IKEA bracket exists).** SKYDRAG is a 1.8 × 1.8 cm bar with flat clips, so it can't tilt by itself. Mount it under a picture ledge fixed just above the painting; the ledge's front lip hides the bar, and the light falls from 12 cm off the wall:
+
+| Picture | Item | Qty | € each | € | Shop | Note |
+|---|---|---|---|---|---|---|
+| <a href="https://www.ikea.com/hr/hr/p/mosslanda-letva-za-sliku-bijela-40291766/"><img src="https://www.ikea.com/hr/hr/images/products/mosslanda-letva-za-sliku-bijela__0634119_pe696315_s5.jpg" width="90" alt="IKEA MOSSLANDA 55 cm"></a> | [IKEA MOSSLANDA picture ledge, 55 cm](https://www.ikea.com/hr/hr/p/mosslanda-letva-za-sliku-bijela-40291766/), 12 cm deep | 2 | 5.99 | 12 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/mosslanda-letva-za-sliku-bijela-40291766/) | paintings 5, 18 (40 cm bar); also black or oak |
+| <a href="https://www.ikea.com/hr/hr/p/mosslanda-letva-za-sliku-bijela-90292103/"><img src="https://www.ikea.com/hr/hr/images/products/mosslanda-letva-za-sliku-bijela__0634121_pe696313_s5.jpg" width="90" alt="IKEA MOSSLANDA 115 cm"></a> | [IKEA MOSSLANDA picture ledge, 115 cm](https://www.ikea.com/hr/hr/p/mosslanda-letva-za-sliku-bijela-90292103/), 12 cm deep | 2 | 9.99 | 20 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/mosslanda-letva-za-sliku-bijela-90292103/) | paintings 8 (60 cm bar) and 9 (2 × 60 cm bars, 2.5 cm past each end) |
+
+Trade-off: it reads as a shelf, not a picture light, and the bar shines straight down (more light at the top of the painting). For a real tilt (30–45°), the alternative is a 3D-printed clip ([SKYDRAG mount on Printables](https://www.printables.com/model/693020-ikea-skydrag-25mm-shelf-mount) shows people print them) on a small arm; no shop in Croatia sells one that fits.
 
 Mixes also work, for example plan A for 5, 18 and 8, plus IKEA FLASKPOST 82 cm (L4, 34.99, CRI > 90, 2700 K, tilting head, not dimmable) for painting 9. Draft 2's Betec Angulus 100 cm (761 €) is dropped.
 
@@ -194,7 +203,7 @@ Not priced yet: terrace lamps (2, type unknown), ceiling fittings for the 7 room
 | 5 Wall lights | 225 | 225 | 225 |
 | 6 LED strips | 501 | 507 | 507 |
 | 7 Bathrooms | 402 | 339 | 339 |
-| 8 Picture lights (later) | 630 | 1,018 | 502 (plan A); B about 250, C about 125–180 |
+| 8 Picture lights (later) | 630 | 1,018 | 502 (plan A); B about 240, C about 125–180 |
 | 9 Sensor and other | 96 | 113 | 113 |
 | **Total** | **about 3,260** | **about 3,520** | **about 3,005** (plan A) |
 
