@@ -1,82 +1,76 @@
 # Hrnetička light points
 
-Model: `04-model/Hrneticka-v25.sh3d` (2026-11-29; changed rows say v18–v25). Smart home (2026-11-29): `smart-home.md` (decisions, open points, feeds, scenes, devices); new wall lights are fed from the nearest socket. Heights are to the centre of the fixture above the finished floor. Distances are along the wall, ±10 cm until checked on site. "Up/down" = cylinder wall light with two GU10 lamps (IKEA LEDARE LED1931R5, 345 lm, 2700 K, 36°).
+**Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
-Numbers 1–17 are Zel's red circles from the plan sent to the electrician on 2026-11-18. Other entries were added in v15 and v16.
+- Codes: `room-what-number`; old labels (1–21, A16, D, K, M1 …) in `old-codes.md`.
+- Control: every light is smart, run by scene buttons per room (`smart-home.md`). Groups = the three render groups in the mixer: ambient, ceiling, day.
+- New wall lights are fed from the nearest socket (no new cables from the board, no cutting the concrete ceiling).
+- "Up/down" = cylinder wall light with two GU10 lamps, IKEA LEDARE LED1931R5, 345 lm, 2700 K, 36°. "Shielded" = wide shielded up/down reading light, base on the wall.
 
-## Fixed lights
-| No. | Room, wall | Position | Height | Fixture | Status |
+## Rules for all lights (Zel, 2026-11-27)
+- CRI 90 or more for every lamp; 95 or more for the picture lights.
+- Ambient lights 2700 K; ceiling lights may be 3000 K. (The model still renders the TV pucks, kitchen bar and hall bar at 3000 K.)
+- Picture lights: tube about 10 cm above the picture's top edge; width one third to one half of a landscape picture, about half of a portrait one.
+- Night lights: Zel's Xiaomi motion-sensor lights (battery), no electrical points.
+
+## Lights
+| Code | What | Product | Control / group | Status | Note |
 |---|---|---|---|---|---|
-| 1 | Bedroom, **west wall** (drywall to the ensuite) | 37 from the NW corner, north of the ensuite door | 205 | up/down | v23: moved from the north wall (concrete) to the drywall, easier to install (Zel) |
-| 2 | Bedroom, east wall (bed) | 47 from the north wall | 158 | wide shielded bedside light | v18: 25 north with the bed (bed centred between the bedside sockets). v22: turned, base on the wall |
-| 3 | Bedroom, east wall (bed) | 78 from the south wall | 158 | wide shielded bedside light | v18: 25 north with the bed. v22: turned, base on the wall |
-| 4 | Bedroom, west wall | – | – | **wardrobe interior light** that switches on when the door opens; power from the existing double socket behind the wardrobe (57 south of the ensuite door, 39 high) | v18: Zel – no separate feed needed |
-| 5 | Living, north wall, over the bicycle picture (72×91, 138–229) | centre 343 from the east wall | 241 (12 above the picture) | **picture light** 45 wide on an 18 cm arm | v21: replaces the ceiling track with 2 spots over the desk (Zel) |
-| 6 | Living, north wall, TV | 275 from the east wall | shelf underside 186 | LED puck | unchanged |
-| 7 | Living, north wall, TV | 70 from the east wall | shelf underside 186 | LED puck | unchanged |
-| 7a | Living, north wall, TV shelf top | feed at the shelf (east end, near L2's socket) for the strip behind the lip; strip over the full 250 | 189 (shelf top), lip to 194 | **LED up-light bar** behind a raised 5 cm lip on the shelf's front edge, 150 lm/m (dimmer than the niche) | new in v20 (Zel) |
-| 8 | Living, east wall | centre 102 from the south wall | 217 (12 above the painting) | **picture light** 60 wide on an 18 cm arm | v18: painting 10 higher (bottom 135), clear of the switch below it. Painting assumed 150×70. Don't drill before the real painting is chosen |
-| 9 | Living, south wall (Canadair picture 210×60, 140–200) | feed at the drywall, 17 west of where it meets the concrete (258 from the corner at the hall door); wall strip from 5 west of the feed to 127 east of it (132 long); light centred on the picture (325 from that corner) | strip 213, tube 210 (16 under the AC) | **picture light 100** on two arms, 18 cm overhang, fixed to a horizontal wall strip that carries the cable from the drywall | v18: replaces the 3 ceiling spots (the AC would shade the wall) |
-| 10 | Laundry, **south wall** | 120 from the west wall (opposite Sara's socket) | 175 | up/down | v16: moved from the east wall. v22: **own switch** (laundry), not ambient (row 9). v23: rendered in the ambient group, so it can be switched on in the mixer; in the flat it keeps its own switch |
-| 11 | Corridor niche | one feed in the niche plus a place for the 24 V driver | – | LED profile with opal cover under the front edge of 4 shelves and the niche ceiling (5 × 58 cm), 200 lm/m | v16. v22: 350 → 200 lm/m (row 1) |
-| 12 | Guest room, west wall | **182 from the south wall** (straight across from 13) | **175** | wide shielded reading light | v22: turned, base on the wall. **v25: across from 13, 175 (Zel)** |
-| 13 | Guest room, east wall | **182 from the south wall** (halfway between the open door leaf and the desk) | 175 | up/down, LEDARE 36° | v22: one light over the desk (rows 11, 17). v23: centre 200. v24: back to the v21 position. **v25: halfway between the open door and the desk (Zel)** |
-| 14 | – | – | – | – | v22: removed (row 17); v24: stays out (Zel) |
-| 15 | Sara, west wall (bed) | **98 from the south wall** (288 from the north wall), above the pillow at the bed's south end | 128 | wide shielded reading light | v22: moved south, base on the wall (row 16). 2 cm south of the end of the wall shelf (at 200), 47 south of the poster |
-| 16 | Sara, east wall | **219 from the south wall** (45 north of the desk centre, left of the desk) | 175 | up/down (white), LEDARE 36° | v18: moved over the desk. v22: wide beam (row 11). **v24: back to the v17 position, 36° (Zel)** |
-| 17 | Sara, east wall | **129 from the south wall** (45 south of the desk centre, right of the desk) | 175 | up/down (white), LEDARE 36° | v18: to the south wall; v22: removed (row 16). **v24: back to the v17 position beside the desk (Zel)**; pinboard 91–151 between 16 and 17 |
-| 18 | Hall, north wall at the T | centre 77 east of the bedroom door opening | 207 (12 above the artwork) | **picture light** 45 wide | v16: replaces the two lights by the front door. Artwork assumed 90×140, bottom at 55 |
-| 19 | Hall, wardrobe niche | feed at the niche, cabinet underside at 190 | 190 | LED light bar 140 hidden behind the front of the top cabinet, 300 lm/m, 2700 K | new in v16. v22: 600 → 300 lm/m (row 2) |
-| 20 | Bedroom, wardrobe top (west wall) | feed on the west wall above the wardrobe (top 236), for the strip and its driver | 236–241 | **LED up-light bar** 160 behind a raised 5 cm lip on the east (front) edge, 300 lm/m, lights the west wall | new in v22 (row 13) |
-| 21 | Sara, wardrobe top (north wall) | feed on the north wall above the wardrobe (top 236) | 236–241 | **LED up-light bar** 150 behind a raised 5 cm lip on the south (front) edge, 300 lm/m, lights the north wall | new in v22 (row 15) |
-| M1 | En-suite, north wall, over the west basin | existing mirror-light outlet (54 from the west wall, 200), behind the west mirror | mirrors 135–205 | **two mirrors 70×70 with LED border** (v25), about 1,000 lm each, 2700 K, **ambient** | new in v22 (row 5); v25: square mirrors, ambient (Zel) |
-| M1b | En-suite, north wall, over the east basin | 131 from the west wall, 200, behind the east mirror | 135–205 | feed for the second mirror | v25: new; how the cable gets there is open (smart-home open point 10) |
-| M2 | Guest bathroom, east wall, over the basin | feed behind the mirror (y 860–930) | mirror 135–205 | **mirror 70×70 with LED border** (v25), about 1,000 lm, 2700 K, **ambient** | new in v22 (row 5); v25: square mirror, ambient (Zel) |
-| K | Kitchen, under the wall cabinets | LED bars 12 from the wall (1/3 of the cabinet depth): north 56 + 78, west 168 | 150 | LED light bar, 900 lm/m, 2700 K | v16: moved from the back edge. v22: 600 → 900 lm/m (row 4) |
-| D | Dining, ceiling | the existing dining ceiling point: **295 from the west wall, 232 from the north** (Zel measured 2026-11-30; same place on the electrical plan) = model (908, 537) | ceiling | IKEA PILSKOTT LED pendant, 97 long, 1,100 lm, higher end towards the kitchen | v16: replaces the two pendants. **Decide later:** model v25 hangs it over the table centre (872, 585), 60 off the point. A1 move the outlet 36 W, 47 S in a painted surface channel; A2 chase the ceiling (breaks the no-ceiling-cut rule); C move the table (the building plan centres its table on the point; full move leaves about 67 cm between the north chairs and the kitchen worktop, half move about 90 cm) |
-| T | Laundry, north wall | inside the planned closets; point to agree with the carpenter | about 210 | **feed for closet interior light** that switches on when the door opens | new in v16 (Zel) |
+| **Living room** | | | | | |
+| living-ceiling-light-1, -2, -3 | ceiling lamps (as built) | smart ceiling lamp | living-switch-1 / ceiling | decided | |
+| living-pendant-1 | dining pendant on the existing ceiling point | IKEA PILSKOTT LED pendant 97, 1,100 lm (owned) | living-switch-1 / ambient | **waits: dining point** | model hangs it over the table centre, not at the measured ceiling point (`02-as-built/as-built.md`). Options: A1 move the outlet in a painted surface channel; A2 chase the ceiling (breaks the no-ceiling-cut rule); C move the table. Higher end towards the kitchen |
+| living-picture-light-1 | over the bicycle picture | picture light 45 on an 18 cm arm | living-switch-1 / ambient | **waits: picture size** | replaces the old ceiling track |
+| living-picture-light-2 | over the painting | picture light 60 on an 18 cm arm | living-switch-1 / ambient | **waits: painting not chosen** | painting assumed 150×70 |
+| living-picture-light-3 | over the Canadair picture (210×60) | picture light 100 on two arms, on a horizontal wall strip that carries the cable | living-switch-1 / ambient | **waits: picture size** | replaces 3 ceiling spots (the AC would shade the wall) |
+| living-shelf-light-1, -2 | LED pucks under the TV shelf | LED puck Ø7 | living-switch-1 / ambient | decided | one controller with living-led-strip-1 |
+| living-led-strip-1 | up-light strip behind a raised 5 cm lip on the TV shelf, full 250 | LED strip, 150 lm/m | living-switch-1 / ambient | decided | dimmer than the niche |
+| living-led-strip-2 | kitchen bar under the wall cabinets, a third of the cabinet depth from the wall | LED bar, 900 lm/m, 2700 K | living-switch-1 / ambient | decided | worktop needs 300–500 lx |
+| living-floor-lamp-1, -2 | floor lamps | IKEA PILSKOTT LED floor lamp 112, 700 lm (owned) | living-switch-1 / ambient | decided | plain always-on sockets; lamp places are free |
+| living-table-lamp-1 | table lamp on the side table | lamp + smart bulb | living-switch-1 / ambient | decided | always-on socket |
+| living-table-lamp-2 | lamp in the model | – | render: ambient | model only | not in any plan; check what it is |
+| **Hall** | | | | | |
+| hall-spot-1 … -5 | ceiling spots (as built) | GU10, smart bulb or plain + module (open point 8) | hall-switch-1, -2 / ceiling | decided | no change |
+| hall-picture-light-1 | over the vertical artwork at the T | picture light 45 | hall-switch-1, -2 / ambient | **waits: artwork not chosen** | artwork assumed 90×140; replaces two lights by the front door |
+| hall-led-strip-1 | bar hidden behind the front of the top cabinet in the wardrobe niche | LED bar 140, 300 lm/m, 2700 K | hall-switch-1, -2 / ambient | decided | feed route from the bedroom to check on site |
+| **Corridor** | | | | | |
+| corridor-spot-1, -2 | ceiling spots (as built) | GU10, as hall | hall-switch-1, -2 / ceiling | decided | |
+| corridor-led-strip-1 | shelf niche: profiles under 4 shelves and the niche ceiling (5 × 58), one feed plus room for the 24 V driver | LED profile with opal cover, 200 lm/m | hall-switch-1, -2 / ambient | decided | |
+| **Bedroom** | | | | | |
+| bedroom-ceiling-light-1 | ceiling lamp (as built) | smart ceiling lamp | bedroom-switch-2 / ceiling | decided | |
+| bedroom-wall-light-1 | west drywall, north of the bedroom-bathroom door | up/down | bedroom-switch-2 / ambient | decided | on drywall, not the concrete north wall (easier) |
+| bedroom-wall-light-2, -3 | bedside lights either side of the bed | shielded | bedroom-switch-2 + own bed button (bedroom-button-1, -2) / ambient | decided | bed centred between the bedside sockets; balcony door misses the bed |
+| bedroom-led-strip-1 | up-light on the wardrobe top behind a raised 5 cm lip on the front edge, lights the west wall | LED bar 160, 300 lm/m | bedroom-switch-2 / ambient | decided | feed and driver above the wardrobe |
+| bedroom-floor-lamp-1 | floor lamp | IKEA PILSKOTT floor lamp (owned) | bedroom-switch-2 / ambient | decided | on the new socket bedroom-socket-5 (always on) |
+| (no code) | wardrobe interior light, on when the door opens | – | own door switch; master "all off" | decided | power from the existing double socket behind the wardrobe (bedroom-socket-4); no new point; not in the model |
+| **Bedroom bathroom** | | | | | |
+| bedroom-bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | bedroom-switch-3 / ceiling | decided | |
+| bedroom-bath-mirror-light-1 | west mirror on the existing mirror outlet | mirror 70×70 with LED border, about 1,000 lm, 2700 K | bedroom-switch-3 / ambient | decided | |
+| bedroom-bath-mirror-light-2 | east mirror | as -1 | bedroom-switch-3 / ambient | **waits: open point 10** | how the feed gets there (`smart-home.md`) |
+| **Bathroom** | | | | | |
+| bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | bath-switch-1 / ceiling | decided | |
+| bath-mirror-light-1 | mirror over the basin | mirror 70×70 with LED border, about 1,000 lm, 2700 K | bath-switch-1 / ambient | decided | |
+| **Laundry** | | | | | |
+| laundry-spot-1 … -6 | ceiling spots (as built) | GU10, as hall | laundry-switch-1 / ceiling | decided | |
+| laundry-wall-light-1 | south wall, opposite the kid-room socket | up/down | own switch laundry-switch-1; render: ambient | decided | not on the ambient scenes: an empty laundry shouldn't light up |
+| laundry-cable-end-1 | feed for the closet interior light, on when the door opens | – | own door switch; master "all off" | **waits: carpenter** | inside the planned closets |
+| **Kid room (Sara, 17)** | | | | | |
+| kid-ceiling-light-1, -2 | ceiling lamps (as built) | smart ceiling lamp | kid-switch-1 / ceiling | decided | |
+| kid-wall-light-1 | reading light above the pillow at the bed's south end | shielded | kid-switch-1 + kid-button-1 / ambient | decided | reads for the bed and the corner chair |
+| kid-wall-light-2, -3 | desk lights left (north) and right (south) of the desk | up/down (white) | kid-switch-1 / ambient | decided | pinboard between them |
+| kid-led-strip-1 | up-light on the wardrobe top behind a raised 5 cm lip on the front edge, lights the north wall | LED bar 150, 300 lm/m | kid-switch-1 / ambient | decided | |
+| **Guest room** | | | | | |
+| guest-ceiling-light-1 | ceiling lamp (as built) | smart ceiling lamp | guest-switch-2 / ceiling | decided | |
+| guest-wall-light-2 | east wall, halfway between the open door leaf and the desk | up/down | guest-switch-2 / ambient | decided | no light south of the desk (old 14 removed) |
+| guest-wall-light-1 | reading light over the sofa bed, straight across from guest-wall-light-2 | shielded | guest-switch-2 + guest-button-1 / ambient | decided | |
+| guest-table-lamp-1 | lamp in the model | – | render: ambient | model only | not in any plan; check what it is |
+| **Terrace, Balcony** | | | | | |
+| terrace-wall-light-1, -2 | facade lamps (installed) | smart bulbs or one module | own button at living-switch-1; not in a scene | decided | |
+| balcony-wall-light-1 | outdoor wall lantern | – | – | model only | not in any plan |
 
-## Sockets for the floor and table lamps (v16; 2026-11-29: plain, always-on sockets, the lamps are smart)
-| No. | Room | Socket position | Lamp in the model |
-|---|---|---|---|
-| L1 | Living, SE corner behind the sofa | south wall, 25 from the east wall | IKEA PILSKOTT LED floor lamp, 112 high, 700 lm |
-| L2 | Living, NE corner beside the TV | north wall, 13 from the east wall | IKEA PILSKOTT floor lamp |
-| L3 | Living, east wall under the window | 186 from the north wall | table lamp on the side table |
-| L4 | Bedroom, SE corner | south wall, 11 from the east wall | IKEA PILSKOTT floor lamp |
+## Sockets for lamps
+- living-floor-lamp-1, -2 and living-table-lamp-1 use existing sockets; bedroom-floor-lamp-1 gets the new socket bedroom-socket-5.
+- No socket is switched: the PILSKOTT lamps are smart and need constant power.
 
-L1–L3 use existing sockets; L4 is a new socket (electrician list). No socket is switched: the PILSKOTT lamps are dimmed and switched by the smart home.
-
-## Switching and dimming
-
-Replaced on 2026-11-29 by `smart-home.md` (every light smart, Home Assistant scenes per room with up/down buttons, wall lights fed from the nearest socket, master "all off", bed buttons). The renders keep three groups: ambient, ceiling, day.
-
-## Decided for the next version (Zel, 2026-11-27, from the lighting-expert review)
-| # | Change | Note |
-|---|---|---|
-| 1 | Niche LED profiles 350 → **200 lm/m** (11) | the hall and corridor were brighter than the living room |
-| 2 | Hall seat bar 600 → **300 lm/m** (19) | same reason |
-| 3 | Hall ceiling spots: **no change** | as built |
-| 4 | Kitchen bar under the wall cabinets 600 → **900 lm/m** (K) | worktop about 180 lx; food prep wants 300–500 |
-| 5 | **Mirror border lights** (light around the mirror) in the en-suite and the guest bathroom | face light without shadows. En-suite: a mirror whose top reaches 207 or more covers the outlet at 200 (C7) |
-| 6 | Night lights: Zel's Xiaomi motion-sensor night lights (battery, no wiring), for now | no electrical points needed |
-| 7 | **CRI 90 or more** for every lamp, **95 or more** for the picture lights (8, 9, 18, 5) | CRI (Ra on the box) = how true colours look, 0–100; cheap LEDs are 80 |
-| 8 | **Ambient lights all 2700 K**; ceiling lights may be 3000 K | the model still has TV pucks, kitchen bar and hall bar at an assumed 3000 K |
-| 9 | Laundry wall light (10) **off the ambient circuit**, on the laundry's own switch | ambient = rooms you live in; an empty laundry shouldn't light up with it |
-| 10 | Terrace facade lamps **on their own switch**, not in either group | same reason |
-| 13 | **Bedroom wardrobe top: LED up-light bar** behind a raised lip on the east (front) edge, lighting the west wall above the wardrobe (wardrobe top 236, ceiling 280); ambient | Zel, 2026-11-28 (v22 i) |
-| 14 | **Wall lights turned so the base sits on the wall**: the "Wall light – up/down – 3dwarehouse" model at bedroom 2, 3, Sara 15 (and room 5 12 if the same) stands rotated 90° | Zel, 2026-11-28 (v22 ii); model only |
-| 15 | **Sara wardrobe top: LED up-light bar** behind a raised lip on the south (front) edge, lighting the north wall above the wardrobe; ambient | Zel, 2026-11-28 (v22 iii) |
-| 16 | **Sara: 3 ambient lights, not 4**: keep 16 (desk) and the new wardrobe bar (15 above); **remove 17** (south wall); **move 15** south to above the pillow at the bed's south end, about 100 from the south wall, height 128, so it reads for both the bed and the corner chair | Zel, 2026-11-28 (v22 iv) |
-
-Still open from that review: switches at the bed (see Open points).
-
-## Open points
-- **Dimming / switching:** smart home decided 2026-11-29, see `smart-home.md` (open points 1–10 there).
-- **Bed switches: decided** (Zel, 2026-11-28): A, a wired push button in a box at each bed side.
-- **C9 (v18): solved in v19.** The balcony door is the west panel (photo IMG_1956), so it misses the bed; lights 2 and 3 stay where v18 put them.
-- **Art lights 8 and 18:** heights follow the picture: tube about 10 above the top edge. Width rule (Pooky guide): one third to one half of a landscape picture's width, about half for a portrait one.
-- **Low-lamp positions** are my choice of corners; move them freely.
-- Real lamp data: GU10 (IKEA LEDARE), pendant and floor lamps (IKEA PILSKOTT; both are dimmed wirelessly with IKEA's own remote, so their sockets and ceiling point need a plain switch, not a wall dimmer). Everything else is assumed.
-
-## As-built wall points
-Moved to `02-as-built/as-built.md` (2026-11-29 reorg).
+## Open
+- Smart-home open points 1–10: `smart-home.md`.
+- Picture lights wait for the real pictures; the dining pendant waits for Zel (above).
