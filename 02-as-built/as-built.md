@@ -1,5 +1,7 @@
 # Hrnetička as built: the flat today
 
+**Version:** v26 (2026-11-30)
+
 From Zel's site photos (`photos/<room>/`) and his word. Outranks `01-building`. Change a fact only with a new photo or Zel's word.
 
 ## Shell (confirmed by Zel)
@@ -16,7 +18,7 @@ From Zel's site photos (`photos/<room>/`) and his word. Outranks `01-building`. 
 
 ## Electrics as built
 - **Ceiling points** from the photos, not the plan count: Hall 5 spots (hall-spot-1…5), Corridor 2 (corridor-spot-1, 2), Laundry 6 (laundry-spot-1…6), Kid room 2 (kid-ceiling-light-1, 2), Living room 3 (living-ceiling-light-1…3) + dining. Positions confirmed by Zel.
-- **Dining point** (Zel measured 2026-11-30): 295 from W, 232 from N, 238 from S. It is about 60 off the model's living-pendant-1 (which hangs over the table centre), over the table's north edge. Mapa III p. 56 shows the same point, with its table centred on it. Fix: open (`OPEN-DECISIONS.md`).
+- **Dining point** (Zel measured 2026-11-30): 295 from the west wall (kitchen side), 232 from the north wall, 238 from the south wall. In the model as `living-pendant-1 – as built: dining ceiling outlet`. It is about 60 off the model's living-pendant-1 (which hangs over the table centre), over the table's north edge. Mapa III p. 56 shows the same point, with its table centred on it. Fix: open (`OPEN-DECISIONS.md`).
 - **Video intercom** (living-intercom-1): Living room south wall, 152 high, 163 from the west corner by the hall door (2026-11-26).
 - **Fuse and network boxes:** Hall south wall, west of the bathroom door (IMG_1958, IMG_2019; 2026-11-19). Board +RS2 and circuits: `05-works/smart-home.md` section 2.
 - **Switches:** no cover plates yet; the hall switch hall-switch-2 (IMG_1958) is a white rocker on a black carrier; brand to read on site.

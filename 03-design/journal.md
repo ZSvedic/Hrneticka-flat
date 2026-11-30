@@ -9,3 +9,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - Both old files deleted; their full text (headings one level lower) appended to `../journal-archive.md`, section "03-design version log".
 - Terrace and Balcony floor (decking / tiles / grass) and the sails' co-owner approval are listed as open in `design.md`, but are not yet in `OPEN-DECISIONS.md`.
 - Next: keep `design.md` current when the model changes; reasons go here.
+
+## 2026-11-30 (evening): versions inside files, one open-point numbering
+- `design.md`: version line v26 (2026-11-30) (Zel: versions inside files, not in file names; format "v23 (2026-11-30)").

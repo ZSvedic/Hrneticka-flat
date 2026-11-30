@@ -22,3 +22,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - `as-built.md`: every wall-point item now carries its code (e.g. switch (living-switch-1)), matched to the model's "– as built:" items by room and order; canonical room names (Kid room, Bedroom bathroom, Bathroom, Living room). Measured distances and heights kept.
 - Model coordinates removed (dining point (908, 537) vs pendant (872, 585), intercom x 710, AC x 853–937); the model holds them, and the dining offset (36 E, 48 N) stays in the entry above. "v18" and "v13" tags dropped from the hinge and ceiling-point facts.
 - README: photo folders are named by canonical room (`Bedroom`, `Kid-room`, `Laundry`).
+
+## 2026-11-30 (evening): versions inside files, one open-point numbering
+- `as-built.md`: version line v26 (2026-11-30). Dining point now names its reference walls (west = kitchen side, north, south) and its model item `living-pendant-1 – as built: dining ceiling outlet` (the test reader found no model object for it).
