@@ -2,9 +2,10 @@
 
 | File | What |
 |---|---|
-| `interior-spec.md` | Zel's wishes for the interior |
-| `furnishing-notes.md` | Design decisions per model version (before → after tables with the source) |
-| `journal.md` | Work log of this module |
+| `design.md` | Per room: Zel's wishes, what is decided (current state), what is open |
+| `journal.md` | Work log of this module (reasons and history) |
 
 - Inputs: `02-as-built`, `01-building`, Zel's sketch (`private/Zel-sketch-v1.jpeg`, git-ignored).
-- When a model version changes the design, add its section to `furnishing-notes.md` (the model agent does this as part of `04-model`).
+- Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`); light points in `05-works/light-points.md`.
+- When the design changes, update the room in `design.md` (current state only) and write the why in `journal.md`.
+- Version log v8–v25 (the old `furnishing-notes.md`) and Zel's first brief (`interior-spec.md`): end of `../journal-archive.md`.

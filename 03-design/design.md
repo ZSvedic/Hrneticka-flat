@@ -1,0 +1,173 @@
+# Hrnetička: design
+
+What Zel wants and what is decided, room by room. Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`). Light and electrical points, with their codes: `05-works/light-points.md`. Smart home: `05-works/smart-home.md`. What still waits for Zel: `../OPEN-DECISIONS.md` (numbers below as "OD 1" etc.). History: `journal.md`, and the version log v8–v25 in `../journal-archive.md`.
+
+## Whole flat
+
+**Wishes**
+- New furniture for this flat: real European products or made-to-measure pieces, at real sizes. Most current furniture stays in the old flat; pictures and decor come from it.
+- Keep the look of the current flat: grey, wood and cream.
+
+**Decided**
+- **Walls:** warm off-white #F0EFE6. Ceilings #F7F6F2 (ceiling height 280). Outside render #E6E1D8.
+- **Floors:** Pozga Arctic oak parquet in the living spaces and bedrooms; grey ceramic tiles in the laundry. Both bathrooms (as built): beige stone-look tiles, floor to ceiling.
+- **Materials:** oak for all wooden pieces, all new surfaces matte. No curtains.
+- **Doors:** interior doors 80×210; the hinge is on the side away from the switch.
+- **Lights:** warm white, 2700 K. "Up/down" wall light = cylinder with two GU10 lamps (IKEA LEDARE, 345 lm, 36°). Every light is smart (Home Assistant scenes per room, master "all off", buttons at the beds); new wall lights are fed from the nearest socket. Floor lamps are IKEA PILSKOTT LED (112 high, 700 lm, smart) on plain sockets. No cuts in the ceiling.
+- **Renders** use three groups: ambient, ceiling, day.
+
+**Open:** smart-home points OD 5–14; site checks OD 15–18.
+
+## Living room (with kitchen and dining)
+
+**Wishes**
+- TV in the same place, but bigger. A bigger full corner sofa (backrests on two sides, no chaise). A slightly bigger coffee table.
+- A work desk: Zel and Inge both work from home.
+- A proper kitchen in grey, wood and cream.
+- Dining without an island (Zel's sketch).
+
+**Decided**
+- **TV wall:** TV 85" on an oak TV unit 240, Zel's two speakers and wooden wall panel; accent wall plum-grey #5C5860. TV shelf 250 with a raised lip hiding an LED up-light (`living-led-strip-1`) and two LED pucks under it (`living-shelf-light-1`, `-2`).
+- **Sofa:** one continuous L-shaped corner sofa 300×230, beige fabric; oval coffee table 120×70; Zel's old argentum rug 260×200; side table with a table lamp (`living-table-lamp-1`).
+- **Floor lamps:** `living-floor-lamp-1` behind the sofa, `living-floor-lamp-2` beside the TV.
+- **Desk:** 150×75 with an ergonomic chair, monitor and laptop. Above it the bicycle picture (72×91) with a 45 picture light (`living-picture-light-1`).
+- **East wall:** painting about 150×70 (not chosen yet) with a 60 picture light (`living-picture-light-2`).
+- **South wall:** the Canadair picture 210×60 with a 100 picture light on two arms (`living-picture-light-3`), hung on a wall strip that carries the cable; it sits under the AC unit, so the AC throws no shadow on the picture.
+- **Kitchen:** L-shape. Hob on the north run; sink and dishwasher on the west run; two tall units 240 high (oven + microwave, fridge) at the hall end. Grey base units, cream wall and tall units, oak worktop and backsplash. LED bars under the wall cabinets, 900 lm/m (`living-led-strip-2`).
+- **Dining:** table 200×100, 7 chairs in bleached wood, no island. One IKEA PILSKOTT LED pendant 97 (1,100 lm), higher end towards the kitchen (`living-pendant-1`).
+- **Ceiling:** three as-built ceiling lamps (`living-ceiling-light-1` to `-3`).
+
+**Open**
+- OD 1: the pendant's ceiling outlet is 60 cm off the table centre (move the outlet or the table).
+- OD 2: picture-light product. OD 3: the east painting.
+
+## Hall
+
+**Wishes**
+- Made-to-measure built-in storage. The IKEA NORDLI chests go.
+- A simple bench with shoe storage underneath.
+
+**Decided**
+- **Wardrobe niche:** seat 152×45×45 with sliding doors (shoe shelves) and a cushion; oak hanger panel with 7 low-profile black hangers at mixed heights; top cabinet up to the ceiling with a hidden LED bar 140 under it (`hall-led-strip-1`).
+- **Mirror** 120×170 opposite the seat. The front door gets a floor stop, so it opens to about 80° and its handle stays off the mirror.
+- **At the T:** vertical artwork about 90×140 (not chosen yet) with a 45 picture light (`hall-picture-light-1`).
+- **Door to the living room** 82×210, opens into the living room; needs a magnetic holder or floor stop.
+- Fuse and network boxes stay where they are (west of the bathroom door).
+- Ceiling: five as-built recessed spots (`hall-spot-1` to `-5`).
+
+**Open:** OD 2 (picture-light product), OD 3 (the artwork).
+
+## Corridor
+
+**Wishes:** use the open niche in the west wall.
+
+**Decided**
+- **Niche:** 5 oak shelves 60×27 with art pieces (books, vases). LED profile with opal cover under the front edge of each shelf and the niche ceiling, 200 lm/m (`corridor-led-strip-1`).
+- A runner and two photo frames 40×50.
+- Ceiling: two as-built recessed spots (`corridor-spot-1`, `-2`).
+- The smart-home hub goes here (`corridor-hub-1`).
+
+**Open:** OD 11 (hub place: niche, HD box or other wall).
+
+## Bedroom
+
+**Wishes**
+- The wardrobe must not block the door to the Bedroom bathroom.
+- No BESTA cabinet (no space). Standard-size nightstands.
+
+**Decided**
+- **Bed** 160×200, centred between the two bedside sockets; two nightstands 45×40. Accent wall behind the bed: Zel's teal-grey feather wallpaper "373733" with his two Desenio prints; a 60×80 print on the south wall. Rug 200×280.
+- **Wardrobe** 160×65 with sliding doors (it leaves the bathroom light switch free). Interior light that switches on with the door, fed from the double socket behind the wardrobe. On top: a raised lip hiding an LED up-light 160 aimed at the wall, 300 lm/m (`bedroom-led-strip-1`).
+- **Corner seat** (quarter-round, r 50) and a clothes rail with 3 black hooks.
+- **Lights:** up/down wall light on the drywall to the bathroom (`bedroom-wall-light-1`); two shielded up/down reading lights at the bed (`bedroom-wall-light-2`, `-3`); floor lamp (`bedroom-floor-lamp-1`) on a new socket (`bedroom-socket-5`); as-built ceiling lamp (`bedroom-ceiling-light-1`); bed buttons (`bedroom-button-1`, `-2`).
+- **Balcony window:** three panels; only the west panel opens.
+
+**Open:** OD 4 (no shielded up/down reading light in Croatian shops).
+
+## Bedroom bathroom
+
+**Decided**
+- Walk-in shower 160×80 instead of a bath: glass panel 100×200, rain head. Tiled WC ledge (as built).
+- **Vanity:** floating, black, 160×46, with two oval vessel basins 50×35 (black outside, white inside) and tall mixers.
+- **Mirrors:** two 70×70 with LED border, about 1,000 lm each, ambient group (`bedroom-bath-mirror-light-1`, `-2`).
+- IP44 ceiling lamp (`bedroom-bath-ceiling-light-1`).
+
+**Open:** OD 14 (feed for the second mirror); OD 17 (check the REA 70×70 mirror).
+
+## Bathroom
+
+**Decided**
+- Layout as built: door in the north wall, basin on the east wall, WC on the west, bath.
+- **Vanity:** floating, black, 90×46, one oval vessel basin 60×40 (black outside, white inside), tall mixer.
+- **Mirror** 70×70 with LED border, about 1,000 lm, ambient group, clear of the switch (`bath-mirror-light-1`).
+- IP44 ceiling lamp (`bath-ceiling-light-1`). The door has a floor stop near the hinge.
+
+**Open:** OD 17 (mirror check).
+
+## Laundry
+
+**Wishes:** washer and dryer away from the heat-pump unit.
+
+**Decided**
+- In a row: heat pump, washer, dryer, tall oak cabinet. Oak shelf over the machines, ceiling drying rack (clear of the terrace door's swing), laundry basket.
+- Closets on the north wall with an interior light that switches on with the door; the feed is agreed with the carpenter (`laundry-cable-end-1`).
+- **Lights:** up/down wall light with its own switch (`laundry-wall-light-1`); six as-built recessed spots (`laundry-spot-1` to `-6`).
+
+**Open:** the closet feed waits for the carpenter.
+
+## Kid room (Sara, 17)
+
+**Wishes**
+- Mainly her room: a bed and a place to sit (the room is too small for a sofa), a desk and a wardrobe.
+
+**Decided**
+- **Option B:** a normal bed 90×200 plus seating by the south door: one tub chair 56×56, a beanbag Ø75 and an oak C side table 50×32×62.
+- **Wardrobe** 150×60 with a raised lip on top hiding an LED up-light 150, 300 lm/m (`kid-led-strip-1`).
+- **Desk** 120×50 with a pinboard 100×60 above it, between two up/down desk lights (`kid-wall-light-2`, `-3`).
+- Shielded up/down reading light at the bed head (`kid-wall-light-1`). Her old poster and memo board, a wall shelf, IKEA VINDERÖD rug. Accent wall behind the bed: dusty rose #D9B8B2.
+- Two as-built ceiling lamps (`kid-ceiling-light-1`, `-2`); bed button (`kid-button-1`).
+- **South double door** to the terrace (160×250): only the west leaf opens.
+
+**Open:** OD 4 (reading light).
+
+## Guest room
+
+**Wishes**
+- Most days a workroom; sometimes a guest room (guests, or Inge's kids, 9 and 12). A work setup plus a bed that takes little space.
+
+**Decided**
+- **Sofa bed** 195×95 (opens to 140×200) with a 70×100 picture above it; accent wall blue #6D91B0.
+- **Desk** 160×75 without a drawer; wardrobe 200×60.
+- **Lights:** shielded up/down reading light over the sofa bed (`guest-wall-light-1`); up/down light by the desk (`guest-wall-light-2`); as-built ceiling lamp (`guest-ceiling-light-1`); bed button (`guest-button-1`).
+- On guest nights the desk chair has to move when the bed is open.
+
+**Open:** OD 4 (reading light).
+
+## Terrace
+
+**Wishes**
+- Used all year: large outdoor furniture, maybe a barbecue and an outdoor sink.
+- Small evergreen trees in good planters (Pinus nigra, small olives).
+- A box for cushions.
+- Shade: A fixed pergola with open slats, or B retractable sails with rain and wind sensors. Note: rain often comes with wind, so a sail that retracts in wind won't protect from stormy rain.
+
+**Decided (in the model)**
+- Along the house: BBQ, outdoor sink (water from the laundry; there is a tap), two installed wall lights (`terrace-wall-light-1`, `-2`).
+- **Dining:** table 180×90 for 5. **Lounge:** outdoor sofa 220×100 with cushions, oval table, lounge chair and sunbed on a 200×300 rug. Cushion box 130×50 at the south end of the sofa.
+- **Trees:** Pinus nigra and olive trees in Corten planters 60×60×60.
+- **Shade:** two triangular sails that roll onto a diagonal beam, plus one post. Retract the north-west sail while grilling.
+- Railing as built: upstand plus glass, top 117.
+
+**Open** (`OPEN-DECISIONS.md` 19, 20)
+- Floor: A wood decking ("navy" style), B tiles 60×60, C artificial grass (robot-vacuum friendly). Same choice for the Balcony.
+- Pergola or sails: mounting on the building likely needs co-owner approval.
+
+## Balcony
+
+**Wishes:** mainly summer: coffee and the view north to Sljeme.
+
+**Decided**
+- Parapet 100 above the tiles (measured); table with 2 chairs, a sunbed, two olive trees in planters.
+- Outdoor wall lantern (`balcony-wall-light-1`).
+
+**Open:** floor, same as the Terrace.
