@@ -23,5 +23,5 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-11-30: draft 4, plan A chosen (Zel)
 - Zel: plan A (Paulmann Galeria at Bauhaus HR, 502 €); second choice Astro Renoir if Paulmann is too bright or too dim. Non-DIY options kept in an "Alternatives" table; DIY ones dropped (One Light 100 cm bar, SKYDRAG + MOSSLANDA, Ra97 strip).
 - Lux check (estimate: 40–60 % of the light on the painting; target 150–250 lx, living ambient median 65 lx): Paulmann 350–530 lx on 5, 400–600 on 8, 665–1,000 on 9 (too bright), 185–275 on 18 (OK). Paulmann's data sheet says "Dimmable: No"; a buyer review on its page says too bright. Renoir (520: 261 lm, 680: 367 lm, dimmable) gives 115–350 lx.
-- Renoir prices: EU only at Nedgis (520 bronze 623 €, 680 bronze 753 €) and MOHD (680: 667 €), so about 3,635 € for 5 lights; UK shops are cheaper but Amos ships UK only.
-- Next: Zel decides Paulmann (too bright, cheap) vs Renoir (fits, about 3,635 €), or a cheaper dimmable alternative.
+- Renoir prices: EU only at Nedgis (520 bronze 623 €, 680 bronze 753 €) and MOHD (680: 667 €), so about 3,290 € for 5 lights (680 at MOHD 667 €, checked; Nedgis prices from search snippets, its page blocks scripts); UK shops are cheaper but Amos ships UK only.
+- Next: Zel decides Paulmann (too bright, cheap) vs Renoir (fits, about 3,290 €), or a cheaper dimmable alternative.
