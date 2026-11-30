@@ -14,3 +14,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - Two research agents: 15 dedicated picture lights (local shops first) and 12 look-alikes (monitor bars, over-mirror lights, linear bars, IKEA, DIY). 20 kept in section 8 with maker and shop links and pictures; all 47 URLs checked (Bauhaus HR 403, Pooky 429 block scripts).
 - Finding: nothing meets every wish. Picture lights that ship to HR are not dimmable; dimmable CRI 90+ ones are UK-only or expensive (Astro Renoir). Plans: A Paulmann Galeria at Bauhaus HR (502), B IKEA SKYDRAG + TRÅDFRI on brackets (about 250, Zigbee, CRI > 90, 2700 K), C DIY Ra97 strip (3000 K). Betec Angulus (761) dropped; total about 3,005 € with plan A.
 - "Prigine Rasvjeta" not found (asked Zel for the exact name).
+
+## 2026-11-30: plan B mount (Zel: "search for a bracket")
+- IKEA sells no bracket for SKYDRAG (bar 1.8 × 1.8 cm, flat clips; IKEA HR product data). BRYNET picture light is not sold in HR. Bauhaus HR lists only fixed 90° wood brackets; adjustable LED-profile clips (Hiline, Superlighting) are for other profiles.
+- Chosen: IKEA MOSSLANDA picture ledge as the "arm" (12 cm deep, lip hides the bar): 2 × 55 cm (5.99) + 2 × 115 cm (9.99) = 32 €. Plan B now about 240 € (was 250 with an estimated 40 € for brackets).
+- Next: Zel picks plan A/B/C.
