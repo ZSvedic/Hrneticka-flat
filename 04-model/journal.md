@@ -16,3 +16,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - `make_sh3d.py`: writing over its input (as the README says) truncated the zip and crashed. Now it writes a temp file and replaces. The model was restored from git first; nothing lost.
 - `plan_svg.py` reads the .sh3d directly; plan title "Hrnetička plan v26 (2026-11-30)".
 - Next: Zel's choice for item 1 (pendant vs outlet).
+
+## 2026-11-30 (night): hall-socket-1, photo refs
+- New invisible marker `hall-socket-1: outlet (new double socket, night light)`: Hall north wall at the T, on the Corridor axis, centre 30 high (same height as bedroom-socket-3, which feeds it through the drywall). Zel pointed at the spot in IMG_2539; the exact x is my placement on the Corridor axis: move the marker if he wants it elsewhere. Named hall- (not corridor-) because the wall belongs to the Hall outline, like hall-picture-light-1 above it.
+- Photo refs added to the as-built names of living-switch-1, -2, -3, living-socket-1, -6. SH3D loads it (717 pieces). Plan v27.
