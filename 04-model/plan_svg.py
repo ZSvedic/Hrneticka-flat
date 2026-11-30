@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Converts a Home.xml to the plan PNG/SVG (rooms, walls, openings, furniture, as-built points, ceiling lamps), last modified by Opus 5.5 on 2026-11-30 18:15
 """Vector plan (SVG + PNG) of a Sweet Home 3D Home.xml: walls, openings with swings, rooms, furniture."""
 import math, sys
 import xml.etree.ElementTree as ET
@@ -36,7 +37,7 @@ def room_color(rm):
 
 for rm in root.iter('room'):
     pts = [(f(p, 'x'), f(p, 'y')) for p in rm.iter('point')]
-    terrace = rm.get('name', '').startswith('Terasa')
+    terrace = rm.get('name', '') in ('Terrace', 'Balcony')
     ax.add_patch(Polygon(pts, closed=True, fc='#EDEDEA' if terrace else room_color(rm), ec='none', zorder=0))
     area = abs(sum(x1 * y2 - x2 * y1 for (x1, y1), (x2, y2) in zip(pts, pts[1:] + pts[:1]))) / 2 / 1e4
     cx = sum(p[0] for p in pts) / len(pts); cy = sum(p[1] for p in pts) / len(pts)
@@ -139,14 +140,14 @@ for e in items:
     if n.startswith(SKIP_PREFIX):
         continue
     x, y, w, d, a = f(e, 'x'), f(e, 'y'), f(e, 'width'), f(e, 'depth'), f(e, 'angle')
-    if n.startswith('As built:'):                       # v17: switches, sockets etc. read from site photos -> small red dot
+    if n.startswith('As built:') or ' – as built:' in n:   # v17: switches, sockets etc. read from site photos -> small red dot
         ax.plot([x], [y], 'o', ms=2.2, mfc='#D0342C', mec='white', mew=0.3, zorder=8)
         continue
     if min(w, d) < 1.5 and max(w, d) > 50:
         continue
     if e.tag == 'light' and max(w, d) <= 3.1:          # bare light sources: the fixture piece is drawn instead
         continue
-    if n.startswith(('Ceiling lamp', 'Recessed spot')) and f(e, 'elevation') >= 240:   # v19: ceiling fixture symbol, not a floor box
+    if (' – ceiling lamp' in n or ' – recessed spot' in n) and f(e, 'elevation') >= 240:   # v19: ceiling fixture symbol, not a floor box
         r = max(w, d) / 2
         ax.add_patch(matplotlib.patches.Circle((x, y), r, fc='none', ec='#C98A12', lw=0.8, zorder=7.5))
         k = r * 0.7071

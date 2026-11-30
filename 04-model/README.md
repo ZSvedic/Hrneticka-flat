@@ -1,57 +1,45 @@
 # 04-model: Sweet Home 3D model
 
-`Hrneticka-vNN.sh3d` is **the only source of truth** for walls, furniture and every lamp position. The latest version counts.
+`Hrneticka.sh3d` is **the only source of truth** for every position and size: walls, rooms, furniture, lamps, as-built switches and sockets, and the electrician's new outlets. Markdown files never repeat a position.
 
 ## Files
 | File | What |
 |---|---|
-| `Hrneticka-vNN.sh3d` | The model (open with Sweet Home 3D 7). Never edit it in place: each change is a new version |
-| `Hrneticka-vNN-plan.png` | Plan drawing of that version |
-| `build_vNN.py` | Turns the previous version's Home.xml into version NN. The last two are kept; older ones are in the git history |
-| `make_sh3d.py` | Packs a Home.xml into a new `.sh3d` with the models of an existing one; extra files as `entry=path` (e.g. `v25/basin_out.obj=04-model/models/basin_out.obj`, only for a new model) |
-| `models/` | Own models: `quarter_round.obj` (v15), `beanbag.obj` (v19), vessel basin `basin_out.obj` + `basin_in.obj` (v25, from `make_basin.py`) |
-| `S15Tool.java` | `check` (loads a .sh3d with SH3D's own reader), `plan`, `render` (SunFlow, LOW/HIGH) |
-| `ExportObj.java` | Headless OBJ export of a `.sh3d` (used by `07-blender`) |
-| `plan_svg.py` | Home.xml → plan PNG (`--svg` also writes an SVG): walls, openings, door swings, furniture, as-built points (red), ceiling lamps (amber ⊗) |
-| `run_render_mac.sh` | SH3D render on the Mac, `ENGINE=yafaray` or `sunflow` (previews only; not for lighting) |
-| `nano_banana.py` | SH3D previews → photoreal mood images via OpenRouter. Mood pictures only, never for lighting. Key in `~/LOCAL/CODE-2026/TamedTable/.env`; never print it |
-| `jars/` | Sweet Home 3D jars (git-ignored; if missing, copy them from a Sweet Home 3D 7 installation) |
-| `journal.md` | Work log of this module |
+| `Hrneticka.sh3d` | The model. Open it in Sweet Home 3D 7, change it, save. Git keeps the history (no version numbers in the name) |
+| `Hrneticka/` | The same model unzipped (`Home.xml` + 3D models). **Generated, read-only**: rebuilt from the .sh3d on every commit |
+| `Hrneticka-plan.png` | Plan drawing of the model |
+| `sync_model.sh` | Rebuilds `Hrneticka/` from the .sh3d. It is the git pre-commit hook; install once per clone: `ln -sf ../../04-model/sync_model.sh .git/hooks/pre-commit` |
+| `make_sh3d.py` | For agents: packs an edited Home.xml into the .sh3d (`make_sh3d.py Hrneticka.sh3d new-Home.xml Hrneticka.sh3d [entry=path …]`) |
+| `plan_svg.py` | Home.xml → plan PNG (`--svg` also writes an SVG) |
+| `S15Tool.java` | `check` (loads a .sh3d with SH3D's own reader), `plan`, `render` (SunFlow previews) |
+| `ExportObj.java` | Headless OBJ export (used by `07-blender`) |
+| `models/` | Own 3D models: quarter-round seat, beanbag, vessel basin (`make_basin.py`) |
+| `run_render_mac.sh`, `nano_banana.py` | SH3D previews and mood images; never for lighting decisions |
+| `migrate_codes.py` | One-time script of 2026-11-30 (codes and room names); kept for the record |
+| `jars/` | Sweet Home 3D jars (git-ignored; copy from a Sweet Home 3D 7 installation) |
+| `journal.md` | Work log |
 
-## A model change (about 2 minutes, no render)
-1. Write `build_vNN.py` (previous Home.xml → new one): `unzip -p Hrneticka-vPREV.sh3d Home.xml > render/Home-vPREV.xml`.
-2. `python3 04-model/make_sh3d.py 04-model/Hrneticka-vPREV.sh3d render/Home-vNN.xml 04-model/Hrneticka-vNN.sh3d [entry=path …]`
-3. Check that it loads (from `04-model/`):
+## Names in the model
+- **Rooms:** the canonical names (`AGENTS.md`).
+- **Lights and electrical items** start with their code: a piece is `<code> – <what>` (e.g. `kid-wall-light-2 – wall light up/down, 2× GU10 (desk, north)`), a light source is `<code>: <part>`, where part is `up`/`down`, `bar x|y|z <n>` (a strip), `IP44`, lamp data `{lm= beam= k= r=}` and an aim `-> x,y,z`. `07-blender/make_lights.py` reads set and role from the code.
+- **As-built items:** `<code> – as built: switch (IMG_…)`.
+- **Electrician's new outlets and boxes:** invisible markers `<code>: outlet` in the group "ELECTRICIAN – new outlets and boxes". Move the marker to move the outlet; `05-works/electrician.py` reads it.
+- A new item gets the next free number for its room and type; numbers are never reused.
+
+## A model change by an agent (about 2 minutes, no render)
+1. Edit a copy of `Hrneticka/Home.xml` with a one-time script (first line: the comment header from `AGENTS.md`).
+2. `python3 04-model/make_sh3d.py 04-model/Hrneticka.sh3d <new Home.xml> 04-model/Hrneticka.sh3d`
+3. Check it loads (from `04-model/`):
    ```
    J=(/opt/homebrew/opt/openjdk/bin/java --add-exports java.desktop/com.apple.eio=ALL-UNNAMED -Duser.home=$PWD/../render/.jhome -Djava.awt.headless=true -Dj3d.rend=noop -cp "$(ls $PWD/jars/*.jar | tr '\n' ':')")
-   $J S15Tool.java check Hrneticka-vNN.sh3d
+   $J S15Tool.java check Hrneticka.sh3d
    ```
-   In zsh keep the command in an array, not a string. Use absolute jar paths.
-4. Plan: `<venv>/bin/python 04-model/plan_svg.py render/Home-vNN.xml 04-model/Hrneticka-vNN-plan "Hrnetička vNN"`.
-5. Record the design change in `03-design/furnishing-notes.md`. If light points moved, tell the `05-works` agent (electrician files); if Zel wants new pictures, that is a separate render request (`07-blender`).
-6. Once Zel has seen vNN, list the v(NN−1) files and delete them after his OK (`git rm`).
+4. `04-model/sync_model.sh`, then the plan: `<venv>/bin/python 04-model/plan_svg.py 04-model/Hrneticka/Home.xml 04-model/Hrneticka-plan "Hrnetička plan"`.
+5. Follow the "change a light" checklist in `AGENTS.md`.
 
 **Never leave** `widthInPlan`/`depthInPlan`/`heightInPlan` on a resized door or window: SH3D cuts the wall hole from them.
 
-## Light names (read by `07-blender/make_lights.py`)
-The name prefix decides the lamp set and type: `AmbA up/down:`, `ArtE/ArtH/ArtS bar`, `Desk aim:`, `TV puck:`, `Shelf bar x:`, `Kitchen bar x|y:`, `Niche bar`, `Low bar/lamp`, `Pendant bar`, `Mirror bar x|y|z:`, `Light: …`. A name ending in `-> x,y,z` aims the lamp at that model point; `{lm= beam= k= r=}` overrides the lamp data.
-
-## Coordinates (v13 and later)
-Units are cm; y points south; angles are in radians. The walls follow the architect plan; the anchor is the living room NE inner corner (1464.71, 305.88). Room inner faces:
-- Living + kitchen x 613–1465, y 306–774
-- Bedroom x 233–603, y 306–650
-- Ensuite x 41–223, y 306–595
-- Hall strip x 41–613, y 660–766 (wardrobe niche y 605–660); corridor x 435–537, y 766–1061
-- Bathroom x 225–425, y 778–1001
-- Laundry x 547–822, y 784–950
-- Sara x 547–822, y 962–1348
-- Guest room x 225–537, y 1011–1348
-- Terrace x 654–1402, y 807–1573
-- Balcony x 21–782, y 29–275
-
-Mappings to the architect and electrical plans: `01-building/README.md`.
-
 ## SH3D notes
-- `S15Tool.java` sets the observer camera (otherwise ceilings are missing) and a fixed time (`-Dt=<epoch ms>`; 23:00 = `1792616400000`).
-- The SH3D compass still has the default Berlin values; the Blender day scene takes place and north from `07-blender/groups.json` → `day`.
-- Zel can't judge light in SH3D renders; lighting questions go to `07-blender`.
+- Units are cm; y points south; angles in radians.
+- `S15Tool.java` sets the observer camera (otherwise ceilings are missing) and a fixed time (`-Dt=<epoch ms>`).
+- The SH3D compass keeps its default values; the Blender day scene takes place and north from `07-blender/groups.json` → `day`.
