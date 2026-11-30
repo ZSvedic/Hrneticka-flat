@@ -4,9 +4,9 @@ The real, finished flat: what Zel's site photos and measurements show. **This is
 
 | File | What |
 |---|---|
-| `as-built.md` | Fixed facts confirmed by Zel (doors, windows, ceiling, lights as built, board, intercom), as-built wall points (switches, sockets, outlets with heights) |
+| `as-built.md` | Fixed facts confirmed by Zel (doors, windows, ceiling, lights as built, intercom), as-built wall points (switches, sockets, outlets with heights) |
 | `journal.md` | Work log of this module |
 
-- **Photos:** `photos/<room>/` (public; moved from Drive 2026-11-30 with the GPS location removed). Many have tape measures. Before adding a new photo, remove its GPS (keep the other EXIF, e.g. orientation) and check it shows no people, papers or lock hardware. Lock photos (IMG_2486–2488) are in `private/as-built-photos/`; people in IMG_2034 and IMG_2018 are covered with black boxes.
+- **Photos:** `photos/<room>/` (public; moved from Drive 2026-11-30 with the GPS location removed). Many have tape measures. Before adding a new photo, remove its GPS (keep the other EXIF, e.g. orientation) and check it shows no people or papers. Door and lock photos are fine (Zel, 2026-11-30). People in IMG_2034 and IMG_2018 are covered with black boxes.
 - **To read a photo:** make a small copy in the session scratchpad with ImageMagick (`magick in.jpeg -auto-orient -resize 1200x1200 out.jpg`).
 - **Rule:** add a fact here only from a photo or Zel's words, and name the source (photo number or date).
