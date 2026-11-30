@@ -45,3 +45,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - Bulbs: KAJPLATS GU10 (27 × 7.99 = 216) → SOLHETTA GU10 dimmable, 31 × 2.49 = 77 (31 covers item 4 either way). Section 4: 288 → 149.
 - Section 2: + 12 Shelly Dimmer Gen4 × 39.90 (shelly.com, 2026-11-30) = 479 (9 wall lights, 2 spot circuits, 1 terrace); i4 7 → 5 (the two spot boxes take a dimmer instead). 397 → 842.
 - Total about 3,005 → **about 3,310** € (6,100 with Renoir). v27.
+
+## 2026-11-30 (night): v28, night lights and sockets
+- Section 0: box depth and brand checked (about 50–80 mm, VIMAR Neve Up). Section 2: push-buttons now VIMAR Neve Up; + bigger box for living-switch-1 (10 est.) + 2 double sockets (40 est.) → 892. Section 9: + IKEA MÖRKRÄDD, 4.99 € per 2-pack (IKEA HR, 2026-11-30) → 118.
+- Total about 3,310 → **about 3,370** € (6,150 with Renoir).
