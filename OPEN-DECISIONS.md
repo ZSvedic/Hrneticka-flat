@@ -2,7 +2,7 @@
 
 The one list of what waits for Zel. Each line points to the file with the details and options. Updated at the end of every session: add new items, and remove settled ones (the decision goes into that module's file and journal).
 
-Last update: 2026-11-30.
+**Version:** v26 (2026-11-30)
 
 ## Design
 | # | Decision | Options | Details |
@@ -38,4 +38,4 @@ Last update: 2026-11-30.
 
 ## Waiting on the above
 - **Electrician:** 7 points marked "don't drill": living-picture-light-1, -2, -3 and hall-picture-light-1 (items 2–3), laundry-cable-end-1 (carpenter), corridor-hub-1 (item 11), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
-- **Shopping list (draft 4, about 3,005 €):** sections 2, 3, 7 and 8 wait on items 1–17.
+- **Shopping list (v26, about 3,005 €):** sections 2, 3, 7 and 8 wait on items 1–17.
