@@ -7,10 +7,12 @@ Last update: 2026-11-30.
 ## Design
 | # | Decision | Options | Details |
 |---|---|---|---|
-| 1 | **Dining pendant vs table position.** The real ceiling outlet (295 from the west wall, 232 from the north; same on the electrical plan) is 60 cm from the model's table centre, over the table's north edge | A1 move the outlet 36 W, 47 S in a painted surface channel · A2 chase the ceiling (breaks the no-ceiling-cut rule) · C move the table (full: about 67 cm left to the kitchen worktop; half: about 90 cm) | `05-works/light-points.md` point D; `02-as-built/as-built.md` |
-| 2 | **Picture lights.** Plan A (Paulmann Galeria, 502 €) is 2–4× too bright on paintings 5, 8, 9 and can't be dimmed | keep Paulmann · Astro Renoir (dimmable, CRI 90+, about 3,290 €) · an alternative from the list | `06-shopping/shopping-list.md` section 8 |
-| 3 | **Paintings** 8 and 18 are not chosen yet (sizes assumed 150×70 and 90×140); their light points wait | – | `05-works/light-points.md` |
-| 4 | **Shielded up/down wall lights 2, 3, 12, 15:** no such fixture in Croatian shops | A Explore Long, down only · B NYMÅNE up/down (no shielding) | `06-shopping/shopping-list.md` section 5 |
+| 1 | **living-pendant-1 vs the dining table.** The real ceiling outlet (measured, `02-as-built/as-built.md`) is not over the model's table centre but over its north edge | A1 move the outlet to the pendant in a painted surface channel · A2 chase the ceiling (breaks the no-ceiling-cut rule) · C move the table to the outlet (less room to the kitchen worktop) | `05-works/light-points.md` living-pendant-1; `02-as-built/as-built.md` |
+| 2 | **Picture lights.** Plan A (Paulmann Galeria, 502 €) is 2–4× too bright on living-picture-light-1, -2, -3 and can't be dimmed | A keep Paulmann · B Astro Renoir (dimmable, CRI 90+, about 3,290 €) · C an alternative from the list | `06-shopping/shopping-list.md` section 8 |
+| 3 | **Paintings** for living-picture-light-2 and hall-picture-light-1 are not chosen yet (sizes assumed 150×70 and 90×140); their light points wait | – | `05-works/light-points.md` |
+| 4 | **Shielded up/down wall lights** bedroom-wall-light-2, bedroom-wall-light-3, guest-wall-light-1, kid-wall-light-1: no such fixture in Croatian shops | A Explore Long, down only · B NYMÅNE up/down (no shielding) | `06-shopping/shopping-list.md` section 5 |
+| 19 | **Terrace and Balcony floor** | A wood decking · B tiles 60×60 · C artificial grass | `03-design/design.md` Terrace |
+| 20 | **Terrace shade:** pergola or sails; mounting on the building likely needs co-owner approval | A pergola · B sails | `03-design/design.md` Terrace |
 
 ## Smart home (`05-works/smart-home.md` section 3)
 | # | Open point |
@@ -21,10 +23,10 @@ Last update: 2026-11-30.
 | 8 | Neutral wire at the switch boxes |
 | 9 | Shutters: new motors or a module behind each switch (and the shutter count) |
 | 10 | Radios: ZBT-2 dongles or DIRIGERA as the bridge (IKEA is now Matter over Thread) |
-| 11 | Hub place in the corridor: A niche, B HD box, C other wall |
+| 11 | Hub place (corridor-hub-1): A niche, B HD box, C other wall |
 | 12 | Wall lights: A smart GU10 bulbs · B plain LEDARE + module |
 | 13 | Remotes if no module fits: A RODRET (AAA) · B kinetic · C keep looking |
-| 14 | Second ensuite mirror feed (M1b): A chase · B low-voltage cable · C one wide mirror |
+| 14 | Feed for the second Bedroom bathroom mirror (bedroom-bath-mirror-light-2): A chase · B low-voltage cable · C one wide mirror |
 
 ## Site checks and samples (Zel)
 | # | What |
@@ -35,5 +37,5 @@ Last update: 2026-11-30.
 | 18 | The exact name of the "Prigine Rasvjeta" shop |
 
 ## Waiting on the above
-- **Electrician (v25):** 7 points marked "don't drill": 5, 9, 8, 18 (items 2–3), T (carpenter), HUB (item 11), M1b (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar-v25.pdf`.
+- **Electrician:** 7 points marked "don't drill": living-picture-light-1, -2, -3 and hall-picture-light-1 (items 2–3), laundry-cable-end-1 (carpenter), corridor-hub-1 (item 11), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
 - **Shopping list (draft 4, about 3,005 €):** sections 2, 3, 7 and 8 wait on items 1–17.

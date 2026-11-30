@@ -9,6 +9,7 @@
 - Shopping links and contractor contacts: Google Doc `Hrneticka-shopping-links` on Drive (stays private: it has contractors' phones and e-mails).
 
 - Quantities come from `05-works/smart-home.md` (section 6) and `05-works/light-points.md`.
+- Items name the light and point codes of the model (`kid-wall-light-2`, `bedroom-button-1` …), never positions; positions live only in `04-model/Hrneticka.sh3d`.
 - Prices: say where each one was seen and when; "est." = not seen on the shop's own page.
 - Prefer Croatian shops (IKEA hr, Art Rasvjeta, Conrad via nabava.net), then EU shops that deliver to Croatia.
 - Never buy, fill in a form or create an account: Zel orders.
