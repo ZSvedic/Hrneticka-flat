@@ -15,7 +15,7 @@ Trust order: the site photos (`02-as-built`) beat these documents; these beat ol
 ## Known errors in the documents
 - **Guest bathroom door:** in the north wall, from the hallway, 70 wide. The architect and electrical plans both show it in the east wall.
 - **Living → terrace door:** 300×240 with two panels; the plan shows three.
-- **Light points:** the as-built ceiling points differ from the count on the electrical plan (see `02-as-built/as-built.md`).
+- **Light points:** the as-built ceiling points differ from the count on the electrical plan (see `02-as-built/as-built.md`). The kitchen, living and dining points match the plan in position (dining checked 2026-11-30 against Zel's measurement); check the plan first before asking for a site measurement.
 - **Switch boxes:** the project does not say whether they have a neutral (p. 22: single P conductors in conduits; neutral and PE "to every consumer"). See `05-works/smart-home.md`, open point 4.
 
 ## Coordinate mappings (verified 2026-11-18)
