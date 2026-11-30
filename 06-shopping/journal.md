@@ -19,3 +19,9 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - IKEA sells no bracket for SKYDRAG (bar 1.8 × 1.8 cm, flat clips; IKEA HR product data). BRYNET picture light is not sold in HR. Bauhaus HR lists only fixed 90° wood brackets; adjustable LED-profile clips (Hiline, Superlighting) are for other profiles.
 - Chosen: IKEA MOSSLANDA picture ledge as the "arm" (12 cm deep, lip hides the bar): 2 × 55 cm (5.99) + 2 × 115 cm (9.99) = 32 €. Plan B now about 240 € (was 250 with an estimated 40 € for brackets).
 - Next: Zel picks plan A/B/C.
+
+## 2026-11-30: draft 4, plan A chosen (Zel)
+- Zel: plan A (Paulmann Galeria at Bauhaus HR, 502 €); second choice Astro Renoir if Paulmann is too bright or too dim. Non-DIY options kept in an "Alternatives" table; DIY ones dropped (One Light 100 cm bar, SKYDRAG + MOSSLANDA, Ra97 strip).
+- Lux check (estimate: 40–60 % of the light on the painting; target 150–250 lx, living ambient median 65 lx): Paulmann 350–530 lx on 5, 400–600 on 8, 665–1,000 on 9 (too bright), 185–275 on 18 (OK). Paulmann's data sheet says "Dimmable: No"; a buyer review on its page says too bright. Renoir (520: 261 lm, 680: 367 lm, dimmable) gives 115–350 lx.
+- Renoir prices: EU only at Nedgis (520 bronze 623 €, 680 bronze 753 €) and MOHD (680: 667 €), so about 3,635 € for 5 lights; UK shops are cheaper but Amos ships UK only.
+- Next: Zel decides Paulmann (too bright, cheap) vs Renoir (fits, about 3,635 €), or a cheaper dimmable alternative.
