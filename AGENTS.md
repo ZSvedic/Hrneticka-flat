@@ -65,8 +65,8 @@ Decisions are written once, in their current state, in the file that owns them. 
 ## Current state (2026-11-30)
 - **Model** `04-model/Hrneticka.sh3d` (one file; git keeps history). Codes and canonical names since 2026-11-30.
 - **Render set v25** (full); mixer `09-mixer/light-mixer.html`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map.
-- **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v27 (same points as v25; new codes, English room names, wall lights = plain bulbs + Shelly Dimmer Gen4). 7 points wait.
-- **Smart home:** `05-works/smart-home.md`, open points 5–14 (same numbers as `OPEN-DECISIONS.md`).
+- **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v28 (47 points: v27 + hall-socket-1 and the double living-socket-1 for the night lights; living-switch-1 box enlarged). 7 points wait.
+- **Smart home:** `05-works/smart-home.md`, open points 6–14 (same numbers as `OPEN-DECISIONS.md`; 5 and 12 decided). Switches are VIMAR Neve Up; boxes about 50–80 mm deep.
 - **Shopping list:** `06-shopping/shopping-list.md`.
 - **Next:** `OPEN-DECISIONS.md`, then the drill sheet for the electrician.
 

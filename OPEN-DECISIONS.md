@@ -2,7 +2,7 @@
 
 The one list of what waits for Zel. Each line points to the file with the details and options. Updated at the end of every session: add new items, and remove settled ones (the decision goes into that module's file and journal).
 
-**Version:** v27 (2026-11-30)
+**Version:** v28 (2026-11-30)
 
 ## Design
 | # | Decision | Options | Details |
@@ -17,7 +17,6 @@ The one list of what waits for Zel. Each line points to the file with the detail
 ## Smart home (`05-works/smart-home.md` section 3)
 | # | Open point |
 |---|---|
-| 5 | Wall-box depth (decides the switch option) |
 | 6 | Constant power to smart lights at each switch position |
 | 7 | Master-switch wiring (cuts the ceiling circuits?) |
 | 8 | Neutral wire at the switch boxes |
@@ -30,11 +29,11 @@ The one list of what waits for Zel. Each line points to the file with the detail
 ## Site checks and samples (Zel)
 | # | What |
 |---|---|
-| 15 | Measure: switch-box depth, neutral in the boxes, number of shutters, switch brand (plates not fitted yet) |
+| 15 | Check: neutral in the boxes (blue wire seen in living-switch-1 and -3, confirm with a tester), number of shutters; correct the box depths read from IMG_2534–2540 if they are wrong (`02-as-built/as-built.md`) |
 | 16 | Buy samples: SOLHETTA GU10 + one Shelly Dimmer Gen4 (smooth dimming at 2 × 2.5 W?), NYMÅNE (black enough? cable entry?), Explore Long |
 | 17 | REA 70×70 mirror: colour temperature, IP44, hardwired, light at the edge (`06-shopping` section 7) |
 | 18 | The exact name of the "Prigine Rasvjeta" shop |
 
 ## Waiting on the above
-- **Electrician:** 7 points marked "don't drill": living-picture-light-1, -2, -3 and hall-picture-light-1 (items 2–3), laundry-cable-end-1 (carpenter), corridor-hub-1 (item 11), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
-- **Shopping list (v27, about 3,310 €):** sections 2, 3, 7 and 8 wait on items 1–17.
+- **Electrician (v28: + hall-socket-1, living-socket-1 made double, living-switch-1 box enlarged):** 7 points marked "don't drill": living-picture-light-1, -2, -3 and hall-picture-light-1 (items 2–3), laundry-cable-end-1 (carpenter), corridor-hub-1 (item 11), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
+- **Shopping list (v28, about 3,370 €):** sections 2, 3, 7 and 8 wait on items 1–17.
