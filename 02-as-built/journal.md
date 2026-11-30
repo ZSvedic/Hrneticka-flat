@@ -25,3 +25,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-11-30 (evening): versions inside files, one open-point numbering
 - `as-built.md`: version line v26 (2026-11-30). Dining point now names its reference walls (west = kitchen side, north, south) and its model item `living-pendant-1 – as built: dining ceiling outlet` (the test reader found no model object for it).
+
+## 2026-11-30 (night): box depths, VIMAR, Hall wall (Zel's photos IMG_2534–2541)
+- 8 photos added: Living room IMG_2534–2537, 2540, 2541; Hall IMG_2538, 2539 in `photos/Other/` (where the Hall photos are). GPS blanked with a byte-level script (no exiftool on the Mac); the paper on the floor in IMG_2538 blurred. Zel afterwards: GPS removal is not needed (memory saved; the README rule still says remove it, so ask Zel before changing it).
+- `as-built.md` v27: switch range VIMAR Neve Up; box depths read from the tape photos (about 5–8 cm, ±1, oblique views; Zel to correct); blue + green-yellow wires in living-switch-1 and -3 (neutral likely); living-socket-1 is single; Hall north wall is drywall on metal studs (IMG_2538); no socket in Hall or Corridor (IMG_2539).
+- Why: the depth decides the switch option (smart-home open point 5 → option 1).
