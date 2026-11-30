@@ -1,6 +1,6 @@
 # Hrnetička: design
 
-**Version:** v27 (2026-11-30)
+**Version:** v28 (2026-11-30)
 
 What Zel wants and what is decided, room by room. Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`). Light and electrical points, with their codes: `05-works/light-points.md`. Smart home: `05-works/smart-home.md`. What still waits for Zel: `../OPEN-DECISIONS.md` (numbers below as "OD 1" etc.). History: `journal.md`, and the version log v8–v25 in `../journal-archive.md`.
 
@@ -15,10 +15,10 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - **Floors:** Pozga Arctic oak parquet in the living spaces and bedrooms; grey ceramic tiles in the laundry. Both bathrooms (as built): beige stone-look tiles, floor to ceiling.
 - **Materials:** oak for all wooden pieces, all new surfaces matte. No curtains.
 - **Doors:** interior doors 80×210; the hinge is on the side away from the switch.
-- **Lights:** warm white, 2700 K. "Up/down" wall light = cylinder with two GU10 lamps (IKEA LEDARE, 345 lm, 36°): plain bulbs, each wall light with its own smart dimmer module (Zel, 2026-11-30). Every light is smart (Home Assistant scenes per room, master "all off", buttons at the beds); new wall lights are fed from the nearest socket. Floor lamps are IKEA PILSKOTT LED (112 high, 700 lm, smart) on plain sockets. No cuts in the ceiling.
+- **Lights:** warm white, 2700 K. "Up/down" wall light = cylinder with two GU10 lamps (IKEA LEDARE, 345 lm, 36°): plain bulbs, each wall light with its own smart dimmer module (Zel, 2026-11-30). Every light is smart (Home Assistant scenes per room, master "all off", buttons at the beds); new wall lights are fed from the nearest socket. Floor lamps are IKEA PILSKOTT LED (112 high, 700 lm, smart) on plain sockets. Night lights: IKEA MÖRKRÄDD plug-in, light sensor (Living room, Hall). Switches stay VIMAR Neve Up (as built); the rockers become push-buttons with Shelly modules behind. No cuts in the ceiling.
 - **Renders** use three groups: ambient, ceiling, day.
 
-**Open:** smart-home points OD 5–14; site checks OD 15–18.
+**Open:** smart-home points OD 6–14; site checks OD 15–18.
 
 ## Living room (with kitchen and dining)
 
@@ -38,6 +38,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - **Kitchen:** L-shape. Hob on the north run; sink and dishwasher on the west run; two tall units 240 high (oven + microwave, fridge) at the hall end. Grey base units, cream wall and tall units, oak worktop and backsplash. LED bars under the wall cabinets, 900 lm/m (`living-led-strip-2`).
 - **Dining:** table 200×100, 7 chairs in bleached wood, no island. One IKEA PILSKOTT LED pendant 97 (1,100 lm), higher end towards the kitchen (`living-pendant-1`).
 - **Ceiling:** three as-built ceiling lamps (`living-ceiling-light-1` to `-3`).
+- **Night light:** IKEA MÖRKRÄDD (light sensor) in the socket below the intercom, which becomes a double socket (`living-socket-1`).
 
 **Open**
 - OD 1: the pendant's ceiling outlet is 60 cm off the table centre (move the outlet or the table).
@@ -56,6 +57,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - **Door to the living room** 82×210, opens into the living room; needs a magnetic holder or floor stop.
 - Fuse and network boxes stay where they are (west of the bathroom door).
 - Ceiling: five as-built recessed spots (`hall-spot-1` to `-5`).
+- **Night light:** IKEA MÖRKRÄDD (light sensor) in a new double socket on the north wall at the T, below the artwork (`hall-socket-1`, fed from the Bedroom socket behind the wall).
 
 **Open:** OD 2 (picture-light product), OD 3 (the artwork).
 
