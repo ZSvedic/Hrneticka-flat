@@ -16,4 +16,4 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-11-30: lock photos back, as-built.md shortened (Zel)
 - Zel moved IMG_2486–2488 back to `photos/Other/`: door and lock photos are not private. README rule updated.
-- `as-built.md` shortened (7.1 → about 5.7 KB): facts grouped as shell, electrics, lamps and preferences; the wall-point table is unchanged. Dropped only what other files already hold: Blender as the light tool (`07-blender/README.md`), PILSKOTT lamps, picture lights, closet-light feeds (`05-works/light-points.md`, `03-design/furnishing-notes.md`), the board circuit list (`05-works/smart-home.md` section 2).
+- `as-built.md` shortened (7.1 → 5.4 KB): facts grouped as shell, electrics, lamps and preferences; the wall-point table is unchanged. Dropped only what other files already hold: Blender as the light tool (`07-blender/README.md`), PILSKOTT lamps, picture lights, closet-light feeds (`05-works/light-points.md`, `03-design/furnishing-notes.md`), the board circuit list (`05-works/smart-home.md` section 2).
