@@ -5,17 +5,17 @@ What gets drilled, chased, wired and made smart: new wall-light points, feeds fr
 | File | What |
 |---|---|
 | `light-points.md` | Every light by code: what it is, product, control and group, decided or waiting |
-| `smart-home.md` | Smart-home decisions (Zel, 2026-11-29), known facts, open points 1–10, circuits, switches and modules, per-room scenes, device list |
+| `smart-home.md` | Smart-home decisions (Zel, 2026-11-29), known facts, open points 5–14 (numbered as in `OPEN-DECISIONS.md`), circuits, switches and modules, per-room scenes, device list |
 | `old-codes.md` | Old labels (1–21, A16, D, M1b, DA, TB1 …) → codes, for printouts v22–v25 |
-| `Hrneticka-elektricar.md` | Outlet list for the electrician, Croatian (readable on GitHub); the issue number is inside |
+| `Hrneticka-elektricar.md` | Outlet list for the electrician, Croatian (readable on GitHub); version and date inside, e.g. "v26 (2026-11-30)" |
 | `Hrneticka-elektricar.pdf` | **The one file for the electrician**: the list, the plan with cable routes from the feeding socket, the wall elevations |
-| `electrician.py` | Writes both from its point table `POINTS` and the model |
+| `electrician.py` | Writes both: positions from the model, the text per code from its table `SRC_POINTS` (Croatian description, wall material, feeding socket, control, status, note) |
 | `journal.md` | Work log of this module |
 
 ## Electrician files
-From the repo root: `<venv>/bin/python 05-works/electrician.py 04-model/Hrneticka/Home.xml <issue>` (`04-model/Hrneticka/` is the unzipped model). Needs headless Chrome and `pdfunite`. In-between files go to `render/electrician/` (ignored). Raise the issue number each time the list goes to the electrician.
+From the repo root: `<venv>/bin/python 05-works/electrician.py 04-model/Hrneticka.sh3d <version>` (reads the .sh3d itself, so an unsaved-to-git change is included). Needs headless Chrome and `pdfunite`. In-between files go to `render/electrician/` (ignored). Raise the version by one each time the list changes (v26 → v27); file names stay the same.
 
-- Points that wait print as "NE BUŠITI" (don't drill) until their open point is settled: the picture lights (living-picture-light-1, -2, -3, hall-picture-light-1), laundry-cable-end-1 (carpenter), corridor-hub-1 (open point 7), bedroom-bath-mirror-light-2 (open point 10).
+- Points that wait print as "NE BUŠITI" (don't drill) until their open point is settled: the picture lights (living-picture-light-1, -2, -3, hall-picture-light-1), laundry-cable-end-1 (carpenter), corridor-hub-1 (open point 11), bedroom-bath-mirror-light-2 (open point 14).
 - Walls marked "provjeriti" stay so until Zel confirms the material.
 - Distances are along the wall to the nearest corner or opening edge, computed from the model.
 

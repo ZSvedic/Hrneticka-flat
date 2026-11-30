@@ -1,6 +1,6 @@
-# Popis izvoda – rasvjeta i pametna kuća (izdanje 1, 30. 11. 2026.)
+# Popis izvoda – rasvjeta i pametna kuća, v26 (2026-11-30)
 
-**Izdanje 1** zamjenjuje sve ranije popise (zadnji: v25, 29. 11. 2026.). Promjene: nove oznake točaka (tablica "Stare oznake → nove" na kraju popisa); mjesta i visine su ista kao u popisu v25.
+**v26 (2026-11-30)** zamjenjuje sve ranije popise (v25 od 2026-11-29 i "izdanje 1" od 2026-11-30). Promjene: nove oznake točaka (tablica "Stare oznake → nove" na kraju popisa) i engleski nazivi prostorija; mjesta i visine su ista kao u popisu v25.
 
 **Oznake:** svaka točka ima oznaku prostorija-što-broj, npr. `kid-wall-light-2` = dječja soba (kid), zidna svjetiljka (wall light), druga. Prostorije: living = dnevni boravak, hall = hodnik, corridor = hodnik prema sobama, bedroom = spavaća soba, bedroom-bath = kupaonica uz spavaću sobu, bath = kupaonica, laundry = praonica, kid = dječja soba, guest = gostinjska soba. Broj se nikad ne mijenja; ukinuta točka ostaje u tablici kao ukinuta. Strana zida je uvijek napisana riječima (sjeverni, južni, istočni, zapadni zid).
 
@@ -12,22 +12,22 @@ Stan Hrnetička. Novi izvodi za zidnu i skrivenu rasvjetu, kutije za module pame
 
 Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), iza popisa. Plavo = gips-karton (kabel kroz šupljinu zida), crveno = beton/zid (štemanje od utičnice), ljubičasto = materijal zida treba provjeriti.
 
-## Spavaća soba (Bedroom)
+## Bedroom (spavaća soba)
 
 | status | oznaka | stara br. | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **BUŠITI** | **bedroom-wall-light-1** | 1 | zapadni zid | 37 od ruba vrata | 205 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | gips-karton | F17 – dvostruka utičnica iza ormara, zapadni zid (bedroom-socket-4) | pametna žarulja ili modul uz svjetiljku (otvorena točka 8) | sjeverno od vrata kupaonice uz spavaću sobu; kabel u šupljini GK zida, iznad vrata kupaonice, od utičnice iza ormara |
-| **BUŠITI** | **bedroom-wall-light-2** | 2 | istočni zid | 48 od SI kuta | 158 | izvod za zidnu svjetiljku (uz krevet, zasjenjena) | gips-karton | F17 – utičnica uz krevet (sjever), istočni zid (bedroom-socket-1) | pametna žarulja ili modul uz svjetiljku (otvorena točka 8); tipkalo bedroom-button-1 | sjeverna strana kreveta, ravno iznad utičnice |
-| **BUŠITI** | **bedroom-wall-light-3** | 3 | istočni zid | 79 od JI kuta | 158 | izvod za zidnu svjetiljku (uz krevet, zasjenjena) | gips-karton | F17 – utičnica uz krevet (jug), istočni zid (bedroom-socket-2) | pametna žarulja ili modul uz svjetiljku (otvorena točka 8); tipkalo bedroom-button-2 | južna strana kreveta, ravno iznad utičnice |
+| **BUŠITI** | **bedroom-wall-light-1** | 1 | zapadni zid | 37 od ruba vrata | 205 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | gips-karton | F17 – dvostruka utičnica iza ormara, zapadni zid (bedroom-socket-4) | pametna žarulja ili modul uz svjetiljku (otvorena točka 12) | sjeverno od vrata kupaonice uz spavaću sobu; kabel u šupljini GK zida, iznad vrata kupaonice, od utičnice iza ormara |
+| **BUŠITI** | **bedroom-wall-light-2** | 2 | istočni zid | 48 od SI kuta | 158 | izvod za zidnu svjetiljku (uz krevet, zasjenjena) | gips-karton | F17 – utičnica uz krevet (sjever), istočni zid (bedroom-socket-1) | pametna žarulja ili modul uz svjetiljku (otvorena točka 12); tipkalo bedroom-button-1 | sjeverna strana kreveta, ravno iznad utičnice |
+| **BUŠITI** | **bedroom-wall-light-3** | 3 | istočni zid | 79 od JI kuta | 158 | izvod za zidnu svjetiljku (uz krevet, zasjenjena) | gips-karton | F17 – utičnica uz krevet (jug), istočni zid (bedroom-socket-2) | pametna žarulja ili modul uz svjetiljku (otvorena točka 12); tipkalo bedroom-button-2 | južna strana kreveta, ravno iznad utičnice |
 | **BUŠITI** | **bedroom-led-strip-1** | 20 | zapadni zid | 85 od JZ kuta | 255 | napajanje LED trake i mjesto za driver (traka 160 cm na vrhu ormara, iza ruba) | provjeriti | F17 – dvostruka utičnica iza ormara, zapadni zid (bedroom-socket-4) | pametni LED driver (Zigbee/Matter) | iznad ormara (vrh ormara 236); izvod skriven iza ruba |
 | **BUŠITI** | **bedroom-socket-5** | L4 | južni zid | 11 od JI kuta | 30 | nova utičnica (podna lampa PILSKOTT, pametna) | provjeriti | F17 – utičnica uz krevet (jug), istočni zid (bedroom-socket-2) | bez prekidača (lampa je pametna) | uz JI kut; od utičnice uz krevet (jug), oko kuta |
 | **BUŠITI** | **bedroom-button-1** | TB1 | istočni zid | 50 od SI kuta | 80 | tipkalo uz krevet (kutija, žica do modula svjetiljke bedroom-wall-light-2) | gips-karton | – | ovisi o točki 8 | iznad postojeće utičnice uz krevet |
 | **BUŠITI** | **bedroom-button-2** | TB2 | istočni zid | 81 od JI kuta | 80 | tipkalo uz krevet (kutija, žica do modula svjetiljke bedroom-wall-light-3) | gips-karton | – | ovisi o točki 8 | iznad postojeće utičnice uz krevet |
-| POSTOJEĆE (bez bušenja) | **bedroom-switch-2** | DB | južni zid | 18 od ruba vrata | 110 | tipke scena gore/dolje + modul (spavaća soba) | provjeriti | F2 rasvjeta | stropno svjetlo spavaće sobe (otvorena točka 2) | postojeća kutija uz vrata |
+| POSTOJEĆE (bez bušenja) | **bedroom-switch-2** | DB | južni zid | 18 od ruba vrata | 110 | tipke scena gore/dolje + modul (spavaća soba) | provjeriti | F2 rasvjeta | stropno svjetlo spavaće sobe (otvorena točka 6) | postojeća kutija uz vrata |
 | POSTOJEĆE (bez bušenja) | **bedroom-switch-3** | KU1 | zapadni zid | 13 od ruba vrata | 110 | tipke kupaonice uz spavaću sobu + modul (strop + ogledalo bedroom-bath-mirror-light-1) | gips-karton | F3 rasvjeta kupaonica | modul uključuje obične svjetiljke | postojeći prekidač južno od vrata kupaonice uz spavaću sobu |
-| POSTOJEĆE (bez bušenja) | **bedroom-switch-1** | R4 | istočni zid | 14 od SI kuta | 109 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 5) | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
+| POSTOJEĆE (bez bušenja) | **bedroom-switch-1** | R4 | istočni zid | 14 od SI kuta | 109 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
 
-## Dnevni boravak i kuhinja (Living room)
+## Living room (dnevni boravak i kuhinja)
 
 | status | oznaka | stara br. | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -36,71 +36,71 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 | **NE BUŠITI – čeka potvrdu** | **living-picture-light-2** | 8 | istočni zid | 95 od ruba prozora | 217 | izvod za zidnu svjetiljku za sliku (nosač 18 cm) | beton | F15 – utičnica ispod prekidača, istočni zid (living-socket-6) | pametni driver ili modul | slika još nije odabrana |
 | **NE BUŠITI – čeka potvrdu** | **living-picture-light-3** | 9 | južni zid | 125 od ruba vrata | 213 | izvod za zidnu svjetiljku za sliku 100 cm (kabel ide vodoravnom zidnom letvicom) | gips-karton | F15 – utičnica uz vrata hodnika, južni zid (living-socket-1) | pametni driver ili modul | izvod u gips-kartonu, 17 cm zapadno od spoja s betonom; visina ovisi o stvarnoj veličini slike |
 | **BUŠITI** | **living-led-strip-2** | K | zapadni zid | 73 od SZ kuta | 160 | napajanje LED letvi ispod gornjih kuhinjskih elemenata i mjesto za driver | gips-karton | F14 – utičnica iznad radne ploče, zapadni zid kuhinje (living-socket-7) | pametni LED driver | unutar gornjeg elementa (dno elementa 150), ravno iznad utičnice |
-| POSTOJEĆE (bez bušenja) | **living-switch-1** | DA | južni zid | 111 od JZ kuta | 111 | tipke scena gore/dolje + modul (dnevni boravak i kuhinja) | gips-karton | F1 rasvjeta | stropna svjetla dnevnog boravka (otvorena točka 2) | postojeća kutija prekidača uz vrata hodnika; dubina kutije (točka 1), nulvodič (točka 4) |
-| POSTOJEĆE (bez bušenja) | **living-switch-3** | R1 | sjeverni zid | 28 od ruba prozora | 110 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 5) | provjeriti | F1 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
-| POSTOJEĆE (bez bušenja) | **living-switch-4** | R2 | istočni zid | 30 od ruba prozora | 109 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 5) | provjeriti | F1 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
-| POSTOJEĆE (bez bušenja) | **living-switch-2** | R3 | južni zid | 29 od ruba vrata | 111 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 5) | provjeriti | F1 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
+| POSTOJEĆE (bez bušenja) | **living-switch-1** | DA | južni zid | 111 od JZ kuta | 111 | tipke scena gore/dolje + modul (dnevni boravak i kuhinja) | gips-karton | F1 rasvjeta | stropna svjetla dnevnog boravka (otvorena točka 6) | postojeća kutija prekidača uz vrata hodnika; dubina kutije (točka 1), nulvodič (točka 4) |
+| POSTOJEĆE (bez bušenja) | **living-switch-3** | R1 | sjeverni zid | 28 od ruba prozora | 110 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F1 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
+| POSTOJEĆE (bez bušenja) | **living-switch-4** | R2 | istočni zid | 30 od ruba prozora | 109 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F1 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
+| POSTOJEĆE (bez bušenja) | **living-switch-2** | R3 | južni zid | 29 od ruba vrata | 111 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F1 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
 
-## Hodnik – ulaz (Hall)
+## Hall (hodnik – ulaz)
 
 | status | oznaka | stara br. | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|---|
-| POSTOJEĆE (bez bušenja) | **hall-switch-2** | MS | južni zid | 45 od ruba vrata | 100 | glavni prekidač "sve ugasi" + tipke scena hodnika | provjeriti | F2 rasvjeta | tipka šalje "sve ugasi" ili prekida krug (otvorena točka 3) | postojeća kutija ispod razdjelnika (izmjenični prekidač hodnika) |
+| POSTOJEĆE (bez bušenja) | **hall-switch-2** | MS | južni zid | 45 od ruba vrata | 100 | glavni prekidač "sve ugasi" + tipke scena hodnika | provjeriti | F2 rasvjeta | tipka šalje "sve ugasi" ili prekida krug (otvorena točka 7) | postojeća kutija ispod razdjelnika (izmjenični prekidač hodnika) |
 | POSTOJEĆE (bez bušenja) | **hall-switch-1** | HB | sjeverni zid | 10 od ruba vrata | 110 | tipke scena hodnika (drugo mjesto izmjeničnog prekidača) | provjeriti | F2 rasvjeta | stropni spotovi hodnika i hodnika prema sobama | postojeća kutija istočno od vrata spavaće sobe |
 | **NE BUŠITI – čeka potvrdu** | **hall-picture-light-1** | 18 | sjeverni zid | 77 od ruba vrata | 207 | izvod za zidnu svjetiljku za sliku 45 cm (nosač 18 cm) | provjeriti | F17 – utičnica uz vrata, južni zid spavaće sobe (bedroom-socket-3) | pametni driver ili modul | slika još nije odabrana; utičnica je s druge strane zida (spavaća soba); iza zida je instalacijsko okno |
 
-## Hodnik – niša za garderobu (Hall)
+## Hall (hodnik – niša za garderobu)
 
 | status | oznaka | stara br. | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|---|
 | **BUŠITI** | **hall-led-strip-1** | 19 | sjeverni zid | 77 od SI kuta | 200 | napajanje LED trake (140 cm) i driver u gornjem ormariću | provjeriti | F17 – dvostruka utičnica iza ormara, zapadni zid (bedroom-socket-4) | pametni LED driver | unutar gornjeg ormarića (190 – strop); utičnica u spavaćoj sobi iza ormara – trasu provjeriti na licu mjesta |
 
-## Hodnik prema sobama – niša s policama (Corridor)
+## Corridor (niša s policama)
 
 | status | oznaka | stara br. | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|---|
 | **BUŠITI** | **corridor-led-strip-1** | 11 | zapadni zid | 27 od SZ kuta | 265 | napajanje LED profila (5 × 58 cm) i mjesto za driver 24 V | provjeriti | F16 – utičnica uz vrata gostinjske sobe (zapadno od vrata) (guest-socket-2) | pametni LED driver | na vrhu niše, iznad gornje police; od utičnice u gostinjskoj sobi uz vrata, kroz zid na kraju hodnika (61 cm) |
 | **NE BUŠITI – čeka potvrdu** | **corridor-hub-1** | HUB | zapadni zid | 15 od JZ kuta | 245 | utičnica + mrežna utičnica RJ45 za Home Assistant Green (kabel CAT6 od HD ormara) | provjeriti | F16 – utičnica uz vrata gostinjske sobe (zapadno od vrata) (guest-socket-2) | – | prijedlog A za otvorenu točku 7: u niši iznad gornje police (232), sredina stana; isti dovod kao corridor-led-strip-1 |
 
-## Praonica (Laundry)
+## Laundry (praonica)
 
 | status | oznaka | stara br. | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **BUŠITI** | **laundry-wall-light-1** | 10 | južni zid | 120 od JZ kuta | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | gips-karton | F16 – utičnica, sjeverni zid dječje sobe (kid-socket-2) | pametna žarulja ili modul uz svjetiljku (otvorena točka 8); vlastite tipke laundry-switch-1 | utičnica dječje sobe je s druge strane GK zida |
+| **BUŠITI** | **laundry-wall-light-1** | 10 | južni zid | 120 od JZ kuta | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | gips-karton | F16 – utičnica, sjeverni zid dječje sobe (kid-socket-2) | pametna žarulja ili modul uz svjetiljku (otvorena točka 12); vlastite tipke laundry-switch-1 | utičnica dječje sobe je s druge strane GK zida |
 | POSTOJEĆE (bez bušenja) | **laundry-switch-1** | S10 | zapadni zid | 15 od ruba vrata | 110 | tipke praonice (strop + svjetiljka laundry-wall-light-1) + modul | provjeriti | F1 rasvjeta | stropna svjetla praonice | umjesto postojećeg prekidača |
 | **NE BUŠITI – čeka potvrdu** | **laundry-cable-end-1** | T | sjeverni zid | 32 od SI kuta | 210 | napajanje svjetla u ormaru (uključuje se otvaranjem vrata) | gips-karton | F18 – utičnica perilice/sušilice, sjeverni zid praonice (laundry-socket-2) | senzor vrata u svjetiljci | točno mjesto prema stolaru; krug F18 je krug perilice (malo opterećenje, dopušteno) |
 
-## Dječja soba (Kid room)
+## Kid room (dječja soba)
 
 | status | oznaka | stara br. | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **BUŠITI** | **kid-wall-light-1** | 15 | zapadni zid | 98 od JZ kuta | 129 | izvod za zidnu svjetiljku (za čitanje, zasjenjena) | provjeriti | F16 – utičnica uz vrata, zapadni zid dječje sobe (kid-socket-1) | pametna žarulja ili modul uz svjetiljku (otvorena točka 8); tipkalo kid-button-1 | iznad uzglavlja; kabel vodoravno u zoni 15–45 cm iznad poda od utičnice uz vrata |
-| **BUŠITI** | **kid-wall-light-2** | 16 | istočni zid | 24 od ruba vrata | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | beton | F16 – dvostruka utičnica ispod stola, istočni zid dječje sobe (kid-socket-3) | pametna žarulja ili modul uz svjetiljku (otvorena točka 8) | lijevo (sjeverno) od stola, iznad prekidača rolete |
-| **BUŠITI** | **kid-wall-light-3** | 17 | istočni zid | 114 od ruba vrata | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | beton | F16 – dvostruka utičnica ispod stola, istočni zid dječje sobe (kid-socket-3) | pametna žarulja ili modul uz svjetiljku (otvorena točka 8) | desno (južno) od stola; ravno iznad dvostruke utičnice |
+| **BUŠITI** | **kid-wall-light-1** | 15 | zapadni zid | 98 od JZ kuta | 129 | izvod za zidnu svjetiljku (za čitanje, zasjenjena) | provjeriti | F16 – utičnica uz vrata, zapadni zid dječje sobe (kid-socket-1) | pametna žarulja ili modul uz svjetiljku (otvorena točka 12); tipkalo kid-button-1 | iznad uzglavlja; kabel vodoravno u zoni 15–45 cm iznad poda od utičnice uz vrata |
+| **BUŠITI** | **kid-wall-light-2** | 16 | istočni zid | 24 od ruba vrata | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | beton | F16 – dvostruka utičnica ispod stola, istočni zid dječje sobe (kid-socket-3) | pametna žarulja ili modul uz svjetiljku (otvorena točka 12) | lijevo (sjeverno) od stola, iznad prekidača rolete |
+| **BUŠITI** | **kid-wall-light-3** | 17 | istočni zid | 114 od ruba vrata | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | beton | F16 – dvostruka utičnica ispod stola, istočni zid dječje sobe (kid-socket-3) | pametna žarulja ili modul uz svjetiljku (otvorena točka 12) | desno (južno) od stola; ravno iznad dvostruke utičnice |
 | **BUŠITI** | **kid-led-strip-1** | 21 | sjeverni zid | 75 od SI kuta | 255 | napajanje LED trake i mjesto za driver (traka 150 cm na vrhu ormara, iza ruba) | gips-karton | F16 – utičnica, sjeverni zid dječje sobe (kid-socket-2) | pametni LED driver | iznad ormara (vrh ormara 236) |
-| POSTOJEĆE (bez bušenja) | **kid-switch-1** | DC | zapadni zid | 18 od ruba vrata | 110 | tipke scena gore/dolje + modul (dječja soba) | provjeriti | F2 rasvjeta | stropna svjetla dječje sobe (otvorena točka 2) | postojeća kutija uz vrata |
+| POSTOJEĆE (bez bušenja) | **kid-switch-1** | DC | zapadni zid | 18 od ruba vrata | 110 | tipke scena gore/dolje + modul (dječja soba) | provjeriti | F2 rasvjeta | stropna svjetla dječje sobe (otvorena točka 6) | postojeća kutija uz vrata |
 | **BUŠITI** | **kid-button-1** | TC | zapadni zid | 120 od JZ kuta | 80 | tipkalo uz krevet (kutija, žica do modula svjetiljke kid-wall-light-1) | provjeriti | – | ovisi o točki 8 | ispod svjetiljke kid-wall-light-1 |
-| POSTOJEĆE (bez bušenja) | **kid-switch-2** | R5 | istočni zid | 15 od ruba vrata | 100 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 5) | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
-| POSTOJEĆE (bez bušenja) | **kid-switch-3** | R6 | južni zid | 24 od ruba vrata | 110 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 5) | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
+| POSTOJEĆE (bez bušenja) | **kid-switch-2** | R5 | istočni zid | 15 od ruba vrata | 100 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
+| POSTOJEĆE (bez bušenja) | **kid-switch-3** | R6 | južni zid | 24 od ruba vrata | 110 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
 
-## Gostinjska soba (Guest room)
+## Guest room (gostinjska soba)
 
 | status | oznaka | stara br. | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **BUŠITI** | **guest-wall-light-1** | 12 | zapadni zid | 155 od SZ kuta | 175 | izvod za zidnu svjetiljku (za čitanje, zasjenjena) | beton | F16 – utičnica, zapadni zid gostinjske sobe (sjeverni kraj) (guest-socket-3) | pametna žarulja ili modul uz svjetiljku (otvorena točka 8); tipkalo guest-button-1 | iznad kauča, točno nasuprot svjetiljke guest-wall-light-2 |
-| **BUŠITI** | **guest-wall-light-2** | 13 | istočni zid | 95 od SI kuta | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | provjeriti | F16 – dvostruka utičnica ispod stola, istočni zid gostinjske sobe (guest-socket-1) | pametna žarulja ili modul uz svjetiljku (otvorena točka 8) | na sredini između otvorenog krila vrata i stola; stara točka 14 je ukinuta |
+| **BUŠITI** | **guest-wall-light-1** | 12 | zapadni zid | 155 od SZ kuta | 175 | izvod za zidnu svjetiljku (za čitanje, zasjenjena) | beton | F16 – utičnica, zapadni zid gostinjske sobe (sjeverni kraj) (guest-socket-3) | pametna žarulja ili modul uz svjetiljku (otvorena točka 12); tipkalo guest-button-1 | iznad kauča, točno nasuprot svjetiljke guest-wall-light-2 |
+| **BUŠITI** | **guest-wall-light-2** | 13 | istočni zid | 95 od SI kuta | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | provjeriti | F16 – dvostruka utičnica ispod stola, istočni zid gostinjske sobe (guest-socket-1) | pametna žarulja ili modul uz svjetiljku (otvorena točka 12) | na sredini između otvorenog krila vrata i stola; stara točka 14 je ukinuta |
 | **BUŠITI** | **guest-button-1** | TD | zapadni zid | 162 od JZ kuta | 80 | tipkalo uz krevet (kutija, žica do modula svjetiljke guest-wall-light-1) | beton | – | ovisi o točki 8 | ispod svjetiljke guest-wall-light-1 |
-| POSTOJEĆE (bez bušenja) | **guest-switch-2** | DD | sjeverni zid | 3 od ruba vrata | 110 | tipke scena gore/dolje + modul (gostinjska soba) | provjeriti | F2 rasvjeta | stropno svjetlo gostinjske sobe (otvorena točka 2) | postojeća kutija uz vrata |
-| POSTOJEĆE (bez bušenja) | **guest-switch-1** | R7 | južni zid | 25 od ruba prozora | 105 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 5) | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
+| POSTOJEĆE (bez bušenja) | **guest-switch-2** | DD | sjeverni zid | 3 od ruba vrata | 110 | tipke scena gore/dolje + modul (gostinjska soba) | provjeriti | F2 rasvjeta | stropno svjetlo gostinjske sobe (otvorena točka 6) | postojeća kutija uz vrata |
+| POSTOJEĆE (bez bušenja) | **guest-switch-1** | R7 | južni zid | 25 od ruba prozora | 105 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
 
-## Kupaonica uz spavaću sobu (Bedroom bathroom)
+## Bedroom bathroom (kupaonica uz spavaću sobu)
 
 | status | oznaka | stara br. | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|---|
 | POSTOJEĆE (bez bušenja) | **bedroom-bath-mirror-light-1** | M1 | sjeverni zid | 54 od SZ kuta | 200 | postojeći izvod za ogledalo sa svjetlom – bez radova | gips-karton | F3 rasvjeta kupaonica | preko bedroom-switch-3 | zapadno ogledalo 70×70 ga pokriva; driver iza ogledala |
-| **NE BUŠITI – čeka potvrdu** | **bedroom-bath-mirror-light-2** | M1b | sjeverni zid | 51 od SI kuta | 200 | izvod za istočno ogledalo 70×70 (svjetlosni rub) | gips-karton | F3 rasvjeta kupaonica | preko bedroom-switch-3 | kabel od bedroom-bath-mirror-light-1 – kroz pločice ili drukčije (otvorena točka 10) |
+| **NE BUŠITI – čeka potvrdu** | **bedroom-bath-mirror-light-2** | M1b | sjeverni zid | 51 od SI kuta | 200 | izvod za istočno ogledalo 70×70 (svjetlosni rub) | gips-karton | F3 rasvjeta kupaonica | preko bedroom-switch-3 | kabel od bedroom-bath-mirror-light-1 – kroz pločice ili drukčije (otvorena točka 14) |
 
-## Kupaonica (Bathroom)
+## Bathroom (kupaonica)
 
 | status | oznaka | stara br. | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -112,11 +112,11 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 - **Sva svjetla su pametna** (Zigbee, Matter ili Wi-Fi). Upravlja ih **Home Assistant Green** u hodniku prema sobama (corridor-hub-1; mjesto još otvoreno).
 - **Pametna svjetla trebaju stalni napon:** prekidač ne smije prekidati njihov krug i ispred njih ne smije biti dimer. Modul iza tipke tada samo javlja pritiske (odvojeni način rada), a izlaz modula ostaje stalno uključen ili premošten. Modul koji uključuje obično svjetlo (npr. kupaonice: bedroom-switch-3, bath-switch-1) radi kao relej.
 - **Tipke scena u svakoj sobi:** jedna tipka gore, jedna dolje (ugasi → ambijent → više svjetla → sve na maksimum; držanje = prigušivanje). Postojeće kutije prekidača (status POSTOJEĆE) dobivaju tipke i module.
-- **Redoslijed rješenja za tipke:** 1. Shelly modul iza postojeće tipke ako je kutija dovoljno duboka; 2. ako je kutija 40 mm: Shelly Mini (29×34×16 mm) ili drugi modul te dubine; 3. ako ni to ne stane: bežični daljinski na **jednu AA bateriju** (ne CR2032). **Dubinu kutije izmjeriti** (otvorena točka 1).
-- **Nulvodič u kutiji prekidača nije poznat** (otvorena točka 4). Većina modula ga treba; može se provući kroz postojeće cijevi.
-- **Glavni prekidač hall-switch-2** (hodnik, izlaz): gasi sva svjetla u stanu, uključujući kuhinjsku letvu i svjetla ormara. Ako prekida krug rasvjete, pametna stropna svjetla gube napajanje; zato se predlaže premostiti ga i postaviti tipku koja šalje "sve ugasi" (otvorena točka 3, provjeriti na licu mjesta).
-- **Tipkala uz krevete** (bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1): žica do modula svoje svjetiljke ako se svjetiljka napaja preko modula; ako su žarulje pametne, tipkalo ide na mali ulazni modul ili postaje bežični daljinski (otvorena točka 8).
-- **Rolete** (postojeći prekidači roleta, u stupcu upravljanje piše "roleta"; plus praonica prema el. projektu): električne rolete postaju pametne: modul iza svake tipke rolete ili novi motori (otvorena točka 5). Prema el. projektu motori su na krugovima rasvjete F1 (dnevni boravak) i F2 (sobe).
+- **Redoslijed rješenja za tipke:** 1. Shelly modul iza postojeće tipke ako je kutija dovoljno duboka; 2. ako je kutija 40 mm: Shelly Mini (29×34×16 mm) ili drugi modul te dubine; 3. ako ni to ne stane: bežični daljinski na **jednu AA bateriju** (ne CR2032). **Dubinu kutije izmjeriti** (otvorena točka 5).
+- **Nulvodič u kutiji prekidača nije poznat** (otvorena točka 8). Većina modula ga treba; može se provući kroz postojeće cijevi.
+- **Glavni prekidač hall-switch-2** (hodnik, izlaz): gasi sva svjetla u stanu, uključujući kuhinjsku letvu i svjetla ormara. Ako prekida krug rasvjete, pametna stropna svjetla gube napajanje; zato se predlaže premostiti ga i postaviti tipku koja šalje "sve ugasi" (otvorena točka 7, provjeriti na licu mjesta).
+- **Tipkala uz krevete** (bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1): žica do modula svoje svjetiljke ako se svjetiljka napaja preko modula; ako su žarulje pametne, tipkalo ide na mali ulazni modul ili postaje bežični daljinski (otvorena točka 12).
+- **Rolete** (postojeći prekidači roleta, u stupcu upravljanje piše "roleta"; plus praonica prema el. projektu): električne rolete postaju pametne: modul iza svake tipke rolete ili novi motori (otvorena točka 9). Prema el. projektu motori su na krugovima rasvjete F1 (dnevni boravak) i F2 (sobe).
 - **Uklopne utičnice za living-floor-lamp-1, living-floor-lamp-2 i living-table-lamp-1 više nisu potrebne:** podne lampe PILSKOTT su pametne i trebaju stalni napon (postojeće utičnice bez radova). bedroom-socket-5 je nova obična utičnica (za bedroom-floor-lamp-1).
 - **Ormari:** svjetlo u ormaru spavaće sobe napaja se iz postojeće dvostruke utičnice iza ormara (bez novog izvoda); u praonici izvod laundry-cable-end-1 prema stolaru.
 - **Viseća lampa nad stolom** (living-pendant-1, postojeći stropni izvod) je IKEA PILSKOTT, pametna: stropni izvod treba stalni napon.
@@ -125,7 +125,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 
 - **CRI (Ra) ≥ 90** za sve, **≥ 95** za svjetiljke za slike (living-picture-light-1, -2, -3, hall-picture-light-1).
 - **Ambijent 2700 K**; stropna svjetla mogu biti 3000 K.
-- Žarulje GU10 u zidnim svjetiljkama: IKEA LEDARE 345 lm, 2700 K, 36° (i iznad stolova u dječjoj i gostinjskoj sobi), ili pametne GU10 (otvorena točka 8).
+- Žarulje GU10 u zidnim svjetiljkama: IKEA LEDARE 345 lm, 2700 K, 36° (i iznad stolova u dječjoj i gostinjskoj sobi), ili pametne GU10 (otvorena točka 12).
 - LED trake i profili: pametni driveri (Zigbee/Matter), napajanje iz utičnice.
 
 ## Ne bušiti još (7)
@@ -133,8 +133,8 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 - living-picture-light-1, living-picture-light-3: potvrditi stvarnu veličinu slika (bicikl, Canadair).
 - living-picture-light-2, hall-picture-light-1: slike još nisu odabrane.
 - laundry-cable-end-1: mjesto prema stolaru.
-- corridor-hub-1: mjesto Home Assistant Green još nije odlučeno (otvorena točka 7).
-- bedroom-bath-mirror-light-2: kako dovesti kabel (otvorena točka 10).
+- corridor-hub-1: mjesto Home Assistant Green još nije odlučeno (otvorena točka 11).
+- bedroom-bath-mirror-light-2: kako dovesti kabel (otvorena točka 14).
 
 ## Materijal zidova
 

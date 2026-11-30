@@ -1,45 +1,46 @@
 #!/usr/bin/env python3
-# Converts the model (Home.xml) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-11-30 18:50
+# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-11-30 21:40
 """Files for the electrician, in Croatian: the outlet list (Markdown + printable HTML for a PDF) and a schematic (plan with every
 new outlet and a proposed cable route, plus one elevation per wall with new points).
 Every point is an item CODE (AGENTS.md). Its position comes from the model, never from here: a new outlet or box is an invisible
 marker "<code>: outlet" (group "ELECTRICIAN"), an existing box is the as-built item "<code> – as built: …". This file only says
 what to do at each code: Croatian text, wall material, feeding socket, control, status, note.
 Distances along the wall are measured to the nearest room corner or opening edge, computed from the model.
-Usage (repo root): <venv>/bin/python 05-works/electrician.py 04-model/Hrneticka/Home.xml <issue number>
+Usage (repo root): <venv>/bin/python 05-works/electrician.py 04-model/Hrneticka.sh3d <version number, e.g. 27>
+The version and date go inside the files ("v27 (2026-12-02)"), never in the file names.
 Writes 05-works/Hrneticka-elektricar.md and ONE PDF 05-works/Hrneticka-elektricar.pdf (list, then the plan with routes, then the
 wall elevations). In-between files go to render/electrician/ (ignored). Needs headless Chrome and pdfunite (poppler)."""
-import sys, os, math, datetime, html, subprocess, re, xml.etree.ElementTree as ET
+import sys, os, math, datetime, html, subprocess, re, zipfile, xml.etree.ElementTree as ET
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon, Rectangle, Circle
 from matplotlib.backends.backend_pdf import PdfPages
 
-SRC, ISSUE = sys.argv[1], int(sys.argv[2]); TAG = f'izdanje-{ISSUE}'
+SRC, VER = sys.argv[1], int(sys.argv[2]); TAG = f'v{VER}'
 WK = os.path.abspath('render/electrician'); os.makedirs(WK, exist_ok=True); DOC = '05-works/Hrneticka-elektricar'
-root = ET.parse(SRC).getroot()
+root = ET.fromstring(zipfile.ZipFile(SRC).read('Home.xml')) if SRC.endswith('.sh3d') else ET.parse(SRC).getroot()  # read the .sh3d itself: never a stale copy
 CEIL = 280
-TODAY = datetime.date.today().strftime('%d. %m. %Y.')
-CHANGES = 'nove oznake točaka (tablica "Stare oznake → nove" na kraju popisa); mjesta i visine su ista kao u popisu v25'
+TODAY = datetime.date.today().isoformat(); VTXT = f'v{VER} ({TODAY})'
+CHANGES = 'nove oznake točaka (tablica "Stare oznake → nove" na kraju popisa) i engleski nazivi prostorija; mjesta i visine su ista kao u popisu v25'
 
 # ---- rooms: walls for the distance references. Main rooms come from the model's room outlines; the hall is split into its
 # parts (entrance, wardrobe niche, corridor, shelf niche) and the guest room's door wall and east wall are separate pieces.
-HR = {'Living room': ('living', 'Dnevni boravak i kuhinja (Living room)'), 'Bedroom': ('bedroom', 'Spavaća soba (Bedroom)'),
-      'Bedroom bathroom': ('bedroom-bath', 'Kupaonica uz spavaću sobu (Bedroom bathroom)'), 'Bathroom': ('bath', 'Kupaonica (Bathroom)'),
-      'Laundry': ('laundry', 'Praonica (Laundry)'), 'Kid room': ('kid', 'Dječja soba (Kid room)'), 'Guest room': ('guest', 'Gostinjska soba (Guest room)')}
+HR = {'Living room': ('living', 'Living room (dnevni boravak i kuhinja)'), 'Bedroom': ('bedroom', 'Bedroom (spavaća soba)'),
+      'Bedroom bathroom': ('bedroom-bath', 'Bedroom bathroom (kupaonica uz spavaću sobu)'), 'Bathroom': ('bath', 'Bathroom (kupaonica)'),
+      'Laundry': ('laundry', 'Laundry (praonica)'), 'Kid room': ('kid', 'Kid room (dječja soba)'), 'Guest room': ('guest', 'Guest room (gostinjska soba)')}
 ROOMS = {}
 for r in root.iter('room'):
     if r.get('name') in HR:
         xs = [float(p.get('x')) for p in r.findall('point')]; ys = [float(p.get('y')) for p in r.findall('point')]
         k, n = HR[r.get('name')]; ROOMS[k] = (n, min(xs), min(ys), max(xs), max(ys))
 ROOMS.update({  # parts of a room outline (wall segments, not item positions)
-    'hall': ('Hodnik – ulaz (Hall)', 41, 660, 613, 766),
-    'niche': ('Hodnik – niša za garderobu (Hall)', 41, 605, 223, 660),
-    'corridor': ('Hodnik prema sobama (Corridor)', 435, 766, 537, 1061),
-    'cniche': ('Hodnik prema sobama – niša s policama (Corridor)', 410, 945, 435, 1000),
-    'guestd': ('Gostinjska soba (Guest room)', 225, 1071.45, 445, 1348),   # wall face west of the guest-room door
-    'guestE': ('Gostinjska soba (Guest room)', 445, 1070.7, 537, 1348)})  # east wall: it starts at the door wall
+    'hall': ('Hall (hodnik – ulaz)', 41, 660, 613, 766),
+    'niche': ('Hall (hodnik – niša za garderobu)', 41, 605, 223, 660),
+    'corridor': ('Corridor (hodnik prema sobama)', 435, 766, 537, 1061),
+    'cniche': ('Corridor (niša s policama)', 410, 945, 435, 1000),
+    'guestd': ('Guest room (gostinjska soba)', 225, 1071.45, 445, 1348),   # wall face west of the guest-room door
+    'guestE': ('Guest room (gostinjska soba)', 445, 1070.7, 537, 1348)})  # east wall: it starts at the door wall
 SIDE = {'N': 'sjeverni zid', 'S': 'južni zid', 'E': 'istočni zid', 'W': 'zapadni zid'}
 CORNER = {('N', 0): 'SZ kuta', ('N', 1): 'SI kuta', ('S', 0): 'JZ kuta', ('S', 1): 'JI kuta',
           ('W', 0): 'SZ kuta', ('W', 1): 'JZ kuta', ('E', 0): 'SI kuta', ('E', 1): 'JI kuta'}
@@ -93,11 +94,11 @@ SOCK = {k: POS[k] + v for k, v in CIRC.items()}   # code: (x, y, height, circuit
 
 # ---- the points ---------------------------------------------------------------------------------------------------------------
 # code, old label (v25 and earlier), room part (for the wall references), type, wall (GK/AB/?), feed (socket code or circuit text),
-# control, status (ok/wait/exist), note. Control: "otvorena točka N" = open point N in 05-works/smart-home.md.
+# control, status (ok/wait/exist), note. Control: "otvorena točka N" = item N in OPEN-DECISIONS.md (same numbers in 05-works/smart-home.md).
 SRC_POINTS = [
-    ('bedroom-wall-light-1', '1', 'bedroom', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'bedroom-socket-4', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 8)', 'ok', 'sjeverno od vrata kupaonice uz spavaću sobu; kabel u šupljini GK zida, iznad vrata kupaonice, od utičnice iza ormara'),
-    ('bedroom-wall-light-2', '2', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, zasjenjena)', 'GK', 'bedroom-socket-1', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 8); tipkalo bedroom-button-1', 'ok', 'sjeverna strana kreveta, ravno iznad utičnice'),
-    ('bedroom-wall-light-3', '3', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, zasjenjena)', 'GK', 'bedroom-socket-2', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 8); tipkalo bedroom-button-2', 'ok', 'južna strana kreveta, ravno iznad utičnice'),
+    ('bedroom-wall-light-1', '1', 'bedroom', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'bedroom-socket-4', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12)', 'ok', 'sjeverno od vrata kupaonice uz spavaću sobu; kabel u šupljini GK zida, iznad vrata kupaonice, od utičnice iza ormara'),
+    ('bedroom-wall-light-2', '2', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, zasjenjena)', 'GK', 'bedroom-socket-1', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12); tipkalo bedroom-button-1', 'ok', 'sjeverna strana kreveta, ravno iznad utičnice'),
+    ('bedroom-wall-light-3', '3', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, zasjenjena)', 'GK', 'bedroom-socket-2', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12); tipkalo bedroom-button-2', 'ok', 'južna strana kreveta, ravno iznad utičnice'),
     ('bedroom-led-strip-1', '20', 'bedroom', 'napajanje LED trake i mjesto za driver (traka 160 cm na vrhu ormara, iza ruba)', '?', 'bedroom-socket-4', 'pametni LED driver (Zigbee/Matter)', 'ok', 'iznad ormara (vrh ormara 236); izvod skriven iza ruba'),
     ('bedroom-socket-5', 'L4', 'bedroom', 'nova utičnica (podna lampa PILSKOTT, pametna)', '?', 'bedroom-socket-2', 'bez prekidača (lampa je pametna)', 'ok', 'uz JI kut; od utičnice uz krevet (jug), oko kuta'),
     ('living-picture-light-1', '5', 'living', 'izvod za zidnu svjetiljku za sliku (nosač 18 cm), iznad slike bicikla', 'AB', 'living-socket-4', 'pametni driver ili modul', 'wait', 'visina ovisi o stvarnoj veličini slike'),
@@ -105,41 +106,41 @@ SRC_POINTS = [
     ('living-picture-light-2', '8', 'living', 'izvod za zidnu svjetiljku za sliku (nosač 18 cm)', 'AB', 'living-socket-6', 'pametni driver ili modul', 'wait', 'slika još nije odabrana'),
     ('living-picture-light-3', '9', 'living', 'izvod za zidnu svjetiljku za sliku 100 cm (kabel ide vodoravnom zidnom letvicom)', 'GK', 'living-socket-1', 'pametni driver ili modul', 'wait', 'izvod u gips-kartonu, 17 cm zapadno od spoja s betonom; visina ovisi o stvarnoj veličini slike'),
     ('living-led-strip-2', 'K', 'living', 'napajanje LED letvi ispod gornjih kuhinjskih elemenata i mjesto za driver', 'GK', 'living-socket-7', 'pametni LED driver', 'ok', 'unutar gornjeg elementa (dno elementa 150), ravno iznad utičnice'),
-    ('living-switch-1', 'DA', 'living', 'tipke scena gore/dolje + modul (dnevni boravak i kuhinja)', 'GK', 'F1 rasvjeta', 'stropna svjetla dnevnog boravka (otvorena točka 2)', 'exist', 'postojeća kutija prekidača uz vrata hodnika; dubina kutije (točka 1), nulvodič (točka 4)'),
-    ('hall-switch-2', 'MS', 'hall', 'glavni prekidač "sve ugasi" + tipke scena hodnika', '?', 'F2 rasvjeta', 'tipka šalje "sve ugasi" ili prekida krug (otvorena točka 3)', 'exist', 'postojeća kutija ispod razdjelnika (izmjenični prekidač hodnika)'),
+    ('living-switch-1', 'DA', 'living', 'tipke scena gore/dolje + modul (dnevni boravak i kuhinja)', 'GK', 'F1 rasvjeta', 'stropna svjetla dnevnog boravka (otvorena točka 6)', 'exist', 'postojeća kutija prekidača uz vrata hodnika; dubina kutije (točka 1), nulvodič (točka 4)'),
+    ('hall-switch-2', 'MS', 'hall', 'glavni prekidač "sve ugasi" + tipke scena hodnika', '?', 'F2 rasvjeta', 'tipka šalje "sve ugasi" ili prekida krug (otvorena točka 7)', 'exist', 'postojeća kutija ispod razdjelnika (izmjenični prekidač hodnika)'),
     ('hall-switch-1', 'HB', 'hall', 'tipke scena hodnika (drugo mjesto izmjeničnog prekidača)', '?', 'F2 rasvjeta', 'stropni spotovi hodnika i hodnika prema sobama', 'exist', 'postojeća kutija istočno od vrata spavaće sobe'),
     ('hall-picture-light-1', '18', 'hall', 'izvod za zidnu svjetiljku za sliku 45 cm (nosač 18 cm)', '?', 'bedroom-socket-3', 'pametni driver ili modul', 'wait', 'slika još nije odabrana; utičnica je s druge strane zida (spavaća soba); iza zida je instalacijsko okno'),
     ('hall-led-strip-1', '19', 'niche', 'napajanje LED trake (140 cm) i driver u gornjem ormariću', '?', 'bedroom-socket-4', 'pametni LED driver', 'ok', 'unutar gornjeg ormarića (190 – strop); utičnica u spavaćoj sobi iza ormara – trasu provjeriti na licu mjesta'),
     ('corridor-led-strip-1', '11', 'cniche', 'napajanje LED profila (5 × 58 cm) i mjesto za driver 24 V', '?', 'guest-socket-2', 'pametni LED driver', 'ok', 'na vrhu niše, iznad gornje police; od utičnice u gostinjskoj sobi uz vrata, kroz zid na kraju hodnika (61 cm)'),
     ('corridor-hub-1', 'HUB', 'cniche', 'utičnica + mrežna utičnica RJ45 za Home Assistant Green (kabel CAT6 od HD ormara)', '?', 'guest-socket-2', '–', 'wait', 'prijedlog A za otvorenu točku 7: u niši iznad gornje police (232), sredina stana; isti dovod kao corridor-led-strip-1'),
-    ('laundry-wall-light-1', '10', 'laundry', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'kid-socket-2', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 8); vlastite tipke laundry-switch-1', 'ok', 'utičnica dječje sobe je s druge strane GK zida'),
+    ('laundry-wall-light-1', '10', 'laundry', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'kid-socket-2', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12); vlastite tipke laundry-switch-1', 'ok', 'utičnica dječje sobe je s druge strane GK zida'),
     ('laundry-switch-1', 'S10', 'laundry', 'tipke praonice (strop + svjetiljka laundry-wall-light-1) + modul', '?', 'F1 rasvjeta', 'stropna svjetla praonice', 'exist', 'umjesto postojećeg prekidača'),
     ('laundry-cable-end-1', 'T', 'laundry', 'napajanje svjetla u ormaru (uključuje se otvaranjem vrata)', 'GK', 'laundry-socket-2', 'senzor vrata u svjetiljci', 'wait', 'točno mjesto prema stolaru; krug F18 je krug perilice (malo opterećenje, dopušteno)'),
-    ('kid-wall-light-1', '15', 'kid', 'izvod za zidnu svjetiljku (za čitanje, zasjenjena)', '?', 'kid-socket-1', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 8); tipkalo kid-button-1', 'ok', 'iznad uzglavlja; kabel vodoravno u zoni 15–45 cm iznad poda od utičnice uz vrata'),
-    ('kid-wall-light-2', '16', 'kid', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'AB', 'kid-socket-3', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 8)', 'ok', 'lijevo (sjeverno) od stola, iznad prekidača rolete'),
-    ('kid-wall-light-3', '17', 'kid', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'AB', 'kid-socket-3', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 8)', 'ok', 'desno (južno) od stola; ravno iznad dvostruke utičnice'),
+    ('kid-wall-light-1', '15', 'kid', 'izvod za zidnu svjetiljku (za čitanje, zasjenjena)', '?', 'kid-socket-1', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12); tipkalo kid-button-1', 'ok', 'iznad uzglavlja; kabel vodoravno u zoni 15–45 cm iznad poda od utičnice uz vrata'),
+    ('kid-wall-light-2', '16', 'kid', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'AB', 'kid-socket-3', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12)', 'ok', 'lijevo (sjeverno) od stola, iznad prekidača rolete'),
+    ('kid-wall-light-3', '17', 'kid', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'AB', 'kid-socket-3', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12)', 'ok', 'desno (južno) od stola; ravno iznad dvostruke utičnice'),
     ('kid-led-strip-1', '21', 'kid', 'napajanje LED trake i mjesto za driver (traka 150 cm na vrhu ormara, iza ruba)', 'GK', 'kid-socket-2', 'pametni LED driver', 'ok', 'iznad ormara (vrh ormara 236)'),
-    ('kid-switch-1', 'DC', 'kid', 'tipke scena gore/dolje + modul (dječja soba)', '?', 'F2 rasvjeta', 'stropna svjetla dječje sobe (otvorena točka 2)', 'exist', 'postojeća kutija uz vrata'),
+    ('kid-switch-1', 'DC', 'kid', 'tipke scena gore/dolje + modul (dječja soba)', '?', 'F2 rasvjeta', 'stropna svjetla dječje sobe (otvorena točka 6)', 'exist', 'postojeća kutija uz vrata'),
     ('kid-button-1', 'TC', 'kid', 'tipkalo uz krevet (kutija, žica do modula svjetiljke kid-wall-light-1)', '?', '–', 'ovisi o točki 8', 'ok', 'ispod svjetiljke kid-wall-light-1'),
-    ('guest-wall-light-1', '12', 'guest', 'izvod za zidnu svjetiljku (za čitanje, zasjenjena)', 'AB', 'guest-socket-3', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 8); tipkalo guest-button-1', 'ok', 'iznad kauča, točno nasuprot svjetiljke guest-wall-light-2'),
-    ('guest-wall-light-2', '13', 'guestE', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', '?', 'guest-socket-1', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 8)', 'ok', 'na sredini između otvorenog krila vrata i stola; stara točka 14 je ukinuta'),
+    ('guest-wall-light-1', '12', 'guest', 'izvod za zidnu svjetiljku (za čitanje, zasjenjena)', 'AB', 'guest-socket-3', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12); tipkalo guest-button-1', 'ok', 'iznad kauča, točno nasuprot svjetiljke guest-wall-light-2'),
+    ('guest-wall-light-2', '13', 'guestE', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', '?', 'guest-socket-1', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12)', 'ok', 'na sredini između otvorenog krila vrata i stola; stara točka 14 je ukinuta'),
     ('guest-button-1', 'TD', 'guest', 'tipkalo uz krevet (kutija, žica do modula svjetiljke guest-wall-light-1)', 'AB', '–', 'ovisi o točki 8', 'ok', 'ispod svjetiljke guest-wall-light-1'),
-    ('guest-switch-2', 'DD', 'guestd', 'tipke scena gore/dolje + modul (gostinjska soba)', '?', 'F2 rasvjeta', 'stropno svjetlo gostinjske sobe (otvorena točka 2)', 'exist', 'postojeća kutija uz vrata'),
+    ('guest-switch-2', 'DD', 'guestd', 'tipke scena gore/dolje + modul (gostinjska soba)', '?', 'F2 rasvjeta', 'stropno svjetlo gostinjske sobe (otvorena točka 6)', 'exist', 'postojeća kutija uz vrata'),
     ('bedroom-button-1', 'TB1', 'bedroom', 'tipkalo uz krevet (kutija, žica do modula svjetiljke bedroom-wall-light-2)', 'GK', '–', 'ovisi o točki 8', 'ok', 'iznad postojeće utičnice uz krevet'),
     ('bedroom-button-2', 'TB2', 'bedroom', 'tipkalo uz krevet (kutija, žica do modula svjetiljke bedroom-wall-light-3)', 'GK', '–', 'ovisi o točki 8', 'ok', 'iznad postojeće utičnice uz krevet'),
-    ('bedroom-switch-2', 'DB', 'bedroom', 'tipke scena gore/dolje + modul (spavaća soba)', '?', 'F2 rasvjeta', 'stropno svjetlo spavaće sobe (otvorena točka 2)', 'exist', 'postojeća kutija uz vrata'),
+    ('bedroom-switch-2', 'DB', 'bedroom', 'tipke scena gore/dolje + modul (spavaća soba)', '?', 'F2 rasvjeta', 'stropno svjetlo spavaće sobe (otvorena točka 6)', 'exist', 'postojeća kutija uz vrata'),
     ('bedroom-switch-3', 'KU1', 'bedroom', 'tipke kupaonice uz spavaću sobu + modul (strop + ogledalo bedroom-bath-mirror-light-1)', 'GK', 'F3 rasvjeta kupaonica', 'modul uključuje obične svjetiljke', 'exist', 'postojeći prekidač južno od vrata kupaonice uz spavaću sobu'),
     ('bedroom-bath-mirror-light-1', 'M1', 'bedroom-bath', 'postojeći izvod za ogledalo sa svjetlom – bez radova', 'GK', 'F3 rasvjeta kupaonica', 'preko bedroom-switch-3', 'exist', 'zapadno ogledalo 70×70 ga pokriva; driver iza ogledala'),
-    ('bedroom-bath-mirror-light-2', 'M1b', 'bedroom-bath', 'izvod za istočno ogledalo 70×70 (svjetlosni rub)', 'GK', 'F3 rasvjeta kupaonica', 'preko bedroom-switch-3', 'wait', 'kabel od bedroom-bath-mirror-light-1 – kroz pločice ili drukčije (otvorena točka 10)'),
+    ('bedroom-bath-mirror-light-2', 'M1b', 'bedroom-bath', 'izvod za istočno ogledalo 70×70 (svjetlosni rub)', 'GK', 'F3 rasvjeta kupaonica', 'preko bedroom-switch-3', 'wait', 'kabel od bedroom-bath-mirror-light-1 – kroz pločice ili drukčije (otvorena točka 14)'),
     ('bath-switch-1', 'KU2', 'bath', 'tipke kupaonice + modul (strop + ogledalo bath-mirror-light-1)', '?', 'F3 rasvjeta kupaonica', 'modul uključuje obične svjetiljke', 'exist', 'postojeći prekidač sjeverno od umivaonika'),
     ('bath-mirror-light-1', 'M2', 'bath', 'izvod za ogledalo sa svjetlosnim rubom (driver iza ogledala)', '?', 'F3 rasvjeta kupaonica', 'preko bath-switch-1', 'ok', 'ogledalo 70×70 ga pokriva; provjeriti postoji li već izvod (el. projekt)'),
-    ('living-switch-3', 'R1', 'living', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 5)', '?', 'F1 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
-    ('living-switch-4', 'R2', 'living', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 5)', '?', 'F1 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
-    ('living-switch-2', 'R3', 'living', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 5)', '?', 'F1 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
-    ('bedroom-switch-1', 'R4', 'bedroom', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 5)', '?', 'F2 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
-    ('kid-switch-2', 'R5', 'kid', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 5)', '?', 'F2 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
-    ('kid-switch-3', 'R6', 'kid', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 5)', '?', 'F2 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
-    ('guest-switch-1', 'R7', 'guest', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 5)', '?', 'F2 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
+    ('living-switch-3', 'R1', 'living', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 9)', '?', 'F1 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
+    ('living-switch-4', 'R2', 'living', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 9)', '?', 'F1 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
+    ('living-switch-2', 'R3', 'living', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 9)', '?', 'F1 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
+    ('bedroom-switch-1', 'R4', 'bedroom', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 9)', '?', 'F2 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
+    ('kid-switch-2', 'R5', 'kid', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 9)', '?', 'F2 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
+    ('kid-switch-3', 'R6', 'kid', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 9)', '?', 'F2 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
+    ('guest-switch-1', 'R7', 'guest', 'tipke rolete + modul za roletu (ili novi motor, otvorena točka 9)', '?', 'F2 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
 ]
 def side_of(room, x, y):
     _, x0, y0, x1, y1 = ROOMS[room]
@@ -163,8 +164,8 @@ def is_box(code): return re.search(r'-(switch|button|hub)-', code) is not None
 def status(p): return {'ok': '**BUŠITI**', 'wait': '**NE BUŠITI – čeka potvrdu**', 'exist': 'POSTOJEĆE (bez bušenja)'}[p[9]]
 groups = {}
 for p in POINTS: groups.setdefault(ROOMS[p[1]][0], []).append(p)
-md = [f'# Popis izvoda – rasvjeta i pametna kuća (izdanje {ISSUE}, {TODAY})', '',
-      f'**Izdanje {ISSUE}** zamjenjuje sve ranije popise (zadnji: v25, 29. 11. 2026.). Promjene: {CHANGES}.', '',
+md = [f'# Popis izvoda – rasvjeta i pametna kuća, {VTXT}', '',
+      f'**{VTXT}** zamjenjuje sve ranije popise (v25 od 2026-11-29 i "izdanje 1" od 2026-11-30). Promjene: {CHANGES}.', '',
       '**Oznake:** svaka točka ima oznaku prostorija-što-broj, npr. `kid-wall-light-2` = dječja soba (kid), zidna svjetiljka (wall light), druga. Prostorije: living = dnevni boravak, hall = hodnik, corridor = hodnik prema sobama, bedroom = spavaća soba, bedroom-bath = kupaonica uz spavaću sobu, bath = kupaonica, laundry = praonica, kid = dječja soba, guest = gostinjska soba. Broj se nikad ne mijenja; ukinuta točka ostaje u tablici kao ukinuta. Strana zida je uvijek napisana riječima (sjeverni, južni, istočni, zapadni zid).', '',
       'Stan Hrnetička. Novi izvodi za zidnu i skrivenu rasvjetu, kutije za module pametne kuće (tipke scena, glavni prekidač, rolete), '
       'tipkala uz krevete i mjesto za Home Assistant Green. Strane svijeta prema tlocrtu (gore = sjever). Mjere u cm; visina = sredina '
@@ -190,12 +191,12 @@ md += ['## Pametna kuća: moduli, tipke i glavni prekidač', '',
        '- **Tipke scena u svakoj sobi:** jedna tipka gore, jedna dolje (ugasi → ambijent → više svjetla → sve na maksimum; držanje = prigušivanje). '
        'Postojeće kutije prekidača (status POSTOJEĆE) dobivaju tipke i module.',
        '- **Redoslijed rješenja za tipke:** 1. Shelly modul iza postojeće tipke ako je kutija dovoljno duboka; 2. ako je kutija 40 mm: Shelly Mini (29×34×16 mm) ili drugi modul te dubine; '
-       '3. ako ni to ne stane: bežični daljinski na **jednu AA bateriju** (ne CR2032). **Dubinu kutije izmjeriti** (otvorena točka 1).',
-       '- **Nulvodič u kutiji prekidača nije poznat** (otvorena točka 4). Većina modula ga treba; može se provući kroz postojeće cijevi.',
+       '3. ako ni to ne stane: bežični daljinski na **jednu AA bateriju** (ne CR2032). **Dubinu kutije izmjeriti** (otvorena točka 5).',
+       '- **Nulvodič u kutiji prekidača nije poznat** (otvorena točka 8). Većina modula ga treba; može se provući kroz postojeće cijevi.',
        '- **Glavni prekidač hall-switch-2** (hodnik, izlaz): gasi sva svjetla u stanu, uključujući kuhinjsku letvu i svjetla ormara. Ako prekida krug rasvjete, '
-       'pametna stropna svjetla gube napajanje; zato se predlaže premostiti ga i postaviti tipku koja šalje "sve ugasi" (otvorena točka 3, provjeriti na licu mjesta).',
-       '- **Tipkala uz krevete** (bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1): žica do modula svoje svjetiljke ako se svjetiljka napaja preko modula; ako su žarulje pametne, tipkalo ide na mali ulazni modul ili postaje bežični daljinski (otvorena točka 8).',
-       '- **Rolete** (postojeći prekidači roleta, u stupcu upravljanje piše "roleta"; plus praonica prema el. projektu): električne rolete postaju pametne: modul iza svake tipke rolete ili novi motori (otvorena točka 5). '
+       'pametna stropna svjetla gube napajanje; zato se predlaže premostiti ga i postaviti tipku koja šalje "sve ugasi" (otvorena točka 7, provjeriti na licu mjesta).',
+       '- **Tipkala uz krevete** (bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1): žica do modula svoje svjetiljke ako se svjetiljka napaja preko modula; ako su žarulje pametne, tipkalo ide na mali ulazni modul ili postaje bežični daljinski (otvorena točka 12).',
+       '- **Rolete** (postojeći prekidači roleta, u stupcu upravljanje piše "roleta"; plus praonica prema el. projektu): električne rolete postaju pametne: modul iza svake tipke rolete ili novi motori (otvorena točka 9). '
        'Prema el. projektu motori su na krugovima rasvjete F1 (dnevni boravak) i F2 (sobe).',
        '- **Uklopne utičnice za living-floor-lamp-1, living-floor-lamp-2 i living-table-lamp-1 više nisu potrebne:** podne lampe PILSKOTT su pametne i trebaju stalni napon (postojeće utičnice bez radova). bedroom-socket-5 je nova obična utičnica (za bedroom-floor-lamp-1).',
        '- **Ormari:** svjetlo u ormaru spavaće sobe napaja se iz postojeće dvostruke utičnice iza ormara (bez novog izvoda); u praonici izvod laundry-cable-end-1 prema stolaru.',
@@ -203,12 +204,12 @@ md += ['## Pametna kuća: moduli, tipke i glavni prekidač', '',
        '## Rasvjetna tijela', '',
        '- **CRI (Ra) ≥ 90** za sve, **≥ 95** za svjetiljke za slike (living-picture-light-1, -2, -3, hall-picture-light-1).',
        '- **Ambijent 2700 K**; stropna svjetla mogu biti 3000 K.',
-       '- Žarulje GU10 u zidnim svjetiljkama: IKEA LEDARE 345 lm, 2700 K, 36° (i iznad stolova u dječjoj i gostinjskoj sobi), ili pametne GU10 (otvorena točka 8).',
+       '- Žarulje GU10 u zidnim svjetiljkama: IKEA LEDARE 345 lm, 2700 K, 36° (i iznad stolova u dječjoj i gostinjskoj sobi), ili pametne GU10 (otvorena točka 12).',
        '- LED trake i profili: pametni driveri (Zigbee/Matter), napajanje iz utičnice.', '',
        f'## Ne bušiti još ({nwait})', '',
        '- living-picture-light-1, living-picture-light-3: potvrditi stvarnu veličinu slika (bicikl, Canadair).', '- living-picture-light-2, hall-picture-light-1: slike još nisu odabrane.',
-       '- laundry-cable-end-1: mjesto prema stolaru.', '- corridor-hub-1: mjesto Home Assistant Green još nije odlučeno (otvorena točka 7).',
-       '- bedroom-bath-mirror-light-2: kako dovesti kabel (otvorena točka 10).', '',
+       '- laundry-cable-end-1: mjesto prema stolaru.', '- corridor-hub-1: mjesto Home Assistant Green još nije odlučeno (otvorena točka 11).',
+       '- bedroom-bath-mirror-light-2: kako dovesti kabel (otvorena točka 14).', '',
        '## Materijal zidova', '',
        'Iz arhitektonskog nacrta 1:50: šrafirani zidovi su AB (pročelja, zid prema susjednom stanu u gostinjskoj sobi); zidovi s oznakom GK10/GK12 su gips-karton '
        '(spavaća soba – kuhinja, praonica – hodnik, praonica – dječja soba, zapadni dio južnog zida dnevnog boravka). '
@@ -281,7 +282,7 @@ ax.set_xlim(20, 1490); ax.set_ylim(1380, 280); ax.set_aspect('equal'); ax.axis('
 ax.plot([40, 140], [1370, 1370], color='k', lw=2); ax.text(90, 1362, '1 m', ha='center', fontsize=8)
 ax.annotate('S', xy=(1440, 300), xytext=(1440, 360), ha='center', fontsize=12, weight='bold', arrowprops=dict(arrowstyle='-|>', color='k'))
 lg = fig_plan.add_axes([0.73, 0.06, 0.26, 0.88]); lg.axis('off')
-txt = [(f'Hrnetička – izvodi za rasvjetu i pametnu kuću', 11, 'bold'), (f'izdanje {ISSUE}, {TODAY}', 9, 'normal'), ('', 6, 'normal'),
+txt = [(f'Hrnetička – izvodi za rasvjetu i pametnu kuću', 11, 'bold'), (VTXT, 9, 'normal'), ('', 6, 'normal'),
        ('Trasa u zidu (pogledi zidova na sljedećim stranicama):', 9, 'bold')]
 y = 0.98
 for t, s, w in txt: lg.text(0, y, t, fontsize=s, weight=w, va='top'); y -= 0.028 if s > 6 else 0.012
@@ -345,7 +346,7 @@ keys = sorted(walls, key=lambda k: (ORDER.index(k[0]), 'NESW'.index(k[1])))
 figs = []
 for i in range(0, len(keys), 6):
     f, axs = plt.subplots(3, 2, figsize=(16.5, 11.7)); f.subplots_adjust(left=0.02, right=0.98, top=0.94, bottom=0.03, hspace=0.25, wspace=0.05)
-    f.suptitle(f'Hrnetička – pogledi zidova s novim izvodima (izdanje {ISSUE}, {TODAY}); trasa od utičnice (⊥); plavo gips-karton, crveno beton, ljubičasto provjeriti; mjere u cm od gotovog poda', fontsize=10, x=0.02, ha='left')
+    f.suptitle(f'Hrnetička – pogledi zidova s novim izvodima {VTXT}; trasa od utičnice (⊥); plavo gips-karton, crveno beton, ljubičasto provjeriti; mjere u cm od gotovog poda', fontsize=10, x=0.02, ha='left')
     for j, axx in enumerate(axs.flat):
         if i + j < len(keys): elevation(axx, keys[i + j][0], keys[i + j][1], walls[keys[i + j]])
         else: axx.axis('off')

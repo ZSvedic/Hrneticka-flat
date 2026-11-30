@@ -1,5 +1,7 @@
 # Hrnetička light points
 
+**Version:** v26 (2026-11-30)
+
 **Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
 - Codes: `room-what-number`; old labels (1–21, A16, D, K, M1 …) in `old-codes.md`.
@@ -29,7 +31,7 @@
 | living-table-lamp-1 | table lamp on the side table | lamp + smart bulb | living-switch-1 / ambient | decided | always-on socket |
 | living-table-lamp-2 | lamp in the model | – | render: ambient | model only | not in any plan; check what it is |
 | **Hall** | | | | | |
-| hall-spot-1 … -5 | ceiling spots (as built) | GU10, smart bulb or plain + module (open point 8) | hall-switch-1, -2 / ceiling | decided | no change |
+| hall-spot-1 … -5 | ceiling spots (as built) | GU10, smart bulb or plain + module (open point 12) | hall-switch-1, -2 / ceiling | decided | no change |
 | hall-picture-light-1 | over the vertical artwork at the T | picture light 45 | hall-switch-1, -2 / ambient | **waits: artwork not chosen** | artwork assumed 90×140; replaces two lights by the front door |
 | hall-led-strip-1 | bar hidden behind the front of the top cabinet in the wardrobe niche | LED bar 140, 300 lm/m, 2700 K | hall-switch-1, -2 / ambient | decided | feed route from the bedroom to check on site |
 | **Corridor** | | | | | |
@@ -45,7 +47,7 @@
 | **Bedroom bathroom** | | | | | |
 | bedroom-bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | bedroom-switch-3 / ceiling | decided | |
 | bedroom-bath-mirror-light-1 | west mirror on the existing mirror outlet | mirror 70×70 with LED border, about 1,000 lm, 2700 K | bedroom-switch-3 / ambient | decided | |
-| bedroom-bath-mirror-light-2 | east mirror | as -1 | bedroom-switch-3 / ambient | **waits: open point 10** | how the feed gets there (`smart-home.md`) |
+| bedroom-bath-mirror-light-2 | east mirror | as -1 | bedroom-switch-3 / ambient | **waits: open point 14** | how the feed gets there (`smart-home.md`) |
 | **Bathroom** | | | | | |
 | bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | bath-switch-1 / ceiling | decided | |
 | bath-mirror-light-1 | mirror over the basin | mirror 70×70 with LED border, about 1,000 lm, 2700 K | bath-switch-1 / ambient | decided | |
@@ -72,5 +74,5 @@
 - No socket is switched: the PILSKOTT lamps are smart and need constant power.
 
 ## Open
-- Smart-home open points 1–10: `smart-home.md`.
+- Smart-home open points 5–14: `smart-home.md`.
 - Picture lights wait for the real pictures; the dining pendant waits for Zel (above).
