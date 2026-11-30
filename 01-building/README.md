@@ -31,7 +31,7 @@ The building as designed. Site photos (`02-as-built`) beat these; these beat old
 - **Bathroom door:** north wall, from the hall, 70 wide (plans: east wall).
 - **Living → terrace door:** 300×240, two panels (plan: three).
 - **Light points:** the count differs from the plan (`02-as-built/as-built.md`), but the Living room points (kitchen, living, dining) match; check the plan before asking for a site measurement.
-- **Switch boxes:** neutral not specified (Mapa III p. 22). `05-works/smart-home.md`, point 4.
+- **Switch boxes:** neutral not specified (Mapa III p. 22). `OPEN-DECISIONS.md` item 8.
 
 ## Coordinates (tool data: PDF points → model cm, y south; anchor = Living room NE inner corner 1464.71, 305.88)
 - Architect plan PDF: `pt_x = 843.6 + (x − 1464.71)·0.56693`, `pt_y = 207.7 + (y − 305.88)·0.56693` (rechecked on the cropped PDF 2026-11-30).

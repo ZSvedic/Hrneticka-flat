@@ -24,3 +24,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-11-30: the private-docs link is local only
 - The committed symlink `private-building-docs` pointed to a folder that doesn't exist on GitHub; the Pages build failed on it from the 01-building cleanup until now (the site showed the older state). The link is now in `.gitignore`: it still works on Zel's Mac, and the site builds again.
+
+## 2026-11-30 (evening): versions inside files, one open-point numbering
+- README: neutral-wire reference now points to `OPEN-DECISIONS.md` item 8 (smart-home open points renumbered 1–10 → 5–14, same as OPEN-DECISIONS).
