@@ -11,3 +11,6 @@ private/
 07-blender/lights.json
 __pycache__/
 .claude/
+
+# local link to the private building documents (a dangling link breaks the Pages build)
+01-building/private-building-docs
