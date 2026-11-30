@@ -13,8 +13,8 @@
 | Bedroom | 98 | 29 | 156 | 3663 |
 | Hall entrance part | 70 | 21 | 334 | 355 |
 | Corridor to the rooms | 76 | 23 | 335 | 1271 |
-| Sara | 107 | 32 | 210 | 6329 |
-| Sara desk | 448 | 134 | 601 | 7179 |
+| Kid room | 107 | 32 | 210 | 6329 |
+| Kid room desk | 448 | 134 | 601 | 7179 |
 | Guest room | 71 | 21 | 141 | 4099 |
 | Guest room desk | 47 | 14 | 236 | 4228 |
 | Laundry | 61 | 18 | 411 | 1821 |

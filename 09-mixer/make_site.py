@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
+# Converts groups.json and the render set into index.html (the site landing page), last modified by Opus 5.5 on 2026-11-30 18:25
 """Writes index.html (the GitHub Pages landing page) for one render set from 07-blender/groups.json and 08-renders/*-<tag>*.
-Usage (repo root): python3 09-mixer/make_site.py v25   (the tag of the render set; the plan is the latest 04-model plan)"""
+Usage (repo root): python3 09-mixer/make_site.py v25   (the tag of the render set; the plan is the current 04-model plan)"""
 import sys, os, json, html, datetime, glob
 TAG = sys.argv[1]; R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 cfg = json.load(open(os.path.join(R, '07-blender', 'groups.json')))
@@ -23,9 +24,8 @@ for v, vc in cfg['views'].items():
 pre = ''.join('<li><strong>%s</strong>: %s</li>' % (html.escape(p['id']), html.escape(p['label'])) for p in cfg['presets'])
 grp = ''.join('<li>%s</li>' % html.escape(g['label']) for g in cfg['groups'])
 hero = B + 'compare-%s_19-living-from-sofa-corner.jpg' % TAG
-plan = sorted(glob.glob(os.path.join(R, '04-model', 'Hrneticka-v*-plan.png')), key=lambda p: int(p.split('-v')[-1].split('-')[0]))
-plan = os.path.relpath(plan[-1], R) if plan else '04-model/'
-PTAG = plan.split('Hrneticka-')[-1].split('-plan')[0]
+plan = '04-model/Hrneticka-plan.png'                # the current model's plan (the model has no version number since 2026-11-30)
+PTAG = 'current model'
 d = cfg['day']
 ALT = {'lighting-expert': 'Lighting expert: critique of this design, with its changes', 'lighting-expert-blank': 'Lighting expert from scratch: only the light points of the electrical plan, no knowledge of the owner\'s design'}
 alts = ''

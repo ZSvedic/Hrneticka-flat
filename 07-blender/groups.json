@@ -153,7 +153,7 @@
  "groups": [
   {
    "id": "ambient",
-   "label": "1 Ambient: wall lights, picture lights, TV pucks and shelf up-light, wardrobe-top up-lights, kitchen bar, dining pendant, floor/table lamps, hall bar, niche, laundry wall light, bathroom mirror border lights (v25) (dimmed per area: living + kitchen + hall, bedroom, Sara, guest room; the laundry light has its own switch)",
+   "label": "1 Ambient: wall lights, picture lights, TV pucks and shelf up-light, wardrobe-top up-lights, kitchen bar, dining pendant, floor/table lamps, hall bar, niche, laundry wall light, bathroom mirror border lights (v25) (dimmed per area: living + kitchen + hall, bedroom, Kid room, guest room; the laundry light has its own switch)",
    "members": [
     "wall",
     "artE",
@@ -247,7 +247,7 @@
    822,
    950
   ],
-  "sara": [
+  "kid": [
    547,
    962,
    822,
@@ -322,38 +322,38 @@
     "outside"
    ]
   },
-  "11-sara": {
-   "area": "Sara, guest room, laundry",
+  "11-kid-room": {
+   "area": "Kid room, guest room, laundry",
    "rooms": [
-    "sara",
+    "kid",
     "outside",
     "corridor"
    ]
   },
-  "28-sara-from-south-door": {
-   "area": "Sara, guest room, laundry",
+  "28-kid-room-from-south-door": {
+   "area": "Kid room, guest room, laundry",
    "rooms": [
-    "sara",
+    "kid",
     "corridor",
     "outside"
    ]
   },
   "18-guest-room-desk-wall": {
-   "area": "Sara, guest room, laundry",
+   "area": "Kid room, guest room, laundry",
    "rooms": [
     "guest",
     "outside"
    ]
   },
   "25-laundry-from-door": {
-   "area": "Sara, guest room, laundry",
+   "area": "Kid room, guest room, laundry",
    "rooms": [
     "laundry",
     "outside"
    ]
   },
   "26-laundry-from-terrace-door": {
-   "area": "Sara, guest room, laundry",
+   "area": "Kid room, guest room, laundry",
    "rooms": [
     "laundry",
     "corridor",
@@ -377,7 +377,7 @@
     "bathroom",
     "guest",
     "laundry",
-    "sara"
+    "kid"
    ]
   },
   "22-hall-from-guest-room": {
@@ -388,7 +388,7 @@
     "bathroom",
     "guest",
     "laundry",
-    "sara",
+    "kid",
     "bedroom"
    ]
   },
