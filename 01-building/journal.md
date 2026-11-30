@@ -21,3 +21,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-11-30: codes and canonical names (plan v3.1)
 - README: table "Architect's name → canonical name" (Spavaća soba 3 → Kid room, Kupaonica 2 → Bedroom bathroom, Praonica → Laundry, Terasa 9/10 → Terrace/Balcony, …). "Guest bathroom" → Bathroom.
 - Coordinate formulas kept: they map PDF points to model cm (tool data, not item positions).
+
+## 2026-11-30: the private-docs link is local only
+- The committed symlink `private-building-docs` pointed to a folder that doesn't exist on GitHub; the Pages build failed on it from the 01-building cleanup until now (the site showed the older state). The link is now in `.gitignore`: it still works on Zel's Mac, and the site builds again.
