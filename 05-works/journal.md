@@ -28,3 +28,10 @@ History moved from `smart-home.md` (2026-11-29):
 - `smart-home.md` open points renumbered 1–10 → 5–14, the same numbers as `OPEN-DECISIONS.md`; references in `light-points.md`, `electrician.py` ("otvorena točka N") and the shopping list follow.
 - GU10 count from the model: 9 wall lights × 2 = 18 (the four reading lights are modelled up/down), 14 if they become Explore Long (1 bulb, OPEN-DECISIONS item 4 A); plus 13 ceiling spots. Device rows 13–14 now say so.
 - Version line v26 on `light-points.md` and `smart-home.md`.
+
+## 2026-11-30 (late): open point 12 decided B
+- Zel: wall lights = **B, plain LEDARE + module**. Per item 12's own text the 13 ceiling spots follow (plain bulbs, one Dimmer Gen4 per circuit: hall-switch-1 box for Hall + Corridor, laundry-switch-1 box). Bed buttons wire to their light's dimmer.
+- LEDARE isn't on IKEA Croatia; SOLHETTA GU10 345 lm dimmable (2.5 W, 2700 K, 2.49 €) is the local equivalent. Beam angle not published; renders still assume LEDARE 36°.
+- To check on a sample: Dimmer Gen4 minimum load with 2 × 2.5 W per light.
+- Electrician files v27: control column now "Shelly Dimmer Gen4 uz svjetiljku ili utičnicu"; positions identical to v26. smart-home and light-points v27.
+- Item 4 (reading lights): Zel searches again on 2026-12-01.

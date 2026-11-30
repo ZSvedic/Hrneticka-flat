@@ -1,6 +1,6 @@
 # Hrnetička smart home: decisions, open points, rooms, devices
 
-**Version:** v26 (2026-11-30)
+**Version:** v27 (2026-11-30)
 
 Zel's decisions of 2026-11-29. Codes (`room-what-number`): `light-points.md`; old labels (DA, MS, R1, 16 …): `old-codes.md`. Positions are in the model (`04-model/Hrneticka.sh3d`) and the electrician files (`Hrneticka-elektricar.md/.pdf`). "Plan" = electrical project `Mapa III_Elektrotehnički projekt.pdf` (Drive, Building-docs; see `01-building`), p. 56 (flat plan, circuit number at every point) and p. 62 (board +RS2).
 
@@ -72,11 +72,7 @@ Numbered as in `OPEN-DECISIONS.md` (5–14).
    - **A:** in the Corridor shelf niche above the top shelf (corridor-hub-1; same feed as corridor-led-strip-1; about 6 m CAT6 from the HD box);
    - **B:** in or beside the HD box in the Hall (network there, less central);
    - **C:** another Corridor wall with a new socket and data point.
-12. **How the wall lights become smart** (wall lights fed from sockets are no longer wired to the door switch boxes):
-   - **A:** smart GU10 bulbs in every wall light (2700 K, CRI ≥ 90 still to be found), door modules send button presses only;
-   - **B:** plain LEDARE bulbs, with a small module (e.g. Shelly Dimmer Gen4) at each wall light or its feeding socket.
-
-   The bed buttons (bedroom-button-1, -2, kid-button-1, guest-button-1) follow: with B they are wired to their light's module; with A they need an input module or become battery remotes. The same choice applies to the 13 GU10 ceiling spots (Hall, Corridor, Laundry): smart bulbs, or plain bulbs behind one dimmer module per switch.
+12. **How the wall lights become smart: DECIDED B (Zel, 2026-11-30).** Plain dimmable GU10 bulbs (LEDARE; at IKEA Croatia now SOLHETTA 345 lm dimmable) with a Shelly Dimmer Gen4 at each wall light or its feeding socket. The bed buttons (bedroom-button-1, -2, kid-button-1, guest-button-1) are wired to their light's dimmer. The 13 GU10 ceiling spots follow: plain bulbs behind one Dimmer Gen4 per circuit (hall-switch-1 box for Hall + Corridor, laundry-switch-1 box for Laundry). Still to check on a sample: the dimmer's minimum load with 2 × 2.5 W (smart-home section 2: under 20 W it needs a bypass without a neutral).
 13. **No single-AA remote found.** For switch option 3:
    - **A:** IKEA RODRET (1× AAA, rechargeable LADDA);
    - **B:** battery-free kinetic switches (EnOcean or Zigbee Green Power, e.g. Friends of Hue);
@@ -101,7 +97,7 @@ All boxes exist (as-built switches from the site photos). "Buttons" = momentary 
 | bedroom-button-1, -2 | Bedroom, one at each bed side | from bedroom-wall-light-2 / -3 | one button each | input of that light's module (12) | own bedside light on/off, hold dims |
 | bedroom-switch-3 | Bedroom, south of the Bedroom-bathroom door | F3 | up, down | **switches plain lamps**, two channels: bedroom-bath-ceiling-light-1; bedroom-bath-mirror-light-1, -2 | Bedroom-bathroom scenes |
 | bath-switch-1 | Bathroom, north of the basin | F3 | up, down | **switches plain lamps**, two channels: bath-ceiling-light-1; bath-mirror-light-1 | Bathroom scenes |
-| laundry-switch-1 | Laundry, by the door | F1 | up, down | buttons only (smart spots and laundry-wall-light-1), or dimmer for plain spots (12) | Laundry scenes |
+| laundry-switch-1 | Laundry, by the door | F1 | up, down | buttons only (smart spots and laundry-wall-light-1), Dimmer Gen4 for the plain spots (12 B) | Laundry scenes |
 | kid-switch-1 | Kid room, by the door | F2 | up, down | buttons only | Kid-room scenes |
 | kid-switch-2, -3 | Kid room, by the two terrace doors | F2 | shutter up/down | shutter modules (9) | Kid-room terrace doors |
 | kid-button-1 | Kid room, under kid-wall-light-1 | from kid-wall-light-1 | one button | input of that light's module (12) | reading light |
@@ -114,7 +110,7 @@ All boxes exist (as-built switches from the site photos). "Buttons" = momentary 
 
 ## 5 Rooms: lights, feed, protocol, control, scenes
 
-- Protocol: "Zigbee" = IKEA or other Zigbee lamp via DIRIGERA or a dongle (10); "Shelly" = Shelly Gen4 module (Matter over Wi-Fi, or Zigbee); "12" = smart bulb or plain bulb + Shelly module (open point 16).
+- Protocol: "Zigbee" = IKEA or other Zigbee lamp via DIRIGERA or a dongle (10); "Shelly" = Shelly Gen4 module (Matter over Wi-Fi, or Zigbee); "12" = plain GU10 bulb + Shelly Dimmer Gen4 (open point 12, decided B).
 - Scenes: S1 ambient, its level follows outdoor brightness (lower when dark outside, higher at dusk or on dull days; tune in Home Assistant); S2 more light; S3 all at 100 %; Off. Percentages are starting values.
 
 **Living room** (living-switch-1)
@@ -197,15 +193,15 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 9 | Shelly 2PM Gen4 in shutter mode, one per shutter motor | about 14 (plan: 14 outlets) | shutters | [9] [5] [8] |
 | 10 | **or** new smart shutter motors | about 14 | shutters | [9] |
 | 11 | Smart ceiling lamps or smart E27 bulbs, 2700–3000 K | 7 (Living room 3, Bedroom 1, Kid room 2, Guest room 1) | room ceiling lights | – |
-| 12 | Smart GU10 bulbs 2700 K, CRI ≥ 90, **or** plain LEDARE + module | 13 (Hall 5, Corridor 2, Laundry 6) | ceiling spots | [12] |
-| 13 | Smart GU10 bulbs 2700 K, CRI ≥ 90 | 18 (up/down: bedroom-wall-light-1, laundry-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3 × 2; shielded: bedroom-wall-light-2, -3, guest-wall-light-1, kid-wall-light-1 × 2); 14 if the reading lights are Explore Long (1 bulb, `OPEN-DECISIONS.md` item 4 A) | wall lights | [12] A, [4] |
-| 14 | **or** plain LEDARE GU10 (345 lm, 36°) + Shelly Dimmer Gen4 per light | 18 (or 14) bulbs + 9 dimmers | wall lights | [12] B, [4] |
-| 15 | Push buttons with box at the beds | 4 (bedroom-button-1, -2, kid-button-1, guest-button-1) | bedside lights | [12] |
+| 12 | Plain dimmable GU10 bulbs (LEDARE / SOLHETTA) + 2 Shelly Dimmer Gen4 (Hall + Corridor; Laundry) | 13 bulbs, 2 dimmers | ceiling spots | 12 B |
+| 13 | Plain dimmable GU10 bulbs (LEDARE / SOLHETTA, 2700 K) | 18 (up/down: bedroom-wall-light-1, laundry-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3 × 2; reading: bedroom-wall-light-2, -3, guest-wall-light-1, kid-wall-light-1 × 2); 14 if the reading lights are Explore Long (1 bulb, `OPEN-DECISIONS.md` item 4 A) | wall lights | 12 B, [4] |
+| 14 | Shelly Dimmer Gen4, one per wall light | 9 | wall lights | 12 B |
+| 15 | Push buttons with box at the beds | 4 (bedroom-button-1, -2, kid-button-1, guest-button-1) | bedside lights | 12 B |
 | 16 | Zigbee LED strip controllers (dimmable, 24 V) with power supplies | 6 (living-led-strip-1 + shelf lights; living-led-strip-2; corridor-led-strip-1; hall-led-strip-1; bedroom-led-strip-1; kid-led-strip-1) | strips and profiles | – |
 | 17 | Smart drivers or Shelly Dimmer Gen4 for picture lights | 4 (living-picture-light-1, -2, -3, hall-picture-light-1) | picture lights | waits for the pictures |
 | 18 | Smart bulb for living-table-lamp-1 | 1 | table lamp | – |
 | 19 | Smart plug or module for the closet lights | 2 (Bedroom wardrobe, laundry-cable-end-1) | "all off" reaches them | – |
-| 20 | Smart bulbs or module for terrace-wall-light-1, -2 | 2 bulbs or 1 module | Terrace | [12] |
+| 20 | Shelly Dimmer Gen4 (or a plain relay if the lamps are not dimmable) for terrace-wall-light-1, -2 | 1 | Terrace | 12 B |
 | 21 | Zigbee illuminance sensor by a window (mains or AA/AAA; model to choose) | 1 | scenes follow outdoor light | – |
 | 22 | Blue 1.5 mm² wire (P/F) to pull a neutral into the switch boxes | about 30 m | modules | [8] |
 | – | Already owned: DIRIGERA, PILSKOTT pendant and floor lamps (living-pendant-1, living-floor-lamp-1, -2, bedroom-floor-lamp-1), Xiaomi night lights | – | – | – |

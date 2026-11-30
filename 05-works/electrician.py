@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-11-30 21:40
+# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-11-30 22:50
 """Files for the electrician, in Croatian: the outlet list (Markdown + printable HTML for a PDF) and a schematic (plan with every
 new outlet and a proposed cable route, plus one elevation per wall with new points).
 Every point is an item CODE (AGENTS.md). Its position comes from the model, never from here: a new outlet or box is an invisible
@@ -22,7 +22,7 @@ WK = os.path.abspath('render/electrician'); os.makedirs(WK, exist_ok=True); DOC 
 root = ET.fromstring(zipfile.ZipFile(SRC).read('Home.xml')) if SRC.endswith('.sh3d') else ET.parse(SRC).getroot()  # read the .sh3d itself: never a stale copy
 CEIL = 280
 TODAY = datetime.date.today().isoformat(); VTXT = f'v{VER} ({TODAY})'
-CHANGES = 'nove oznake točaka (tablica "Stare oznake → nove" na kraju popisa) i engleski nazivi prostorija; mjesta i visine su ista kao u popisu v25'
+CHANGES = 'zidne svjetiljke: obične žarulje + modul Shelly Dimmer Gen4 po svjetiljci (odlučeno 2026-11-30, upravljanje u tablici); mjesta i visine iste kao u v26'
 
 # ---- rooms: walls for the distance references. Main rooms come from the model's room outlines; the hall is split into its
 # parts (entrance, wardrobe niche, corridor, shelf niche) and the guest room's door wall and east wall are separate pieces.
@@ -96,9 +96,9 @@ SOCK = {k: POS[k] + v for k, v in CIRC.items()}   # code: (x, y, height, circuit
 # code, old label (v25 and earlier), room part (for the wall references), type, wall (GK/AB/?), feed (socket code or circuit text),
 # control, status (ok/wait/exist), note. Control: "otvorena točka N" = item N in OPEN-DECISIONS.md (same numbers in 05-works/smart-home.md).
 SRC_POINTS = [
-    ('bedroom-wall-light-1', '1', 'bedroom', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'bedroom-socket-4', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12)', 'ok', 'sjeverno od vrata kupaonice uz spavaću sobu; kabel u šupljini GK zida, iznad vrata kupaonice, od utičnice iza ormara'),
-    ('bedroom-wall-light-2', '2', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, zasjenjena)', 'GK', 'bedroom-socket-1', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12); tipkalo bedroom-button-1', 'ok', 'sjeverna strana kreveta, ravno iznad utičnice'),
-    ('bedroom-wall-light-3', '3', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, zasjenjena)', 'GK', 'bedroom-socket-2', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12); tipkalo bedroom-button-2', 'ok', 'južna strana kreveta, ravno iznad utičnice'),
+    ('bedroom-wall-light-1', '1', 'bedroom', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'bedroom-socket-4', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu', 'ok', 'sjeverno od vrata kupaonice uz spavaću sobu; kabel u šupljini GK zida, iznad vrata kupaonice, od utičnice iza ormara'),
+    ('bedroom-wall-light-2', '2', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, zasjenjena)', 'GK', 'bedroom-socket-1', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo bedroom-button-1', 'ok', 'sjeverna strana kreveta, ravno iznad utičnice'),
+    ('bedroom-wall-light-3', '3', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, zasjenjena)', 'GK', 'bedroom-socket-2', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo bedroom-button-2', 'ok', 'južna strana kreveta, ravno iznad utičnice'),
     ('bedroom-led-strip-1', '20', 'bedroom', 'napajanje LED trake i mjesto za driver (traka 160 cm na vrhu ormara, iza ruba)', '?', 'bedroom-socket-4', 'pametni LED driver (Zigbee/Matter)', 'ok', 'iznad ormara (vrh ormara 236); izvod skriven iza ruba'),
     ('bedroom-socket-5', 'L4', 'bedroom', 'nova utičnica (podna lampa PILSKOTT, pametna)', '?', 'bedroom-socket-2', 'bez prekidača (lampa je pametna)', 'ok', 'uz JI kut; od utičnice uz krevet (jug), oko kuta'),
     ('living-picture-light-1', '5', 'living', 'izvod za zidnu svjetiljku za sliku (nosač 18 cm), iznad slike bicikla', 'AB', 'living-socket-4', 'pametni driver ili modul', 'wait', 'visina ovisi o stvarnoj veličini slike'),
@@ -113,17 +113,17 @@ SRC_POINTS = [
     ('hall-led-strip-1', '19', 'niche', 'napajanje LED trake (140 cm) i driver u gornjem ormariću', '?', 'bedroom-socket-4', 'pametni LED driver', 'ok', 'unutar gornjeg ormarića (190 – strop); utičnica u spavaćoj sobi iza ormara – trasu provjeriti na licu mjesta'),
     ('corridor-led-strip-1', '11', 'cniche', 'napajanje LED profila (5 × 58 cm) i mjesto za driver 24 V', '?', 'guest-socket-2', 'pametni LED driver', 'ok', 'na vrhu niše, iznad gornje police; od utičnice u gostinjskoj sobi uz vrata, kroz zid na kraju hodnika (61 cm)'),
     ('corridor-hub-1', 'HUB', 'cniche', 'utičnica + mrežna utičnica RJ45 za Home Assistant Green (kabel CAT6 od HD ormara)', '?', 'guest-socket-2', '–', 'wait', 'prijedlog A za otvorenu točku 7: u niši iznad gornje police (232), sredina stana; isti dovod kao corridor-led-strip-1'),
-    ('laundry-wall-light-1', '10', 'laundry', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'kid-socket-2', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12); vlastite tipke laundry-switch-1', 'ok', 'utičnica dječje sobe je s druge strane GK zida'),
+    ('laundry-wall-light-1', '10', 'laundry', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'kid-socket-2', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; vlastite tipke laundry-switch-1', 'ok', 'utičnica dječje sobe je s druge strane GK zida'),
     ('laundry-switch-1', 'S10', 'laundry', 'tipke praonice (strop + svjetiljka laundry-wall-light-1) + modul', '?', 'F1 rasvjeta', 'stropna svjetla praonice', 'exist', 'umjesto postojećeg prekidača'),
     ('laundry-cable-end-1', 'T', 'laundry', 'napajanje svjetla u ormaru (uključuje se otvaranjem vrata)', 'GK', 'laundry-socket-2', 'senzor vrata u svjetiljci', 'wait', 'točno mjesto prema stolaru; krug F18 je krug perilice (malo opterećenje, dopušteno)'),
-    ('kid-wall-light-1', '15', 'kid', 'izvod za zidnu svjetiljku (za čitanje, zasjenjena)', '?', 'kid-socket-1', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12); tipkalo kid-button-1', 'ok', 'iznad uzglavlja; kabel vodoravno u zoni 15–45 cm iznad poda od utičnice uz vrata'),
-    ('kid-wall-light-2', '16', 'kid', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'AB', 'kid-socket-3', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12)', 'ok', 'lijevo (sjeverno) od stola, iznad prekidača rolete'),
-    ('kid-wall-light-3', '17', 'kid', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'AB', 'kid-socket-3', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12)', 'ok', 'desno (južno) od stola; ravno iznad dvostruke utičnice'),
+    ('kid-wall-light-1', '15', 'kid', 'izvod za zidnu svjetiljku (za čitanje, zasjenjena)', '?', 'kid-socket-1', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo kid-button-1', 'ok', 'iznad uzglavlja; kabel vodoravno u zoni 15–45 cm iznad poda od utičnice uz vrata'),
+    ('kid-wall-light-2', '16', 'kid', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'AB', 'kid-socket-3', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu', 'ok', 'lijevo (sjeverno) od stola, iznad prekidača rolete'),
+    ('kid-wall-light-3', '17', 'kid', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'AB', 'kid-socket-3', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu', 'ok', 'desno (južno) od stola; ravno iznad dvostruke utičnice'),
     ('kid-led-strip-1', '21', 'kid', 'napajanje LED trake i mjesto za driver (traka 150 cm na vrhu ormara, iza ruba)', 'GK', 'kid-socket-2', 'pametni LED driver', 'ok', 'iznad ormara (vrh ormara 236)'),
     ('kid-switch-1', 'DC', 'kid', 'tipke scena gore/dolje + modul (dječja soba)', '?', 'F2 rasvjeta', 'stropna svjetla dječje sobe (otvorena točka 6)', 'exist', 'postojeća kutija uz vrata'),
     ('kid-button-1', 'TC', 'kid', 'tipkalo uz krevet (kutija, žica do modula svjetiljke kid-wall-light-1)', '?', '–', 'ovisi o točki 8', 'ok', 'ispod svjetiljke kid-wall-light-1'),
-    ('guest-wall-light-1', '12', 'guest', 'izvod za zidnu svjetiljku (za čitanje, zasjenjena)', 'AB', 'guest-socket-3', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12); tipkalo guest-button-1', 'ok', 'iznad kauča, točno nasuprot svjetiljke guest-wall-light-2'),
-    ('guest-wall-light-2', '13', 'guestE', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', '?', 'guest-socket-1', 'pametna žarulja ili modul uz svjetiljku (otvorena točka 12)', 'ok', 'na sredini između otvorenog krila vrata i stola; stara točka 14 je ukinuta'),
+    ('guest-wall-light-1', '12', 'guest', 'izvod za zidnu svjetiljku (za čitanje, zasjenjena)', 'AB', 'guest-socket-3', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo guest-button-1', 'ok', 'iznad kauča, točno nasuprot svjetiljke guest-wall-light-2'),
+    ('guest-wall-light-2', '13', 'guestE', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', '?', 'guest-socket-1', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu', 'ok', 'na sredini između otvorenog krila vrata i stola; stara točka 14 je ukinuta'),
     ('guest-button-1', 'TD', 'guest', 'tipkalo uz krevet (kutija, žica do modula svjetiljke guest-wall-light-1)', 'AB', '–', 'ovisi o točki 8', 'ok', 'ispod svjetiljke guest-wall-light-1'),
     ('guest-switch-2', 'DD', 'guestd', 'tipke scena gore/dolje + modul (gostinjska soba)', '?', 'F2 rasvjeta', 'stropno svjetlo gostinjske sobe (otvorena točka 6)', 'exist', 'postojeća kutija uz vrata'),
     ('bedroom-button-1', 'TB1', 'bedroom', 'tipkalo uz krevet (kutija, žica do modula svjetiljke bedroom-wall-light-2)', 'GK', '–', 'ovisi o točki 8', 'ok', 'iznad postojeće utičnice uz krevet'),
@@ -165,7 +165,7 @@ def status(p): return {'ok': '**BUŠITI**', 'wait': '**NE BUŠITI – čeka potv
 groups = {}
 for p in POINTS: groups.setdefault(ROOMS[p[1]][0], []).append(p)
 md = [f'# Popis izvoda – rasvjeta i pametna kuća, {VTXT}', '',
-      f'**{VTXT}** zamjenjuje sve ranije popise (v25 od 2026-11-29 i "izdanje 1" od 2026-11-30). Promjene: {CHANGES}.', '',
+      f'**{VTXT}** zamjenjuje sve ranije popise (zadnji: v26 od 2026-11-30). Promjene: {CHANGES}.', '',
       '**Oznake:** svaka točka ima oznaku prostorija-što-broj, npr. `kid-wall-light-2` = dječja soba (kid), zidna svjetiljka (wall light), druga. Prostorije: living = dnevni boravak, hall = hodnik, corridor = hodnik prema sobama, bedroom = spavaća soba, bedroom-bath = kupaonica uz spavaću sobu, bath = kupaonica, laundry = praonica, kid = dječja soba, guest = gostinjska soba. Broj se nikad ne mijenja; ukinuta točka ostaje u tablici kao ukinuta. Strana zida je uvijek napisana riječima (sjeverni, južni, istočni, zapadni zid).', '',
       'Stan Hrnetička. Novi izvodi za zidnu i skrivenu rasvjetu, kutije za module pametne kuće (tipke scena, glavni prekidač, rolete), '
       'tipkala uz krevete i mjesto za Home Assistant Green. Strane svijeta prema tlocrtu (gore = sjever). Mjere u cm; visina = sredina '
@@ -195,7 +195,7 @@ md += ['## Pametna kuća: moduli, tipke i glavni prekidač', '',
        '- **Nulvodič u kutiji prekidača nije poznat** (otvorena točka 8). Većina modula ga treba; može se provući kroz postojeće cijevi.',
        '- **Glavni prekidač hall-switch-2** (hodnik, izlaz): gasi sva svjetla u stanu, uključujući kuhinjsku letvu i svjetla ormara. Ako prekida krug rasvjete, '
        'pametna stropna svjetla gube napajanje; zato se predlaže premostiti ga i postaviti tipku koja šalje "sve ugasi" (otvorena točka 7, provjeriti na licu mjesta).',
-       '- **Tipkala uz krevete** (bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1): žica do modula svoje svjetiljke ako se svjetiljka napaja preko modula; ako su žarulje pametne, tipkalo ide na mali ulazni modul ili postaje bežični daljinski (otvorena točka 12).',
+       '- **Tipkala uz krevete** (bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1): žica do modula svoje svjetiljke ako se svjetiljka napaja preko modula; žarulje su obične, a svaka svjetiljka ima svoj modul (odlučeno).',
        '- **Rolete** (postojeći prekidači roleta, u stupcu upravljanje piše "roleta"; plus praonica prema el. projektu): električne rolete postaju pametne: modul iza svake tipke rolete ili novi motori (otvorena točka 9). '
        'Prema el. projektu motori su na krugovima rasvjete F1 (dnevni boravak) i F2 (sobe).',
        '- **Uklopne utičnice za living-floor-lamp-1, living-floor-lamp-2 i living-table-lamp-1 više nisu potrebne:** podne lampe PILSKOTT su pametne i trebaju stalni napon (postojeće utičnice bez radova). bedroom-socket-5 je nova obična utičnica (za bedroom-floor-lamp-1).',
@@ -204,7 +204,7 @@ md += ['## Pametna kuća: moduli, tipke i glavni prekidač', '',
        '## Rasvjetna tijela', '',
        '- **CRI (Ra) ≥ 90** za sve, **≥ 95** za svjetiljke za slike (living-picture-light-1, -2, -3, hall-picture-light-1).',
        '- **Ambijent 2700 K**; stropna svjetla mogu biti 3000 K.',
-       '- Žarulje GU10 u zidnim svjetiljkama: IKEA LEDARE 345 lm, 2700 K, 36° (i iznad stolova u dječjoj i gostinjskoj sobi), ili pametne GU10 (otvorena točka 12).',
+       '- Žarulje GU10 u zidnim svjetiljkama: IKEA LEDARE 345 lm, 2700 K, 36° (i iznad stolova u dječjoj i gostinjskoj sobi), obične prigušive žarulje; svaka zidna svjetiljka ima svoj modul za prigušivanje Shelly Dimmer Gen4 (u kutiji uz svjetiljku ili iza utičnice koja je napaja).',
        '- LED trake i profili: pametni driveri (Zigbee/Matter), napajanje iz utičnice.', '',
        f'## Ne bušiti još ({nwait})', '',
        '- living-picture-light-1, living-picture-light-3: potvrditi stvarnu veličinu slika (bicikl, Canadair).', '- living-picture-light-2, hall-picture-light-1: slike još nisu odabrane.',
