@@ -10,3 +10,9 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - `migrate_codes.py`: rooms renamed to the canonical names (Spavaća soba 3 → Kid room, 2 → Guest room, 1 → Bedroom, Kupaonica 2 → Bedroom bathroom, Kupaonica → Bathroom, Praonica → Laundry, Terasa 9/10 → Terrace/Balcony); every light and electrical item got a code and lost the positions in its name; the electrician's 45 points became invisible markers or point to the as-built box they replace.
 - Checks: SH3D loads it (715 pieces); Blender lights.json identical to v25 apart from names (575 sources, same position/set/role); electrician list identical to v25 for all 45 points (wall, distance, height).
 - Why: Zel can move anything in Sweet Home 3D without hunting for copies of its position in markdown.
+
+## 2026-11-30 (evening): versions inside files, one open-point numbering
+- Model: added the measured dining ceiling outlet as an as-built item (`living-pendant-1 – as built: …`, group AS BUILT, x 908.4, y 536.9, on the ceiling) from Zel's 295/232/238 cm. SH3D loads it (716 pieces).
+- `make_sh3d.py`: writing over its input (as the README says) truncated the zip and crashed. Now it writes a temp file and replaces. The model was restored from git first; nothing lost.
+- `plan_svg.py` reads the .sh3d directly; plan title "Hrnetička plan v26 (2026-11-30)".
+- Next: Zel's choice for item 1 (pendant vs outlet).

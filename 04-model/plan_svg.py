@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-# Converts a Home.xml to the plan PNG/SVG (rooms, walls, openings, furniture, as-built points, ceiling lamps), last modified by Opus 5.5 on 2026-11-30 18:15
+# One-time file, converts the model (.sh3d or Home.xml) to the plan PNG/SVG (rooms, walls, openings, furniture, as-built points, ceiling lamps), last modified by Opus 5.5 on 2026-11-30 22:00
 """Vector plan (SVG + PNG) of a Sweet Home 3D Home.xml: walls, openings with swings, rooms, furniture."""
-import math, sys
+import math, sys, zipfile
 import xml.etree.ElementTree as ET
 import matplotlib
 matplotlib.use('Agg')
@@ -10,7 +10,7 @@ from matplotlib.patches import Polygon, Arc
 from matplotlib import patheffects
 
 SRC, OUT, TITLE = sys.argv[1], sys.argv[2], sys.argv[3]
-root = ET.parse(SRC).getroot()
+root = ET.fromstring(zipfile.ZipFile(SRC).read('Home.xml')) if SRC.endswith('.sh3d') else ET.parse(SRC).getroot()
 
 def f(e, k, d=0.0):
     v = e.get(k)
