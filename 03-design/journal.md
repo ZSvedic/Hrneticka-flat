@@ -15,3 +15,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-11-30 (late): open point 12 decided B
 - design.md v27: wall lights use plain GU10 bulbs, each with its own smart dimmer module (Zel).
+
+## 2026-11-30 (night): night lights, VIMAR
+- design.md v28: IKEA MÖRKRÄDD night lights in the Living room (living-socket-1, made double) and the Hall (new hall-socket-1); switches stay VIMAR Neve Up with push-buttons (Zel's photos IMG_2537–2541).
