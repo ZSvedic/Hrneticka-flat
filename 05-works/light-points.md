@@ -1,6 +1,6 @@
 # Hrnetička light points
 
-**Version:** v27 (2026-11-30)
+**Version:** v28 (2026-11-30)
 
 **Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
@@ -13,7 +13,7 @@
 - CRI 90 or more for every lamp; 95 or more for the picture lights.
 - Ambient lights 2700 K; ceiling lights may be 3000 K. (The model still renders the TV pucks, kitchen bar and hall bar at 3000 K.)
 - Picture lights: tube about 10 cm above the picture's top edge; width one third to one half of a landscape picture, about half of a portrait one.
-- Night lights: Zel's Xiaomi motion-sensor lights (battery), no electrical points.
+- Night lights (Zel, 2026-11-30): IKEA MÖRKRÄDD LED plug-in night lights with a light sensor (on when dark), white, in two double sockets: living-socket-1 (Living room south wall, below the intercom, made double) and the new hall-socket-1 (Hall north wall at the T, fed from bedroom-socket-3). No light codes; not smart.
 
 ## Lights
 | Code | What | Product | Control / group | Status | Note |
@@ -71,6 +71,7 @@
 
 ## Sockets for lamps
 - living-floor-lamp-1, -2 and living-table-lamp-1 use existing sockets; bedroom-floor-lamp-1 gets the new socket bedroom-socket-5.
+- Night lights: living-socket-1 becomes a double socket; new double socket hall-socket-1 (there was no socket in the Hall or Corridor).
 - No socket is switched: the PILSKOTT lamps are smart and need constant power.
 
 ## Open

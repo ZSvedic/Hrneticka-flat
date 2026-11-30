@@ -1,6 +1,6 @@
-# Popis izvoda – rasvjeta i pametna kuća, v27 (2026-11-30)
+# Popis izvoda – rasvjeta i pametna kuća, v28 (2026-11-30)
 
-**v27 (2026-11-30)** zamjenjuje sve ranije popise (zadnji: v26 od 2026-11-30). Promjene: zidne svjetiljke: obične žarulje + modul Shelly Dimmer Gen4 po svjetiljci (odlučeno 2026-11-30, upravljanje u tablici); mjesta i visine iste kao u v26.
+**v28 (2026-11-30)** zamjenjuje sve ranije popise (zadnji: v27). Promjene: nova dvostruka utičnica hall-socket-1 (hodnik, za noćno svjetlo, napajanje iz bedroom-socket-3); living-socket-1 postaje dvostruka; kutija living-switch-1 se povećava; dubina kutija izmjerena (oko 50–80 mm), prekidači su VIMAR Neve Up; ostala mjesta i visine iste kao u v27.
 
 **Oznake:** svaka točka ima oznaku prostorija-što-broj, npr. `kid-wall-light-2` = dječja soba (kid), zidna svjetiljka (wall light), druga. Prostorije: living = dnevni boravak, hall = hodnik, corridor = hodnik prema sobama, bedroom = spavaća soba, bedroom-bath = kupaonica uz spavaću sobu, bath = kupaonica, laundry = praonica, kid = dječja soba, guest = gostinjska soba. Broj se nikad ne mijenja; ukinuta točka ostaje u tablici kao ukinuta. Strana zida je uvijek napisana riječima (sjeverni, južni, istočni, zapadni zid).
 
@@ -36,7 +36,8 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 | **NE BUŠITI – čeka potvrdu** | **living-picture-light-2** | 8 | istočni zid | 95 od ruba prozora | 217 | izvod za zidnu svjetiljku za sliku (nosač 18 cm) | beton | F15 – utičnica ispod prekidača, istočni zid (living-socket-6) | pametni driver ili modul | slika još nije odabrana |
 | **NE BUŠITI – čeka potvrdu** | **living-picture-light-3** | 9 | južni zid | 125 od ruba vrata | 213 | izvod za zidnu svjetiljku za sliku 100 cm (kabel ide vodoravnom zidnom letvicom) | gips-karton | F15 – utičnica uz vrata hodnika, južni zid (living-socket-1) | pametni driver ili modul | izvod u gips-kartonu, 17 cm zapadno od spoja s betonom; visina ovisi o stvarnoj veličini slike |
 | **BUŠITI** | **living-led-strip-2** | K | zapadni zid | 73 od SZ kuta | 160 | napajanje LED letvi ispod gornjih kuhinjskih elemenata i mjesto za driver | gips-karton | F14 – utičnica iznad radne ploče, zapadni zid kuhinje (living-socket-7) | pametni LED driver | unutar gornjeg elementa (dno elementa 150), ravno iznad utičnice |
-| POSTOJEĆE (bez bušenja) | **living-switch-1** | DA | južni zid | 111 od JZ kuta | 111 | tipke scena gore/dolje + modul (dnevni boravak i kuhinja) | gips-karton | F1 rasvjeta | stropna svjetla dnevnog boravka (otvorena točka 6) | postojeća kutija prekidača uz vrata hodnika; dubina kutije (točka 1), nulvodič (točka 4) |
+| **BUŠITI** | **living-switch-1** | DA | južni zid | 111 od JZ kuta | 111 | tipke scena gore/dolje + modul (dnevni boravak i kuhinja); kutiju povećati | gips-karton | F1 rasvjeta | stropna svjetla dnevnog boravka (otvorena točka 6) | postojeća kutija uz vrata hodnika (VIMAR Neve Up, 4 modula) je premala za modul: zamijeniti većom kutijom za gips-karton; plava žica vidljiva (IMG_2540), nulvodič provjeriti ispitivačem |
+| **BUŠITI** | **living-socket-1** | – | južni zid | 111 od JZ kuta | 42 | zamjena: jednostruka utičnica → dvostruka (2 univerzalne utičnice, VIMAR Neve Up, kutija 4 modula) | gips-karton | F15 utičnice dnevnog boravka | bez prekidača (noćno svjetlo IKEA MÖRKRÄDD sa senzorom svjetla) | postojeća utičnica ispod portafona (IMG_2537); proširiti kutiju u gips-kartonu; ista utičnica napaja i living-picture-light-3 |
 | POSTOJEĆE (bez bušenja) | **living-switch-3** | R1 | sjeverni zid | 28 od ruba prozora | 110 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F1 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
 | POSTOJEĆE (bez bušenja) | **living-switch-4** | R2 | istočni zid | 30 od ruba prozora | 109 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F1 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
 | POSTOJEĆE (bez bušenja) | **living-switch-2** | R3 | južni zid | 29 od ruba vrata | 111 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F1 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
@@ -47,7 +48,8 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 |---|---|---|---|---|---|---|---|---|---|---|
 | POSTOJEĆE (bez bušenja) | **hall-switch-2** | MS | južni zid | 45 od ruba vrata | 100 | glavni prekidač "sve ugasi" + tipke scena hodnika | provjeriti | F2 rasvjeta | tipka šalje "sve ugasi" ili prekida krug (otvorena točka 7) | postojeća kutija ispod razdjelnika (izmjenični prekidač hodnika) |
 | POSTOJEĆE (bez bušenja) | **hall-switch-1** | HB | sjeverni zid | 10 od ruba vrata | 110 | tipke scena hodnika (drugo mjesto izmjeničnog prekidača) | provjeriti | F2 rasvjeta | stropni spotovi hodnika i hodnika prema sobama | postojeća kutija istočno od vrata spavaće sobe |
-| **NE BUŠITI – čeka potvrdu** | **hall-picture-light-1** | 18 | sjeverni zid | 77 od ruba vrata | 207 | izvod za zidnu svjetiljku za sliku 45 cm (nosač 18 cm) | provjeriti | F17 – utičnica uz vrata, južni zid spavaće sobe (bedroom-socket-3) | pametni driver ili modul | slika još nije odabrana; utičnica je s druge strane zida (spavaća soba); iza zida je instalacijsko okno |
+| **NE BUŠITI – čeka potvrdu** | **hall-picture-light-1** | 18 | sjeverni zid | 77 od ruba vrata | 207 | izvod za zidnu svjetiljku za sliku 45 cm (nosač 18 cm) | gips-karton | F17 – utičnica uz vrata, južni zid spavaće sobe (bedroom-socket-3) | pametni driver ili modul | slika još nije odabrana; utičnica je s druge strane zida (spavaća soba); iza zida je instalacijsko okno |
+| **BUŠITI** | **hall-socket-1** | – | sjeverni zid | 104 od ruba vrata | 30 | nova dvostruka utičnica (2 univerzalne utičnice, VIMAR Neve Up) za noćno svjetlo | gips-karton | F17 – utičnica uz vrata, južni zid spavaće sobe (bedroom-socket-3) | bez prekidača (noćno svjetlo IKEA MÖRKRÄDD sa senzorom svjetla) | u hodniku nema utičnice; sjeverni zid na T-spoju, nasuprot hodnika prema sobama, ispod slike; kabel kroz šupljinu GK zida (IMG_2538) od utičnice u spavaćoj sobi; iza zida je instalacijsko okno |
 
 ## Hall (hodnik – niša za garderobu)
 
@@ -112,13 +114,15 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 - **Sva svjetla su pametna** (Zigbee, Matter ili Wi-Fi). Upravlja ih **Home Assistant Green** u hodniku prema sobama (corridor-hub-1; mjesto još otvoreno).
 - **Pametna svjetla trebaju stalni napon:** prekidač ne smije prekidati njihov krug i ispred njih ne smije biti dimer. Modul iza tipke tada samo javlja pritiske (odvojeni način rada), a izlaz modula ostaje stalno uključen ili premošten. Modul koji uključuje obično svjetlo (npr. kupaonice: bedroom-switch-3, bath-switch-1) radi kao relej.
 - **Tipke scena u svakoj sobi:** jedna tipka gore, jedna dolje (ugasi → ambijent → više svjetla → sve na maksimum; držanje = prigušivanje). Postojeće kutije prekidača (status POSTOJEĆE) dobivaju tipke i module.
-- **Redoslijed rješenja za tipke:** 1. Shelly modul iza postojeće tipke ako je kutija dovoljno duboka; 2. ako je kutija 40 mm: Shelly Mini (29×34×16 mm) ili drugi modul te dubine; 3. ako ni to ne stane: bežični daljinski na **jednu AA bateriju** (ne CR2032). **Dubinu kutije izmjeriti** (otvorena točka 5).
+- **Redoslijed rješenja za tipke:** 1. Shelly modul iza postojeće tipke ako je kutija dovoljno duboka; 2. ako je kutija 40 mm: Shelly Mini (29×34×16 mm) ili drugi modul te dubine; 3. ako ni to ne stane: bežični daljinski na **jednu AA bateriju** (ne CR2032). **Dubina izmjerena u dnevnom boravku: oko 50–80 mm**, dakle rješenje 1; kutiju living-switch-1 povećati. Pri otvaranju provjeriti jednu kutiju po sobi.
+- **Prekidači su VIMAR Neve Up** (IMG_2541). Shelly modul radi iza bilo koje marke; kolebnice zamijeniti tipkalima (bez zadrške) VIMAR Neve Up u istim nosačima, da maske ostanu iste serije.
 - **Nulvodič u kutiji prekidača nije poznat** (otvorena točka 8). Većina modula ga treba; može se provući kroz postojeće cijevi.
 - **Glavni prekidač hall-switch-2** (hodnik, izlaz): gasi sva svjetla u stanu, uključujući kuhinjsku letvu i svjetla ormara. Ako prekida krug rasvjete, pametna stropna svjetla gube napajanje; zato se predlaže premostiti ga i postaviti tipku koja šalje "sve ugasi" (otvorena točka 7, provjeriti na licu mjesta).
 - **Tipkala uz krevete** (bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1): žica do modula svoje svjetiljke ako se svjetiljka napaja preko modula; žarulje su obične, a svaka svjetiljka ima svoj modul (odlučeno).
 - **Rolete** (postojeći prekidači roleta, u stupcu upravljanje piše "roleta"; plus praonica prema el. projektu): električne rolete postaju pametne: modul iza svake tipke rolete ili novi motori (otvorena točka 9). Prema el. projektu motori su na krugovima rasvjete F1 (dnevni boravak) i F2 (sobe).
 - **Uklopne utičnice za living-floor-lamp-1, living-floor-lamp-2 i living-table-lamp-1 više nisu potrebne:** podne lampe PILSKOTT su pametne i trebaju stalni napon (postojeće utičnice bez radova). bedroom-socket-5 je nova obična utičnica (za bedroom-floor-lamp-1).
 - **Ormari:** svjetlo u ormaru spavaće sobe napaja se iz postojeće dvostruke utičnice iza ormara (bez novog izvoda); u praonici izvod laundry-cable-end-1 prema stolaru.
+- **Noćna svjetla:** IKEA MÖRKRÄDD (utične, sa senzorom svjetla) u dvostrukim utičnicama living-socket-1 i hall-socket-1; bez prekidača.
 - **Viseća lampa nad stolom** (living-pendant-1, postojeći stropni izvod) je IKEA PILSKOTT, pametna: stropni izvod treba stalni napon.
 
 ## Rasvjetna tijela
@@ -138,7 +142,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 
 ## Materijal zidova
 
-Iz arhitektonskog nacrta 1:50: šrafirani zidovi su AB (pročelja, zid prema susjednom stanu u gostinjskoj sobi); zidovi s oznakom GK10/GK12 su gips-karton (spavaća soba – kuhinja, praonica – hodnik, praonica – dječja soba, zapadni dio južnog zida dnevnog boravka). Ostale pregrade (10 cm, bez oznake) označene su **provjeriti**.
+Iz arhitektonskog nacrta 1:50: šrafirani zidovi su AB (pročelja, zid prema susjednom stanu u gostinjskoj sobi); zidovi s oznakom GK10/GK12 su gips-karton (spavaća soba – kuhinja, spavaća soba – hodnik (IMG_2538), praonica – hodnik, praonica – dječja soba, zapadni dio južnog zida dnevnog boravka). Ostale pregrade (10 cm, bez oznake) označene su **provjeriti**.
 
 ## Stare oznake → nove
 
