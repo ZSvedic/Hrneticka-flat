@@ -35,12 +35,14 @@ Decisions are written once, in their current state, in the file that owns them. 
 - A new item: the next free number for its room and type.
 
 ## Change a light (checklist)
-1. **Model:** move or add it in `04-model/Hrneticka.sh3d` (fixture, and its outlet marker `<code>: outlet` if the electrician must move it).
-2. **Light point:** `05-works/light-points.md` (what, product, why).
-3. **Smart home:** `05-works/smart-home.md` (feed, control, scenes).
-4. **Shopping:** `06-shopping/shopping-list.md`.
-5. **Electrician:** regenerate `05-works/Hrneticka-elektricar.md/.pdf` with the next issue number.
-6. **Renders:** only if Zel asks.
+1. **Model:** move or add it in `04-model/Hrneticka.sh3d`. A light is several objects with the same code: the fixture pieces (`<code> – …`), its light sources (`<code>: up`, `: down` …) and, if the electrician must make a new outlet, the invisible marker `<code>: outlet`. Move all of them. Then the plan PNG (next version, `04-model/README.md`).
+2. **Design:** `03-design/design.md`, if Zel's wish or the decision for the room changes.
+3. **Light point:** `05-works/light-points.md` (what, product, why).
+4. **Smart home:** `05-works/smart-home.md` (feed, control, scenes; device counts in section 6).
+5. **Shopping:** `06-shopping/shopping-list.md` (quantities, GU10 count).
+6. **Electrician:** a new point or new text needs a row in `SRC_POINTS` in `05-works/electrician.py` (and its feeding socket in `CIRC` if new); then regenerate the `.md/.pdf` with the next version.
+7. **Renders (only if Zel asks):** a new code or product needs a line in `RULES` in `07-blender/make_lights.py` and, for a new lamp, its data in `07-blender/groups.json`.
+8. **Commit:** the pre-commit hook rebuilds `04-model/Hrneticka/`; bump the version line of every document you changed.
 
 ## Modules (numbered by phase)
 | Folder | What |
@@ -63,8 +65,8 @@ Decisions are written once, in their current state, in the file that owns them. 
 ## Current state (2026-11-30)
 - **Model** `04-model/Hrneticka.sh3d` (one file; git keeps history). Codes and canonical names since 2026-11-30.
 - **Render set v25** (full); mixer `09-mixer/light-mixer.html`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map.
-- **Electrician:** `05-works/Hrneticka-elektricar.pdf`, issue 1 (replaces v25: same points, new codes). 7 points wait.
-- **Smart home:** `05-works/smart-home.md`, open points 1–10.
+- **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v26 (replaces v25: same points, new codes, English room names). 7 points wait.
+- **Smart home:** `05-works/smart-home.md`, open points 5–14 (same numbers as `OPEN-DECISIONS.md`).
 - **Shopping list:** `06-shopping/shopping-list.md`.
 - **Next:** `OPEN-DECISIONS.md`, then the drill sheet for the electrician.
 
@@ -76,7 +78,8 @@ Decisions are written once, in their current state, in the file that owns them. 
   3. old files, the marketing catalogue and screenshots.
 - If a conflict can't be settled by evidence, list it and ask. Never pick silently.
 - Short answers, metric units, options labelled A/B/C, steps 1/2/3.
-- **No version numbers in file names** for the model, plan and electrician files: one file each, git keeps history. Documents sent out carry an issue number and date inside. Render sets keep their tag (`08-renders/*-v25*`).
+- **No version numbers in file names** for the model, plan and electrician files: one file each, git keeps history. Render sets keep their tag (`08-renders/*-v25*`).
+- **Versions inside the files** (Zel, 2026-11-30): the documents (plan PNG title, electrician .md/.pdf, `design.md`, `light-points.md`, `smart-home.md`, `shopping-list.md`, `as-built.md`, `OPEN-DECISIONS.md`) carry a line `**Version:** v26 (2026-11-30)` at the top. Each file counts on its own: +1 and today's date when its content changes. All started at v26 on 2026-11-30 (after the v25 render and electrician set).
 - **Naming (2026-11-28):** no "S15" in file names, page titles or the repo name. Internal code names (`S15Tool.java`, `s15_blender.py`) stay.
 - **Commit and push by default** when a task is finished (Zel, 2026-11-28).
 
