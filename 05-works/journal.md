@@ -35,3 +35,11 @@ History moved from `smart-home.md` (2026-11-29):
 - To check on a sample: Dimmer Gen4 minimum load with 2 × 2.5 W per light.
 - Electrician files v27: control column now "Shelly Dimmer Gen4 uz svjetiljku ili utičnicu"; positions identical to v26. smart-home and light-points v27.
 - Item 4 (reading lights): Zel searches again on 2026-12-01.
+
+## 2026-11-30 (night): night-light sockets, box depths, VIMAR (Zel)
+- Zel: night lights are IKEA MÖRKRÄDD (plug-in, light sensor, no motion sensor), replacing the Xiaomi battery lights. living-socket-1 (below the intercom, drywall) becomes a double socket; new double socket **hall-socket-1** on the Hall north wall at the T, fed from bedroom-socket-3 (F17) through the drywall, because the Hall and Corridor have no socket.
+- Box depths measured (about 50–80 mm, `02-as-built/as-built.md`): smart-home open point 5 decided, option 1 (Shelly behind the switch). living-switch-1 box too small (Zel) → enlarged; in the electrician list it is now "BUŠITI" instead of "POSTOJEĆE".
+- VIMAR Neve Up: Shelly modules don't care about the switch brand (they read a contact). Swap the rockers for VIMAR Neve Up push-buttons in the same carriers. Exact VIMAR article codes not verified (vimar.com refused the automated fetch).
+- hall-picture-light-1 wall: "provjeriti" → gips-karton (IMG_2538).
+- `electrician.py`: 2 new rows (hall-socket-1, living-socket-1), header says "zadnji: v{VER-1}", points without an old label are left out of the old-codes table. Electrician files **v28** (47 points, 7 wait). smart-home v28, light-points v28.
+- Next: Zel corrects the depths if needed; neutral check (item 8).

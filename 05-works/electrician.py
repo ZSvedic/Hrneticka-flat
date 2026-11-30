@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-11-30 22:50
+# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-11-30 23:55
 """Files for the electrician, in Croatian: the outlet list (Markdown + printable HTML for a PDF) and a schematic (plan with every
 new outlet and a proposed cable route, plus one elevation per wall with new points).
 Every point is an item CODE (AGENTS.md). Its position comes from the model, never from here: a new outlet or box is an invisible
@@ -22,7 +22,7 @@ WK = os.path.abspath('render/electrician'); os.makedirs(WK, exist_ok=True); DOC 
 root = ET.fromstring(zipfile.ZipFile(SRC).read('Home.xml')) if SRC.endswith('.sh3d') else ET.parse(SRC).getroot()  # read the .sh3d itself: never a stale copy
 CEIL = 280
 TODAY = datetime.date.today().isoformat(); VTXT = f'v{VER} ({TODAY})'
-CHANGES = 'zidne svjetiljke: obične žarulje + modul Shelly Dimmer Gen4 po svjetiljci (odlučeno 2026-11-30, upravljanje u tablici); mjesta i visine iste kao u v26'
+CHANGES = 'nova dvostruka utičnica hall-socket-1 (hodnik, za noćno svjetlo, napajanje iz bedroom-socket-3); living-socket-1 postaje dvostruka; kutija living-switch-1 se povećava; dubina kutija izmjerena (oko 50–80 mm), prekidači su VIMAR Neve Up; ostala mjesta i visine iste kao u v27'
 
 # ---- rooms: walls for the distance references. Main rooms come from the model's room outlines; the hall is split into its
 # parts (entrance, wardrobe niche, corridor, shelf niche) and the guest room's door wall and east wall are separate pieces.
@@ -106,10 +106,12 @@ SRC_POINTS = [
     ('living-picture-light-2', '8', 'living', 'izvod za zidnu svjetiljku za sliku (nosač 18 cm)', 'AB', 'living-socket-6', 'pametni driver ili modul', 'wait', 'slika još nije odabrana'),
     ('living-picture-light-3', '9', 'living', 'izvod za zidnu svjetiljku za sliku 100 cm (kabel ide vodoravnom zidnom letvicom)', 'GK', 'living-socket-1', 'pametni driver ili modul', 'wait', 'izvod u gips-kartonu, 17 cm zapadno od spoja s betonom; visina ovisi o stvarnoj veličini slike'),
     ('living-led-strip-2', 'K', 'living', 'napajanje LED letvi ispod gornjih kuhinjskih elemenata i mjesto za driver', 'GK', 'living-socket-7', 'pametni LED driver', 'ok', 'unutar gornjeg elementa (dno elementa 150), ravno iznad utičnice'),
-    ('living-switch-1', 'DA', 'living', 'tipke scena gore/dolje + modul (dnevni boravak i kuhinja)', 'GK', 'F1 rasvjeta', 'stropna svjetla dnevnog boravka (otvorena točka 6)', 'exist', 'postojeća kutija prekidača uz vrata hodnika; dubina kutije (točka 1), nulvodič (točka 4)'),
+    ('living-switch-1', 'DA', 'living', 'tipke scena gore/dolje + modul (dnevni boravak i kuhinja); kutiju povećati', 'GK', 'F1 rasvjeta', 'stropna svjetla dnevnog boravka (otvorena točka 6)', 'ok', 'postojeća kutija uz vrata hodnika (VIMAR Neve Up, 4 modula) je premala za modul: zamijeniti većom kutijom za gips-karton; plava žica vidljiva (IMG_2540), nulvodič provjeriti ispitivačem'),
+    ('living-socket-1', '–', 'living', 'zamjena: jednostruka utičnica → dvostruka (2 univerzalne utičnice, VIMAR Neve Up, kutija 4 modula)', 'GK', 'F15 utičnice dnevnog boravka', 'bez prekidača (noćno svjetlo IKEA MÖRKRÄDD sa senzorom svjetla)', 'ok', 'postojeća utičnica ispod portafona (IMG_2537); proširiti kutiju u gips-kartonu; ista utičnica napaja i living-picture-light-3'),
     ('hall-switch-2', 'MS', 'hall', 'glavni prekidač "sve ugasi" + tipke scena hodnika', '?', 'F2 rasvjeta', 'tipka šalje "sve ugasi" ili prekida krug (otvorena točka 7)', 'exist', 'postojeća kutija ispod razdjelnika (izmjenični prekidač hodnika)'),
     ('hall-switch-1', 'HB', 'hall', 'tipke scena hodnika (drugo mjesto izmjeničnog prekidača)', '?', 'F2 rasvjeta', 'stropni spotovi hodnika i hodnika prema sobama', 'exist', 'postojeća kutija istočno od vrata spavaće sobe'),
-    ('hall-picture-light-1', '18', 'hall', 'izvod za zidnu svjetiljku za sliku 45 cm (nosač 18 cm)', '?', 'bedroom-socket-3', 'pametni driver ili modul', 'wait', 'slika još nije odabrana; utičnica je s druge strane zida (spavaća soba); iza zida je instalacijsko okno'),
+    ('hall-picture-light-1', '18', 'hall', 'izvod za zidnu svjetiljku za sliku 45 cm (nosač 18 cm)', 'GK', 'bedroom-socket-3', 'pametni driver ili modul', 'wait', 'slika još nije odabrana; utičnica je s druge strane zida (spavaća soba); iza zida je instalacijsko okno'),
+    ('hall-socket-1', '–', 'hall', 'nova dvostruka utičnica (2 univerzalne utičnice, VIMAR Neve Up) za noćno svjetlo', 'GK', 'bedroom-socket-3', 'bez prekidača (noćno svjetlo IKEA MÖRKRÄDD sa senzorom svjetla)', 'ok', 'u hodniku nema utičnice; sjeverni zid na T-spoju, nasuprot hodnika prema sobama, ispod slike; kabel kroz šupljinu GK zida (IMG_2538) od utičnice u spavaćoj sobi; iza zida je instalacijsko okno'),
     ('hall-led-strip-1', '19', 'niche', 'napajanje LED trake (140 cm) i driver u gornjem ormariću', '?', 'bedroom-socket-4', 'pametni LED driver', 'ok', 'unutar gornjeg ormarića (190 – strop); utičnica u spavaćoj sobi iza ormara – trasu provjeriti na licu mjesta'),
     ('corridor-led-strip-1', '11', 'cniche', 'napajanje LED profila (5 × 58 cm) i mjesto za driver 24 V', '?', 'guest-socket-2', 'pametni LED driver', 'ok', 'na vrhu niše, iznad gornje police; od utičnice u gostinjskoj sobi uz vrata, kroz zid na kraju hodnika (61 cm)'),
     ('corridor-hub-1', 'HUB', 'cniche', 'utičnica + mrežna utičnica RJ45 za Home Assistant Green (kabel CAT6 od HD ormara)', '?', 'guest-socket-2', '–', 'wait', 'prijedlog A za otvorenu točku 7: u niši iznad gornje police (232), sredina stana; isti dovod kao corridor-led-strip-1'),
@@ -165,7 +167,7 @@ def status(p): return {'ok': '**BUŠITI**', 'wait': '**NE BUŠITI – čeka potv
 groups = {}
 for p in POINTS: groups.setdefault(ROOMS[p[1]][0], []).append(p)
 md = [f'# Popis izvoda – rasvjeta i pametna kuća, {VTXT}', '',
-      f'**{VTXT}** zamjenjuje sve ranije popise (zadnji: v26 od 2026-11-30). Promjene: {CHANGES}.', '',
+      f'**{VTXT}** zamjenjuje sve ranije popise (zadnji: v{VER - 1}). Promjene: {CHANGES}.', '',
       '**Oznake:** svaka točka ima oznaku prostorija-što-broj, npr. `kid-wall-light-2` = dječja soba (kid), zidna svjetiljka (wall light), druga. Prostorije: living = dnevni boravak, hall = hodnik, corridor = hodnik prema sobama, bedroom = spavaća soba, bedroom-bath = kupaonica uz spavaću sobu, bath = kupaonica, laundry = praonica, kid = dječja soba, guest = gostinjska soba. Broj se nikad ne mijenja; ukinuta točka ostaje u tablici kao ukinuta. Strana zida je uvijek napisana riječima (sjeverni, južni, istočni, zapadni zid).', '',
       'Stan Hrnetička. Novi izvodi za zidnu i skrivenu rasvjetu, kutije za module pametne kuće (tipke scena, glavni prekidač, rolete), '
       'tipkala uz krevete i mjesto za Home Assistant Green. Strane svijeta prema tlocrtu (gore = sjever). Mjere u cm; visina = sredina '
@@ -191,7 +193,8 @@ md += ['## Pametna kuća: moduli, tipke i glavni prekidač', '',
        '- **Tipke scena u svakoj sobi:** jedna tipka gore, jedna dolje (ugasi → ambijent → više svjetla → sve na maksimum; držanje = prigušivanje). '
        'Postojeće kutije prekidača (status POSTOJEĆE) dobivaju tipke i module.',
        '- **Redoslijed rješenja za tipke:** 1. Shelly modul iza postojeće tipke ako je kutija dovoljno duboka; 2. ako je kutija 40 mm: Shelly Mini (29×34×16 mm) ili drugi modul te dubine; '
-       '3. ako ni to ne stane: bežični daljinski na **jednu AA bateriju** (ne CR2032). **Dubinu kutije izmjeriti** (otvorena točka 5).',
+       '3. ako ni to ne stane: bežični daljinski na **jednu AA bateriju** (ne CR2032). **Dubina izmjerena u dnevnom boravku: oko 50–80 mm**, dakle rješenje 1; kutiju living-switch-1 povećati. Pri otvaranju provjeriti jednu kutiju po sobi.',
+       '- **Prekidači su VIMAR Neve Up** (IMG_2541). Shelly modul radi iza bilo koje marke; kolebnice zamijeniti tipkalima (bez zadrške) VIMAR Neve Up u istim nosačima, da maske ostanu iste serije.',
        '- **Nulvodič u kutiji prekidača nije poznat** (otvorena točka 8). Većina modula ga treba; može se provući kroz postojeće cijevi.',
        '- **Glavni prekidač hall-switch-2** (hodnik, izlaz): gasi sva svjetla u stanu, uključujući kuhinjsku letvu i svjetla ormara. Ako prekida krug rasvjete, '
        'pametna stropna svjetla gube napajanje; zato se predlaže premostiti ga i postaviti tipku koja šalje "sve ugasi" (otvorena točka 7, provjeriti na licu mjesta).',
@@ -200,6 +203,7 @@ md += ['## Pametna kuća: moduli, tipke i glavni prekidač', '',
        'Prema el. projektu motori su na krugovima rasvjete F1 (dnevni boravak) i F2 (sobe).',
        '- **Uklopne utičnice za living-floor-lamp-1, living-floor-lamp-2 i living-table-lamp-1 više nisu potrebne:** podne lampe PILSKOTT su pametne i trebaju stalni napon (postojeće utičnice bez radova). bedroom-socket-5 je nova obična utičnica (za bedroom-floor-lamp-1).',
        '- **Ormari:** svjetlo u ormaru spavaće sobe napaja se iz postojeće dvostruke utičnice iza ormara (bez novog izvoda); u praonici izvod laundry-cable-end-1 prema stolaru.',
+       '- **Noćna svjetla:** IKEA MÖRKRÄDD (utične, sa senzorom svjetla) u dvostrukim utičnicama living-socket-1 i hall-socket-1; bez prekidača.',
        '- **Viseća lampa nad stolom** (living-pendant-1, postojeći stropni izvod) je IKEA PILSKOTT, pametna: stropni izvod treba stalni napon.', '',
        '## Rasvjetna tijela', '',
        '- **CRI (Ra) ≥ 90** za sve, **≥ 95** za svjetiljke za slike (living-picture-light-1, -2, -3, hall-picture-light-1).',
@@ -212,10 +216,10 @@ md += ['## Pametna kuća: moduli, tipke i glavni prekidač', '',
        '- bedroom-bath-mirror-light-2: kako dovesti kabel (otvorena točka 14).', '',
        '## Materijal zidova', '',
        'Iz arhitektonskog nacrta 1:50: šrafirani zidovi su AB (pročelja, zid prema susjednom stanu u gostinjskoj sobi); zidovi s oznakom GK10/GK12 su gips-karton '
-       '(spavaća soba – kuhinja, praonica – hodnik, praonica – dječja soba, zapadni dio južnog zida dnevnog boravka). '
+       '(spavaća soba – kuhinja, spavaća soba – hodnik (IMG_2538), praonica – hodnik, praonica – dječja soba, zapadni dio južnog zida dnevnog boravka). '
        'Ostale pregrade (10 cm, bez oznake) označene su **provjeriti**.', '']
 md += ['## Stare oznake → nove', '', 'Za stare popise (v22–v25). Ista mjesta, nove oznake.', '', '| stara br. | nova oznaka |', '|---|---|']
-md += [f'| {p[11]} | {p[0]} |' for p in sorted(POINTS, key=lambda p: (len(p[11]), p[11]))]
+md += [f'| {p[11]} | {p[0]} |' for p in sorted(POINTS, key=lambda p: (len(p[11]), p[11])) if p[11] != '–']
 md += ['| 6, 7 (LED točke ispod police) | living-shelf-light-1, living-shelf-light-2 |', '| D (viseća lampa) | living-pendant-1 |', '| L1, L2, L3 (lampe) | living-floor-lamp-1, living-floor-lamp-2, living-table-lamp-1 |', '| 14 | ukinuta (v25) |', '']
 open(f'{DOC}.md', 'w').write('\n'.join(md))
 

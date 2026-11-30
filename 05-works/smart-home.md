@@ -1,6 +1,6 @@
 # Hrnetička smart home: decisions, open points, rooms, devices
 
-**Version:** v27 (2026-11-30)
+**Version:** v28 (2026-11-30)
 
 Zel's decisions of 2026-11-29. Codes (`room-what-number`): `light-points.md`; old labels (DA, MS, R1, 16 …): `old-codes.md`. Positions are in the model (`04-model/Hrneticka.sh3d`) and the electrician files (`Hrneticka-elektricar.md/.pdf`). "Plan" = electrical project `Mapa III_Elektrotehnički projekt.pdf` (Drive, Building-docs; see `01-building`), p. 56 (flat plan, circuit number at every point) and p. 62 (board +RS2).
 
@@ -30,7 +30,8 @@ Zel's decisions of 2026-11-29. Codes (`room-what-number`): `light-points.md`; ol
 
 - The flat is finished; the wiring is as built.
 - Plan, technical text p. 22: switches and sockets flush-mounted; single conductors (P/F) in plastic conduits (NYM-J cable in bathrooms); lighting 1.5 mm², sockets 2.5 mm²; switches at 1.2 m; ordinary and two-gang switches in the rooms, two-way switches in the Hall.
-- The plan gives no box depth and no master switch. **Depth is taken as 40 mm until Zel measures one.**
+- The plan gives no box depth and no master switch. **Box depth measured (Zel, 2026-11-30, four Living-room boxes): about 50–80 mm** (`02-as-built/as-built.md`), so switch option 1 (Shelly behind the switch) fits. The living-switch-1 box is too small for its modules; the electrician enlarges it.
+- **Switch range: VIMAR Neve Up** (IMG_2541). Shelly modules work behind any brand: the switch only closes a contact into the module's input. The rockers are swapped for VIMAR Neve Up momentary push-buttons in the same carriers, so the cover plates still match.
 - Zel owns an IKEA DIRIGERA hub and IKEA Zigbee lights, including the PILSKOTT lamps (living-pendant-1, living-floor-lamp-1, -2, bedroom-floor-lamp-1).
 - **Board +RS2** (Hall south wall, beside the HD weak-current box). Circuits from p. 62, rooms from p. 56:
 
@@ -40,9 +41,9 @@ Zel's decisions of 2026-11-29. Codes (`room-what-number`): `light-points.md`; ol
 | F2 | B10 | lighting Hall and rooms; shutter outlets in Bedroom, Laundry, Kid room, Guest room | ceiling lights, shutters (rooms) |
 | F3 | B10 | bathroom lighting + fans | bathroom ceiling lights; bedroom-bath-mirror-light-1, -2; bath-mirror-light-1 |
 | F14 | B16 | kitchen worktop sockets | living-led-strip-2 |
-| F15 | B16 | living-room sockets | living-picture-light-1, -2, -3; living-led-strip-1 (+ living-shelf-light-1, -2); lamp sockets |
+| F15 | B16 | living-room sockets | living-picture-light-1, -2, -3; living-led-strip-1 (+ living-shelf-light-1, -2); lamp sockets; living-socket-1 becomes a double socket (night light) |
 | F16 | B16 | room sockets: Kid room, Guest room | laundry-wall-light-1, corridor-led-strip-1, guest-wall-light-1, -2, kid-wall-light-1, -2, -3, kid-led-strip-1, corridor-hub-1 |
-| F17 | B16 | room sockets: Bedroom | bedroom-wall-light-1, -2, -3, hall-picture-light-1, hall-led-strip-1, bedroom-led-strip-1, bedroom-socket-5 |
+| F17 | B16 | room sockets: Bedroom | bedroom-wall-light-1, -2, -3, hall-picture-light-1, hall-led-strip-1, bedroom-led-strip-1, bedroom-socket-5, hall-socket-1 (new double socket from bedroom-socket-3, night light) |
 | F18 | B16 | washing machine | laundry-cable-end-1 (small load) |
 
 Check each circuit with a tester before connecting.
@@ -62,7 +63,7 @@ Check each circuit with a tester before connecting.
 
 Numbered as in `OPEN-DECISIONS.md` (5–14).
 
-5. **Wall-box depth:** to be measured. It decides between switch options 1, 2 and 3.
+5. **Wall-box depth: DECIDED option 1** (Zel measured 2026-11-30: about 50–80 mm in the Living room). A Shelly module goes behind each switch; living-switch-1 gets a bigger box. The electrician checks one box per room when he opens them; options 2 and 3 only for a box that turns out shallower.
 6. **Constant power to smart lights:** a wall switch must not cut a smart light, and a dimmer module must not sit in front of it. Section 4 says for each switch whether its module only reports button presses or also switches a plain lamp.
 7. **Master switch wiring:** it probably cuts the ceiling-light circuits; smart ceiling lights would then drop off the network each time. Alternative: bridge it and put a button there that sends "all off". Check on site. Proposed place: the existing box under the board (hall-switch-2), the exit end of the two-way Hall pair.
 8. **Neutral wire at the switch boxes:** unknown; the project doesn't say (p. 22: neutral and earth run "to every consumer", i.e. to the light points; p. 56 shows no conductor counts). Usual practice here: only phase and switched wire(s) in the switch box. Most Shelly modules (1 Mini, 1PM Mini, 2PM, i4) need a neutral; no-neutral types (Dimmer Gen4, 1L/2L) draw power through the lamp, need a minimum load or bypass, and don't suit smart bulbs. Check on site: power off, open one box per room; two wires (three for two-gang) and no blue wire = no neutral. A blue 1.5 mm² neutral can usually be pulled from the nearest junction box through the conduit (device 22).
@@ -88,7 +89,7 @@ All boxes exist (as-built switches from the site photos). "Buttons" = momentary 
 
 | Code | Place | Circuit | Buttons | Module and mode | Controls |
 |---|---|---|---|---|---|
-| living-switch-1 | Living room, by the Hall door | F1 | up, down (+ Terrace button) | buttons only (outputs bridged, constant power) | Living room scenes; terrace-wall-light-1, -2 on their own button |
+| living-switch-1 | Living room, by the Hall door | F1 | up, down (+ Terrace button) | buttons only (outputs bridged, constant power); box enlarged (Zel: too small) | Living room scenes; terrace-wall-light-1, -2 on their own button |
 | living-switch-2, -3, -4 | Living room, by the terrace door and the windows | F1 | shutter up/down | shutter module per shutter, or new motors (9) | living-room shutters |
 | hall-switch-2 | Hall, under the board | F2 | all off + up, down | buttons only; master "all off" (7) | whole flat; Hall + Corridor scenes |
 | hall-switch-1 | Hall, by the Bedroom door | F2 | up, down | buttons only (other end of the two-way pair) | Hall + Corridor scenes |
@@ -123,6 +124,7 @@ All boxes exist (as-built switches from the site photos). "Buttons" = momentary 
 | living-led-strip-2 | F14, worktop socket | Zigbee LED controller | 30 % | 100 % | 100 % |
 | living-floor-lamp-1, -2, living-table-lamp-1 | F15 sockets (always on) | Zigbee (owned; table lamp: smart bulb) | sensor | 100 % | 100 % |
 | terrace-wall-light-1, -2 | F1 | 12 | own button, not in scenes | – | – |
+| night light (IKEA MÖRKRÄDD, own light sensor) | F15, living-socket-1 (made double) | none | always on at dark | – | – |
 
 **Hall and Corridor** (hall-switch-1, -2)
 | Light | Fed from | Protocol | S1 | S2 | S3 |
@@ -131,6 +133,7 @@ All boxes exist (as-built switches from the site photos). "Buttons" = momentary 
 | hall-picture-light-1 | F17, Bedroom socket behind the wall | smart driver or Shelly | sensor | 100 % | 100 % |
 | hall-led-strip-1 | F17, via the Bedroom (route to check) | Zigbee LED controller | sensor | 100 % | 100 % |
 | corridor-led-strip-1 | F16, Guest-room socket by its door | Zigbee LED controller | sensor | 100 % | 100 % |
+| night light (IKEA MÖRKRÄDD, own light sensor) | F17, hall-socket-1 (new) | none | always on at dark | – | – |
 
 **Bedroom** (bedroom-switch-2; bed buttons bedroom-button-1, -2)
 | Light | Fed from | Protocol | S1 | S2 | S3 |
@@ -186,11 +189,11 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 2 | **Either** Home Assistant Connect ZBT-2 (Zigbee) + USB extension about 1 m, **or** nothing (DIRIGERA as the Matter bridge) | 1 / 0 | Zigbee radio | [10] |
 | 3 | Second ZBT-2 set to Thread (only if Thread devices are bought, e.g. IKEA BILRESA) | 0–1 | Thread radio | [10] |
 | 4 | CAT6 cable + RJ45 socket + box at the hub | 1 set | hub network | [11] |
-| 5 | Shelly i4 Gen4 (4 inputs, no relay) behind up/down buttons, if it fits | 7 (living-switch-1, hall-switch-1, -2, bedroom-switch-2, kid-switch-1, guest-switch-2, laundry-switch-1) | scene buttons | [5] [8] |
-| 6 | Shelly 2PM Gen4 (two channels) | 2 (bedroom-switch-3, bath-switch-1) | bathroom ceiling + mirrors | [5] [8] |
-| 7 | Momentary push-button inserts in the existing switch range (2 buttons; hall-switch-2 3; living-switch-1 3 with the Terrace) | 9 switches | the 7 in row 5 + bedroom-switch-3, bath-switch-1 | [5] |
-| 8 | Fallback if no module fits: battery remotes (RODRET 1× AAA, or kinetic) | up to 9 | same switches | [5] [13] |
-| 9 | Shelly 2PM Gen4 in shutter mode, one per shutter motor | about 14 (plan: 14 outlets) | shutters | [9] [5] [8] |
+| 5 | Shelly i4 Gen4 (4 inputs, no relay) behind up/down buttons, if it fits | 7 (living-switch-1, hall-switch-1, -2, bedroom-switch-2, kid-switch-1, guest-switch-2, laundry-switch-1) | scene buttons | [8] |
+| 6 | Shelly 2PM Gen4 (two channels) | 2 (bedroom-switch-3, bath-switch-1) | bathroom ceiling + mirrors | [8] |
+| 7 | VIMAR Neve Up momentary push-button modules, in the existing carriers (2 buttons; hall-switch-2 3; living-switch-1 3 with the Terrace) | 9 switches | the 7 in row 5 + bedroom-switch-3, bath-switch-1 | – |
+| 8 | Fallback if no module fits: battery remotes (RODRET 1× AAA, or kinetic) | up to 9 | same switches, only if a box is too shallow | [13] |
+| 9 | Shelly 2PM Gen4 in shutter mode, one per shutter motor | about 14 (plan: 14 outlets) | shutters | [9] [8] |
 | 10 | **or** new smart shutter motors | about 14 | shutters | [9] |
 | 11 | Smart ceiling lamps or smart E27 bulbs, 2700–3000 K | 7 (Living room 3, Bedroom 1, Kid room 2, Guest room 1) | room ceiling lights | – |
 | 12 | Plain dimmable GU10 bulbs (LEDARE / SOLHETTA) + 2 Shelly Dimmer Gen4 (Hall + Corridor; Laundry) | 13 bulbs, 2 dimmers | ceiling spots | 12 B |
@@ -204,6 +207,8 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 20 | Shelly Dimmer Gen4 (or a plain relay if the lamps are not dimmable) for terrace-wall-light-1, -2 | 1 | Terrace | 12 B |
 | 21 | Zigbee illuminance sensor by a window (mains or AA/AAA; model to choose) | 1 | scenes follow outdoor light | – |
 | 22 | Blue 1.5 mm² wire (P/F) to pull a neutral into the switch boxes | about 30 m | modules | [8] |
-| – | Already owned: DIRIGERA, PILSKOTT pendant and floor lamps (living-pendant-1, living-floor-lamp-1, -2, bedroom-floor-lamp-1), Xiaomi night lights | – | – | – |
+| 23 | IKEA MÖRKRÄDD LED night light with light sensor (plug-in, not smart, not in "all off") | 2 | in living-socket-1 and hall-socket-1 | – |
+| 24 | Double socket for the night lights: VIMAR Neve Up, 2 universal sockets in a bigger box (electrician) | 2 | living-socket-1 (replaces the single one), hall-socket-1 (new) | – |
+| – | Already owned: DIRIGERA, PILSKOTT pendant and floor lamps (living-pendant-1, living-floor-lamp-1, -2, bedroom-floor-lamp-1) | – | – | – |
 
 History of these decisions (v23 → v24 → v25 changes, lux figures): `journal.md`.
