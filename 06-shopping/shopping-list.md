@@ -1,6 +1,6 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v26 (2026-11-30) (was "draft 4")
+**Version:** v27 (2026-11-30)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
@@ -22,7 +22,7 @@
 
 ## 0 Before buying in bulk
 1. **One sample each first:**
-   - KAJPLATS GU10 bulb: IKEA doesn't publish the beam angle; check the light at 2700 K.
+   - SOLHETTA GU10 + Shelly Dimmer Gen4 on one wall light: does it dim smoothly down to low levels with only 2 × 2.5 W? Beam angle is not published (the renders assume LEDARE, 36°).
    - NYMÅNE up/down light: is anthracite black enough? Where does the cable enter?
    - Explore Long.
 2. **Site checks**, about 15 minutes with the power off:
@@ -43,12 +43,13 @@
 ## 2 Switches and modules
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| <a href="https://www.shelly.com/products/shelly-i4-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466" width="90" alt="Shelly i4 Gen4"></a> | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4): 4 inputs, 37×42×15, **needs a neutral** | 7: living-switch-1, hall-switch-2, hall-switch-1, bedroom-switch-2, kid-switch-1, guest-switch-2, laundry-switch-1 | 16.90 | 118 | [Shelly EU store](https://www.shelly.com/products/shelly-i4-gen4) | [5] [8] |
+| <a href="https://www.shelly.com/products/shelly-i4-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466" width="90" alt="Shelly i4 Gen4"></a> | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4): 4 inputs, 37×42×15, **needs a neutral** | 5: living-switch-1, hall-switch-2, bedroom-switch-2, kid-switch-1, guest-switch-2 (hall-switch-1 and laundry-switch-1 get a Dimmer Gen4) | 16.90 | 85 | [Shelly EU store](https://www.shelly.com/products/shelly-i4-gen4) | [5] [8] |
 | <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4): 2 channels, 37×42×16, needs a neutral | 2: bedroom-switch-3 (Bedroom bathroom), bath-switch-1 (Bathroom) | 26.74 | 53 | [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) | bathroom ceiling light + mirror; shipping €15 per order |
 | | Blue 1.5 mm² wire, for the neutral in the switch boxes | 30 m | – | 15 est. | local | [8] |
 | | Momentary push-button inserts + cover plates in the chosen range | 9 positions (2 buttons each; hall-switch-2 and living-switch-1: 3) | – | 150 est. | local | range to choose (plates not fitted yet) |
-| | Push button in its own box at the beds | 4: bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1 | – | 60 est. | local | [12] |
-| | | | | **397** | | |
+| | Push button in its own box at the beds | 4: bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1 | – | 60 est. | local | wired to their light's dimmer |
+| | [Shelly Dimmer Gen4](https://www.shelly.com/products/shelly-dimmer-gen4): dimmer for plain lamps, 2 inputs, works without a neutral (bypass under 20 W) | 12: 9 wall lights + 2 spot circuits (hall-switch-1 box: Hall + Corridor; laundry-switch-1 box) + 1 terrace (terrace-wall-light-1, -2) | 39.90 | 479 | [Shelly EU store](https://www.shelly.com/products/shelly-dimmer-gen4) | open point 12 B (Zel, 2026-11-30). In the two spot boxes it replaces the i4 (its inputs take the up/down buttons). Price on shelly.com 2026-11-30; no Croatian shop found yet |
+| | | | | **842** | | |
 
 **If there is no neutral and none can be pulled:** the i4 can't be used. The only Gen4 modules without a neutral are the 1L, 2L and Dimmer Gen4; they work only with a plain lamp behind them, not a smart bulb.
 
@@ -65,9 +66,9 @@
 ## 4 Bulbs
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| <a href="https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-gu10-575-lumena-pametno-bijeli-spektar-50611442/"><img src="https://www.ikea.com/hr/hr/images/products/kajplats-led-zarulja-gu10-575-lumena-pametno-bijeli-spektar__1452573_pe991092_s5.jpg" width="90" alt="IKEA KAJPLATS GU10"></a> | [IKEA KAJPLATS GU10, 575 lm, white spectrum](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-gu10-575-lumena-pametno-bijeli-spektar-50611442/): **CRI 90**, Matter over Thread | 27 = 14 wall lights + 13 ceiling spots (see "GU10 count" below) | 7.99 | 216 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-gu10-575-lumena-pametno-bijeli-spektar-50611442/) | [12] A. The only smart GU10 found with CRI ≥ 90. Brighter than LEDARE (345 lm): about 60 % gives the rendered light. Beam not published, so buy a sample first |
+| | [IKEA SOLHETTA GU10 345 lm, dimmable](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/): 2.5 W, 2700 K, plain (not smart). LEDARE (the renders' bulb) is not on IKEA Croatia | 31 = 18 wall lights + 13 ceiling spots (see "GU10 count" below) | 2.49 | 77 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/) | open point 12 B (Zel, 2026-11-30); 31 also covers item 4 B; the price was seen on the IKEA page 2026-11-30 |
 | <a href="https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/"><img src="https://www.ikea.com/hr/hr/images/products/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela__1452572_pe991091_s5.jpg" width="90" alt="IKEA KAJPLATS E27"></a> | [IKEA KAJPLATS E27, 1,055 lm, opal](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | 8: living-ceiling-light-1–3, bedroom-ceiling-light-1, kid-ceiling-light-1–2, guest-ceiling-light-1, living-table-lamp-1 | 8.99 | 72 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | the ceiling fittings themselves are not chosen yet |
-| | | | | **288** | | |
+| | | | | **149** | | |
 
 **GU10 count** (counted in the model, 2026-11-30):
 - Ambient wall lights, 9: five up/down (bedroom-wall-light-1, laundry-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3) take 2 bulbs each = 10; the four reading lights (bedroom-wall-light-2, -3, guest-wall-light-1, kid-wall-light-1) take 2 each as modelled (up/down) = 8, or 1 each with the Explore Long of section 5 = 4.
@@ -188,19 +189,19 @@ Lampenwelt.at prices include a Black Friday discount.
 
 Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for the 7 room ceiling lights of section 4, closet light fittings.
 
-## Total (estimate, v26)
+## Total (estimate, v27)
 | Section | € |
 |---|---|
 | 1 Hub and network | 260 |
-| 2 Switches and modules | 397 |
+| 2 Switches and modules | 842 |
 | 3 Shutters [9] | 374 |
-| 4 Bulbs | 288 |
+| 4 Bulbs | 149 |
 | 5 Wall lights | 225 |
 | 6 LED strips | 507 |
 | 7 Bathrooms | 339 |
 | 8 Picture lights (plan A, chosen) | 502 (Renoir: about 3,290) |
 | 9 Sensor and other | 113 |
-| **Total** | **about 3,005** (about 5,795 with Renoir) |
+| **Total** | **about 3,310** (about 6,100 with Renoir) |
 
 Totals of earlier drafts and what changed: `journal.md`.
 
