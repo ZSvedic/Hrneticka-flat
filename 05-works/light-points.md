@@ -1,13 +1,13 @@
 # Hrnetička light points
 
-**Version:** v26 (2026-11-30)
+**Version:** v27 (2026-11-30)
 
 **Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
 - Codes: `room-what-number`; old labels (1–21, A16, D, K, M1 …) in `old-codes.md`.
 - Control: every light is smart, run by scene buttons per room (`smart-home.md`). Groups = the three render groups in the mixer: ambient, ceiling, day.
 - New wall lights are fed from the nearest socket (no new cables from the board, no cutting the concrete ceiling).
-- "Up/down" = cylinder wall light with two GU10 lamps, IKEA LEDARE LED1931R5, 345 lm, 2700 K, 36°. "Shielded" = wide shielded up/down reading light, base on the wall.
+- "Up/down" = cylinder wall light with two GU10 lamps, IKEA LEDARE LED1931R5, 345 lm, 2700 K, 36° (at IKEA Croatia now SOLHETTA 345 lm dimmable). Plain bulbs, each wall light dimmed by its own Shelly Dimmer Gen4 (Zel, 2026-11-30, smart-home open point 12 B). "Shielded" = wide shielded up/down reading light, base on the wall.
 
 ## Rules for all lights (Zel, 2026-11-27)
 - CRI 90 or more for every lamp; 95 or more for the picture lights.
@@ -31,7 +31,7 @@
 | living-table-lamp-1 | table lamp on the side table | lamp + smart bulb | living-switch-1 / ambient | decided | always-on socket |
 | living-table-lamp-2 | lamp in the model | – | render: ambient | model only | not in any plan; check what it is |
 | **Hall** | | | | | |
-| hall-spot-1 … -5 | ceiling spots (as built) | GU10, smart bulb or plain + module (open point 12) | hall-switch-1, -2 / ceiling | decided | no change |
+| hall-spot-1 … -5 | ceiling spots (as built) | GU10, plain bulbs + one Shelly Dimmer Gen4 per circuit (open point 12 B) | hall-switch-1, -2 / ceiling | decided | no change |
 | hall-picture-light-1 | over the vertical artwork at the T | picture light 45 | hall-switch-1, -2 / ambient | **waits: artwork not chosen** | artwork assumed 90×140; replaces two lights by the front door |
 | hall-led-strip-1 | bar hidden behind the front of the top cabinet in the wardrobe niche | LED bar 140, 300 lm/m, 2700 K | hall-switch-1, -2 / ambient | decided | feed route from the bedroom to check on site |
 | **Corridor** | | | | | |
