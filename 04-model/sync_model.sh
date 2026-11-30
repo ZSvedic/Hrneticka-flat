@@ -10,6 +10,7 @@ if echo "$STAGED" | grep -q '^04-model/Hrneticka/' && ! echo "$STAGED" | grep -q
   exit 1
 fi
 rm -rf Hrneticka.tmp && mkdir Hrneticka.tmp
-unzip -q Hrneticka.sh3d -d Hrneticka.tmp -x Home ContentDigests || [ $? -eq 11 ]   # Home.xml holds everything; the binary Home is a duplicate (11 = nothing to exclude)
+EX=$(unzip -Z1 Hrneticka.sh3d | grep -xE 'Home|ContentDigests' || true)   # Home.xml holds everything; the binary Home is a duplicate
+unzip -q Hrneticka.sh3d -d Hrneticka.tmp ${EX:+-x $EX}
 rm -rf Hrneticka && mv Hrneticka.tmp Hrneticka
 git add -A Hrneticka
