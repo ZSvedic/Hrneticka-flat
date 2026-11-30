@@ -9,3 +9,15 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-11-30: dining point measured, decision deferred (Zel)
 - Zel measured the dining ceiling point: 295 from the west wall, 232 from the north = model (908, 537); the electrical plan has it at the same place (overlay of Mapa III p. 56) with its table centred on it. Model v25 hangs the pendant at the table centre (872, 585), 60 off.
 - Zel: decide later (A1 painted surface channel, A2 ceiling chase, or C move the table). Noted on point D in `light-points.md`. No electrician-file change yet.
+
+## 2026-11-30: codes and canonical names (plan v3.1)
+- `light-points.md` rewritten as one table by code (room, what, product, control/group, status); all positions, heights and distances removed (they come from the model via `electrician.py`). Per-version history (v16–v25 moves, the 2026-11-27 lighting-review list) lives in this journal and `../journal-archive.md`; the general rules (CRI, 2700 K, picture-light size) stay in the file.
+- `smart-home.md`: old labels replaced by codes, canonical room names, positions removed. Section 7 "What changed" and the v24/v25 desk-light and mirror notes moved here (below).
+- New `old-codes.md` (old label → code). 4 (wardrobe interior light) and R8 (laundry shutter, plan only) have no code: not in the model.
+- README: electrician files are now `Hrneticka-elektricar.md/.pdf` with the issue number inside.
+
+History moved from `smart-home.md` (2026-11-29):
+- v24 (Zel): Kid room back to two desk lights left and right of the desk, LEDARE 36°, as in v15–v17 (was one 60° light over the desk centre). Guest room: only the light north of the desk, as in v15–v21; old 14 south of the desk does not come back. Lux at scene 1 (ambient 100 %), v23 → v24: Kid room 63 → 107, Kid desk 449 → 450, Guest room 60 → 67, Guest desk 205 → 64 (the light now lights the north end of the 160 desk).
+- v24: wall-light feed changed from the nearest ceiling point to the nearest socket; four wired door dimmers (zones A–D, plain LEDARE) replaced by smart scenes per room; bed buttons go to their light's module; lamp sockets L1–L3 stay plain always-on; master switch, hub and shutters (7 boxes + laundry from the plan) added. Electrician files v23 34 points → v24 44 points.
+- v25 (Zel): "room 5" renamed Guest room; guest lights 13 and 12 moved to face each other halfway between the open door leaf and the desk, both 175. Bathroom mirrors: Bedroom bathroom 140×95 → two 70×70, Bathroom 55×95 → one 70×70, LED border moved from the ceiling to the ambient group, 1,000 lm each, 2700 K. Basins: pedestal basins → oval vessel basins (black outside, white inside) on black floating vanities, Bedroom bathroom 160×46 with 2 basins 50×35, Bathroom 90×46 with 1 basin 60×40. Electrician v25: 45 points, new M1b (waits, open point 10).
+- Dining (removed from `light-points.md`): moving the table (option C) leaves about 67 cm between the north chairs and the kitchen worktop for a full move, about 90 cm for a half move. A1 would move the outlet about 36 W and 47 S in a painted surface channel. Measured point: `02-as-built/as-built.md`.
