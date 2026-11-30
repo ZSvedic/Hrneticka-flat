@@ -9,7 +9,7 @@
 08-hallway-from-front-door 60 715 160 270 6 72
 09-bathroom 325 760 160 0 14 80
 10-ensuite 236 420 160 90 10 80
-11-sara 560 990 160 320 8 80
+11-kid-room 560 990 160 320 8 80
 12-room5 470 1100 160 30 8 80
 13-hall-to-living 150 712 160 270 4 72
 14-corridor-niche 528 898 160 57 4 72
@@ -25,6 +25,6 @@
 25-laundry-from-door 565 925 160 225 6 85
 26-laundry-from-terrace-door 812 905 160 80 6 85
 27-bedroom-from-bed 570 420 120 90 6 80
-28-sara-from-south-door 694 1336 160 180 6 80
+28-kid-room-from-south-door 694 1336 160 180 6 80
 29-ensuite-vanity 90 505 160 188 8 76
 30-bathroom-vanity 245 860 160 280 8 80

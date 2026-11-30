@@ -1,15 +1,15 @@
 # 07-blender: lighting pipeline
 
-Blender (Cycles) is the tool for judging light. Zel found SH3D renders (old engine and YafaRay) and Nano Banana unusable for lighting decisions. The scene is rebuilt by script from the `04-model` model; nothing in Blender is edited by hand.
+Blender (Cycles) is the tool for judging light. Zel found SH3D renders (old engine and YafaRay) and Nano Banana unusable for lighting decisions. The scene is rebuilt by script from the model `04-model/Hrneticka.sh3d` (one file, no version; git keeps the history); nothing in Blender is edited by hand.
 
-**Renders run only when Zel asks for them** (reorg, 2026-11-29). A model, works, shopping or mixer change never starts Blender. A render set is named after the model version it shows (`v25`), and the model may be newer.
+**Renders run only when Zel asks for them** (reorg, 2026-11-29). A model, works, shopping or mixer change never starts Blender. A render set has its own tag (`v25`, the last one); the model may be newer than the latest set.
 
 ## Files
 | File | What |
 |---|---|
 | `groups.json` | Lamp data per role; the **three light groups** (Zel, 2026-11-26): 1 ambient, 2 ceiling, 3 day; day settings (place, date, time, plan north, sun and sky lux); room boxes; views with their area and the rooms they see; sheet panels; mirror points |
-| `cams.txt` | **The one camera list**: `name x y z(eye) yaw pitch fov`; yaw 0 = looking south, 90 = west, 180 = north, 270 = east |
-| `make_lights.py` | Home.xml → `lights.json`: name prefix → lamp set and role (table `RULES`); `-> x,y,z` aims a lamp; `… bar x|y|z:` = 4 sources 5 cm apart; `{lm= beam= k= r=}` overrides the lamp data |
+| `cams.txt` | **The one camera list**: `name x y z(eye) yaw pitch fov`; yaw 0 = looking south, 90 = west, 180 = north, 270 = east. Kid room views: `11-kid-room`, `28-kid-room-from-south-door` (were `…-sara…`) |
+| `make_lights.py` | Home.xml → `lights.json`. A lamp is named `<code>: <part>` (e.g. `kid-wall-light-2: up`); the **code** decides lamp set and role (table `RULES`, first match wins). The part: `up` shines up, `bar x\|y\|z` = a strip (4 sources 5 cm apart), `IP44`, `{lm= beam= k= r=}` overrides the lamp data, `-> x,y,z` aims the lamp |
 | `s15_blender.py` | Builds the scene from the OBJ export and renders one linear picture per group and view (`<group>/<view>-<tag>.npy`); day = sun + calibrated sky; skips files that exist (argv[6] = comma-separated views to render only those) |
 | `rerender.py` | Incremental renders: finds the views a model change makes stale and hard-links the rest from the previous render set |
 | `render_version.sh` | One command: export, lights, inputs, `rerender.py`, Blender in the background |
@@ -18,12 +18,12 @@ Blender (Cycles) is the tool for judging light. Zel found SH3D renders (old engi
 | `journal.md` | Work log of this module |
 
 ## A render (only on request)
-1. `07-blender/render_version.sh vPREV vNN 64 [--full|--keep-day]` from the repo root. It runs `caffeinate -i` with Blender in the background (`FG=1` waits). Wait for `S15 done` in `render/blender/out/run-vNN.log` (task notification, no polling).
+1. `07-blender/render_version.sh vPREV vNN 64 [--full|--keep-day]` from the repo root (`vNN` = the new render set's tag). It copies the model to `render/blender/in/Hrneticka-vNN.sh3d`, so the next set can see what changed. It runs `caffeinate -i` with Blender in the background (`FG=1` waits). Wait for `S15 done` in `render/blender/out/run-vNN.log` (task notification, no polling).
 2. `<venv>/bin/python 07-blender/mix.py render/blender/out 08-renders "Hrnetička lighting – vNN" vNN`
 3. `python3 09-mixer/make_site.py vNN` (site index).
-4. Check the mixer (see `09-mixer/README.md`), then list the v(NN−1) render files in `08-renders` for Zel to delete.
+4. Check the mixer (see `09-mixer/README.md`), then list the previous set's render files in `08-renders` for Zel to delete.
 
-Groups: 1 ambient = all wall, picture, TV, kitchen bar, dining pendant, floor and table lamps, hall bar, niche, bathroom mirrors; 2 ceiling = all other lamps; 3 day = no lamps; sun and clear sky on 15 May at 13:00, sky calibrated to 15,000 lx on open ground, sun 95,000 lx. Only the GU10 (IKEA LEDARE, 345 lm, 36°, modelled as a narrow core plus a wide spill) and PILSKOTT data are real.
+Groups: 1 ambient = all wall lights, picture lights, TV shelf lights, kitchen strip (living-led-strip-2), dining pendant (living-pendant-1), floor and table lamps, hall strip (hall-led-strip-1), corridor niche (corridor-led-strip-1), mirror lights in Bathroom and Bedroom bathroom; 2 ceiling = all other lamps; 3 day = no lamps; sun and clear sky on 15 May at 13:00, sky calibrated to 15,000 lx on open ground, sun 95,000 lx. Only the GU10 (IKEA LEDARE, 345 lm, 36°, modelled as a narrow core plus a wide spill) and PILSKOTT data are real.
 
 `rerender.py` works per view and per light group. A changed light re-renders only its own group in the views that see its room. A moved piece, door or room re-renders all groups. A small piece (≤ 20 cm) moved with its lights adds nothing. Use `--full` before a final set.
 

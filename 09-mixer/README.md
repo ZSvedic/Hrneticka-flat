@@ -5,15 +5,15 @@ The light mixer and the site index (GitHub Pages: https://zsvedic.github.io/Hrne
 | File | What |
 |---|---|
 | `light-mixer.html` | **The app**: plain HTML + JS. It loads its pictures from `../08-renders/mixer-data-<tag>.js` (the one `<script src>` line that `07-blender/mix.py` rewrites). Edit it directly: no build step, no re-mix |
-| `make_site.py` | Writes `../index.html` from `07-blender/groups.json`, `08-renders` and the latest `04-model` plan: `python3 09-mixer/make_site.py v25` (the render set's tag) |
+| `make_site.py` | Writes `../index.html` from `07-blender/groups.json`, `08-renders` and the model plan `04-model/Hrneticka-plan.png`: `python3 09-mixer/make_site.py v25` (the render set's tag) |
 | `journal.md` | Work log of this module |
 
 ## Fixed URLs (Zel)
-- The mixer is always `09-mixer/light-mixer.html`; its title shows the render version.
+- The mixer is always `09-mixer/light-mixer.html`; its title shows the render set's tag.
 - The old address `Renders/blender-lighting/light-mixer.html` (sent to people before 2026-11-29) is a tiny page that forwards here and keeps `#view=`. Keep it.
 - Branch mixers (from `mix.py` with a tag like `v25-test`): `light-mixer-<tag>.html`.
 
-## Layout (v25, Zel)
+## Layout (Zel, render set v25)
 - One sticky top bar: a view dropdown with ‹ ›, one dropdown per light group (100/75/50/25/off; ambient starts at 100, the others off), exposure.
 - ▴ collapses the bar to the dropdowns; the choice is remembered per browser.
 - ← → keys and a swipe on the picture go to the previous or next view.

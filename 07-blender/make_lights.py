@@ -1,31 +1,35 @@
 #!/usr/bin/env python3
+# Converts Home.xml to lights.json for Blender (light set and role from the item code), last modified by Opus 5.5 on 2026-11-30 18:05
 """Home.xml -> lights.json for Blender: position, direction, light group ("set") and lamp role of every light source.
 Lamp data (lumens, beam, colour) is NOT here: it is in groups.json.  Usage: make_lights.py Home.xml lights.json
-Name rules (prefix -> set, role):  a name ending in "-> x,y,z" is aimed at that model point; "up" shines up; everything else down.
+Light names are "<code>: <part>" (codes: AGENTS.md). The code decides set and role (RULES); the part says "up" (shines up,
+else down), "bar x|y|z" (a strip), "IP44", lamp data {lm= beam= k= r=}, and "-> x,y,z" (aimed at that model point).
 Bars and strips: each SH3D source stands for 20 cm of LED strip and becomes 4 sources 5 cm apart along the named axis."""
 import sys, json, math, re, xml.etree.ElementTree as ET
-RULES = [  # prefix, set, role
-    ('XA:', 'xamb', 'custom'), ('XC:', 'xceil', 'custom'),   # fixtures from build_lightset.py (removed 2026-11-29, in git history): lamp data in the name, {lm=.. beam=.. k=.. r=..}
-    ('AmbA up', 'wall', 'gu10'), ('AmbA down', 'wall', 'gu10'), ('AmbW down', 'wall', 'gu10wide'),   # AmbW: wide-beam GU10 over the desks (v22)
-    ('AmbL up', 'laundrywall', 'gu10'), ('AmbL down', 'laundrywall', 'gu10'),                           # laundry light 10 on its own switch (v22)
-    ('Top bar', 'wardtop', 'topup'), ('Mirror bar', 'mirrorbar', 'mirrorbar'),                               # wardrobe-top up-light, mirror border light (v22; ambient from v25)
-    ('White light source', 'wall', 'shield'),
-    ('ArtE bar', 'artE', 'piclight'), ('ArtH bar', 'artH', 'piclight'), ('ArtS aim', 'artS', 'gu10'), ('ArtS bar', 'artS', 'piclight'), ('ArtD bar', 'artD', 'piclight'), ('Desk aim', 'desk', 'gu10'),
-    ('TV puck', 'tv', 'puck'), ('Kitchen bar', 'kitchen', 'bar'), ('Niche bar', 'niche', 'profile'), ('Shelf bar', 'tvshelf', 'shelfup'), ('HallBench bar', 'hallbench', 'hbar'),
-    ('Pendant bar', 'pendant', 'pbar'), ('Low bar', 'low', 'lowbar'), ('Low lamp', 'low', 'tablelamp'),
-    ('Light: spot – laundry', 'ceiling', 'gu10'), ('Light: spot – hall', 'hallspots', 'spot'), ('Light: spot – corridor', 'corrspots', 'spot'), ('Light: spot', 'ceiling', 'spot'),
-    ('Light: ceiling lamp', 'ceiling', 'ceiling'),
-    ('Light: mirror', 'other', 'mirror'), ('Light: terrace', 'other', 'terrace'), ('Desk lamp', 'other', 'desk')]
+RULES = [  # code pattern (regex, full match) -> set, role. First match wins: special lamps first, then by type.
+    (r'(bedroom-wall-light-[23]|guest-wall-light-1|kid-wall-light-1)', 'wall', 'shield'),          # shielded up/down reading lights
+    (r'laundry-wall-light-\d+', 'laundrywall', 'gu10'),                                             # laundry wall light on its own switch
+    (r'terrace-wall-light-\d+', 'other', 'terrace'), (r'.*-wall-light-\d+', 'wall', 'gu10'),
+    (r'living-picture-light-1', 'artD', 'piclight'), (r'living-picture-light-2', 'artE', 'piclight'),
+    (r'living-picture-light-3', 'artS', 'piclight'), (r'hall-picture-light-1', 'artH', 'piclight'),
+    (r'living-shelf-light-\d+', 'tv', 'puck'), (r'living-led-strip-1', 'tvshelf', 'shelfup'), (r'living-led-strip-2', 'kitchen', 'bar'),
+    (r'hall-led-strip-1', 'hallbench', 'hbar'), (r'corridor-led-strip-1', 'niche', 'profile'), (r'(bedroom|kid)-led-strip-\d+', 'wardtop', 'topup'),
+    (r'.*-pendant-\d+', 'pendant', 'pbar'), (r'.*-floor-lamp-\d+', 'low', 'lowbar'), (r'living-table-lamp-1', 'low', 'tablelamp'),
+    (r'.*-table-lamp-\d+', 'other', 'desk'), (r'.*-mirror-light-\d+', 'mirrorbar', 'mirrorbar'),
+    (r'laundry-spot-\d+', 'ceiling', 'gu10'), (r'hall-spot-\d+', 'hallspots', 'spot'), (r'corridor-spot-\d+', 'corrspots', 'spot'),
+    (r'.*-ceiling-light-\d+', 'ceiling', 'ceiling')]
 def classify(name):
-    """(set, role) of a light name, or None."""
-    return next(((s, r) for p, s, r in RULES if name.startswith(p)), None)
+    """(set, role) of a light name "<code>: <part>", or None."""
+    code = name.split(':')[0].strip()
+    return next(((s, r) for p, s, r in RULES if re.fullmatch(p, code)), None)
 out = []
 for l in (ET.parse(sys.argv[1]).getroot().iter('light') if __name__ == '__main__' else []):
     a = l.attrib; name = a.get('name', '')
     hit = classify(name)
     if hit is None: print('unclassified light:', name); continue
     st, role = hit
-    if role == 'ceiling' and 'IP44' in name: role = 'bath'
+    part = name.split(':', 1)[1] if ':' in name else ''
+    if role == 'ceiling' and 'IP44' in part: role = 'bath'
     lampdata = None
     if role == 'custom' or re.search(r'\{[^}]*lm=', name):              # lamp data in the name overrides the role (XA:/XC:, mirror bars)
         kv = dict(re.findall(r'(\w+)=([\d.]+)', re.search(r'\{([^}]*)\}', name).group(1)))
@@ -33,18 +37,18 @@ for l in (ET.parse(sys.argv[1]).getroot().iter('light') if __name__ == '__main__
     x, y, el = float(a['x']), float(a['y']), float(a.get('elevation', 0))
     w, d, h, ang = float(a['width']), float(a['depth']), float(a['height']), float(a.get('angle', 0))
     aim = re.search(r'-> *([-\d.]+),([-\d.]+),([-\d.]+)$', name)
-    words = name.split(':')[0].split()
+    words = re.sub(r'\{[^}]*\}|->.*$', '', part).split()
     for s in l.findall('lightSource'):
         dx, dy = (float(s.get('x')) - 0.5) * w, (float(s.get('y')) - 0.5) * d
         px, py, pz = x + dx * math.cos(ang) - dy * math.sin(ang), y + dx * math.sin(ang) + dy * math.cos(ang), el + float(s.get('z')) * h
-        up = 'up' in words or name.endswith(' up')
-        if name.startswith('White light source'): pz += 6 if up else -7       # move out of the fixture body
+        up = 'up' in words
+        if role == 'shield': pz += 6 if up else -7                         # move out of the fixture body
         if aim:
             t = [float(v) for v in aim.groups()]; v = [t[0] - px, t[1] - py, t[2] - pz]; n = math.sqrt(sum(c * c for c in v)); dr = [c / n for c in v]
         else: dr = [0, 0, 1 if up else -1]
         pts = [(px, py, pz)]
-        if words[-1] in ('x', 'y', 'z') and words[-2] == 'bar':
-            ax = 'xyz'.index(words[-1]); pts = []
+        if 'bar' in words and words.index('bar') + 1 < len(words) and words[words.index('bar') + 1] in ('x', 'y', 'z'):
+            ax = 'xyz'.index(words[words.index('bar') + 1]); pts = []
             for o in (-7.5, -2.5, 2.5, 7.5):
                 p = [px, py, pz]; p[ax] += o; pts.append(tuple(p))
         for p in pts:
