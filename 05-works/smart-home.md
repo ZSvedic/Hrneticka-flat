@@ -1,6 +1,6 @@
 # Hrnetička smart home: decisions, open points, rooms, devices
 
-**Version:** v29 (2026-12-01)
+**Version:** v30 (2026-12-01)
 
 Zel's decisions of 2026-11-29. Codes (`room-what-number`): `light-points.md`; old labels (DA, MS, R1, 16 …): `old-codes.md`. Positions are in the model (`04-model/Hrneticka.sh3d`) and the electrician files (`Hrneticka-elektricar.md/.pdf`). "Plan" = electrical project `Mapa III_Elektrotehnički projekt.pdf` (Drive, Building-docs; see `01-building`), p. 56 (flat plan, circuit number at every point) and p. 62 (board +RS2).
 
@@ -197,7 +197,7 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 10 | **or** new smart shutter motors | about 14 | shutters | [9] |
 | 11 | Smart ceiling lamps or smart E27 bulbs, 2700–3000 K | 7 (Living room 3, Bedroom 1, Kid room 2, Guest room 1) | room ceiling lights | – |
 | 12 | Plain dimmable GU10 bulbs (LEDARE / SOLHETTA) + 2 Shelly Dimmer Gen4 (Hall + Corridor; Laundry) | 13 bulbs, 2 dimmers | ceiling spots | 12 B |
-| 13 | Plain dimmable GU10 bulbs (LEDARE / SOLHETTA, 2700 K) | 18 (up/down: bedroom-wall-light-1, laundry-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3 × 2; reading: bedroom-wall-light-2, -3, guest-wall-light-1, kid-wall-light-1 × 2); 14 if the reading lights are Explore Long (1 bulb, `OPEN-DECISIONS.md` item 4 A) | wall lights | 12 B, [4] |
+| 13 | Plain dimmable GU10 bulbs (LEDARE / SOLHETTA, 2700 K) | 18 (up/down: bedroom-wall-light-1, laundry-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3 × 2; bedside Philips Wyatt: bedroom-wall-light-2, -3 × 2; reading: guest-wall-light-1, kid-wall-light-1 × 2); 16 if those two are Explore Long (1 bulb, `OPEN-DECISIONS.md` item 4 A) | wall lights | 12 B, [4] |
 | 14 | Shelly Dimmer Gen4, one per wall light | 9 | wall lights | 12 B |
 | 15 | Push buttons with box at the beds | 4 (bedroom-button-1, -2, kid-button-1, guest-button-1) | bedside lights | 12 B |
 | 16 | Zigbee LED strip controllers (dimmable, 24 V) with power supplies | 5 (living-led-strip-2; corridor-led-strip-1; hall-led-strip-1; bedroom-led-strip-1; kid-led-strip-1); living-led-strip-1 is on row 17 | strips and profiles | – |

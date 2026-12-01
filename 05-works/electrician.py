@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-12-01 16:30
+# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-12-01 18:10
 """Files for the electrician, in Croatian: the outlet list (Markdown + printable HTML for a PDF) and a schematic (plan with every
 new outlet and a proposed cable route, plus one elevation per wall with new points).
 Every point is an item CODE (AGENTS.md). Its position comes from the model, never from here: a new outlet or box is an invisible
@@ -22,7 +22,7 @@ WK = os.path.abspath('render/electrician'); os.makedirs(WK, exist_ok=True); DOC 
 root = ET.fromstring(zipfile.ZipFile(SRC).read('Home.xml')) if SRC.endswith('.sh3d') else ET.parse(SRC).getroot()  # read the .sh3d itself: never a stale copy
 CEIL = 280
 TODAY = datetime.date.today().isoformat(); VTXT = f'v{VER} ({TODAY})'
-CHANGES = 'svjetiljke za slike su Paulmann Xana, 24 V (living-picture-light-1, -2, -3, hall-picture-light-1): uz utičnicu nova podžbukna kutija 24 V (napajanje + Shelly Plus RGBW PM) za living-picture-light-2, -3 i hall-picture-light-1; living-picture-light-1 dobiva 24 V iza TV police (living-led-strip-1); living-picture-light-2 i -3 imaju po dvije svjetiljke jednu do druge; ostala mjesta i visine iste kao u v28'
+CHANGES = 'zidne svjetiljke uz krevet bedroom-wall-light-2 i -3 su Philips Wyatt (šipka 24 cm, 2 × GU10, jedna glava svijetli gore, jedna dolje); izvodi, visine i tipkala isti kao u v29'
 
 # ---- rooms: walls for the distance references. Main rooms come from the model's room outlines; the hall is split into its
 # parts (entrance, wardrobe niche, corridor, shelf niche) and the guest room's door wall and east wall are separate pieces.
@@ -104,8 +104,8 @@ FEED = dict(SOCK, **{k: POS[k] + ('24 V', v) for k, v in V24.items()})
 # control, status (ok/wait/exist), note. Control: "otvorena točka N" = item N in OPEN-DECISIONS.md (same numbers in 05-works/smart-home.md).
 SRC_POINTS = [
     ('bedroom-wall-light-1', '1', 'bedroom', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'bedroom-socket-4', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu', 'ok', 'sjeverno od vrata kupaonice uz spavaću sobu; kabel u šupljini GK zida, iznad vrata kupaonice, od utičnice iza ormara'),
-    ('bedroom-wall-light-2', '2', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, zasjenjena)', 'GK', 'bedroom-socket-1', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo bedroom-button-1', 'ok', 'sjeverna strana kreveta, ravno iznad utičnice'),
-    ('bedroom-wall-light-3', '3', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, zasjenjena)', 'GK', 'bedroom-socket-2', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo bedroom-button-2', 'ok', 'južna strana kreveta, ravno iznad utičnice'),
+    ('bedroom-wall-light-2', '2', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje)', 'GK', 'bedroom-socket-1', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo bedroom-button-1', 'ok', 'sjeverna strana kreveta, ravno iznad utičnice'),
+    ('bedroom-wall-light-3', '3', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje)', 'GK', 'bedroom-socket-2', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo bedroom-button-2', 'ok', 'južna strana kreveta, ravno iznad utičnice'),
     ('bedroom-led-strip-1', '20', 'bedroom', 'napajanje LED trake i mjesto za driver (traka 160 cm na vrhu ormara, iza ruba)', '?', 'bedroom-socket-4', 'pametni LED driver (Zigbee/Matter)', 'ok', 'iznad ormara (vrh ormara 236); izvod skriven iza ruba'),
     ('bedroom-socket-5', 'L4', 'bedroom', 'nova utičnica (podna lampa PILSKOTT, pametna)', '?', 'bedroom-socket-2', 'bez prekidača (lampa je pametna)', 'ok', 'uz JI kut; od utičnice uz krevet (jug), oko kuta'),
     ('living-picture-light-1', '5', 'living', 'izvod 24 V za svjetiljku za sliku Paulmann Xana 35 (nosač oko 25 cm), iznad slike bicikla', 'AB', 'living-led-strip-1', 'Shelly Plus RGBW PM iza TV police (izlaz 3)', 'wait', 'kabel 24 V od mjesta za napajanje iza TV police (living-led-strip-1); trasa na licu mjesta (smije kroz kutiju rolete, kabel pričvrstiti dalje od rolete); visina ovisi o stvarnoj veličini slike'),
