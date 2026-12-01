@@ -1,6 +1,6 @@
 # Hrnetička: design
 
-**Version:** v28 (2026-11-30)
+**Version:** v29 (2026-12-01)
 
 What Zel wants and what is decided, room by room. Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`). Light and electrical points, with their codes: `05-works/light-points.md`. Smart home: `05-works/smart-home.md`. What still waits for Zel: `../OPEN-DECISIONS.md` (numbers below as "OD 1" etc.). History: `journal.md`, and the version log v8–v25 in `../journal-archive.md`.
 
@@ -15,7 +15,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - **Floors:** Pozga Arctic oak parquet in the living spaces and bedrooms; grey ceramic tiles in the laundry. Both bathrooms (as built): beige stone-look tiles, floor to ceiling.
 - **Materials:** oak for all wooden pieces, all new surfaces matte. No curtains.
 - **Doors:** interior doors 80×210; the hinge is on the side away from the switch.
-- **Lights:** warm white, 2700 K. "Up/down" wall light = cylinder with two GU10 lamps (IKEA LEDARE, 345 lm, 36°): plain bulbs, each wall light with its own smart dimmer module (Zel, 2026-11-30). Every light is smart (Home Assistant scenes per room, master "all off", buttons at the beds); new wall lights are fed from the nearest socket. Floor lamps are IKEA PILSKOTT LED (112 high, 700 lm, smart) on plain sockets. Night lights: IKEA MÖRKRÄDD plug-in, light sensor (Living room, Hall). Switches stay VIMAR Neve Up (as built); the rockers become push-buttons with Shelly modules behind. No cuts in the ceiling.
+- **Lights:** warm white, 2700 K. "Up/down" wall light = cylinder with two GU10 lamps (IKEA LEDARE, 345 lm, 36°): plain bulbs, each wall light with its own smart dimmer module (Zel, 2026-11-30). Every light is smart (Home Assistant scenes per room, master "all off", buttons at the beds); new wall lights are fed from the nearest socket. Floor lamps are IKEA PILSKOTT LED (112 high, 700 lm, smart) on plain sockets. Picture lights: Paulmann Xana, 24 V, dimmed by a Shelly (Zel, 2026-12-01). Night lights: IKEA MÖRKRÄDD plug-in, light sensor (Living room, Hall). Switches stay VIMAR Neve Up (as built); the rockers become push-buttons with Shelly modules behind. No cuts in the ceiling.
 - **Renders** use three groups: ambient, ceiling, day.
 
 **Open:** smart-home points OD 6–14; site checks OD 15–18.
@@ -32,9 +32,9 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - **TV wall:** TV 85" on an oak TV unit 240, Zel's two speakers and wooden wall panel; accent wall plum-grey #5C5860. TV shelf 250 with a raised lip hiding an LED up-light (`living-led-strip-1`) and two LED pucks under it (`living-shelf-light-1`, `-2`).
 - **Sofa:** one continuous L-shaped corner sofa 300×230, beige fabric; oval coffee table 120×70; Zel's old argentum rug 260×200; side table with a table lamp (`living-table-lamp-1`).
 - **Floor lamps:** `living-floor-lamp-1` behind the sofa, `living-floor-lamp-2` beside the TV.
-- **Desk:** 150×75 with an ergonomic chair, monitor and laptop. Above it the bicycle picture (72×91) with a 45 picture light (`living-picture-light-1`).
-- **East wall:** painting about 150×70 (not chosen yet) with a 60 picture light (`living-picture-light-2`).
-- **South wall:** the Canadair picture 210×60 with a 100 picture light on two arms (`living-picture-light-3`), hung on a wall strip that carries the cable; it sits under the AC unit, so the AC throws no shadow on the picture.
+- **Desk:** 150×75 with an ergonomic chair, monitor and laptop. Above it the bicycle picture (72×91) with a Paulmann Xana picture light, 35 cm (`living-picture-light-1`).
+- **East wall:** painting about 150×70 (not chosen yet) with two Paulmann Xana picture lights side by side, 70 cm in all (`living-picture-light-2`).
+- **South wall:** the Canadair picture 210×60 with two Paulmann Xana picture lights side by side, 70 cm in all (`living-picture-light-3`); a short cable channel on the wall joins the outlet to both arms. It sits under the AC unit, so the AC throws no shadow on the picture.
 - **Kitchen:** L-shape. Hob on the north run; sink and dishwasher on the west run; two tall units 240 high (oven + microwave, fridge) at the hall end. Grey base units, cream wall and tall units, oak worktop and backsplash. LED bars under the wall cabinets, 900 lm/m (`living-led-strip-2`).
 - **Dining:** table 200×100, 7 chairs in bleached wood, no island. One IKEA PILSKOTT LED pendant 97 (1,100 lm), higher end towards the kitchen (`living-pendant-1`).
 - **Ceiling:** three as-built ceiling lamps (`living-ceiling-light-1` to `-3`).
@@ -42,7 +42,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 
 **Open**
 - OD 1: the pendant's ceiling outlet is 60 cm off the table centre (move the outlet or the table).
-- OD 2: picture-light product. OD 3: the east painting.
+- OD 3: the east painting.
 
 ## Hall
 
@@ -53,13 +53,13 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 **Decided**
 - **Wardrobe niche:** seat 152×45×45 with sliding doors (shoe shelves) and a cushion; oak hanger panel with 7 low-profile black hangers at mixed heights; top cabinet up to the ceiling with a hidden LED bar 140 under it (`hall-led-strip-1`).
 - **Mirror** 120×170 opposite the seat. The front door gets a floor stop, so it opens to about 80° and its handle stays off the mirror.
-- **At the T:** vertical artwork about 90×140 (not chosen yet) with a 45 picture light (`hall-picture-light-1`).
+- **At the T:** vertical artwork about 90×140 (not chosen yet) with a Paulmann Xana picture light, 35 cm (`hall-picture-light-1`).
 - **Door to the living room** 82×210, opens into the living room; needs a magnetic holder or floor stop.
 - Fuse and network boxes stay where they are (west of the bathroom door).
 - Ceiling: five as-built recessed spots (`hall-spot-1` to `-5`).
 - **Night light:** IKEA MÖRKRÄDD (light sensor) in a new double socket on the north wall at the T, below the artwork (`hall-socket-1`, fed from the Bedroom socket behind the wall).
 
-**Open:** OD 2 (picture-light product), OD 3 (the artwork).
+**Open:** OD 3 (the artwork).
 
 ## Corridor
 
