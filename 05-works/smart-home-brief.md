@@ -44,6 +44,31 @@ Positions: the plan in section 3 (drawn from the 3D model of the flat). Exact di
 All places are existing switch boxes, except **living-display-1** (a new box) and the bed switches (new boxes, already in the electrician's plan).
 
 <!-- switch-list -->
+| # | Code | Room | Front and purpose |
+|---|---|---|---|
+| 1 | hall-switch-2 | Hall | Front door: "ALL OFF" button (Shelly Wall Switch 1) + living group up/down (Wall Switch 2) |
+| 2 | hall-switch-1 | Hall | Living group up/down (by the Bedroom door) |
+| 3 | living-switch-1 | Living room | Living group up/down + Terrace up/down (by the Hall door) |
+| 4 | living-display-1 | Living room | NEW box: Shelly Wall Display X2i, next to living-switch-1 |
+| 5 | living-switch-2 | Living room | Terrace-door shutter up/down + Terrace up/down |
+| 6 | living-switch-3 | Living room | Shutter up/down |
+| 7 | living-switch-4 | Living room | Shutter up/down |
+| 8 | bedroom-switch-2 | Bedroom | Bedroom up/down (by the door) |
+| 9 | bedroom-button-1 | Bedroom | Bed up/down pair (north side) |
+| 10 | bedroom-button-2 | Bedroom | Bed up/down pair (south side) |
+| 11 | bedroom-switch-1 | Bedroom | Window shutters up/down + Balcony up/down (by the balcony door) |
+| 12 | bedroom-switch-3 | Bedroom | Bedroom-bathroom up/down (outside its door) |
+| 13 | bedroom-bath-switch-1 | Bedroom bathroom | Bedroom-bathroom up/down + fan button (inside, by the door) |
+| 14 | bath-switch-1 | Bathroom | Bathroom up/down (by the basin) |
+| 15 | laundry-switch-1 | Laundry | Laundry up/down (by the door) |
+| 16 | kid-switch-1 | Kid room | Kid room up/down (by the door) |
+| 17 | kid-button-1 | Kid room | Reading-light button at the bed |
+| 18 | kid-switch-2 | Kid room | Terrace-door shutter up/down |
+| 19 | kid-switch-3 | Kid room | Terrace-door shutter up/down |
+| 20 | guest-switch-2 | Guest room | Guest room up/down (by the door) |
+| 21 | guest-button-1 | Guest room | Reading-light button at the sofa bed |
+| 22 | guest-switch-1 | Guest room | Window shutter up/down |
+| – | (no code) | Laundry | Terrace-door shutter up/down (on the electrical plan only; check on site) |
 <!-- /switch-list -->
 
 ## 4 Lights per room group
@@ -125,16 +150,16 @@ All places are existing switch boxes, except **living-display-1** (a new box) an
 | Home Assistant Green (+ CAT6 to the router) | 1 | hub |
 | Home Assistant Connect ZBT-2 (Zigbee) | 1 | Zigbee radio (IKEA DIRIGERA owned, for IKEA) |
 | Shelly Wall Display X2i + new flush box | 1 | living-display-1 |
-| Shelly Wall Switch 2 | 24 | 16 scene pairs + 8 shutter pairs |
+| Shelly Wall Switch 2 | 23 | 15 scene pairs + 8 shutter pairs |
 | Shelly Wall Switch 1 | 5 | "all off", 2 fan buttons, 2 reading-light buttons |
 | Shelly i4 Gen4 | 8 | scene buttons that only report presses |
 | Shelly 2PM Gen4 | 2 + about 14 | bathroom lights; one per shutter motor |
 | Shelly Dimmer Gen4 | 12 | 9 wall lights, 2 spot circuits, Terrace lamps |
-| Shelly Plus RGBW PM + 24 V power supply | 4 | picture lights and TV shelf |
+| Shelly Plus RGBW PM + 24 V power supply | 4 + 3 | picture lights and TV shelf (the TV shelf's Shelly uses the strip's power supply) |
 | Shelly 1PM Mini Gen4 | 5 | 2 fans, Balcony lantern, 2 closet lights |
 | Zigbee LED strip controllers, 24 V, with power supplies | 5 | kitchen bar, Hall, Corridor, Bedroom and Kid-room strips |
 | Smart ceiling lamps or smart E27 bulbs | 7 + 1 | room ceiling lights; table lamp |
-| Presence sensors | about 8 | one per room |
+| Presence sensors | about 8 | one per room; Hall and Corridor share one |
 | Humidity sensors | 2 | bathrooms |
 | Outdoor light sensor | 1 | ambient level follows daylight |
 | Plain dimmable GU10 bulbs | about 31 | wall lights and spots |
