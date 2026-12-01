@@ -66,11 +66,11 @@
    "source": "assumed 200 lm per metre (Zel, 2026-11-27, row 1): LED profile with opal cover under each niche shelf"
   },
   "piclight": {
-   "lumens": 30,
+   "lumens": 52.5,
    "kelvin": 2700,
    "beam": 110,
    "radius": 1,
-   "source": "assumed 600 lm per metre: overhead picture light (60 cm = 360 lm, 45 cm = 270 lm)"
+   "source": "Paulmann Xana 24 V picture light, 35 cm bar, 420 lm, 2700 K (Zel, 2026-12-01). Each bar is 2 model sources of 4 = 8 sources of 52.5 lm; beam assumed."
   },
   "pbar": {
    "lumens": 55,

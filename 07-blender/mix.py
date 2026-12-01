@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Converts Blender renders into comparison sheets, lux maps, lux table and mixer data, last modified by Opus 5.5 on 2026-11-30 18:30
+# Converts Blender renders into comparison sheets, lux maps, lux table and mixer data, last modified by Opus 5.5 on 2026-12-01 19:27
 """Builds everything Zel looks at from the per-group renders of s15_blender.py (light adds up, so a mix = a sum):
  compare-<tag>_<view>.jpg sheets, luxmaps-<tag>.png, lux_table-<tag>.md and mixer-data-<tag>.js (the pictures for the light mixer).
 Usage (repo root): mix.py render/blender/out 08-renders [title] [version tag, e.g. v25]
@@ -46,7 +46,7 @@ for view in cfg['views']:
         x, y = (i % cols) * w, (i // cols) * (h + 30)
         sh.paste(Image.fromarray(tone(sum(imgs[g] * wt / 100 for g, wt in on.items()))).resize((w, h), Image.LANCZOS), (x, y + 30)); d.text((x + 8, y + 4), label, fill='black', font=f)
     i = len(panels); x, y = (i % cols) * w + 20, (i // cols) * (h + 30) + 40
-    for k, t in enumerate([view, 'Same camera exposure in the night pictures;', 'the day picture has its own (×%.4f).' % DAYK, 'Real lamp data: IKEA LEDARE GU10 (345 lm, 36°),', 'PILSKOTT pendant (1,100 lm) and floor lamp (700 lm).', 'Other lamp data is assumed (see groups.json).', 'Try any other mix in ' + MIX + '.']): d.text((x, y + 30 * k), t, fill='black', font=f)
+    for k, t in enumerate([view, 'Same camera exposure in the night pictures;', 'the day picture has its own (×%.4f).' % DAYK, 'Real lamp data: IKEA LEDARE GU10 (345 lm, 36°),', 'PILSKOTT pendant (1,100 lm) and floor lamp (700 lm),', 'Paulmann Xana picture light (420 lm).', 'Other lamp data is assumed (see groups.json).', 'Try any other mix in ' + MIX + '.']): d.text((x, y + 30 * k), t, fill='black', font=f)
     sh.save(os.path.join(RES, 'compare' + TAG + '_' + view + '.jpg'), quality=86)
 
 # ---- lux maps and table ----------------------------------------------------------------------------------------------

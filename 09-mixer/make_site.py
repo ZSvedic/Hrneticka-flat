@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Converts groups.json and the render set into index.html (the site landing page), last modified by Opus 5.5 on 2026-11-30 18:25
+# Converts groups.json and the render set into index.html (the site landing page), last modified by Opus 5.5 on 2026-12-01 19:40
 """Writes index.html (the GitHub Pages landing page) for one render set from 07-blender/groups.json and 08-renders/*-<tag>*.
 Usage (repo root): python3 09-mixer/make_site.py v25   (the tag of the render set; the plan is the current 04-model plan)"""
 import sys, os, json, html, datetime, glob
@@ -79,7 +79,7 @@ footer{{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:
 <h2>Light levels</h2>
 <p>Median illuminance in lux on floors and furniture tops, measured in the render. Lamp strengths are assumptions except where a real product was chosen, so read the night numbers as a comparison between scenes.</p>
 <div class="tablewrap">{table}</div>
-<p class="note" style="margin-top:10px"><a href="{B}luxmaps-{TAG}.png">Lux maps of the whole flat</a> · <a href="{plan}">Floor plan ({PTAG})</a></p>
+<p class="note" style="margin-top:10px"><a href="{B}luxmaps-{TAG}.png">Lux maps of the whole flat</a> · <a href="{plan}">Floor plan ({PTAG})</a> · <a href="05-works/smart-home-brief.pdf">Smart-home brief for consultants (PDF)</a></p>
 
 {altsec}
 

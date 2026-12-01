@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Converts Home.xml to lights.json for Blender (light set and role from the item code), last modified by Opus 5.5 on 2026-11-30 18:05
+# Converts Home.xml to lights.json for Blender (light set and role from the item code), last modified by Opus 5.5 on 2026-12-01 19:25
 """Home.xml -> lights.json for Blender: position, direction, light group ("set") and lamp role of every light source.
 Lamp data (lumens, beam, colour) is NOT here: it is in groups.json.  Usage: make_lights.py Home.xml lights.json
 Light names are "<code>: <part>" (codes: AGENTS.md). The code decides set and role (RULES); the part says "up" (shines up,
@@ -7,7 +7,7 @@ else down), "bar x|y|z" (a strip), "IP44", lamp data {lm= beam= k= r=}, and "-> 
 Bars and strips: each SH3D source stands for 20 cm of LED strip and becomes 4 sources 5 cm apart along the named axis."""
 import sys, json, math, re, xml.etree.ElementTree as ET
 RULES = [  # code pattern (regex, full match) -> set, role. First match wins: special lamps first, then by type.
-    (r'(bedroom-wall-light-[23]|guest-wall-light-1|kid-wall-light-1)', 'wall', 'shield'),          # shielded up/down reading lights
+    (r'(guest-wall-light-1|kid-wall-light-1)', 'wall', 'shield'),                                  # shielded up/down reading lights
     (r'laundry-wall-light-\d+', 'laundrywall', 'gu10'),                                             # laundry wall light on its own switch
     (r'terrace-wall-light-\d+', 'other', 'terrace'), (r'.*-wall-light-\d+', 'wall', 'gu10'),
     (r'living-picture-light-1', 'artD', 'piclight'), (r'living-picture-light-2', 'artE', 'piclight'),
@@ -18,6 +18,9 @@ RULES = [  # code pattern (regex, full match) -> set, role. First match wins: sp
     (r'.*-table-lamp-\d+', 'other', 'desk'), (r'.*-mirror-light-\d+', 'mirrorbar', 'mirrorbar'),
     (r'laundry-spot-\d+', 'ceiling', 'gu10'), (r'hall-spot-\d+', 'hallspots', 'spot'), (r'corridor-spot-\d+', 'corrspots', 'spot'),
     (r'.*-ceiling-light-\d+', 'ceiling', 'ceiling')]
+OFFSET = [  # code pattern -> cm to move an "up" source up and the others down, out of the fixture body (the SH3D source sits inside it)
+    (r'(guest-wall-light-1|kid-wall-light-1)', 6, -7),                  # shielded reading lights
+    (r'bedroom-wall-light-[23]', 4.5, -5)]                              # Philips Wyatt heads (5.5 x 5.5 x 9.5): past the head end plus the GU10 radius
 def classify(name):
     """(set, role) of a light name "<code>: <part>", or None."""
     code = name.split(':')[0].strip()
@@ -42,7 +45,8 @@ for l in (ET.parse(sys.argv[1]).getroot().iter('light') if __name__ == '__main__
         dx, dy = (float(s.get('x')) - 0.5) * w, (float(s.get('y')) - 0.5) * d
         px, py, pz = x + dx * math.cos(ang) - dy * math.sin(ang), y + dx * math.sin(ang) + dy * math.cos(ang), el + float(s.get('z')) * h
         up = 'up' in words
-        if role == 'shield': pz += 6 if up else -7                         # move out of the fixture body
+        off = next(((u, dn) for p, u, dn in OFFSET if re.fullmatch(p, name.split(':')[0].strip())), None)
+        if off: pz += off[0] if up else off[1]                             # move out of the fixture body
         if aim:
             t = [float(v) for v in aim.groups()]; v = [t[0] - px, t[1] - py, t[2] - pz]; n = math.sqrt(sum(c * c for c in v)); dr = [c / n for c in v]
         else: dr = [0, 0, 1 if up else -1]
