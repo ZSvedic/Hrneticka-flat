@@ -28,7 +28,7 @@ Decisions are written once, in their current state, in the file that owns them. 
 | Balcony | `balcony` | Terasa 10 |
 
 ## Item codes: `room-what-number`
-- **what:** lights `wall-light`, `ceiling-light`, `spot`, `pendant`, `picture-light`, `led-strip`, `shelf-light`, `mirror-light`, `floor-lamp`, `table-lamp`; electrics `socket`, `switch`, `button`, `thermostat`, `intercom`, `hub`, `cable-end` (a cable for something else, e.g. a closet light).
+- **what:** lights `wall-light`, `ceiling-light`, `spot`, `pendant`, `picture-light`, `led-strip`, `shelf-light`, `mirror-light`, `floor-lamp`, `table-lamp`; electrics `socket`, `switch`, `button`, `thermostat`, `intercom`, `hub`, `display` (a wall touch display), `cable-end` (a cable for something else, e.g. a closet light).
 - **number:** 1, 2, … in the order the items were created. Never renumbered, never reused; a removed item is written as "removed".
 - Examples: `kid-wall-light-2`, `living-pendant-1`, `bedroom-bath-mirror-light-2`, `laundry-cable-end-1`.
 - The same code is used in the model, plan, electrician files, light points, smart home, shopping list and notes. Old labels (16, A13, D, M1b, DA …): `05-works/old-codes.md`.
@@ -62,15 +62,17 @@ Decisions are written once, in their current state, in the file that owns them. 
 
 **Renders only on request.** A model, works, shopping or mixer change never starts Blender (a full render takes about 32 min).
 
-## Current state (2026-12-01)
+## Current state (2026-12-01, night)
 - **Model** `04-model/Hrneticka.sh3d` (one file; git keeps history). Codes and canonical names since 2026-11-30.
 - **Render set v25** (full); mixer `09-mixer/light-mixer.html`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map.
-- **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v32 (49 points; v32: a neutral in every switch box; v30: the bedside lights are Philips Wyatt; v31: neutral rule, bedroom-socket-5 removed). 10 points wait (picture lights and their boxes, laundry-cable-end-1, corridor-hub-1, bedroom-bath-mirror-light-2).
+- **Control scheme (Zel, 2026-12-01):** room groups with one up/down pair per door (up = next brighter scene); living group = Living room + Hall + Corridor, 4 steps; other rooms 2; Terrace and Balcony groups; master "all off" + living up/down at hall-switch-2; Shelly Wall Display X2i (living-display-1); Shelly Wall Switch fronts; shutters = Shelly 2PM per motor (point 9 decided). `05-works/smart-home.md` v33.
+- **Brief for the smart-home consultants:** `05-works/smart-home-brief.md/.pdf` (English; switch list and plan written by `05-works/brief.py` from the model).
+- **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v33 (51 points; v33: living-display-1 box and the new switch texts; v32: a neutral in every switch box; v31: neutral rule, bedroom-socket-5 removed). 10 points wait (picture lights and their boxes, laundry-cable-end-1, corridor-hub-1, bedroom-bath-mirror-light-2).
 - **Picture lights:** Paulmann Xana 24 V (Zel, 2026-12-01): power supply + Shelly Plus RGBW PM in a flush box next to the feeding socket; living-picture-light-1 shares the TV shelf's power supply and Shelly.
-- **Smart home:** `05-works/smart-home.md`, open points 6–14 (same numbers as `OPEN-DECISIONS.md`; 5, 8 and 12 decided). Switches are VIMAR Neve Up; boxes about 50–80 mm deep.
+- **Smart home:** `05-works/smart-home.md`, open points 6–14 (same numbers as `OPEN-DECISIONS.md`; 5, 8, 9 and 12 decided). Boxes are VIMAR Neve Up (Italian, about 50–80 mm deep); fronts become Shelly Wall Switch 1 / 2.
 - **Bedside lights (Bedroom):** Philips Wyatt 2× GU10, one head up, one down (Zel, 2026-12-01); bought in person at Art Rasvjeta after checking the heads.
 - **Shopping list:** `06-shopping/shopping-list.md`.
-- **Next:** `OPEN-DECISIONS.md`, then the drill sheet for the electrician.
+- **Next:** send the brief to the consultants; `OPEN-DECISIONS.md`, then the drill sheet for the electrician.
 
 ## Owner rules (Zel)
 - Ask for confirmation before any drastic change to models or files. Propose a before → after list with the evidence for each item, then wait.

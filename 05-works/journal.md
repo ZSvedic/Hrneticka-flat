@@ -68,3 +68,19 @@ History moved from `smart-home.md` (2026-11-29):
   - far: hall-switch-2 3.4 m (the distribution board is right above it), kid-switch-3 3.2 m, living-switch-2 and -3 2.4 m, laundry-switch-1 2.0 m round a corner, guest-switch-1 1.1 m round a corner; bath-switch-1 and bedroom-bath-switch-1 have no socket in their room.
   - Only the buttons-only boxes may use the socket (same-circuit rule); the far ones except hall-switch-2 switch a load (shutters, bathroom lights, spot dimmer) and take the neutral from their own circuit anyway.
 - bedroom-bath-switch-1 is an as-built switch not in the smart-home switch table: what it controls is unknown.
+
+## 2026-12-01 (night): control scheme and the brief for the smart-home consultants (Zel)
+- Zel dictated how the flat should be controlled, then answered two rounds of questions. Decided:
+  - **Room groups** with one up/down pair at each door: up = next brighter scene, down = next darker, then off. Living group = Living room + Hall + Corridor (Hall and Corridor are one open T, no door; the Living room is behind a door; Zel chose A), 4 steps: ambient (kitchen bar 40 %) → dining (+ pendant) → kitchen (bar 100 % + living-ceiling-light-3) → full. The other rooms 2 steps (ambient without the ceiling lamp, then full); Kid and Guest rooms likewise (small rooms).
+  - **Terrace** and **Balcony** are separate groups: Terrace up/down at living-switch-1 and at the terrace door (living-switch-2); Balcony at the existing switch by the balcony door (bedroom-switch-1; the lantern balcony-wall-light-1 is real).
+  - **Master** hall-switch-2: two switches, "all off" (everything in Home Assistant: lights, mirrors, AC, TV, later devices; not defined now) + living up/down.
+  - **Display:** Shelly Wall Display X2i in a new box east of living-switch-1 (living-display-1, fed from living-socket-1).
+  - **Bedroom bed pairs** (up 1× own light, 2× room ambient; down 1× own light off, 2× room off). Kid and Guest rooms keep one button.
+  - **Bedroom bathroom:** both bedroom-switch-3 and bedroom-bath-switch-1 are scene switches; bedroom-bath-switch-1 also has the fan. bath-switch-1 stays by the basin.
+  - **Fronts:** Shelly's own Wall Switch 2 / 1 instead of VIMAR push-buttons (fit in the Italian boxes to check).
+  - **Shutters:** open point 9 decided: a Shelly 2PM per motor behind the existing switches; presence from the phones plus a sensor per room.
+  - **Bathroom fans** smart (Shelly 1PM Mini + humidity).
+  - Products in the brief are a proposal: the consultants may propose others. Brief in English.
+- smart-home **v33**: sections 1, 4, 5 rewritten; points 7 and 9; device rows 5–15, new 26–29. light-points **v32**: control column = group and step. `electrician.py`: living-display-1 point (new box), bedroom-bath-switch-1 added, texts for the new fronts, terrace/balcony pairs, bed pairs, fans, shutters; electrician files **v33** (51 points, 10 wait).
+- New `smart-home-brief.md/.pdf` + `brief.py` (plan with 22 numbered switch places from the model).
+- Next: send the brief link; Zel's site checks (Shelly Wall Switch sample in a VIMAR box, the Balcony lantern feed, the Bathroom fan switch).

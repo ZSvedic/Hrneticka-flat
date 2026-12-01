@@ -65,3 +65,9 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-01 (evening): v31
 - Section 0: the neutral check now asks only which boxes already have one (point 8 decided).
 - "Not priced yet": 2 wall-mounted black nightstands 45×35 for the Bedroom (Zel's photo `images/Zidni nocni ormaric.jpeg`). Total unchanged, about 3,340 €.
+
+## 2026-12-01 (night): v32, control scheme (Zel)
+- Section 2: VIMAR push-buttons (150 est.) → Shelly Wall Switch 2 × 24 (8.95, shelly.com) + Wall Switch 1 × 5 (8 est.); Shelly i4 5 → 8 (85 → 135); bed push buttons → boxes only (60 → 20). 892 → 1,007.
+- Section 3: open point 9 decided (modules, no new motors).
+- New section 10: Shelly Wall Display X2i (199.53, Shelly EU store per Notebookcheck, Feb 2026) + box, about 8 presence sensors (40 est.), 3 Shelly 1PM Mini Gen4 (fans, Balcony lantern), 2 humidity sensors (35 est.) = 667.
+- Total about 3,340 → **about 4,120** €.

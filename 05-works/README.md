@@ -6,6 +6,8 @@ What gets drilled, chased, wired and made smart: new wall-light points, feeds fr
 |---|---|
 | `light-points.md` | Every light by code: what it is, product, control and group, decided or waiting |
 | `smart-home.md` | Smart-home decisions (Zel, 2026-11-29), known facts, open points 5–14, 5 and 12 decided (numbered as in `OPEN-DECISIONS.md`), circuits, switches and modules, per-room scenes, device list |
+| `smart-home-brief.md` / `.pdf` | **For the smart-home consultants** (English): the control idea, room groups and their up/down steps, the numbered switch places with a plan (`smart-home-brief-plan.png`), lights per group, modules, devices, what we ask. The switch list and the plan are written by `brief.py` from the model; the rest is written by hand from `smart-home.md` |
+| `brief.py` | Writes the brief's switch list, plan PNG and PDF: `<venv>/bin/python 05-works/brief.py 04-model/Hrneticka.sh3d` (headless Chrome) |
 | `old-codes.md` | Old labels (1–21, A16, D, M1b, DA, TB1 …) → codes, for printouts v22–v25 |
 | `Hrneticka-elektricar.md` | Outlet list for the electrician, Croatian (readable on GitHub); version and date inside, e.g. "v26 (2026-11-30)" |
 | `Hrneticka-elektricar.pdf` | **The one file for the electrician**: the list, the plan with cable routes from the feeding socket, the wall elevations |
