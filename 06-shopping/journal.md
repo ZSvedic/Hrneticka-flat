@@ -56,3 +56,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - Section 0: Xana + Shelly + LPV-20-24 added to the samples.
 - Total about 3,370 → **about 3,320** €.
 - Prices: Shelly Plus RGBW PM 30.90 on shelly.com (Alternate.de 28.29, Domadoo 30.86, from a web search; shelly.com answers 429 to scripts). LPV-20-24: 118×35×26 mm, about 8–9 € without VAT at DigiKey; reichelt not checked.
+
+## 2026-12-01: v30, Philips Wyatt at the bed (Zel)
+- Section 5: + 2 × Philips Wyatt black (Art Rasvjeta, 49.00, seen 2026-12-01) for bedroom-wall-light-2, -3; Explore Long black 3 → 1 (guest-wall-light-1). 225 → 243. Note: buy in person, check the heads on a display piece (flat to the wall, one up and one down, hinges hold); fallback Nowodvorski Eye Spot 7022006 (Lumories 51.90).
+- GU10 count 27/31 → 29/31 (the bedside pair takes 2 bulbs each). SOLHETTA 31 unchanged.
+- Total about 3,320 → **about 3,340** €.
