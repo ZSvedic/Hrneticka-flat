@@ -20,3 +20,11 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-11-30 (night): hall-socket-1, photo refs
 - New invisible marker `hall-socket-1: outlet (new double socket, night light)`: Hall north wall at the T, on the Corridor axis, centre 30 high (same height as bedroom-socket-3, which feeds it through the drywall). Zel pointed at the spot in IMG_2539; the exact x is my placement on the Corridor axis: move the marker if he wants it elsewhere. Named hall- (not corridor-) because the wall belongs to the Hall outline, like hall-picture-light-1 above it.
 - Photo refs added to the as-built names of living-switch-1, -2, -3, living-socket-1, -6. SH3D loads it (717 pieces). Plan v27.
+
+## 2026-12-01: picture lights are Paulmann Xana; 24 V boxes (Zel)
+- All four picture lights resized to the Paulmann Xana: bar 35.3 cm, 25 cm from the wall (its overall depth is 27.4 cm), arm depth 18 → 25; light sources moved to ±8.8 cm from each bar centre, same aim heights.
+  - living-picture-light-1, hall-picture-light-1: one bar each.
+  - living-picture-light-2: two bars side by side (north, south), one arm each, a new 35 cm cable channel on the wall from the outlet to both arms; 3 → 4 light sources.
+  - living-picture-light-3: two bars (west, east) on the old arm places; the 132 cm channel shrinks to 35 cm; 5 → 4 light sources. Group renamed.
+- New invisible markers `<code>: 24 V box (flush box …: 24 V power supply 20 W + Shelly Plus RGBW PM)`, 16×10 cm, at the height of the socket next to them: living-picture-light-2 (south of living-socket-6), living-picture-light-3 (east of living-socket-1), hall-picture-light-1 (west of hall-socket-1). My placement; move a marker to move the box. `05-works/electrician.py` reads them.
+- Script: one-time, in the session scratchpad (not kept). SH3D loads it (724 pieces). Plan v28. Renders not touched (07-blender still assumes 600 lm/m bars; update only if Zel asks for a render).
