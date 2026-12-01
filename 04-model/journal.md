@@ -37,3 +37,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - Removed bedroom-floor-lamp-1 (2 pieces, 5 light sources) and the marker bedroom-socket-5: outlet.
 - The two "Nightstand 45×40" (oak, on the floor) become black boxes on the east wall, 35 deep: drawer 45×35×15 at 28–43 and top shelf 45×35×2 at 53–55 (like `06-shopping/images/Zidni nocni ormaric.jpeg`), same y as before.
 - SH3D loads it (722 pieces). Plan v30. Renders not touched (07-blender still has the floor lamp until Zel asks for a render).
+
+## 2026-12-01 (night): living-display-1 (Zel)
+- New invisible marker `living-display-1: outlet (new flush wall box for the Shelly Wall Display X2i …)` in the ELECTRICIAN group: Living room south wall (drywall), x 742, east of the living-switch-1 column (intercom, thermostat, switch, socket), box 8.7 × 17.8 upright, centre 145 high (at the thermostat and intercom). It stays 17 cm west of the Canadair picture (from x 767) and above the living-picture-light-3 24 V box. My placement; move the marker to move the box. Fed from living-socket-1 below.
+- New "what" `display` in the codes (AGENTS.md). Zel's control scheme of the same day (room groups, up/down steps): `05-works/smart-home.md`.
+- Script: one-time, in the session scratchpad (not kept). SH3D loads it (723 pieces). Plan v31.
