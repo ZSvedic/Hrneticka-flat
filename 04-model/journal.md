@@ -32,3 +32,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-01: bedside lights are Philips Wyatt (Zel)
 - bedroom-wall-light-2, -3: the 3dwarehouse shielded fixture is replaced by boxes in Wyatt size: bar 24 × 2.5 × 3 on the wall, centre at the outlet height (158), and two heads 5.5 × 5.5 × 9.5 standing 4 cm off the wall at ±9 cm: the down head on the bed side, the up head on the outer side. Light sources moved into the heads (up 164.5, down 149). Outlet markers not moved.
 - Script: one-time, in the session scratchpad (not kept). SH3D loads it (728 pieces). Plan v29. Renders not touched (07-blender still has the old light source spots; update only if Zel asks for a render).
+
+## 2026-12-01 (evening): Bedroom floor lamp out, wall-mounted nightstands (Zel)
+- Removed bedroom-floor-lamp-1 (2 pieces, 5 light sources) and the marker bedroom-socket-5: outlet.
+- The two "Nightstand 45×40" (oak, on the floor) become black boxes on the east wall, 35 deep: drawer 45×35×15 at 28–43 and top shelf 45×35×2 at 53–55 (like `06-shopping/images/Zidni nocni ormaric.jpeg`), same y as before.
+- SH3D loads it (722 pieces). Plan v30. Renders not touched (07-blender still has the floor lamp until Zel asks for a render).
