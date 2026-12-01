@@ -2,7 +2,7 @@
 
 The one list of what waits for Zel. Each line points to the file with the details and options. Updated at the end of every session: add new items, and remove settled ones (the decision goes into that module's file and journal).
 
-**Version:** v30 (2026-12-01)
+**Version:** v31 (2026-12-01)
 
 ## Design
 | # | Decision | Options | Details |
@@ -18,7 +18,6 @@ The one list of what waits for Zel. Each line points to the file with the detail
 |---|---|
 | 6 | Constant power to smart lights at each switch position |
 | 7 | Master-switch wiring (cuts the ceiling circuits?) |
-| 8 | Neutral wire at the switch boxes |
 | 9 | Shutters: new motors or a module behind each switch (and the shutter count) |
 | 10 | Radios: ZBT-2 dongles or DIRIGERA as the bridge (IKEA is now Matter over Thread) |
 | 11 | Hub place (corridor-hub-1): A niche, B HD box, C other wall |
@@ -28,11 +27,11 @@ The one list of what waits for Zel. Each line points to the file with the detail
 ## Site checks and samples (Zel)
 | # | What |
 |---|---|
-| 15 | Check: neutral in the boxes (blue wire seen in living-switch-1 and -3, confirm with a tester), number of shutters; correct the box depths read from IMG_2534–2540 if they are wrong (`02-as-built/as-built.md`) |
+| 15 | Check: which switch boxes already have a neutral (blue wire seen in living-switch-1 and -3, confirm with a tester; the rest get one, smart-home point 8), number of shutters; correct the box depths read from IMG_2534–2540 if they are wrong (`02-as-built/as-built.md`) |
 | 16 | Buy samples: SOLHETTA GU10 + one Shelly Dimmer Gen4 (smooth dimming at 2 × 2.5 W?), NYMÅNE (black enough? cable entry?), Explore Long; Philips Wyatt in the Art Rasvjeta showroom before buying (heads flat to the wall, one up and one down, hinges hold: `06-shopping` section 5); Paulmann Xana + Shelly Plus RGBW PM + Mean Well LPV-20-24 (smooth dimming? cable from the wall behind the bracket? does the head tilt?) |
 | 17 | REA 70×70 mirror: colour temperature, IP44, hardwired, light at the edge (`06-shopping` section 7) |
 | 18 | The exact name of the "Prigine Rasvjeta" shop |
 
 ## Waiting on the above
-- **Electrician (v30: bedside lights are Philips Wyatt; v29: picture lights are Paulmann Xana, 24 V, with three new "24 V boxes" next to their sockets):** 10 points marked "don't drill": living-picture-light-1, -2, -3 and hall-picture-light-1 and the three 24 V boxes (item 3), laundry-cable-end-1 (carpenter), corridor-hub-1 (item 11), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
-- **Shopping list (v30, about 3,340 €):** sections 2, 3 and 7 wait on items 1–17; section 8 (Paulmann Xana) waits on item 3 and the sample (item 16).
+- **Electrician (v31: neutral rule, bedroom-socket-5 removed, 49 points; v30: bedside lights are Philips Wyatt; v29: picture lights are Paulmann Xana, 24 V, with three new "24 V boxes" next to their sockets):** 10 points marked "don't drill": living-picture-light-1, -2, -3 and hall-picture-light-1 and the three 24 V boxes (item 3), laundry-cable-end-1 (carpenter), corridor-hub-1 (item 11), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
+- **Shopping list (v31, about 3,340 €):** sections 2, 3 and 7 wait on items 1–17; section 8 (Paulmann Xana) waits on item 3 and the sample (item 16).
