@@ -1,6 +1,6 @@
 # Hrnetička light points
 
-**Version:** v28 (2026-11-30)
+**Version:** v29 (2026-12-01)
 
 **Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
@@ -10,9 +10,10 @@
 - "Up/down" = cylinder wall light with two GU10 lamps, IKEA LEDARE LED1931R5, 345 lm, 2700 K, 36° (at IKEA Croatia now SOLHETTA 345 lm dimmable). Plain bulbs, each wall light dimmed by its own Shelly Dimmer Gen4 (Zel, 2026-11-30, smart-home open point 12 B). "Shielded" = wide shielded up/down reading light, base on the wall.
 
 ## Rules for all lights (Zel, 2026-11-27)
-- CRI 90 or more for every lamp; 95 or more for the picture lights.
+- CRI 90 or more for every lamp; 95 or more for the picture lights (the chosen Paulmann Xana has > 90: Zel accepted it, 2026-12-01).
 - Ambient lights 2700 K; ceiling lights may be 3000 K. (The model still renders the TV pucks, kitchen bar and hall bar at 3000 K.)
 - Picture lights: tube about 10 cm above the picture's top edge; width one third to one half of a landscape picture, about half of a portrait one.
+- Picture lights (Zel, 2026-12-01): Paulmann Xana 95575, 35.3 cm, 420 lm, 2700 K, 24 V, arm about 25 cm. Chain: socket circuit 230 V → 24 V power supply → Shelly Plus RGBW PM (dims the 24 V) → thin 24 V cable in the wall → lamp. The power supply and the Shelly sit in a flush box with a cover next to the socket that feeds the light (marker `<code>: 24 V box` in the model). For living-picture-light-1 they sit behind the TV shelf, shared with living-led-strip-1. Where two bars light one picture, they share one cable and dim together.
 - Night lights (Zel, 2026-11-30): IKEA MÖRKRÄDD LED plug-in night lights with a light sensor (on when dark), white, in two double sockets: living-socket-1 (Living room south wall, below the intercom, made double) and the new hall-socket-1 (Hall north wall at the T, fed from bedroom-socket-3). No light codes; not smart.
 
 ## Lights
@@ -21,18 +22,18 @@
 | **Living room** | | | | | |
 | living-ceiling-light-1, -2, -3 | ceiling lamps (as built) | smart ceiling lamp | living-switch-1 / ceiling | decided | |
 | living-pendant-1 | dining pendant on the existing ceiling point | IKEA PILSKOTT LED pendant 97, 1,100 lm (owned) | living-switch-1 / ambient | **waits: dining point** | model hangs it over the table centre, not at the measured ceiling point (`02-as-built/as-built.md`). Options: A1 move the outlet in a painted surface channel; A2 chase the ceiling (breaks the no-ceiling-cut rule); C move the table. Higher end towards the kitchen |
-| living-picture-light-1 | over the bicycle picture | picture light 45 on an 18 cm arm | living-switch-1 / ambient | **waits: picture size** | replaces the old ceiling track |
-| living-picture-light-2 | over the painting | picture light 60 on an 18 cm arm | living-switch-1 / ambient | **waits: painting not chosen** | painting assumed 150×70 |
-| living-picture-light-3 | over the Canadair picture (210×60) | picture light 100 on two arms, on a horizontal wall strip that carries the cable | living-switch-1 / ambient | **waits: picture size** | replaces 3 ceiling spots (the AC would shade the wall) |
-| living-shelf-light-1, -2 | LED pucks under the TV shelf | LED puck Ø7 | living-switch-1 / ambient | decided | one controller with living-led-strip-1 |
-| living-led-strip-1 | up-light strip behind a raised 5 cm lip on the TV shelf, full 250 | LED strip, 150 lm/m | living-switch-1 / ambient | decided | dimmer than the niche |
+| living-picture-light-1 | over the bicycle picture | Paulmann Xana 35 (1 bar) | living-switch-1 / ambient | **waits: picture size** | 24 V from the TV shelf (Shelly output 3, see living-led-strip-1); replaces the old ceiling track |
+| living-picture-light-2 | over the painting | Paulmann Xana 35, 2 bars side by side (70) | living-switch-1 / ambient | **waits: painting not chosen** | 24 V box next to living-socket-6 (concrete); painting assumed 150×70 |
+| living-picture-light-3 | over the Canadair picture (210×60) | Paulmann Xana 35, 2 bars side by side (70); a short wall channel joins the outlet to both arms | living-switch-1 / ambient | **waits: picture size** | 24 V box next to living-socket-1 (drywall); replaces 3 ceiling spots (the AC would shade the wall) |
+| living-shelf-light-1, -2 | LED pucks under the TV shelf | IKEA MITTLED (or any 24 V puck) | living-switch-1 / ambient | decided | TV Shelly output 2 (see living-led-strip-1) |
+| living-led-strip-1 | up-light strip behind a raised 5 cm lip on the TV shelf, full 250 | LED strip, 150 lm/m | living-switch-1 / ambient | decided | dimmer than the niche. Behind the shelf: one 24 V power supply (60 W) + one Shelly Plus RGBW PM, outputs 1 this strip, 2 the pucks, 3 living-picture-light-1 |
 | living-led-strip-2 | kitchen bar under the wall cabinets, a third of the cabinet depth from the wall | LED bar, 900 lm/m, 2700 K | living-switch-1 / ambient | decided | worktop needs 300–500 lx |
 | living-floor-lamp-1, -2 | floor lamps | IKEA PILSKOTT LED floor lamp 112, 700 lm (owned) | living-switch-1 / ambient | decided | plain always-on sockets; lamp places are free |
 | living-table-lamp-1 | table lamp on the side table | lamp + smart bulb | living-switch-1 / ambient | decided | always-on socket |
 | living-table-lamp-2 | lamp in the model | – | render: ambient | model only | not in any plan; check what it is |
 | **Hall** | | | | | |
 | hall-spot-1 … -5 | ceiling spots (as built) | GU10, plain bulbs + one Shelly Dimmer Gen4 per circuit (open point 12 B) | hall-switch-1, -2 / ceiling | decided | no change |
-| hall-picture-light-1 | over the vertical artwork at the T | picture light 45 | hall-switch-1, -2 / ambient | **waits: artwork not chosen** | artwork assumed 90×140; replaces two lights by the front door |
+| hall-picture-light-1 | over the vertical artwork at the T | Paulmann Xana 35 (1 bar) | hall-switch-1, -2 / ambient | **waits: artwork not chosen** | 24 V box next to hall-socket-1 (drywall); artwork assumed 90×140; replaces two lights by the front door |
 | hall-led-strip-1 | bar hidden behind the front of the top cabinet in the wardrobe niche | LED bar 140, 300 lm/m, 2700 K | hall-switch-1, -2 / ambient | decided | feed route from the bedroom to check on site |
 | **Corridor** | | | | | |
 | corridor-spot-1, -2 | ceiling spots (as built) | GU10, as hall | hall-switch-1, -2 / ceiling | decided | |
