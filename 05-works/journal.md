@@ -43,3 +43,11 @@ History moved from `smart-home.md` (2026-11-29):
 - hall-picture-light-1 wall: "provjeriti" → gips-karton (IMG_2538).
 - `electrician.py`: 2 new rows (hall-socket-1, living-socket-1), header says "zadnji: v{VER-1}", points without an old label are left out of the old-codes table. Electrician files **v28** (47 points, 7 wait). smart-home v28, light-points v28.
 - Next: Zel corrects the depths if needed; neutral check (item 8).
+
+## 2026-12-01: picture lights are Paulmann Xana, 24 V (Zel; OPEN-DECISIONS item 2 settled)
+- Product: Paulmann Xana 95575 (35.3 cm, 420 lm, 2700 K, CRI > 90, 24 V, 6 W), 1 bar over the bicycle picture and the Hall artwork, 2 side by side over the east painting and the Canadair picture. Checked against Freelight Matisse 45 (CRI not given, its own dimmer on the lamp: a Shelly could only switch it).
+- Chain (Zel chose B): 230 V socket circuit → 24 V power supply → Shelly Plus RGBW PM (PWM-dims the 24 V; the Shelly Dimmer Gen4 only dims 230 V) → 24 V cable → lamp. The Xana manual shows plain 24 V lamps chained behind Paulmann's own dimmer box, so a third-party 24 V dimmer should work: check on the sample.
+- Where the power supply sits (Zel: flush box, not a plug-in adapter behind the sofa): a flush box with a white cover next to the feeding socket, so only a thin 24 V cable goes up the wall (no big hole behind the lamp, and the power supply can be replaced). Bicycle light: shares the TV shelf's 60 W power supply and one Shelly Plus RGBW PM (outputs: 1 strip, 2 pucks, 3 picture light); Zel suggested the route from the TV shelf, possibly through the shutter box (cable fixed away from the roller, 230 V-rated insulation). The east painting gets its own box rather than a long groove from the TV corner (Zel's question I vs II, 2026-12-01).
+- Shutters stay 230 V (living-switch-2 wires: brown, black, grey = feed, up, down).
+- light-points v29, smart-home v29 (rows 16, 17, new 25). `electrician.py`: markers `<code>: 24 V box` read as points "<code> (kutija 24 V)", 24 V sources in FEED, hall-socket-1 added to CIRC, box labels placed left in the wall views. Electrician files **v29**: 50 points (47 + 3 boxes), 10 wait.
+- Next: the Xana sample (item 16); the pictures (item 3) release the 4 picture lights and their boxes.

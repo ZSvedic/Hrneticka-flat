@@ -1,6 +1,6 @@
 # Hrnetička smart home: decisions, open points, rooms, devices
 
-**Version:** v28 (2026-11-30)
+**Version:** v29 (2026-12-01)
 
 Zel's decisions of 2026-11-29. Codes (`room-what-number`): `light-points.md`; old labels (DA, MS, R1, 16 …): `old-codes.md`. Positions are in the model (`04-model/Hrneticka.sh3d`) and the electrician files (`Hrneticka-elektricar.md/.pdf`). "Plan" = electrical project `Mapa III_Elektrotehnički projekt.pdf` (Drive, Building-docs; see `01-building`), p. 56 (flat plan, circuit number at every point) and p. 62 (board +RS2).
 
@@ -111,7 +111,7 @@ All boxes exist (as-built switches from the site photos). "Buttons" = momentary 
 
 ## 5 Rooms: lights, feed, protocol, control, scenes
 
-- Protocol: "Zigbee" = IKEA or other Zigbee lamp via DIRIGERA or a dongle (10); "Shelly" = Shelly Gen4 module (Matter over Wi-Fi, or Zigbee); "12" = plain GU10 bulb + Shelly Dimmer Gen4 (open point 12, decided B).
+- Protocol: "Zigbee" = IKEA or other Zigbee lamp via DIRIGERA or a dongle (10); "Shelly" = Shelly Gen4 module (Matter over Wi-Fi, or Zigbee); "12" = plain GU10 bulb + Shelly Dimmer Gen4 (open point 12, decided B); "24 V" = 24 V power supply + Shelly Plus RGBW PM, which dims 24 V lights (4 outputs).
 - Scenes: S1 ambient, its level follows outdoor brightness (lower when dark outside, higher at dusk or on dull days; tune in Home Assistant); S2 more light; S3 all at 100 %; Off. Percentages are starting values.
 
 **Living room** (living-switch-1)
@@ -119,8 +119,8 @@ All boxes exist (as-built switches from the site photos). "Buttons" = momentary 
 |---|---|---|---|---|---|
 | living-ceiling-light-1, -2, -3 | F1, ceiling points | Zigbee (smart lamp) | off | 60 % | 100 % |
 | living-pendant-1 | F1, ceiling point | Zigbee (owned) | 40 % | 80 % | 100 % |
-| living-picture-light-1, -2, -3 | F15 sockets | smart driver or Shelly | sensor | 100 % | 100 % |
-| living-shelf-light-1, -2 + living-led-strip-1 | F15, TV socket | Zigbee LED controller | sensor | 100 % | 100 % |
+| living-picture-light-1, -2, -3 (Paulmann Xana) | F15 sockets: -1 from the TV shelf box, -2 from a box at living-socket-6, -3 from a box at living-socket-1 | 24 V | sensor | 100 % | 100 % |
+| living-shelf-light-1, -2 + living-led-strip-1 | F15, TV socket | 24 V (one Shelly for the strip, the pucks and living-picture-light-1) | sensor | 100 % | 100 % |
 | living-led-strip-2 | F14, worktop socket | Zigbee LED controller | 30 % | 100 % | 100 % |
 | living-floor-lamp-1, -2, living-table-lamp-1 | F15 sockets (always on) | Zigbee (owned; table lamp: smart bulb) | sensor | 100 % | 100 % |
 | terrace-wall-light-1, -2 | F1 | 12 | own button, not in scenes | – | – |
@@ -130,7 +130,7 @@ All boxes exist (as-built switches from the site photos). "Buttons" = momentary 
 | Light | Fed from | Protocol | S1 | S2 | S3 |
 |---|---|---|---|---|---|
 | hall-spot-1 … -5, corridor-spot-1, -2 (GU10) | F2, ceiling | 12 | off | 70 % | 100 % |
-| hall-picture-light-1 | F17, Bedroom socket behind the wall | smart driver or Shelly | sensor | 100 % | 100 % |
+| hall-picture-light-1 (Paulmann Xana) | F17, box at hall-socket-1 (fed from the Bedroom socket behind the wall) | 24 V | sensor | 100 % | 100 % |
 | hall-led-strip-1 | F17, via the Bedroom (route to check) | Zigbee LED controller | sensor | 100 % | 100 % |
 | corridor-led-strip-1 | F16, Guest-room socket by its door | Zigbee LED controller | sensor | 100 % | 100 % |
 | night light (IKEA MÖRKRÄDD, own light sensor) | F17, hall-socket-1 (new) | none | always on at dark | – | – |
@@ -200,8 +200,8 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 13 | Plain dimmable GU10 bulbs (LEDARE / SOLHETTA, 2700 K) | 18 (up/down: bedroom-wall-light-1, laundry-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3 × 2; reading: bedroom-wall-light-2, -3, guest-wall-light-1, kid-wall-light-1 × 2); 14 if the reading lights are Explore Long (1 bulb, `OPEN-DECISIONS.md` item 4 A) | wall lights | 12 B, [4] |
 | 14 | Shelly Dimmer Gen4, one per wall light | 9 | wall lights | 12 B |
 | 15 | Push buttons with box at the beds | 4 (bedroom-button-1, -2, kid-button-1, guest-button-1) | bedside lights | 12 B |
-| 16 | Zigbee LED strip controllers (dimmable, 24 V) with power supplies | 6 (living-led-strip-1 + shelf lights; living-led-strip-2; corridor-led-strip-1; hall-led-strip-1; bedroom-led-strip-1; kid-led-strip-1) | strips and profiles | – |
-| 17 | Smart drivers or Shelly Dimmer Gen4 for picture lights | 4 (living-picture-light-1, -2, -3, hall-picture-light-1) | picture lights | waits for the pictures |
+| 16 | Zigbee LED strip controllers (dimmable, 24 V) with power supplies | 5 (living-led-strip-2; corridor-led-strip-1; hall-led-strip-1; bedroom-led-strip-1; kid-led-strip-1); living-led-strip-1 is on row 17 | strips and profiles | – |
+| 17 | Shelly Plus RGBW PM (24 V dimmer, 4 outputs) + 24 V power supply | 4 Shelly: TV shelf (living-led-strip-1, living-shelf-light-1, -2, living-picture-light-1), living-picture-light-2, -3, hall-picture-light-1; 3 power supplies 20 W in flush boxes (the TV shelf uses the strip's 60 W) | picture lights, TV shelf | – (Zel, 2026-12-01) |
 | 18 | Smart bulb for living-table-lamp-1 | 1 | table lamp | – |
 | 19 | Smart plug or module for the closet lights | 2 (Bedroom wardrobe, laundry-cable-end-1) | "all off" reaches them | – |
 | 20 | Shelly Dimmer Gen4 (or a plain relay if the lamps are not dimmable) for terrace-wall-light-1, -2 | 1 | Terrace | 12 B |
@@ -209,6 +209,7 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 22 | Blue 1.5 mm² wire (P/F) to pull a neutral into the switch boxes | about 30 m | modules | [8] |
 | 23 | IKEA MÖRKRÄDD LED night light with light sensor (plug-in, not smart, not in "all off") | 2 | in living-socket-1 and hall-socket-1 | – |
 | 24 | Double socket for the night lights: VIMAR Neve Up, 2 universal sockets in a bigger box (electrician) | 2 | living-socket-1 (replaces the single one), hall-socket-1 (new) | – |
+| 25 | Paulmann Xana 95575 picture light, 24 V | 6 (living-picture-light-1, hall-picture-light-1: 1 each; living-picture-light-2, -3: 2 each) | picture lights | – (Zel, 2026-12-01) |
 | – | Already owned: DIRIGERA, PILSKOTT pendant and floor lamps (living-pendant-1, living-floor-lamp-1, -2, bedroom-floor-lamp-1) | – | – | – |
 
 History of these decisions (v23 → v24 → v25 changes, lux figures): `journal.md`.
