@@ -62,10 +62,11 @@ Decisions are written once, in their current state, in the file that owns them. 
 
 **Renders only on request.** A model, works, shopping or mixer change never starts Blender (a full render takes about 32 min).
 
-## Current state (2026-11-30)
+## Current state (2026-12-01)
 - **Model** `04-model/Hrneticka.sh3d` (one file; git keeps history). Codes and canonical names since 2026-11-30.
 - **Render set v25** (full); mixer `09-mixer/light-mixer.html`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map.
-- **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v28 (47 points: v27 + hall-socket-1 and the double living-socket-1 for the night lights; living-switch-1 box enlarged). 7 points wait.
+- **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v29 (50 points: v28 + three 24 V boxes for the picture lights). 10 points wait (picture lights and their boxes, laundry-cable-end-1, corridor-hub-1, bedroom-bath-mirror-light-2).
+- **Picture lights:** Paulmann Xana 24 V (Zel, 2026-12-01): power supply + Shelly Plus RGBW PM in a flush box next to the feeding socket; living-picture-light-1 shares the TV shelf's power supply and Shelly.
 - **Smart home:** `05-works/smart-home.md`, open points 6–14 (same numbers as `OPEN-DECISIONS.md`; 5 and 12 decided). Switches are VIMAR Neve Up; boxes about 50–80 mm deep.
 - **Shopping list:** `06-shopping/shopping-list.md`.
 - **Next:** `OPEN-DECISIONS.md`, then the drill sheet for the electrician.
