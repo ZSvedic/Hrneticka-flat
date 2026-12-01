@@ -64,7 +64,7 @@ Decisions are written once, in their current state, in the file that owns them. 
 
 ## Current state (2026-12-01, night)
 - **Model** `04-model/Hrneticka.sh3d` (one file; git keeps history). Codes and canonical names since 2026-11-30.
-- **Render set v25** (full); mixer `09-mixer/light-mixer.html`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map.
+- **Render set v26** (full, 2026-12-01: Paulmann Xana picture lights, Philips Wyatt bedside lights, no Bedroom floor lamp); mixer `09-mixer/light-mixer.html`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map. The v25 files in `08-renders` wait for Zel to delete.
 - **Control scheme (Zel, 2026-12-01):** room groups with one up/down pair per door (up = next brighter scene); living group = Living room + Hall + Corridor, 4 steps; other rooms 2; Terrace and Balcony groups; master "all off" + living up/down at hall-switch-2; Shelly Wall Display X2i (living-display-1); Shelly Wall Switch fronts; shutters = Shelly 2PM per motor (point 9 decided). `05-works/smart-home.md` v33.
 - **Brief for the smart-home consultants:** `05-works/smart-home-brief.md/.pdf` (English; switch list and plan written by `05-works/brief.py` from the model).
 - **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v33 (51 points; v33: living-display-1 box and the new switch texts; v32: a neutral in every switch box; v31: neutral rule, bedroom-socket-5 removed). 10 points wait (picture lights and their boxes, laundry-cable-end-1, corridor-hub-1, bedroom-bath-mirror-light-2).
