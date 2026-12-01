@@ -1,6 +1,6 @@
-# Popis izvoda – rasvjeta i pametna kuća, v30 (2026-12-01)
+# Popis izvoda – rasvjeta i pametna kuća, v31 (2026-12-01)
 
-**v30 (2026-12-01)** zamjenjuje sve ranije popise (zadnji: v29). Promjene: zidne svjetiljke uz krevet bedroom-wall-light-2 i -3 su Philips Wyatt (šipka 24 cm, 2 × GU10, jedna glava svijetli gore, jedna dolje); izvodi, visine i tipkala isti kao u v29.
+**v31 (2026-12-01)** zamjenjuje sve ranije popise (zadnji: v30). Promjene: nulvodič u kutijama prekidača odlučen (vidi Napomene: iz utičnice ispod, faza i nula iz istog kruga); tipkala uz krevete idu na ulaz modula svoje svjetiljke; **bedroom-socket-5 je ukinuta** (podna lampa u JI kutu spavaće sobe uklonjena, ne bušiti); noćni ormarići u spavaćoj sobi su zidni (gornja ploča na 55, ispod utičnica uz krevet); ostala mjesta i visine isti kao u v30.
 
 **Oznake:** svaka točka ima oznaku prostorija-što-broj, npr. `kid-wall-light-2` = dječja soba (kid), zidna svjetiljka (wall light), druga. Prostorije: living = dnevni boravak, hall = hodnik, corridor = hodnik prema sobama, bedroom = spavaća soba, bedroom-bath = kupaonica uz spavaću sobu, bath = kupaonica, laundry = praonica, kid = dječja soba, guest = gostinjska soba. Broj se nikad ne mijenja; ukinuta točka ostaje u tablici kao ukinuta. Strana zida je uvijek napisana riječima (sjeverni, južni, istočni, zapadni zid).
 
@@ -20,9 +20,8 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 | **BUŠITI** | **bedroom-wall-light-2** | 2 | istočni zid | 48 od SI kuta | 158 | izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje) | gips-karton | F17 – utičnica uz krevet (sjever), istočni zid (bedroom-socket-1) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo bedroom-button-1 | sjeverna strana kreveta, ravno iznad utičnice |
 | **BUŠITI** | **bedroom-wall-light-3** | 3 | istočni zid | 79 od JI kuta | 158 | izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje) | gips-karton | F17 – utičnica uz krevet (jug), istočni zid (bedroom-socket-2) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo bedroom-button-2 | južna strana kreveta, ravno iznad utičnice |
 | **BUŠITI** | **bedroom-led-strip-1** | 20 | zapadni zid | 85 od JZ kuta | 255 | napajanje LED trake i mjesto za driver (traka 160 cm na vrhu ormara, iza ruba) | provjeriti | F17 – dvostruka utičnica iza ormara, zapadni zid (bedroom-socket-4) | pametni LED driver (Zigbee/Matter) | iznad ormara (vrh ormara 236); izvod skriven iza ruba |
-| **BUŠITI** | **bedroom-socket-5** | L4 | južni zid | 11 od JI kuta | 30 | nova utičnica (podna lampa PILSKOTT, pametna) | provjeriti | F17 – utičnica uz krevet (jug), istočni zid (bedroom-socket-2) | bez prekidača (lampa je pametna) | uz JI kut; od utičnice uz krevet (jug), oko kuta |
-| **BUŠITI** | **bedroom-button-1** | TB1 | istočni zid | 50 od SI kuta | 80 | tipkalo uz krevet (kutija, žica do modula svjetiljke bedroom-wall-light-2) | gips-karton | – | ovisi o točki 8 | iznad postojeće utičnice uz krevet |
-| **BUŠITI** | **bedroom-button-2** | TB2 | istočni zid | 81 od JI kuta | 80 | tipkalo uz krevet (kutija, žica do modula svjetiljke bedroom-wall-light-3) | gips-karton | – | ovisi o točki 8 | iznad postojeće utičnice uz krevet |
+| **BUŠITI** | **bedroom-button-1** | TB1 | istočni zid | 50 od SI kuta | 80 | tipkalo uz krevet (kutija, žica do modula svjetiljke bedroom-wall-light-2) | gips-karton | – | ulaz modula svoje svjetiljke (Shelly Dimmer Gen4) | iznad postojeće utičnice uz krevet |
+| **BUŠITI** | **bedroom-button-2** | TB2 | istočni zid | 81 od JI kuta | 80 | tipkalo uz krevet (kutija, žica do modula svjetiljke bedroom-wall-light-3) | gips-karton | – | ulaz modula svoje svjetiljke (Shelly Dimmer Gen4) | iznad postojeće utičnice uz krevet |
 | POSTOJEĆE (bez bušenja) | **bedroom-switch-2** | DB | južni zid | 18 od ruba vrata | 110 | tipke scena gore/dolje + modul (spavaća soba) | provjeriti | F2 rasvjeta | stropno svjetlo spavaće sobe (otvorena točka 6) | postojeća kutija uz vrata |
 | POSTOJEĆE (bez bušenja) | **bedroom-switch-3** | KU1 | zapadni zid | 13 od ruba vrata | 110 | tipke kupaonice uz spavaću sobu + modul (strop + ogledalo bedroom-bath-mirror-light-1) | gips-karton | F3 rasvjeta kupaonica | modul uključuje obične svjetiljke | postojeći prekidač južno od vrata kupaonice uz spavaću sobu |
 | POSTOJEĆE (bez bušenja) | **bedroom-switch-1** | R4 | istočni zid | 14 od SI kuta | 109 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
@@ -84,7 +83,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 | **BUŠITI** | **kid-wall-light-3** | 17 | istočni zid | 114 od ruba vrata | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | beton | F16 – dvostruka utičnica ispod stola, istočni zid dječje sobe (kid-socket-3) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu | desno (južno) od stola; ravno iznad dvostruke utičnice |
 | **BUŠITI** | **kid-led-strip-1** | 21 | sjeverni zid | 75 od SI kuta | 255 | napajanje LED trake i mjesto za driver (traka 150 cm na vrhu ormara, iza ruba) | gips-karton | F16 – utičnica, sjeverni zid dječje sobe (kid-socket-2) | pametni LED driver | iznad ormara (vrh ormara 236) |
 | POSTOJEĆE (bez bušenja) | **kid-switch-1** | DC | zapadni zid | 18 od ruba vrata | 110 | tipke scena gore/dolje + modul (dječja soba) | provjeriti | F2 rasvjeta | stropna svjetla dječje sobe (otvorena točka 6) | postojeća kutija uz vrata |
-| **BUŠITI** | **kid-button-1** | TC | zapadni zid | 120 od JZ kuta | 80 | tipkalo uz krevet (kutija, žica do modula svjetiljke kid-wall-light-1) | provjeriti | – | ovisi o točki 8 | ispod svjetiljke kid-wall-light-1 |
+| **BUŠITI** | **kid-button-1** | TC | zapadni zid | 120 od JZ kuta | 80 | tipkalo uz krevet (kutija, žica do modula svjetiljke kid-wall-light-1) | provjeriti | – | ulaz modula svoje svjetiljke (Shelly Dimmer Gen4) | ispod svjetiljke kid-wall-light-1 |
 | POSTOJEĆE (bez bušenja) | **kid-switch-2** | R5 | istočni zid | 15 od ruba vrata | 100 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
 | POSTOJEĆE (bez bušenja) | **kid-switch-3** | R6 | južni zid | 24 od ruba vrata | 110 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
 
@@ -94,7 +93,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 |---|---|---|---|---|---|---|---|---|---|---|
 | **BUŠITI** | **guest-wall-light-1** | 12 | zapadni zid | 155 od SZ kuta | 175 | izvod za zidnu svjetiljku (za čitanje, zasjenjena) | beton | F16 – utičnica, zapadni zid gostinjske sobe (sjeverni kraj) (guest-socket-3) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo guest-button-1 | iznad kauča, točno nasuprot svjetiljke guest-wall-light-2 |
 | **BUŠITI** | **guest-wall-light-2** | 13 | istočni zid | 95 od SI kuta | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | provjeriti | F16 – dvostruka utičnica ispod stola, istočni zid gostinjske sobe (guest-socket-1) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu | na sredini između otvorenog krila vrata i stola; stara točka 14 je ukinuta |
-| **BUŠITI** | **guest-button-1** | TD | zapadni zid | 162 od JZ kuta | 80 | tipkalo uz krevet (kutija, žica do modula svjetiljke guest-wall-light-1) | beton | – | ovisi o točki 8 | ispod svjetiljke guest-wall-light-1 |
+| **BUŠITI** | **guest-button-1** | TD | zapadni zid | 162 od JZ kuta | 80 | tipkalo uz krevet (kutija, žica do modula svjetiljke guest-wall-light-1) | beton | – | ulaz modula svoje svjetiljke (Shelly Dimmer Gen4) | ispod svjetiljke guest-wall-light-1 |
 | POSTOJEĆE (bez bušenja) | **guest-switch-2** | DD | sjeverni zid | 3 od ruba vrata | 110 | tipke scena gore/dolje + modul (gostinjska soba) | provjeriti | F2 rasvjeta | stropno svjetlo gostinjske sobe (otvorena točka 6) | postojeća kutija uz vrata |
 | POSTOJEĆE (bez bušenja) | **guest-switch-1** | R7 | južni zid | 25 od ruba prozora | 105 | tipke rolete + modul za roletu (ili novi motor, otvorena točka 9) | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
 
@@ -119,11 +118,11 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 - **Tipke scena u svakoj sobi:** jedna tipka gore, jedna dolje (ugasi → ambijent → više svjetla → sve na maksimum; držanje = prigušivanje). Postojeće kutije prekidača (status POSTOJEĆE) dobivaju tipke i module.
 - **Redoslijed rješenja za tipke:** 1. Shelly modul iza postojeće tipke ako je kutija dovoljno duboka; 2. ako je kutija 40 mm: Shelly Mini (29×34×16 mm) ili drugi modul te dubine; 3. ako ni to ne stane: bežični daljinski na **jednu AA bateriju** (ne CR2032). **Dubina izmjerena u dnevnom boravku: oko 50–80 mm**, dakle rješenje 1; kutiju living-switch-1 povećati. Pri otvaranju provjeriti jednu kutiju po sobi.
 - **Prekidači su VIMAR Neve Up** (IMG_2541). Shelly modul radi iza bilo koje marke; kolebnice zamijeniti tipkalima (bez zadrške) VIMAR Neve Up u istim nosačima, da maske ostanu iste serije.
-- **Nulvodič u kutiji prekidača nije poznat** (otvorena točka 8). Većina modula ga treba; može se provući kroz postojeće cijevi.
+- **Nulvodič u kutijama prekidača** (odlučeno 2026-12-01): gdje ga nema, dovesti ga (plavi 1,5 mm²) iz utičnice ispod. Faza i nula modula moraju biti iz istog strujnog kruga: gdje modul samo čita tipke (Shelly i4), i fazu i nulu uzeti iz te utičnice; gdje modul uključuje rasvjetu ili roletu (Shelly Dimmer Gen4 za spotove, Shelly 2PM), nulu uzeti iz istog kruga rasvjete (izvod svjetiljke ili razvodna kutija), ne iz utičnice.
 - **Glavni prekidač hall-switch-2** (hodnik, izlaz): gasi sva svjetla u stanu, uključujući kuhinjsku letvu i svjetla ormara. Ako prekida krug rasvjete, pametna stropna svjetla gube napajanje; zato se predlaže premostiti ga i postaviti tipku koja šalje "sve ugasi" (otvorena točka 7, provjeriti na licu mjesta).
 - **Tipkala uz krevete** (bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1): žica do modula svoje svjetiljke ako se svjetiljka napaja preko modula; žarulje su obične, a svaka svjetiljka ima svoj modul (odlučeno).
 - **Rolete** (postojeći prekidači roleta, u stupcu upravljanje piše "roleta"; plus praonica prema el. projektu): električne rolete postaju pametne: modul iza svake tipke rolete ili novi motori (otvorena točka 9). Prema el. projektu motori su na krugovima rasvjete F1 (dnevni boravak) i F2 (sobe).
-- **Uklopne utičnice za living-floor-lamp-1, living-floor-lamp-2 i living-table-lamp-1 više nisu potrebne:** podne lampe PILSKOTT su pametne i trebaju stalni napon (postojeće utičnice bez radova). bedroom-socket-5 je nova obična utičnica (za bedroom-floor-lamp-1).
+- **Uklopne utičnice za living-floor-lamp-1, living-floor-lamp-2 i living-table-lamp-1 više nisu potrebne:** podne lampe PILSKOTT su pametne i trebaju stalni napon (postojeće utičnice bez radova). bedroom-socket-5 je ukinuta (v31): podne lampe u spavaćoj sobi više nema.
 - **Ormari:** svjetlo u ormaru spavaće sobe napaja se iz postojeće dvostruke utičnice iza ormara (bez novog izvoda); u praonici izvod laundry-cable-end-1 prema stolaru.
 - **Noćna svjetla:** IKEA MÖRKRÄDD (utične, sa senzorom svjetla) u dvostrukim utičnicama living-socket-1 i hall-socket-1; bez prekidača.
 - **Viseća lampa nad stolom** (living-pendant-1, postojeći stropni izvod) je IKEA PILSKOTT, pametna: stropni izvod treba stalni napon.
@@ -180,7 +179,6 @@ Za stare popise (v22–v25). Ista mjesta, nove oznake.
 | DC | kid-switch-1 |
 | DD | guest-switch-2 |
 | HB | hall-switch-1 |
-| L4 | bedroom-socket-5 |
 | M1 | bedroom-bath-mirror-light-1 |
 | M2 | bath-mirror-light-1 |
 | MS | hall-switch-2 |
@@ -204,3 +202,4 @@ Za stare popise (v22–v25). Ista mjesta, nove oznake.
 | D (viseća lampa) | living-pendant-1 |
 | L1, L2, L3 (lampe) | living-floor-lamp-1, living-floor-lamp-2, living-table-lamp-1 |
 | 14 | ukinuta (v25) |
+| L4 | bedroom-socket-5: ukinuta (v31, podna lampa u spavaćoj sobi uklonjena) |

@@ -1,6 +1,6 @@
 # Hrnetička light points
 
-**Version:** v30 (2026-12-01)
+**Version:** v31 (2026-12-01)
 
 **Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
@@ -43,7 +43,7 @@
 | bedroom-wall-light-1 | west drywall, north of the bedroom-bathroom door | up/down | bedroom-switch-2 / ambient | decided | on drywall, not the concrete north wall (easier) |
 | bedroom-wall-light-2, -3 | bedside lights either side of the bed: one head up (wall and ceiling), one down (nightstand; turns to the pillow for reading) | Philips Wyatt 2× GU10, black (Zel, 2026-12-01) | bedroom-switch-2 + own bed button (bedroom-button-1, -2) / ambient | decided | bed centred between the bedside sockets; balcony door misses the bed |
 | bedroom-led-strip-1 | up-light on the wardrobe top behind a raised 5 cm lip on the front edge, lights the west wall | LED bar 160, 300 lm/m | bedroom-switch-2 / ambient | decided | feed and driver above the wardrobe |
-| bedroom-floor-lamp-1 | floor lamp | IKEA PILSKOTT floor lamp (owned) | bedroom-switch-2 / ambient | decided | on the new socket bedroom-socket-5 (always on) |
+| bedroom-floor-lamp-1 | removed (Zel, 2026-12-01) | – | – | removed | its socket bedroom-socket-5 is removed too |
 | (no code) | wardrobe interior light, on when the door opens | – | own door switch; master "all off" | decided | power from the existing double socket behind the wardrobe (bedroom-socket-4); no new point; not in the model |
 | **Bedroom bathroom** | | | | | |
 | bedroom-bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | bedroom-switch-3 / ceiling | decided | |
@@ -71,7 +71,7 @@
 | balcony-wall-light-1 | outdoor wall lantern | – | – | model only | not in any plan |
 
 ## Sockets for lamps
-- living-floor-lamp-1, -2 and living-table-lamp-1 use existing sockets; bedroom-floor-lamp-1 gets the new socket bedroom-socket-5.
+- living-floor-lamp-1, -2 and living-table-lamp-1 use existing sockets. bedroom-floor-lamp-1 and its socket bedroom-socket-5 are removed (2026-12-01).
 - Night lights: living-socket-1 becomes a double socket; new double socket hall-socket-1 (there was no socket in the Hall or Corridor).
 - No socket is switched: the PILSKOTT lamps are smart and need constant power.
 
