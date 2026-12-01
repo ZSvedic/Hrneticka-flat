@@ -28,3 +28,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
   - living-picture-light-3: two bars (west, east) on the old arm places; the 132 cm channel shrinks to 35 cm; 5 → 4 light sources. Group renamed.
 - New invisible markers `<code>: 24 V box (flush box …: 24 V power supply 20 W + Shelly Plus RGBW PM)`, 16×10 cm, at the height of the socket next to them: living-picture-light-2 (south of living-socket-6), living-picture-light-3 (east of living-socket-1), hall-picture-light-1 (west of hall-socket-1). My placement; move a marker to move the box. `05-works/electrician.py` reads them.
 - Script: one-time, in the session scratchpad (not kept). SH3D loads it (724 pieces). Plan v28. Renders not touched (07-blender still assumes 600 lm/m bars; update only if Zel asks for a render).
+
+## 2026-12-01: bedside lights are Philips Wyatt (Zel)
+- bedroom-wall-light-2, -3: the 3dwarehouse shielded fixture is replaced by boxes in Wyatt size: bar 24 × 2.5 × 3 on the wall, centre at the outlet height (158), and two heads 5.5 × 5.5 × 9.5 standing 4 cm off the wall at ±9 cm: the down head on the bed side, the up head on the outer side. Light sources moved into the heads (up 164.5, down 149). Outlet markers not moved.
+- Script: one-time, in the session scratchpad (not kept). SH3D loads it (728 pieces). Plan v29. Renders not touched (07-blender still has the old light source spots; update only if Zel asks for a render).

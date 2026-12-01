@@ -839,29 +839,25 @@
   <pieceOfFurniture id="pieceOfFurniture-5c1513a6-cff7-402b-89b8-091373e2066d" catalogId="eTeks#bedsideTable" name="Nightstand 45×40" creator="eTeks" model="94" icon="93" x="583.39" y="571.74" angle="1.5707964" width="45.0" depth="40.0" height="55.0" shininess="0.0" modelSize="2243" description="ns" license="GNU GPL / CC-BY">
     <texture name="Oak" creator="Emmanuel Puybaret" width="40.0" height="80.0" scale="2.0" image="28" />
   </pieceOfFurniture>
-  <furnitureGroup id="furnitureGroup-17cafa71-5196-47e3-9a93-c06c2cfa5541" name="bedroom-wall-light-2" x="597.25" y="353.76" elevation="150.0" angle="4.71" width="8" depth="11.5" height="17.199997" description="~">
-    <light id="light-aa80f0b5-a009-40cb-9775-36e711981d5d" catalogId="eTeks#lightSource" name="bedroom-wall-light-2: down" creator="eTeks" model="96" icon="95" planIcon="97" x="595.5" y="353.76" elevation="152.0" angle="4.71" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.14">
+  <furnitureGroup id="furnitureGroup-17cafa71-5196-47e3-9a93-c06c2cfa5541" name="bedroom-wall-light-2" x="598.25" y="353.76" elevation="148.5" angle="4.71" width="24" depth="9.50" height="19" description="~">
+    <light id="light-aa80f0b5-a009-40cb-9775-36e711981d5d" catalogId="eTeks#lightSource" name="bedroom-wall-light-2: down" creator="eTeks" model="96" icon="95" planIcon="97" x="596.25" y="362.76" elevation="149.0" angle="4.71" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.14">
       <lightSource x="0.5" y="0.5" z="0.5" color="00BBBBBB" diameter="1.0" />
     </light>
-    <pieceOfFurniture id="pieceOfFurniture-b639d93d-63e4-4c48-9698-83b99bdb966d" name="bedroom-wall-light-2 – shielded wall light up/down (reading)" creator="3dwarehouse" model="99/model.dae.obj" icon="98" x="597.25" y="353.76" elevation="150.0" angle="4.71" width="8.0" depth="11.5" height="17.2" modelMirrored="true" modelRotation="1 0 0 0 0 1 0 -1 0" modelSize="111797">
-      <material name="Grey_dark_metal" color="FF393839" />
-      <material name="edge_color157157157255" color="00000000" />
-      <material name="edge_color595959255" color="00000000" />
-    </pieceOfFurniture>
-    <light id="light-825774a9-db53-4c73-aadb-7e570eefee0b" catalogId="eTeks#lightSource" name="bedroom-wall-light-2: up" creator="eTeks" model="96" icon="95" planIcon="97" x="595.5" y="353.76" elevation="163.0" angle="4.71" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.14">
+    <pieceOfFurniture id="pieceOfFurniture-wyatt-402773575723" name="bedroom-wall-light-2 – Philips Wyatt up/down, 2× GU10: bar" creator="eTeks" model="20/texturableBox.obj" icon="19" angle="4.71" color="FF1E1E1E" shininess="0.1" modelSize="1661" description="~" license="GNU GPL / CC-BY" x="601.75" y="353.76" elevation="156.5" width="24" depth="2.5" height="3" />
+    <pieceOfFurniture id="pieceOfFurniture-wyatt-822600725841" name="bedroom-wall-light-2 – Wyatt head (down)" creator="eTeks" model="20/texturableBox.obj" icon="19" angle="4.71" color="FF1E1E1E" shininess="0.1" modelSize="1661" description="~" license="GNU GPL / CC-BY" x="596.25" y="362.76" elevation="148.5" width="5.5" depth="5.5" height="9.5" />
+    <pieceOfFurniture id="pieceOfFurniture-wyatt-138718568311" name="bedroom-wall-light-2 – Wyatt head (up)" creator="eTeks" model="20/texturableBox.obj" icon="19" angle="4.71" color="FF1E1E1E" shininess="0.1" modelSize="1661" description="~" license="GNU GPL / CC-BY" x="596.25" y="344.76" elevation="158.0" width="5.5" depth="5.5" height="9.5" />
+    <light id="light-825774a9-db53-4c73-aadb-7e570eefee0b" catalogId="eTeks#lightSource" name="bedroom-wall-light-2: up" creator="eTeks" model="96" icon="95" planIcon="97" x="596.25" y="344.76" elevation="164.5" angle="4.71" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.14">
       <lightSource x="0.5" y="0.5" z="0.5" color="00BBBBBB" diameter="1.0" />
     </light>
   </furnitureGroup>
-  <furnitureGroup id="furnitureGroup-cf3dd402-6480-4380-96d3-20dcdf3ec36c" name="bedroom-wall-light-3" x="597.25" y="571.24" elevation="150.0" angle="4.71" width="8" depth="11.5" height="17.199997" description="~">
-    <light id="light-7eebc473-be91-4b1b-ae76-78173125420c" catalogId="eTeks#lightSource" name="bedroom-wall-light-3: down" creator="eTeks" model="96" icon="95" planIcon="97" x="595.5" y="571.24" elevation="152.0" angle="4.71" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.14">
+  <furnitureGroup id="furnitureGroup-cf3dd402-6480-4380-96d3-20dcdf3ec36c" name="bedroom-wall-light-3" x="598.25" y="571.24" elevation="148.5" angle="4.71" width="24" depth="9.50" height="19" description="~">
+    <light id="light-7eebc473-be91-4b1b-ae76-78173125420c" catalogId="eTeks#lightSource" name="bedroom-wall-light-3: down" creator="eTeks" model="96" icon="95" planIcon="97" x="596.25" y="562.24" elevation="149.0" angle="4.71" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.14">
       <lightSource x="0.5" y="0.5" z="0.5" color="00BBBBBB" diameter="1.0" />
     </light>
-    <pieceOfFurniture id="pieceOfFurniture-64aac7fc-8adc-47f5-b733-ba541f611d39" name="bedroom-wall-light-3 – shielded wall light up/down (reading)" creator="3dwarehouse" model="99/model.dae.obj" icon="98" x="597.25" y="571.24" elevation="150.0" angle="4.71" width="8.0" depth="11.5" height="17.2" modelMirrored="true" modelRotation="1 0 0 0 0 1 0 -1 0" modelSize="111797">
-      <material name="Grey_dark_metal" color="FF393839" />
-      <material name="edge_color157157157255" color="00000000" />
-      <material name="edge_color595959255" color="00000000" />
-    </pieceOfFurniture>
-    <light id="light-edbaba94-a165-47c7-8529-50f747213d80" catalogId="eTeks#lightSource" name="bedroom-wall-light-3: up" creator="eTeks" model="96" icon="95" planIcon="97" x="595.5" y="571.24" elevation="163.0" angle="4.71" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.14">
+    <pieceOfFurniture id="pieceOfFurniture-wyatt-902486744977" name="bedroom-wall-light-3 – Philips Wyatt up/down, 2× GU10: bar" creator="eTeks" model="20/texturableBox.obj" icon="19" angle="4.71" color="FF1E1E1E" shininess="0.1" modelSize="1661" description="~" license="GNU GPL / CC-BY" x="601.75" y="571.24" elevation="156.5" width="24" depth="2.5" height="3" />
+    <pieceOfFurniture id="pieceOfFurniture-wyatt-605673287722" name="bedroom-wall-light-3 – Wyatt head (down)" creator="eTeks" model="20/texturableBox.obj" icon="19" angle="4.71" color="FF1E1E1E" shininess="0.1" modelSize="1661" description="~" license="GNU GPL / CC-BY" x="596.25" y="562.24" elevation="148.5" width="5.5" depth="5.5" height="9.5" />
+    <pieceOfFurniture id="pieceOfFurniture-wyatt-348588558081" name="bedroom-wall-light-3 – Wyatt head (up)" creator="eTeks" model="20/texturableBox.obj" icon="19" angle="4.71" color="FF1E1E1E" shininess="0.1" modelSize="1661" description="~" license="GNU GPL / CC-BY" x="596.25" y="580.24" elevation="158.0" width="5.5" depth="5.5" height="9.5" />
+    <light id="light-edbaba94-a165-47c7-8529-50f747213d80" catalogId="eTeks#lightSource" name="bedroom-wall-light-3: up" creator="eTeks" model="96" icon="95" planIcon="97" x="596.25" y="580.24" elevation="164.5" angle="4.71" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.14">
       <lightSource x="0.5" y="0.5" z="0.5" color="00BBBBBB" diameter="1.0" />
     </light>
   </furnitureGroup>
