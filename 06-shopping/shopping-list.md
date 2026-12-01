@@ -1,6 +1,6 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v30 (2026-12-01)
+**Version:** v31 (2026-12-01)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
@@ -29,7 +29,7 @@
    - Paulmann Xana + Shelly Plus RGBW PM + Mean Well LPV-20-24 (section 8): smooth dimming, cable from the wall behind the bracket, does the head tilt?
 2. **Site checks**, about 15 minutes with the power off:
    - ~~box depth~~: done, about 50–80 mm in the Living room (Zel, 2026-11-30): the modules fit behind the switches;
-   - neutral in the switch box (open point 8);
+   - which switch boxes already have a neutral (point 8 decided: the rest get one from the socket below, `05-works/smart-home.md`);
    - number of shutter motors (open point 9);
    - ~~the brand~~: **VIMAR Neve Up** (IMG_2541). No cover plates are fitted yet, so the push buttons and plates are still to buy, in that range.
 3. **Radios** (open point 10): IKEA's current smart range is **Matter over Thread**, not Zigbee: KAJPLATS, BILRESA, DUBBELKISEL. Your DIRIGERA serves these (to confirm on it) and shares them with Home Assistant. Proposal: **DIRIGERA for the IKEA parts, one ZBT-2 as a Zigbee radio** for the rest (Hue sensor, Gledopto controllers).
@@ -199,9 +199,9 @@ Lampenwelt.at prices include a Black Friday discount.
 | <a href="https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/"><img src="https://www.ikea.com/hr/hr/images/products/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela__0546092_pe655892_s5.jpg?f=u" width="90" alt="IKEA MÖRKRÄDD"></a> | [IKEA MÖRKRÄDD LED night light with sensor, white](https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/): plug-in, 0.45 W, 5 lm, 2700 K, light sensor (on when dark, off at dawn), no motion sensor | 1 pack of 2: living-socket-1, hall-socket-1 | 4.99 | 5 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/) | Zel, 2026-11-30; replaces the Xiaomi battery night lights |
 | | | | | **118** | | |
 
-Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for the 7 room ceiling lights of section 4, closet light fittings.
+Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for the 7 room ceiling lights of section 4, closet light fittings, 2 wall-mounted black nightstands 45×35 for the Bedroom (drawer + top shelf, like `images/Zidni nocni ormaric.jpeg`; Zel, 2026-12-01).
 
-## Total (estimate, v30)
+## Total (estimate, v31)
 | Section | € |
 |---|---|
 | 1 Hub and network | 260 |
