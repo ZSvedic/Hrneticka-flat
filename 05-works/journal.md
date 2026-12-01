@@ -61,3 +61,10 @@ History moved from `smart-home.md` (2026-11-29):
 - Point 8 (neutral at the switch boxes): Zel decided that boxes without a neutral get one from the socket below. I added the rule that a module's phase and neutral must come from the same circuit (a neutral from another circuit can trip the RCD and breaks the wiring rules): i4 boxes (buttons only) take phase and neutral from the socket; boxes whose module switches a lamp or shutter take the neutral from that lighting circuit. smart-home v31; OPEN-DECISIONS item 8 removed, item 15 now asks which boxes already have one.
 - bedroom-floor-lamp-1 and bedroom-socket-5 removed (Zel): light-points v31, smart-home rows, old-codes.md marked removed.
 - `electrician.py`: socket-5 row dropped (kept in the old-codes table as "ukinuta"), neutral note rewritten, bed buttons' control "ovisi o točki 8" → "ulaz modula svoje svjetiljke (Shelly Dimmer Gen4)". Electrician files **v31**: 49 points, 10 wait.
+
+## 2026-12-01 (late): a neutral in every switch box (Zel)
+- Zel: every switch box gets a neutral, because every wall switch becomes a Shelly push-button. smart-home v32 point 8 and the electrician note (v32) now say so and give the source per box, measured in the model (path along the walls from the box to the nearest socket in the same room):
+  - socket straight below (0–3 cm along): living-switch-1, bedroom-switch-2, kid-switch-1, guest-switch-2, living-switch-4; bedroom-switch-1 36 cm, bedroom-switch-3 44 cm, hall-switch-1 19 cm (bedroom-socket-3 behind the drywall), kid-switch-2 95 cm.
+  - far: hall-switch-2 3.4 m (the distribution board is right above it), kid-switch-3 3.2 m, living-switch-2 and -3 2.4 m, laundry-switch-1 2.0 m round a corner, guest-switch-1 1.1 m round a corner; bath-switch-1 and bedroom-bath-switch-1 have no socket in their room.
+  - Only the buttons-only boxes may use the socket (same-circuit rule); the far ones except hall-switch-2 switch a load (shutters, bathroom lights, spot dimmer) and take the neutral from their own circuit anyway.
+- bedroom-bath-switch-1 is an as-built switch not in the smart-home switch table: what it controls is unknown.
