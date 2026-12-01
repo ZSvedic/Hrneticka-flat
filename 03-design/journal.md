@@ -18,3 +18,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-11-30 (night): night lights, VIMAR
 - design.md v28: IKEA MÖRKRÄDD night lights in the Living room (living-socket-1, made double) and the Hall (new hall-socket-1); switches stay VIMAR Neve Up with push-buttons (Zel's photos IMG_2537–2541).
+
+## 2026-12-01: picture lights are Paulmann Xana (Zel, OD 2 settled)
+- design.md v29: all four picture lights are Paulmann Xana 95575 (35.3 cm, 2700 K, CRI > 90, 420 lm, 24 V). One bar over the bicycle picture and the Hall artwork; two side by side (70 cm) over the east painting and the Canadair picture. The 100 cm light on a long wall strip is gone: a short channel joins the outlet to the two arms.
+- Why: the earlier plan A (Paulmann Galeria) was 2–4× too bright and could not be dimmed; Astro Renoir cost about 3,290 €. Xana is 6 × 46.73 €, dims smoothly at 24 V, and its width fits the "half of a portrait, a third to a half of a landscape" rule (35 on 72; 70 on 150 and 210). It misses the CRI ≥ 95 wish (> 90); Zel accepted.
+- Wiring and parts: `05-works/journal.md`, same date.
