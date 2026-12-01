@@ -2,7 +2,7 @@
 
 The one list of what waits for Zel. Each line points to the file with the details and options. Updated at the end of every session: add new items, and remove settled ones (the decision goes into that module's file and journal).
 
-**Version:** v31 (2026-12-01)
+**Version:** v32 (2026-12-01)
 
 ## Design
 | # | Decision | Options | Details |
@@ -33,5 +33,5 @@ The one list of what waits for Zel. Each line points to the file with the detail
 | 18 | The exact name of the "Prigine Rasvjeta" shop |
 
 ## Waiting on the above
-- **Electrician (v31: neutral rule, bedroom-socket-5 removed, 49 points; v30: bedside lights are Philips Wyatt; v29: picture lights are Paulmann Xana, 24 V, with three new "24 V boxes" next to their sockets):** 10 points marked "don't drill": living-picture-light-1, -2, -3 and hall-picture-light-1 and the three 24 V boxes (item 3), laundry-cable-end-1 (carpenter), corridor-hub-1 (item 11), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
+- **Electrician (v32: a neutral in every switch box, source per box; v31: neutral rule, bedroom-socket-5 removed, 49 points; v30: bedside lights are Philips Wyatt; v29: picture lights are Paulmann Xana, 24 V, with three new "24 V boxes" next to their sockets):** 10 points marked "don't drill": living-picture-light-1, -2, -3 and hall-picture-light-1 and the three 24 V boxes (item 3), laundry-cable-end-1 (carpenter), corridor-hub-1 (item 11), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
 - **Shopping list (v31, about 3,340 €):** sections 2, 3 and 7 wait on items 1–17; section 8 (Paulmann Xana) waits on item 3 and the sample (item 16).
