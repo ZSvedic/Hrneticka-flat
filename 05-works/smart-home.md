@@ -1,6 +1,6 @@
 # Hrnetička smart home: decisions, open points, rooms, devices
 
-**Version:** v30 (2026-12-01)
+**Version:** v31 (2026-12-01)
 
 Zel's decisions of 2026-11-29. Codes (`room-what-number`): `light-points.md`; old labels (DA, MS, R1, 16 …): `old-codes.md`. Positions are in the model (`04-model/Hrneticka.sh3d`) and the electrician files (`Hrneticka-elektricar.md/.pdf`). "Plan" = electrical project `Mapa III_Elektrotehnički projekt.pdf` (Drive, Building-docs; see `01-building`), p. 56 (flat plan, circuit number at every point) and p. 62 (board +RS2).
 
@@ -32,7 +32,7 @@ Zel's decisions of 2026-11-29. Codes (`room-what-number`): `light-points.md`; ol
 - Plan, technical text p. 22: switches and sockets flush-mounted; single conductors (P/F) in plastic conduits (NYM-J cable in bathrooms); lighting 1.5 mm², sockets 2.5 mm²; switches at 1.2 m; ordinary and two-gang switches in the rooms, two-way switches in the Hall.
 - The plan gives no box depth and no master switch. **Box depth measured (Zel, 2026-11-30, four Living-room boxes): about 50–80 mm** (`02-as-built/as-built.md`), so switch option 1 (Shelly behind the switch) fits. The living-switch-1 box is too small for its modules; the electrician enlarges it.
 - **Switch range: VIMAR Neve Up** (IMG_2541). Shelly modules work behind any brand: the switch only closes a contact into the module's input. The rockers are swapped for VIMAR Neve Up momentary push-buttons in the same carriers, so the cover plates still match.
-- Zel owns an IKEA DIRIGERA hub and IKEA Zigbee lights, including the PILSKOTT lamps (living-pendant-1, living-floor-lamp-1, -2, bedroom-floor-lamp-1).
+- Zel owns an IKEA DIRIGERA hub and IKEA Zigbee lights, including the PILSKOTT lamps (living-pendant-1, living-floor-lamp-1, -2; a third PILSKOTT floor lamp was bedroom-floor-lamp-1, removed 2026-12-01).
 - **Board +RS2** (Hall south wall, beside the HD weak-current box). Circuits from p. 62, rooms from p. 56:
 
 | Circuit | Breaker | Feeds (plan) | Used here for |
@@ -43,7 +43,7 @@ Zel's decisions of 2026-11-29. Codes (`room-what-number`): `light-points.md`; ol
 | F14 | B16 | kitchen worktop sockets | living-led-strip-2 |
 | F15 | B16 | living-room sockets | living-picture-light-1, -2, -3; living-led-strip-1 (+ living-shelf-light-1, -2); lamp sockets; living-socket-1 becomes a double socket (night light) |
 | F16 | B16 | room sockets: Kid room, Guest room | laundry-wall-light-1, corridor-led-strip-1, guest-wall-light-1, -2, kid-wall-light-1, -2, -3, kid-led-strip-1, corridor-hub-1 |
-| F17 | B16 | room sockets: Bedroom | bedroom-wall-light-1, -2, -3, hall-picture-light-1, hall-led-strip-1, bedroom-led-strip-1, bedroom-socket-5, hall-socket-1 (new double socket from bedroom-socket-3, night light) |
+| F17 | B16 | room sockets: Bedroom | bedroom-wall-light-1, -2, -3, hall-picture-light-1, hall-led-strip-1, bedroom-led-strip-1, hall-socket-1 (new double socket from bedroom-socket-3, night light) |
 | F18 | B16 | washing machine | laundry-cable-end-1 (small load) |
 
 Check each circuit with a tester before connecting.
@@ -66,7 +66,7 @@ Numbered as in `OPEN-DECISIONS.md` (5–14).
 5. **Wall-box depth: DECIDED option 1** (Zel measured 2026-11-30: about 50–80 mm in the Living room). A Shelly module goes behind each switch; living-switch-1 gets a bigger box. The electrician checks one box per room when he opens them; options 2 and 3 only for a box that turns out shallower.
 6. **Constant power to smart lights:** a wall switch must not cut a smart light, and a dimmer module must not sit in front of it. Section 4 says for each switch whether its module only reports button presses or also switches a plain lamp.
 7. **Master switch wiring:** it probably cuts the ceiling-light circuits; smart ceiling lights would then drop off the network each time. Alternative: bridge it and put a button there that sends "all off". Check on site. Proposed place: the existing box under the board (hall-switch-2), the exit end of the two-way Hall pair.
-8. **Neutral wire at the switch boxes:** unknown; the project doesn't say (p. 22: neutral and earth run "to every consumer", i.e. to the light points; p. 56 shows no conductor counts). Usual practice here: only phase and switched wire(s) in the switch box. Most Shelly modules (1 Mini, 1PM Mini, 2PM, i4) need a neutral; no-neutral types (Dimmer Gen4, 1L/2L) draw power through the lamp, need a minimum load or bypass, and don't suit smart bulbs. Check on site: power off, open one box per room; two wires (three for two-gang) and no blue wire = no neutral. A blue 1.5 mm² neutral can usually be pulled from the nearest junction box through the conduit (device 22).
+8. **Neutral wire at the switch boxes: DECIDED (Zel, 2026-12-01).** Where a switch box has no neutral, the electrician brings one (blue 1.5 mm², device 22) from the socket below it. **Rule:** a module's phase and neutral must come from the same circuit, or the RCD can trip and the wiring breaks the rules. So: where the module only reads buttons (Shelly i4), take both phase and neutral from that socket; where the module switches a lamp or a shutter on the lighting circuit (Dimmer Gen4 for the spots, 2PM in the bathrooms, shutter modules), take the neutral from that lighting circuit (light point or junction box), not from the socket. Background: the neutral was unknown; the project doesn't say (p. 22: neutral and earth run "to every consumer", i.e. to the light points; p. 56 shows no conductor counts). Usual practice here: only phase and switched wire(s) in the switch box. Most Shelly modules (1 Mini, 1PM Mini, 2PM, i4) need a neutral; no-neutral types (Dimmer Gen4, 1L/2L) draw power through the lamp, need a minimum load or bypass, and don't suit smart bulbs. Check on site: power off, open one box per room; two wires (three for two-gang) and no blue wire = no neutral. A blue 1.5 mm² neutral can usually be pulled from the nearest junction box through the conduit (device 22).
 9. **Shutters:** new motors, or a smart module behind each existing shutter switch.
 10. **Radios for the Home Assistant Green** (it has none): Zigbee and Thread dongles, or keep the DIRIGERA as a bridge. IKEA's current smart range (KAJPLATS, BILRESA, MYGGSPRAY, DUBBELKISEL) is Matter over Thread. Proposal in `06-shopping/shopping-list.md`: DIRIGERA for the IKEA parts, one ZBT-2 as Zigbee radio for the rest.
 11. **Place of the Home Assistant Green** (needs a socket, a network cable to the router, and a central spot for range):
@@ -142,7 +142,6 @@ All boxes exist (as-built switches from the site photos). "Buttons" = momentary 
 | bedroom-wall-light-1 | F17, double socket behind the wardrobe | 12 | sensor | 100 % | 100 % |
 | bedroom-wall-light-2, -3 (+ own bed button) | F17, bedside sockets below | 12 | sensor | 100 % | 100 % |
 | bedroom-led-strip-1 | F17, double socket behind the wardrobe | Zigbee LED controller | sensor | 100 % | 100 % |
-| bedroom-floor-lamp-1 | F17, bedroom-socket-5 (always on) | Zigbee (owned) | sensor | 100 % | 100 % |
 | wardrobe interior light (no code; door switch) | F17, double socket behind the wardrobe | smart plug or module | own door switch; master "all off" | – | – |
 
 **Bedroom bathroom** (bedroom-switch-3)
@@ -210,6 +209,6 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 23 | IKEA MÖRKRÄDD LED night light with light sensor (plug-in, not smart, not in "all off") | 2 | in living-socket-1 and hall-socket-1 | – |
 | 24 | Double socket for the night lights: VIMAR Neve Up, 2 universal sockets in a bigger box (electrician) | 2 | living-socket-1 (replaces the single one), hall-socket-1 (new) | – |
 | 25 | Paulmann Xana 95575 picture light, 24 V | 6 (living-picture-light-1, hall-picture-light-1: 1 each; living-picture-light-2, -3: 2 each) | picture lights | – (Zel, 2026-12-01) |
-| – | Already owned: DIRIGERA, PILSKOTT pendant and floor lamps (living-pendant-1, living-floor-lamp-1, -2, bedroom-floor-lamp-1) | – | – | – |
+| – | Already owned: DIRIGERA, PILSKOTT pendant and floor lamps (living-pendant-1, living-floor-lamp-1, -2; a third floor lamp is spare since bedroom-floor-lamp-1 was removed) | – | – | – |
 
 History of these decisions (v23 → v24 → v25 changes, lux figures): `journal.md`.

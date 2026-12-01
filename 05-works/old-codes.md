@@ -30,8 +30,8 @@ For old printouts and files (electrician lists v22–v25, renders, journals): ea
 | L1 | living-floor-lamp-1 |
 | L2 | living-floor-lamp-2 |
 | L3 | living-table-lamp-1 |
-| L4 (socket) | bedroom-socket-5 |
-| L4 (lamp) | bedroom-floor-lamp-1 |
+| L4 (socket) | bedroom-socket-5 (removed 2026-12-01) |
+| L4 (lamp) | bedroom-floor-lamp-1 (removed 2026-12-01) |
 | M1 | bedroom-bath-mirror-light-1 |
 | M1b | bedroom-bath-mirror-light-2 |
 | M2 | bath-mirror-light-1 |

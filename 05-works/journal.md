@@ -56,3 +56,8 @@ History moved from `smart-home.md` (2026-11-29):
 - bedroom-wall-light-2, -3 → Philips Wyatt 2× GU10, black: one head up, one down. Feed and control unchanged (Shelly Dimmer Gen4 at the bedside socket, bed buttons). Two GU10 per light, as before, so the smart-home bulb count stays 18 (16 if guest-wall-light-1 and kid-wall-light-1 become Explore Long).
 - light-points v30, smart-home v30. `electrician.py`: description of the two points; electrician files **v30** (positions and heights identical to v29).
 - Zel (2026-12-01, not yet recorded as a decision): the neutral for the switch boxes will be brought from the sockets below (open point 8).
+
+## 2026-12-01 (evening): open point 8 decided; bedroom-socket-5 removed (Zel)
+- Point 8 (neutral at the switch boxes): Zel decided that boxes without a neutral get one from the socket below. I added the rule that a module's phase and neutral must come from the same circuit (a neutral from another circuit can trip the RCD and breaks the wiring rules): i4 boxes (buttons only) take phase and neutral from the socket; boxes whose module switches a lamp or shutter take the neutral from that lighting circuit. smart-home v31; OPEN-DECISIONS item 8 removed, item 15 now asks which boxes already have one.
+- bedroom-floor-lamp-1 and bedroom-socket-5 removed (Zel): light-points v31, smart-home rows, old-codes.md marked removed.
+- `electrician.py`: socket-5 row dropped (kept in the old-codes table as "ukinuta"), neutral note rewritten, bed buttons' control "ovisi o točki 8" → "ulaz modula svoje svjetiljke (Shelly Dimmer Gen4)". Electrician files **v31**: 49 points, 10 wait.
