@@ -27,3 +27,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-01: bedside lights are Philips Wyatt (Zel)
 - design.md v30: bedroom-wall-light-2, -3 are Philips Wyatt, black (2× GU10 on a 24 cm bar): one head up, one down onto the nightstand; the lower head turns to the pillow for rare reading. Bedroom part of OD 4 settled; guest-wall-light-1 and kid-wall-light-1 stay open.
 - Why: Zel likes the soft up/down light of the reflectors in the current flat but wants a head he can turn to read. Checked and rejected: Lindby Agit (battery/USB), TK Lighting Vox (USB, bare globe), Klee (own dimmer, 418 € a pair), Top Light Pak! 80 (fits, but about 750 € a pair). Nowodvorski Eye Spot fits and has published angles (tilt 85°, turn 315°) but ships in 6–7 weeks; Wyatt (49 €, Art Rasvjeta) publishes no angles, so Zel checks it in the showroom; Eye Spot is the fallback.
+
+## 2026-12-01 (evening): Bedroom without floor lamp, wall-mounted nightstands (Zel)
+- design.md v31: bedroom-floor-lamp-1 (SE corner) removed, with its socket bedroom-socket-5. The nightstands become wall-mounted, black, 45×35: a drawer box, an open gap and a top shelf at 55 cm, just below the bedside sockets, like Zel's photo `06-shopping/images/Zidni nocni ormaric.jpeg`. Size and colour: Zel chose 45×35, black.

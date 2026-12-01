@@ -1,6 +1,6 @@
 # Hrnetička: design
 
-**Version:** v30 (2026-12-01)
+**Version:** v31 (2026-12-01)
 
 What Zel wants and what is decided, room by room. Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`). Light and electrical points, with their codes: `05-works/light-points.md`. Smart home: `05-works/smart-home.md`. What still waits for Zel: `../OPEN-DECISIONS.md` (numbers below as "OD 1" etc.). History: `journal.md`, and the version log v8–v25 in `../journal-archive.md`.
 
@@ -80,10 +80,10 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - No BESTA cabinet (no space). Standard-size nightstands.
 
 **Decided**
-- **Bed** 160×200, centred between the two bedside sockets; two nightstands 45×40. Accent wall behind the bed: Zel's teal-grey feather wallpaper "373733" with his two Desenio prints; a 60×80 print on the south wall. Rug 200×280.
+- **Bed** 160×200, centred between the two bedside sockets; two wall-mounted black nightstands 45×35: a drawer box and, above an open gap, a top shelf at 55 cm, just below the bedside sockets (like `06-shopping/images/Zidni nocni ormaric.jpeg`; Zel, 2026-12-01). Accent wall behind the bed: Zel's teal-grey feather wallpaper "373733" with his two Desenio prints; a 60×80 print on the south wall. Rug 200×280.
 - **Wardrobe** 160×65 with sliding doors (it leaves the bathroom light switch free). Interior light that switches on with the door, fed from the double socket behind the wardrobe. On top: a raised lip hiding an LED up-light 160 aimed at the wall, 300 lm/m (`bedroom-led-strip-1`).
 - **Corner seat** (quarter-round, r 50) and a clothes rail with 3 black hooks.
-- **Lights:** up/down wall light on the drywall to the bathroom (`bedroom-wall-light-1`); at each side of the bed a Philips Wyatt, black, two GU10 heads on a 24 cm bar, one lighting up and one down onto the nightstand; on a rare reading night the lower head turns towards the pillow (`bedroom-wall-light-2`, `-3`; Zel, 2026-12-01); floor lamp (`bedroom-floor-lamp-1`) on a new socket (`bedroom-socket-5`); as-built ceiling lamp (`bedroom-ceiling-light-1`); bed buttons (`bedroom-button-1`, `-2`).
+- **Lights:** up/down wall light on the drywall to the bathroom (`bedroom-wall-light-1`); at each side of the bed a Philips Wyatt, black, two GU10 heads on a 24 cm bar, one lighting up and one down onto the nightstand; on a rare reading night the lower head turns towards the pillow (`bedroom-wall-light-2`, `-3`; Zel, 2026-12-01); no floor lamp (`bedroom-floor-lamp-1` and its socket `bedroom-socket-5` removed, Zel, 2026-12-01); as-built ceiling lamp (`bedroom-ceiling-light-1`); bed buttons (`bedroom-button-1`, `-2`).
 - **Balcony window:** three panels; only the west panel opens.
 
 **Open:** the Wyatt heads must be checked in the Art Rasvjeta showroom before buying (`06-shopping/shopping-list.md` section 5).
