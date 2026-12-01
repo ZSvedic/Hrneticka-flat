@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-12-01 18:50
+# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-12-01 19:20
 """Files for the electrician, in Croatian: the outlet list (Markdown + printable HTML for a PDF) and a schematic (plan with every
 new outlet and a proposed cable route, plus one elevation per wall with new points).
 Every point is an item CODE (AGENTS.md). Its position comes from the model, never from here: a new outlet or box is an invisible
@@ -22,7 +22,7 @@ WK = os.path.abspath('render/electrician'); os.makedirs(WK, exist_ok=True); DOC 
 root = ET.fromstring(zipfile.ZipFile(SRC).read('Home.xml')) if SRC.endswith('.sh3d') else ET.parse(SRC).getroot()  # read the .sh3d itself: never a stale copy
 CEIL = 280
 TODAY = datetime.date.today().isoformat(); VTXT = f'v{VER} ({TODAY})'
-CHANGES = 'nulvodič u kutijama prekidača odlučen (vidi Napomene: iz utičnice ispod, faza i nula iz istog kruga); tipkala uz krevete idu na ulaz modula svoje svjetiljke; **bedroom-socket-5 je ukinuta** (podna lampa u JI kutu spavaće sobe uklonjena, ne bušiti); noćni ormarići u spavaćoj sobi su zidni (gornja ploča na 55, ispod utičnica uz krevet); ostala mjesta i visine isti kao u v30'
+CHANGES = 'nulvodič u SVE kutije prekidača (svi prekidači postaju Shelly tipke); u Napomenama za svaku kutiju piše odakle se uzima nula; ostala mjesta i visine isti kao u v31'
 
 # ---- rooms: walls for the distance references. Main rooms come from the model's room outlines; the hall is split into its
 # parts (entrance, wardrobe niche, corridor, shelf niche) and the guest room's door wall and east wall are separate pieces.
@@ -206,7 +206,7 @@ md += ['## Pametna kuća: moduli, tipke i glavni prekidač', '',
        '- **Redoslijed rješenja za tipke:** 1. Shelly modul iza postojeće tipke ako je kutija dovoljno duboka; 2. ako je kutija 40 mm: Shelly Mini (29×34×16 mm) ili drugi modul te dubine; '
        '3. ako ni to ne stane: bežični daljinski na **jednu AA bateriju** (ne CR2032). **Dubina izmjerena u dnevnom boravku: oko 50–80 mm**, dakle rješenje 1; kutiju living-switch-1 povećati. Pri otvaranju provjeriti jednu kutiju po sobi.',
        '- **Prekidači su VIMAR Neve Up** (IMG_2541). Shelly modul radi iza bilo koje marke; kolebnice zamijeniti tipkalima (bez zadrške) VIMAR Neve Up u istim nosačima, da maske ostanu iste serije.',
-       '- **Nulvodič u kutijama prekidača** (odlučeno 2026-12-01): gdje ga nema, dovesti ga (plavi 1,5 mm²) iz utičnice ispod. Faza i nula modula moraju biti iz istog strujnog kruga: gdje modul samo čita tipke (Shelly i4), i fazu i nulu uzeti iz te utičnice; gdje modul uključuje rasvjetu ili roletu (Shelly Dimmer Gen4 za spotove, Shelly 2PM), nulu uzeti iz istog kruga rasvjete (izvod svjetiljke ili razvodna kutija), ne iz utičnice.',
+       '- **Nulvodič u SVIM kutijama prekidača** (odluka 2026-12-01): svi zidni prekidači postaju tipke sa Shelly modulom, zato **svaka kutija prekidača mora imati nulvodič** (plavi 1,5 mm²). Faza i nula modula moraju biti iz istog strujnog kruga (inače može izbaciti FID sklopka). (a) Kutije gdje modul samo čita tipke (Shelly i4): fazu i nulu uzeti iz utičnice ispod: living-switch-1 (living-socket-1, ravno ispod), bedroom-switch-2 (bedroom-socket-3, ravno ispod), kid-switch-1 (kid-socket-1, ravno ispod), guest-switch-2 (guest-socket-2, ravno ispod); hall-switch-2 nema utičnicu blizu (3,4 m), fazu i nulu uzeti iz razdjelnika iznad nje. (b) Kutije gdje modul uključuje svjetla ili rolete: nulu uzeti iz istog kruga (razvodna kutija, izvod svjetiljke ili izvod rolete), ne iz utičnice: bedroom-switch-3 i bath-switch-1 (rasvjeta kupaonica), hall-switch-1 i laundry-switch-1 (Shelly Dimmer Gen4 za spotove), rolete living-switch-2, -3, -4, bedroom-switch-1, kid-switch-2, -3, guest-switch-1. bedroom-bath-switch-1 (postojeći prekidač u kupaonici uz spavaću sobu): provjeriti što uključuje; ako ostaje, isto pravilo.',
        '- **Glavni prekidač hall-switch-2** (hodnik, izlaz): gasi sva svjetla u stanu, uključujući kuhinjsku letvu i svjetla ormara. Ako prekida krug rasvjete, '
        'pametna stropna svjetla gube napajanje; zato se predlaže premostiti ga i postaviti tipku koja šalje "sve ugasi" (otvorena točka 7, provjeriti na licu mjesta).',
        '- **Tipkala uz krevete** (bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1): žica do modula svoje svjetiljke ako se svjetiljka napaja preko modula; žarulje su obične, a svaka svjetiljka ima svoj modul (odlučeno).',
