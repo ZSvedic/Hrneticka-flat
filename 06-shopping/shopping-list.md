@@ -1,6 +1,6 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v31 (2026-12-01)
+**Version:** v32 (2026-12-01)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
@@ -30,8 +30,8 @@
 2. **Site checks**, about 15 minutes with the power off:
    - ~~box depth~~: done, about 50–80 mm in the Living room (Zel, 2026-11-30): the modules fit behind the switches;
    - which switch boxes already have a neutral (point 8 decided: the rest get one from the socket below, `05-works/smart-home.md`);
-   - number of shutter motors (open point 9);
-   - ~~the brand~~: **VIMAR Neve Up** (IMG_2541). No cover plates are fitted yet, so the push buttons and plates are still to buy, in that range.
+   - number of shutter motors (open point 9 decided: one Shelly 2PM per motor);
+   - ~~the brand~~: **VIMAR Neve Up** (IMG_2541) boxes. The switch fronts are now Shelly Wall Switch 1 / 2 (Zel, 2026-12-01): one sample first, to check the fit in these boxes.
 3. **Radios** (open point 10): IKEA's current smart range is **Matter over Thread**, not Zigbee: KAJPLATS, BILRESA, DUBBELKISEL. Your DIRIGERA serves these (to confirm on it) and shares them with Home Assistant. Proposal: **DIRIGERA for the IKEA parts, one ZBT-2 as a Zigbee radio** for the rest (Hue sensor, Gledopto controllers).
 
 ## 1 Hub and network
@@ -45,15 +45,16 @@
 ## 2 Switches and modules
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| <a href="https://www.shelly.com/products/shelly-i4-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466" width="90" alt="Shelly i4 Gen4"></a> | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4): 4 inputs, 37×42×15, **needs a neutral** | 5: living-switch-1, hall-switch-2, bedroom-switch-2, kid-switch-1, guest-switch-2 (hall-switch-1 and laundry-switch-1 get a Dimmer Gen4) | 16.90 | 85 | [Shelly EU store](https://www.shelly.com/products/shelly-i4-gen4) | [8] |
+| <a href="https://www.shelly.com/products/shelly-i4-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466" width="90" alt="Shelly i4 Gen4"></a> | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4): 4 inputs, 37×42×15, **needs a neutral** | 8: living-switch-1, living-switch-2 (Terrace pair), hall-switch-2, bedroom-switch-1 (Balcony pair), bedroom-switch-2, bedroom-bath-switch-1, kid-switch-1, guest-switch-2 (hall-switch-1 and laundry-switch-1 get a Dimmer Gen4) | 16.90 | 135 | [Shelly EU store](https://www.shelly.com/products/shelly-i4-gen4) | [8] |
 | <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4): 2 channels, 37×42×16, needs a neutral | 2: bedroom-switch-3 (Bedroom bathroom), bath-switch-1 (Bathroom) | 26.74 | 53 | [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) | bathroom ceiling light + mirror; shipping €15 per order |
 | | Blue 1.5 mm² wire, for the neutral in the switch boxes | 30 m | – | 15 est. | local | [8] |
-| | VIMAR Neve Up momentary push-button modules + cover plates | 9 positions (2 buttons each; hall-switch-2 and living-switch-1: 3) | – | 150 est. | local (VIMAR dealer) | same range as the as-built carriers (IMG_2541); plates not fitted yet |
+| | [Shelly Wall Switch 2](https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white): wired 2-button wall switch (up, down) for Shelly modules, white or black | 24: 16 scene pairs + 8 shutter pairs (list in `05-works/smart-home.md` section 6, row 7) | 8.95 | 215 | [Shelly EU store](https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white) | Zel, 2026-12-01: Shelly's own switches instead of VIMAR push-buttons. **Check on one sample that it fits the Italian VIMAR boxes** (adapter or frame) |
+| | Shelly Wall Switch 1: the 1-button version | 5: hall-switch-2 "all off", bedroom-bath-switch-1 fan, Bathroom fan, kid-button-1, guest-button-1 | 8 est. | 40 | Shelly EU store | Zel, 2026-12-01 |
 | | Bigger box for living-switch-1 (drywall, room for the module behind 4 buttons) | 1 | – | 10 est. | electrician | Zel: the box is too small (IMG_2540) |
 | | Double socket: VIMAR Neve Up, 2 universal sockets, 4-module box, carrier, plate | 2: living-socket-1 (replaces the single one), hall-socket-1 (new, fed from bedroom-socket-3) | 20 est. | 40 est. | local (VIMAR dealer) | for the night lights (section 9) |
-| | Push button in its own box at the beds | 4: bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1 | – | 60 est. | local | wired to their light's dimmer |
+| | Boxes at the beds (fronts: Wall Switch 2 in the Bedroom, Wall Switch 1 in the Kid and Guest rooms) | 4: bedroom-button-1, bedroom-button-2, kid-button-1, guest-button-1 | – | 20 est. | electrician | wired to their light's dimmer |
 | | [Shelly Dimmer Gen4](https://www.shelly.com/products/shelly-dimmer-gen4): dimmer for plain lamps, 2 inputs, works without a neutral (bypass under 20 W) | 12: 9 wall lights + 2 spot circuits (hall-switch-1 box: Hall + Corridor; laundry-switch-1 box) + 1 terrace (terrace-wall-light-1, -2) | 39.90 | 479 | [Shelly EU store](https://www.shelly.com/products/shelly-dimmer-gen4) | open point 12 B (Zel, 2026-11-30). In the two spot boxes it replaces the i4 (its inputs take the up/down buttons). Price on shelly.com 2026-11-30; no Croatian shop found yet |
-| | | | | **892** | | |
+| | | | | **1,007** | | |
 
 **If there is no neutral and none can be pulled:** the i4 can't be used. The only Gen4 modules without a neutral are the 1L, 2L and Dimmer Gen4; they work only with a plain lamp behind them, not a smart bulb.
 
@@ -62,7 +63,7 @@
 | <a href="https://sonoff.tech/en-eu/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminil2"><img src="https://cdn.shopify.com/s/files/1/0742/9963/8001/files/sonoff-zbminil2-extreme-zigbee-smart-switch-no-neutral-required-1.jpg?v=1774343804" width="90" alt="Sonoff ZBMINI-L2"></a> | [Sonoff ZBMINI-L2](https://sonoff.tech/en-eu/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminil2): Zigbee, no neutral, 40×32×19 | 21.10 | [Protis](https://www.protis.hr/products/details/sonoff-zigbee-smart-switch-zbminil2/226159) | for plain lamps only, like the 1L/2L |
 | <a href="https://www.ikea.com/hr/hr/p/bilresa-daljinski-upravljac-bijela-pametno-dvije-tipke-70617872/"><img src="https://www.ikea.com/hr/hr/images/products/bilresa-daljinski-upravljac-bijela-pametno-dvije-tipke__1402959_pe969197_s5.jpg" width="90" alt="IKEA BILRESA remote"></a> | [IKEA BILRESA remote, 2 buttons](https://www.ikea.com/hr/hr/p/bilresa-daljinski-upravljac-bijela-pametno-dvije-tipke-70617872/): 2× AAA, Thread | 4.99 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/bilresa-daljinski-upravljac-bijela-pametno-dvije-tipke-70617872/) | battery option 3. RODRET (1× AAA) is discontinued; [BILRESA scroll wheel](https://www.ikea.com/hr/hr/p/bilresa-daljinski-upravljac-bijela-pametno-pokretni-kotacic-90617456/) 7.99 replaces it. No single-AA remote exists |
 
-## 3 Shutters [9]
+## 3 Shutters (open point 9 decided: a module per motor, no new motors)
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
 | <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4) in cover mode, one per motor | 14 (plan; count on site) | 26.74 | 374 | [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) | no Gen4 "Shutter" model exists; the 2PM does it |
@@ -201,19 +202,30 @@ Lampenwelt.at prices include a Black Friday discount.
 
 Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for the 7 room ceiling lights of section 4, closet light fittings, 2 wall-mounted black nightstands 45×35 for the Bedroom (drawer + top shelf, like `images/Zidni nocni ormaric.jpeg`; Zel, 2026-12-01).
 
-## Total (estimate, v31)
+## 10 Display, presence, fans (Zel, 2026-12-01)
+| Picture | Item | Qty | € each | € | Shop | Note |
+|---|---|---|---|---|---|---|
+| | [Shelly Wall Display X2i](https://www.shelly.com/blogs/documentation/Shelly-Wall-Display-X2i): touch display, fits a standard wall box, 87×178×36 mm with its power base, 230 V, Wi-Fi + Bluetooth | 1: living-display-1 (new box east of living-switch-1) | 199.53 | 200 | Shelly EU store | price from [Notebookcheck](https://www.notebookcheck.com/Shelly-Wall-Display-X2i-Neuer-Smart-Home-Hub-jetzt-bestellbar.1190979.0.html) (Feb 2026); other EU shops 184–212 |
+| | Flush wall box for the display (drywall) | 1 | – | 5 est. | electrician | |
+| | Presence sensor per room (model to choose; the consultants propose) | about 8: Living room, Hall/Corridor, Bedroom, Bedroom bathroom, Bathroom, Laundry, Kid room, Guest room | 40 est. | 320 est. | – | with the phones: presence for shutters and scenes |
+| | [Shelly 1PM Mini Gen4](https://www.shelly.com/products/shelly-1pm-mini-gen4) | 3: 2 bathroom fans, balcony-wall-light-1 | 23.99 | 72 | [Conrad.hr](https://www.conrad.hr/hr/p/shelly-1pm-mini-gen4-bezicni-prekidac-wi-fi-3450579.html) | as in section 9 |
+| | Humidity sensor per bathroom (e.g. Shelly H&T) | 2 | 35 est. | 70 est. | – | the fans run on humidity |
+| | | | | **667** | | |
+
+## Total (estimate, v32)
 | Section | € |
 |---|---|
 | 1 Hub and network | 260 |
-| 2 Switches and modules | 892 |
-| 3 Shutters [9] | 374 |
+| 2 Switches and modules | 1,007 |
+| 3 Shutters | 374 |
 | 4 Bulbs | 149 |
 | 5 Wall lights | 243 |
 | 6 LED strips | 464 |
 | 7 Bathrooms | 339 |
 | 8 Picture lights (Paulmann Xana) | 495 |
 | 9 Sensor and other | 118 |
-| **Total** | **about 3,340** |
+| 10 Display, presence, fans | 667 |
+| **Total** | **about 4,120** |
 
 Totals of earlier drafts and what changed: `journal.md`.
 
