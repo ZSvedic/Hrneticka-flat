@@ -1,6 +1,6 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v28 (2026-11-30)
+**Version:** v29 (2026-12-01)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
@@ -11,7 +11,7 @@
 - Codes (`kid-wall-light-2` …) are the light and point codes of the model; see `05-works/light-points.md`.
 
 **Shops:**
-- **In Zagreb or Croatia:** IKEA Zagreb, Art Rasvjeta, iPoncomp, Protis, Conrad.hr, mall.hr.
+- **In Zagreb or Croatia:** IKEA Zagreb, Art Rasvjeta, iPoncomp, Protis, Conrad.hr, mall.hr, Lumories (online).
 - **EU shops that deliver to Croatia:**
   - reichelt (Croatian store front);
   - shelly.com (EU store);
@@ -25,6 +25,7 @@
    - SOLHETTA GU10 + Shelly Dimmer Gen4 on one wall light: does it dim smoothly down to low levels with only 2 × 2.5 W? Beam angle is not published (the renders assume LEDARE, 36°).
    - NYMÅNE up/down light: is anthracite black enough? Where does the cable enter?
    - Explore Long.
+   - Paulmann Xana + Shelly Plus RGBW PM + Mean Well LPV-20-24 (section 8): smooth dimming, cable from the wall behind the bracket, does the head tilt?
 2. **Site checks**, about 15 minutes with the power off:
    - ~~box depth~~: done, about 50–80 mm in the Living room (Zel, 2026-11-30): the modules fit behind the switches;
    - neutral in the switch box (open point 8);
@@ -111,11 +112,10 @@ Lengths:
 | <a href="https://www.1-light.eu/en/product/7844ew"><img src="https://www.1-light.eu/Assets/materials/images/NEW2022EDITION3/7844.jpg" width="90" alt="One Light COB strip 680 lm/m"></a> | [One Light COB strip 7844/EW](https://www.1-light.eu/en/product/7844ew): 8 W/m, 680 lm/m, CRI 90, 5 m | 2 rolls (9.9 m: all strips except living-led-strip-2) | 43.90 | 88 | [Art Rasvjeta](https://art-rasvjeta.hr/led-traka-24vdc-8wm-cob-led-680lmm-2700k-ip20-8mm-5m-cri90/4907/product/) | dimmed to 150–300 lm/m |
 | <a href="https://www.1-light.eu/en/product/7843eew"><img src="https://www.1-light.eu/Assets/materials/images/NEW%202025%20EDITION%202/7843E.jpg" width="90" alt="One Light COB strip 790 lm/m"></a> | [One Light COB strip 7843E/EW](https://www.1-light.eu/en/product/7843eew): 10 W/m, 790 lm/m, CRI 90, 5 m | 1 roll (living-led-strip-2, 3.0 m) | 30.40 | 30 | [Art Rasvjeta](https://art-rasvjeta.hr/led-traka-cob-24vdc-10wm-400ledm-790lmm-2700k-ip20-5mm-cri90/30022/product/) | 790 instead of the planned 900 lm/m: about 12 % less light on the worktop |
 | <a href="https://www.1-light.eu/en/product/7909tral"><img src="https://www.1-light.eu/Assets/materials/images/NEW2022EDITION3/7909TR.jpg" width="90" alt="One Light aluminium profile"></a> | [One Light aluminium profile 7909TR/AL](https://www.1-light.eu/en/product/7909tral), 2 m, opal cover | 7 (12.9 m) | 26.20 | 183 | [Art Rasvjeta](https://art-rasvjeta.hr/alu-profil-2m-pc-opal-diffuser/5113/product/) | |
-| <a href="https://www.gledopto.com/GL-C-009P.html"><img src="https://10558736.s21i.faiusr.com/2/ABUIABACGAAgq4WwyAYor-G29QEw6Ac46Ac.jpg" width="90" alt="Gledopto GL-C-009P"></a> | [Gledopto GL-C-009P](https://www.gledopto.com/GL-C-009P.html): Zigbee dimmer, 12–54 V | 6 (one per strip) | 12.99 | 78 | [Domadoo](https://www.domadoo.fr/en/smart-home-products/9700-gledopto-gl-c-009p-zigbee-pro-ultra-thin-single-colour-led-controller.html) | back in stock 11 Dec 2026; shipping €20.90 to HR |
-| <a href="https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-60"><img src="https://cdn-reichelt.de/resize/600%2F-/web/xxl_ws/A500%2FLPV-60.png?type=ProductXxl&resize=600%252F-&" width="90" alt="Mean Well LPV-60-24"></a> | [Mean Well LPV-60-24](https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-60): 24 V, 60 W, IP67 | 6 | 12.92 | 78 | [reichelt HR](https://www.reichelt.com/hr/en/shop/product/switching_power_supply_for_led_60_w_24_v_0_25_a-100627) | in stock; check the watts per run when ordering |
-| <a href="https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/"><img src="https://www.ikea.com/hr/hr/images/products/mittled-led-reflektor-prigusivo-bijela__0869946_pe781540_s5.jpg" width="90" alt="IKEA MITTLED"></a> | [IKEA MITTLED LED spot](https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/): 150 lm, 2700 K, CRI > 90 | 2: living-shelf-light-1, living-shelf-light-2 | 9.99 | 20 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/) | |
-| <a href="https://www.ikea.com/hr/hr/p/tradfri-transformator-za-bezicn-upravljanj-pametno-siva-60342656/"><img src="https://www.ikea.com/hr/hr/images/products/tradfri-transformator-za-bezicn-upravljanj-pametno-siva__0625253_pe692161_s5.jpg" width="90" alt="IKEA TRÅDFRI driver"></a> | [IKEA TRÅDFRI driver 30 W](https://www.ikea.com/hr/hr/p/tradfri-transformator-za-bezicn-upravljanj-pametno-siva-60342656/) (for the pucks) | 1 | 29.99 | 30 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/tradfri-transformator-za-bezicn-upravljanj-pametno-siva-60342656/) | the newer DUBBELKISEL 30 W (Matter) is 24.99 |
-| | | | | **507** | | |
+| <a href="https://www.gledopto.com/GL-C-009P.html"><img src="https://10558736.s21i.faiusr.com/2/ABUIABACGAAgq4WwyAYor-G29QEw6Ac46Ac.jpg" width="90" alt="Gledopto GL-C-009P"></a> | [Gledopto GL-C-009P](https://www.gledopto.com/GL-C-009P.html): Zigbee dimmer, 12–54 V | 5 (one per strip; living-led-strip-1 is on the TV Shelly, section 8) | 12.99 | 65 | [Domadoo](https://www.domadoo.fr/en/smart-home-products/9700-gledopto-gl-c-009p-zigbee-pro-ultra-thin-single-colour-led-controller.html) | back in stock 11 Dec 2026; shipping €20.90 to HR |
+| <a href="https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-60"><img src="https://cdn-reichelt.de/resize/600%2F-/web/xxl_ws/A500%2FLPV-60.png?type=ProductXxl&resize=600%252F-&" width="90" alt="Mean Well LPV-60-24"></a> | [Mean Well LPV-60-24](https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-60): 24 V, 60 W, IP67 | 6 | 12.92 | 78 | [reichelt HR](https://www.reichelt.com/hr/en/shop/product/switching_power_supply_for_led_60_w_24_v_0_25_a-100627) | in stock; check the watts per run when ordering. The one behind the TV shelf also feeds the pucks and living-picture-light-1 (about 29 W in all) |
+| <a href="https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/"><img src="https://www.ikea.com/hr/hr/images/products/mittled-led-reflektor-prigusivo-bijela__0869946_pe781540_s5.jpg" width="90" alt="IKEA MITTLED"></a> | [IKEA MITTLED LED spot](https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/): 150 lm, 2700 K, CRI > 90 | 2: living-shelf-light-1, living-shelf-light-2 | 9.99 | 20 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/) | on the TV Shelly (section 8), not IKEA's driver; if IKEA's plug can't be cut and wired, any 24 V puck |
+| | | | | **464** | | |
 
 ## 7 Bathrooms
 | Picture | Item | Qty | € each | € | Shop | Note |
@@ -124,38 +124,38 @@ Lengths:
 | <a href="https://www.ikea.com/hr/hr/p/barlast-led-stropna-zidna-lampa-bijela-00525908/"><img src="https://www.ikea.com/hr/hr/images/products/barlast-led-stropna-zidna-lampa-bijela__0772861_pe756185_s5.jpg" width="90" alt="IKEA BARLAST"></a> | [IKEA BARLAST ceiling light](https://www.ikea.com/hr/hr/p/barlast-led-stropna-zidna-lampa-bijela-00525908/): IP44, 900 lm, 2700 K | 2 | 5.99 | 12 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/barlast-led-stropna-zidna-lampa-bijela-00525908/) | plain lamp, switched by the 2PM |
 | | | | | **339** | | |
 
-## 8 Picture lights: plan A (buy after the pictures are chosen)
-The four paintings and the light each needs (`05-works/light-points.md`):
+## 8 Picture lights: Paulmann Xana (Zel, 2026-12-01)
+The four paintings and their lights (`05-works/light-points.md`):
 
-| Light | Painting | Painting size | Light width |
-|---|---|---|---|
-| living-picture-light-1 | Living room, bicycle | 72×91 | about 45 cm |
-| hall-picture-light-1 | Hall, not chosen yet | about 90×140 | about 45 cm |
-| living-picture-light-2 | Living room, not chosen yet | about 150×70 | about 60 cm |
-| living-picture-light-3 | Living room, Canadair | 210×60 | 80–120 cm, or two shorter lights |
+| Light | Painting | Painting size | Xana bars | Width |
+|---|---|---|---|---|
+| living-picture-light-1 | Living room, bicycle | 72×91 | 1 | 35 cm |
+| hall-picture-light-1 | Hall, not chosen yet | about 90×140 | 1 | 35 cm |
+| living-picture-light-2 | Living room, not chosen yet | about 150×70 | 2 side by side | 70 cm |
+| living-picture-light-3 | Living room, Canadair | 210×60 | 2 side by side | 70 cm |
 
-**Wishes:** 2700 K; CRI ≥ 90 (95 for paintings); dimmable by the smart home; mains powered; arm 15–20 cm. No product meets all of them.
+**How it is wired:** socket circuit 230 V → 24 V power supply → Shelly Plus RGBW PM (dims the 24 V) → thin cable in the wall → lamp. The power supply and the Shelly sit in a flush box with a white cover next to the socket that feeds the light. For living-picture-light-1 they sit behind the TV shelf and are shared with the TV strip (section 6). Two bars over one picture share one cable and dim together.
 
-### Plan A: Paulmann Galeria at Bauhaus HR (Zel, 2026-11-30)
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| <a href="https://uk.paulmann.com/indoor-lighting/wall-lights/picture-lights/"><img src="https://media.cdn.bauhaus/m/512178/15.webp" width="90" alt="Paulmann Galeria Beam Fifty"></a> | [Paulmann Galeria Beam Fifty](https://uk.paulmann.com/indoor-lighting/wall-lights/picture-lights/): 45 cm, 580 lm, 2700 K, arm 19 cm | 2: living-picture-light-1, hall-picture-light-1 | 99.00 | 198 | [Bauhaus HR](https://www.bauhaus.hr/svjetiljke-za-slike/paulmann-galeria-led-svjetiljka-za-slike-beam-fifty/p/24777368) | 80.11 at [Amazon.de](https://www.amazon.de/dp/B01DOOPH9M) |
-| <a href="https://uk.paulmann.com/detail/7c9a77031066462691bba7f80f65e7f1"><img src="https://media.cdn.bauhaus/m/290497/15.webp" width="90" alt="Paulmann Galeria Beam Sixty"></a> | [Paulmann Galeria Beam Sixty](https://uk.paulmann.com/detail/7c9a77031066462691bba7f80f65e7f1): 58.5 cm, 1,050 lm, 2700 K, beam 100° | 3: living-picture-light-2; 2 side by side for living-picture-light-3 | 99.00 | 297 | [Bauhaus HR](https://www.bauhaus.hr/svjetiljke-za-slike/paulmann-galeria-led-svjetiljka-za-slike-beam-sixty/p/24777377) | chrome at [Amazon.de](https://www.amazon.de/dp/B01DOOPEZE) 82.99 |
-| | Bauhaus delivery | 1 | 6.95 | 7 | | |
-| | | | | **502** | | not dimmable: on/off by a Shelly 1PM Mini |
+| <a href="https://uk.paulmann.com/p/led-picture-light-xana-2700k-420lm-24v-5-5w-dimmable-brushed-aluminium/95575"><img src="https://content.paulmann.com/media/68/54/4b/1651750832/95575fr01.jpg?ts=1796114651" width="90" alt="Paulmann Xana"></a> | [Paulmann Xana 95575](https://uk.paulmann.com/p/led-picture-light-xana-2700k-420lm-24v-5-5w-dimmable-brushed-aluminium/95575): 35.3 cm, 420 lm (LED 500 lm), 2700 K, CRI > 90, beam 97°, 24 V, 6 W, sticks out 27.4 cm. The lamp only: no power supply, no remote | 6 | 46.73 | 280 | [Lumories](https://www.lumories.hr/p/paulmann-assistance-xana-led-svjetlo-za-slike-dodatak-10002116.html) | delivery 9–13 days; £44.95 at Paulmann UK |
+| | [Shelly Plus RGBW PM](https://www.shelly.com/products/shelly-plus-rgbw-pm): 24 V dimmer, 4 outputs, 42×37×12 mm, Wi-Fi, powered by the 24 V | 4: TV shelf (living-led-strip-1, the pucks, living-picture-light-1), living-picture-light-2, -3, hall-picture-light-1 | 30.90 | 124 | [Shelly EU store](https://www.shelly.com/products/shelly-plus-rgbw-pm) | the TV one replaces a Gledopto and the TRÅDFRI driver of section 6; 28.29 at Alternate.de |
+| | [Mean Well LPV-20-24](https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-20): 24 V, 20 W, 118×35×26 mm | 3: living-picture-light-2, -3, hall-picture-light-1 | 12 est. | 36 | reichelt or local | 2 bars = 12 W; about 8–9 € without VAT at DigiKey |
+| | Flush box with a blank white cover, about 16×10×7 cm | 3 (concrete: living-picture-light-2; drywall: -3, hall-picture-light-1) | 10 est. | 30 | local (electrician) | next to the feeding socket; holds the power supply and the Shelly |
+| | 24 V cable 2 × 1.5 mm², rated for 230 V; thin wall channel (2 × 35 cm) for the two-bar lights | about 15 m | – | 25 est. | local | |
+| | | | | **495** | | |
 
-**Lux check (target 150–250 lx on the painting; details in `journal.md`, 2026-11-30):** Paulmann is 2–4× too bright on living-picture-light-1, -2 and -3, OK on hall-picture-light-1, and it can't be dimmed. Renoir lands in the target range and dims down from there. Paulmann also lists 450 and 530 lm Galeria versions (99891, 99894); their widths are not confirmed.
+**Lux check** (target 150–250 lx on the painting; method in `journal.md`, 2026-11-30; 40–60 % of 420 lm per bar lands on the painting), at full power: living-picture-light-1 255–380, hall-picture-light-1 135–200, living-picture-light-2 (2 bars) 320–480, living-picture-light-3 (2 bars) 265–400. The Shelly dims them into the target.
 
-### Second choice: Astro Renoir (if Paulmann is too bright)
-| Picture | Item | Qty | € each | € | Shop | Note |
-|---|---|---|---|---|---|---|
-| <a href="https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry"><img src="https://prismalighting.co.uk/cdn/shop/files/1f9cf8e53903b4095575b039cbc95e865be77d47_fe1291b6-416d-4383-814b-37b72df3c21c.jpg?v=1747925666" width="90" alt="Astro Renoir"></a> | [Astro Renoir 520](https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry), bronze: 52 cm, 261 lm, 2700 K, CRI 90+, dimmable | 1: living-picture-light-1 | 623 est. | 623 | [Nedgis (FR)](https://www.nedgis.com/en/products/wall-lamp-for-paintings-renoir-520-bronze-led-2700k-261lm-h6cm-l52cm-astro) | delivery 7–14 days, shipping extra; price from a search snippet (the page blocks scripts) |
-| <a href="https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry"><img src="https://prismalighting.co.uk/cdn/shop/files/1f9cf8e53903b4095575b039cbc95e865be77d47_fe1291b6-416d-4383-814b-37b72df3c21c.jpg?v=1747925666" width="90" alt="Astro Renoir"></a> | [Astro Renoir 680](https://www.lightingstyles.co.uk/contemporary-led-picture-light-90cri-dimmable-portrait-landscape-tapestry), bronze: 68 cm, 367 lm | 4: hall-picture-light-1, living-picture-light-2, 2 for living-picture-light-3 | 667.00 | 2,668 | [MOHD (IT)](https://shop.mohd.it/it/lampada-da-parete-renoir-680.html) | 3–4 weeks; 753 est. at [Nedgis (FR)](https://www.nedgis.com/en/products/wall-painting-light-renoir-680-bronze-led-2700k-367lm-l68cm-h5-5cm-astro) |
-| | | | | **about 3,290** | | dimmed by a Shelly Dimmer Gen4 (trailing edge) |
+**Check on one sample first** (section 0):
+1. The Shelly dims it smoothly to low levels.
+2. A cable can come out of the wall behind the bracket (Paulmann shows a flat stick-on cable running over the wall).
+3. The head tilts (the spec table says "fixed", the text says "adjustable").
+4. Paulmann reviews (2.4/5) mention missing parts and a stick-on cable that won't hold; we use neither.
 
-UK shops are far cheaper (Renoir 680 bronze £324, matt nickel £146 on sale at [Amos Lighting](https://amoslighting.co.uk/products/astro-renoir-680-bronze-interior-picture-light)), but Amos ships within the UK only; a UK order would also add import VAT and duty.
+**Not chosen:** Paulmann Galeria Beam Fifty/Sixty at Bauhaus HR (old plan A, 502 €: 2–4× too bright, can't be dimmed); Astro Renoir (about 3,290 €); [Freelight Matisse 45](https://www.lumories.hr/p/led-zidna-svjetiljka-matisse-sirina-45-cm-crna-3563259.html) (156.51 €: CRI not given, its own dimmer on the lamp, 34 and 45 cm only).
 
-### Alternatives (not DIY)
+### Other options looked at (2026-11-29, not chosen)
 | Picture | Option | Width cm | lm | K | CRI | Dim | € each | Shop | Fits | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
 | <a href="https://www.amazon.de/dp/B01DOOPEZE"><img src="https://m.media-amazon.com/images/I/71-RiTVXtwL._AC_SL1500_.jpg" width="90" alt="Paulmann Galeria Beam Sixty chrome"></a> | P3 [Paulmann Galeria Beam Sixty, chrome](https://www.amazon.de/dp/B01DOOPEZE) | 58.5 | 1,050 | 2700 | n/a | no | 82.99 | [Amazon.de](https://www.amazon.de/dp/B01DOOPEZE) | living-picture-light-2; 2× for living-picture-light-3 | free delivery to Croatia |
@@ -200,12 +200,12 @@ Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for
 | 3 Shutters [9] | 374 |
 | 4 Bulbs | 149 |
 | 5 Wall lights | 225 |
-| 6 LED strips | 507 |
+| 6 LED strips | 464 |
 | 7 Bathrooms | 339 |
-| 8 Picture lights (plan A, chosen) | 502 (Renoir: about 3,290) |
+| 8 Picture lights (Paulmann Xana) | 495 |
 | 9 Sensor and other | 118 |
-| **Total** | **about 3,370** (about 6,150 with Renoir) |
+| **Total** | **about 3,320** |
 
 Totals of earlier drafts and what changed: `journal.md`.
 
-**Buy now** (no open point in the way): sections 1, 4 (after the sample), 5 (after the samples), 6 and 9. The rest waits for the site checks (2, 3), a check of the mirror (7), or the pictures (8).
+**Buy now** (no open point in the way): sections 1, 4 (after the sample), 5 (after the samples), 6 and 9. The rest waits for the site checks (2, 3), a check of the mirror (7), or the pictures (8; one Xana, one Shelly Plus RGBW PM and one LPV-20-24 can be bought now as a sample).

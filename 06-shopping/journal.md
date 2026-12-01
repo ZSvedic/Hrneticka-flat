@@ -49,3 +49,10 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-11-30 (night): v28, night lights and sockets
 - Section 0: box depth and brand checked (about 50–80 mm, VIMAR Neve Up). Section 2: push-buttons now VIMAR Neve Up; + bigger box for living-switch-1 (10 est.) + 2 double sockets (40 est.) → 892. Section 9: + IKEA MÖRKRÄDD, 4.99 € per 2-pack (IKEA HR, 2026-11-30) → 118.
 - Total about 3,310 → **about 3,370** € (6,150 with Renoir).
+
+## 2026-12-01: v29, picture lights are Paulmann Xana (Zel)
+- Section 8 rewritten: 6 × Paulmann Xana 95575 (Lumories, 46.73) + 4 Shelly Plus RGBW PM (30.90, shelly.com) + 3 Mean Well LPV-20-24 (12 est.) + 3 flush boxes (10 est.) + 24 V cable and channel (25 est.) = 495 (was 502 for the Paulmann Galeria plan A, not dimmable). Galeria, Renoir and the Freelight Matisse 45 listed as not chosen; the 2026-11-29 alternatives table kept below.
+- Section 6: living-led-strip-1 and the pucks move to the TV Shelly Plus RGBW PM of section 8: Gledopto 6 → 5 (78 → 65), TRÅDFRI driver dropped (30). 507 → 464.
+- Section 0: Xana + Shelly + LPV-20-24 added to the samples.
+- Total about 3,370 → **about 3,320** €.
+- Prices: Shelly Plus RGBW PM 30.90 on shelly.com (Alternate.de 28.29, Domadoo 30.86, from a web search; shelly.com answers 429 to scripts). LPV-20-24: 118×35×26 mm, about 8–9 € without VAT at DigiKey; reichelt not checked.
