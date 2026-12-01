@@ -2,14 +2,14 @@
 
 The one list of what waits for Zel. Each line points to the file with the details and options. Updated at the end of every session: add new items, and remove settled ones (the decision goes into that module's file and journal).
 
-**Version:** v29 (2026-12-01)
+**Version:** v30 (2026-12-01)
 
 ## Design
 | # | Decision | Options | Details |
 |---|---|---|---|
 | 1 | **living-pendant-1 vs the dining table.** The real ceiling outlet (measured, `02-as-built/as-built.md`) is not over the model's table centre but over its north edge | A1 move the outlet to the pendant in a painted surface channel · A2 chase the ceiling (breaks the no-ceiling-cut rule) · C move the table to the outlet (less room to the kitchen worktop) | `05-works/light-points.md` living-pendant-1; `02-as-built/as-built.md` |
 | 3 | **Paintings** for living-picture-light-2 and hall-picture-light-1 are not chosen yet (sizes assumed 150×70 and 90×140); also confirm the real size of the bicycle (72×91) and Canadair (210×60) pictures. Their light points and 24 V boxes wait | – | `05-works/light-points.md` |
-| 4 | **Shielded up/down wall lights** bedroom-wall-light-2, bedroom-wall-light-3, guest-wall-light-1, kid-wall-light-1: no such fixture in Croatian shops yet; **Zel searches again on 2026-12-01** | A Explore Long, down only · B NYMÅNE up/down (no shielding) | `06-shopping/shopping-list.md` section 5 |
+| 4 | **Shielded up/down reading lights** guest-wall-light-1, kid-wall-light-1: no such fixture in Croatian shops yet (the Bedroom pair is decided: Philips Wyatt, 2026-12-01) | A Explore Long, down only · B NYMÅNE up/down (no shielding) | `06-shopping/shopping-list.md` section 5 |
 | 19 | **Terrace and Balcony floor** | A wood decking · B tiles 60×60 · C artificial grass | `03-design/design.md` Terrace |
 | 20 | **Terrace shade:** pergola or sails; mounting on the building likely needs co-owner approval | A pergola · B sails | `03-design/design.md` Terrace |
 
@@ -29,10 +29,10 @@ The one list of what waits for Zel. Each line points to the file with the detail
 | # | What |
 |---|---|
 | 15 | Check: neutral in the boxes (blue wire seen in living-switch-1 and -3, confirm with a tester), number of shutters; correct the box depths read from IMG_2534–2540 if they are wrong (`02-as-built/as-built.md`) |
-| 16 | Buy samples: SOLHETTA GU10 + one Shelly Dimmer Gen4 (smooth dimming at 2 × 2.5 W?), NYMÅNE (black enough? cable entry?), Explore Long; Paulmann Xana + Shelly Plus RGBW PM + Mean Well LPV-20-24 (smooth dimming? cable from the wall behind the bracket? does the head tilt?) |
+| 16 | Buy samples: SOLHETTA GU10 + one Shelly Dimmer Gen4 (smooth dimming at 2 × 2.5 W?), NYMÅNE (black enough? cable entry?), Explore Long; Philips Wyatt in the Art Rasvjeta showroom before buying (heads flat to the wall, one up and one down, hinges hold: `06-shopping` section 5); Paulmann Xana + Shelly Plus RGBW PM + Mean Well LPV-20-24 (smooth dimming? cable from the wall behind the bracket? does the head tilt?) |
 | 17 | REA 70×70 mirror: colour temperature, IP44, hardwired, light at the edge (`06-shopping` section 7) |
 | 18 | The exact name of the "Prigine Rasvjeta" shop |
 
 ## Waiting on the above
-- **Electrician (v29: picture lights are Paulmann Xana, 24 V, with three new "24 V boxes" next to their sockets):** 10 points marked "don't drill": living-picture-light-1, -2, -3 and hall-picture-light-1 and the three 24 V boxes (item 3), laundry-cable-end-1 (carpenter), corridor-hub-1 (item 11), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
-- **Shopping list (v29, about 3,320 €):** sections 2, 3 and 7 wait on items 1–17; section 8 (Paulmann Xana) waits on item 3 and the sample (item 16).
+- **Electrician (v30: bedside lights are Philips Wyatt; v29: picture lights are Paulmann Xana, 24 V, with three new "24 V boxes" next to their sockets):** 10 points marked "don't drill": living-picture-light-1, -2, -3 and hall-picture-light-1 and the three 24 V boxes (item 3), laundry-cable-end-1 (carpenter), corridor-hub-1 (item 11), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
+- **Shopping list (v30, about 3,340 €):** sections 2, 3 and 7 wait on items 1–17; section 8 (Paulmann Xana) waits on item 3 and the sample (item 16).
