@@ -1,6 +1,6 @@
 # Hrnetička light points
 
-**Version:** v29 (2026-12-01)
+**Version:** v30 (2026-12-01)
 
 **Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
@@ -41,7 +41,7 @@
 | **Bedroom** | | | | | |
 | bedroom-ceiling-light-1 | ceiling lamp (as built) | smart ceiling lamp | bedroom-switch-2 / ceiling | decided | |
 | bedroom-wall-light-1 | west drywall, north of the bedroom-bathroom door | up/down | bedroom-switch-2 / ambient | decided | on drywall, not the concrete north wall (easier) |
-| bedroom-wall-light-2, -3 | bedside lights either side of the bed | shielded | bedroom-switch-2 + own bed button (bedroom-button-1, -2) / ambient | decided | bed centred between the bedside sockets; balcony door misses the bed |
+| bedroom-wall-light-2, -3 | bedside lights either side of the bed: one head up (wall and ceiling), one down (nightstand; turns to the pillow for reading) | Philips Wyatt 2× GU10, black (Zel, 2026-12-01) | bedroom-switch-2 + own bed button (bedroom-button-1, -2) / ambient | decided | bed centred between the bedside sockets; balcony door misses the bed |
 | bedroom-led-strip-1 | up-light on the wardrobe top behind a raised 5 cm lip on the front edge, lights the west wall | LED bar 160, 300 lm/m | bedroom-switch-2 / ambient | decided | feed and driver above the wardrobe |
 | bedroom-floor-lamp-1 | floor lamp | IKEA PILSKOTT floor lamp (owned) | bedroom-switch-2 / ambient | decided | on the new socket bedroom-socket-5 (always on) |
 | (no code) | wardrobe interior light, on when the door opens | – | own door switch; master "all off" | decided | power from the existing double socket behind the wardrobe (bedroom-socket-4); no new point; not in the model |

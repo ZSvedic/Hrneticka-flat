@@ -51,3 +51,8 @@ History moved from `smart-home.md` (2026-11-29):
 - Shutters stay 230 V (living-switch-2 wires: brown, black, grey = feed, up, down).
 - light-points v29, smart-home v29 (rows 16, 17, new 25). `electrician.py`: markers `<code>: 24 V box` read as points "<code> (kutija 24 V)", 24 V sources in FEED, hall-socket-1 added to CIRC, box labels placed left in the wall views. Electrician files **v29**: 50 points (47 + 3 boxes), 10 wait.
 - Next: the Xana sample (item 16); the pictures (item 3) release the 4 picture lights and their boxes.
+
+## 2026-12-01: bedside lights are Philips Wyatt (Zel)
+- bedroom-wall-light-2, -3 → Philips Wyatt 2× GU10, black: one head up, one down. Feed and control unchanged (Shelly Dimmer Gen4 at the bedside socket, bed buttons). Two GU10 per light, as before, so the smart-home bulb count stays 18 (16 if guest-wall-light-1 and kid-wall-light-1 become Explore Long).
+- light-points v30, smart-home v30. `electrician.py`: description of the two points; electrician files **v30** (positions and heights identical to v29).
+- Zel (2026-12-01, not yet recorded as a decision): the neutral for the switch boxes will be brought from the sockets below (open point 8).
