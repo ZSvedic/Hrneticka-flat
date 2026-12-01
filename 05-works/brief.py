@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-01 23:50
+# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-02 00:30
 """Smart-home brief for the consultants (English).
 Reads switch, button and display positions from the model by code (never from markdown), draws a plan with one numbered marker per
 switch place, rewrites the numbered switch list between the markers <!-- switch-list --> and <!-- /switch-list --> in
@@ -62,6 +62,7 @@ for rm in root.iter('room'):
     pts = [(f(p, 'x'), f(p, 'y')) for p in rm.iter('point')]
     ax.add_patch(Polygon(pts, closed=True, fc=GROUPCOL.get(rm.get('name'), '#f6f4ef'), ec='none', zorder=0))
     cx = sum(p[0] for p in pts) / len(pts); cy = sum(p[1] for p in pts) / len(pts)
+    if rm.get('name') == 'Hall': cx, cy = 327, 713   # centre of the Hall's entrance part (the outline's centroid falls in the Bathroom)
     name = {'Hall': 'Hall + Corridor', 'Bedroom bathroom': 'Bedroom\nbathroom'}.get(rm.get('name'), rm.get('name'))
     ax.text(cx, cy, name, ha='center', va='center', fontsize=9, color='#666', style='italic', zorder=2,
             path_effects=[patheffects.withStroke(linewidth=3, foreground='white')])
@@ -98,7 +99,8 @@ rows = ['| # | Code | Room | Front and purpose |', '|---|---|---|---|']
 rows += [f'| {i} | {c} | {r} | {t} |' for i, (c, r, k, t) in enumerate(SW, 1)]
 rows += ['| – | (no code) | Laundry | Terrace-door shutter up/down (on the electrical plan only; check on site) |']
 md = open(f'{DOC}.md').read()
-md = re.sub(r'(<!-- switch-list -->\n).*?(\n<!-- /switch-list -->)', lambda m: m.group(1) + '\n'.join(rows) + m.group(2), md, flags=re.S)
+md = re.sub(r'(<!-- switch-list -->\n).*?(<!-- /switch-list -->)', lambda m: m.group(1) + '\n'.join(rows) + '\n' + m.group(2), md, flags=re.S)
+assert rows[2] in md, 'switch list not written'
 open(f'{DOC}.md', 'w').write(md)
 
 # ---- PDF: markdown → simple HTML → headless Chrome

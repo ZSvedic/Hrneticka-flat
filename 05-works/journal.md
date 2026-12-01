@@ -83,4 +83,5 @@ History moved from `smart-home.md` (2026-11-29):
   - Products in the brief are a proposal: the consultants may propose others. Brief in English.
 - smart-home **v33**: sections 1, 4, 5 rewritten; points 7 and 9; device rows 5–15, new 26–29. light-points **v32**: control column = group and step. `electrician.py`: living-display-1 point (new box), bedroom-bath-switch-1 added, texts for the new fronts, terrace/balcony pairs, bed pairs, fans, shutters; electrician files **v33** (51 points, 10 wait).
 - New `smart-home-brief.md/.pdf` + `brief.py` (plan with 22 numbered switch places from the model).
+- Review by a consultant-role agent: the switch list was empty (marker regex in `brief.py` needed a blank line; fixed, now asserted); Wall Switch 2 23 not 24; 4 Shelly RGBW + 3 power supplies; presence sensors: Hall and Corridor share one; the "Hall + Corridor" plan label moved out of the Bathroom. Its other points (scope of the offer, shutter grouping, terrace dimmer place, AC/TV details, shorter tables) wait for Zel.
 - Next: send the brief link; Zel's site checks (Shelly Wall Switch sample in a VIMAR box, the Balcony lantern feed, the Bathroom fan switch).

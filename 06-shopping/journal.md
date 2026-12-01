@@ -71,3 +71,4 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - Section 3: open point 9 decided (modules, no new motors).
 - New section 10: Shelly Wall Display X2i (199.53, Shelly EU store per Notebookcheck, Feb 2026) + box, about 8 presence sensors (40 est.), 3 Shelly 1PM Mini Gen4 (fans, Balcony lantern), 2 humidity sensors (35 est.) = 667.
 - Total about 3,340 → **about 4,120** €.
+- Correction (review, same night): Wall Switch 2 is 23 (15 scene pairs + 8 shutter pairs), not 24: 215 → 206; section 2 998; total **about 4,110** €.
