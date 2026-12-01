@@ -1,6 +1,6 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v29 (2026-12-01)
+**Version:** v30 (2026-12-01)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
@@ -24,7 +24,8 @@
 1. **One sample each first:**
    - SOLHETTA GU10 + Shelly Dimmer Gen4 on one wall light: does it dim smoothly down to low levels with only 2 × 2.5 W? Beam angle is not published (the renders assume LEDARE, 36°).
    - NYMÅNE up/down light: is anthracite black enough? Where does the cable enter?
-   - Explore Long.
+   - Explore Long (guest-wall-light-1, kid-wall-light-1).
+   - Philips Wyatt (bedroom-wall-light-2, -3): buy in person at Art Rasvjeta after checking the heads on a display piece (section 5).
    - Paulmann Xana + Shelly Plus RGBW PM + Mean Well LPV-20-24 (section 8): smooth dimming, cable from the wall behind the bracket, does the head tilt?
 2. **Site checks**, about 15 minutes with the power off:
    - ~~box depth~~: done, about 50–80 mm in the Living room (Zel, 2026-11-30): the modules fit behind the switches;
@@ -74,18 +75,19 @@
 | | | | | **149** | | |
 
 **GU10 count** (counted in the model, 2026-11-30):
-- Ambient wall lights, 9: five up/down (bedroom-wall-light-1, laundry-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3) take 2 bulbs each = 10; the four reading lights (bedroom-wall-light-2, -3, guest-wall-light-1, kid-wall-light-1) take 2 each as modelled (up/down) = 8, or 1 each with the Explore Long of section 5 = 4.
+- Ambient wall lights, 9: five up/down (bedroom-wall-light-1, laundry-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3) take 2 bulbs each = 10; the two bedside Philips Wyatt (bedroom-wall-light-2, -3) take 2 each = 4; the other two reading lights (guest-wall-light-1, kid-wall-light-1) take 2 each as modelled (up/down) = 4, or 1 each with the Explore Long of section 5 = 2.
 - Ceiling spots, 13: hall-spot-1–5, corridor-spot-1–2, laundry-spot-1–6.
-- Total: **27** with the Explore Long (`OPEN-DECISIONS.md` item 4 A, as listed), **31** with NYMÅNE up/down at the beds (item 4 B).
+- Total: **29** with the Explore Long (`OPEN-DECISIONS.md` item 4 A, as listed), **31** with NYMÅNE up/down there (item 4 B).
 
 ## 5 Wall lights
 | Picture | Item | Qty | € each | € | Shop | For |
 |---|---|---|---|---|---|---|
 | <a href="https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/"><img src="https://www.ikea.com/hr/hr/images/products/nymane-zidna-lampa-gore-dolje-umrezena-antracit__0611154_pe685363_s5.jpg" width="90" alt="IKEA NYMÅNE up/down, anthracite"></a> | [IKEA NYMÅNE up/down, hardwired, anthracite](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/): 2× GU10, 15×Ø7 | 3 | 12.99 | 39 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/) | bedroom-wall-light-1, laundry-wall-light-1, guest-wall-light-2 |
 | <a href="https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-bijela-60397861/"><img src="https://www.ikea.com/hr/hr/images/products/nymane-zidna-lampa-gore-dolje-umrezena-bijela__0556059_pe660485_s5.jpg" width="90" alt="IKEA NYMÅNE up/down, white"></a> | [IKEA NYMÅNE up/down, hardwired, white](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-bijela-60397861/) | 2 | 12.99 | 26 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-bijela-60397861/) | kid-wall-light-2, kid-wall-light-3 |
-| <a href="https://www.nordlux.com/en-GB/product/261248/2612481003"><img src="https://nordluxpimdata.blob.core.windows.net/nordlux-product-images/Explore%202612481003_1.jpg" width="90" alt="Nordlux Explore Long, black"></a> | [Nordlux Explore Long, black](https://www.nordlux.com/en-GB/product/261248/2612481003): 1× GU10, swing arm, aimable head | 3 | 40.00 | 120 | [Art Rasvjeta](https://art-rasvjeta.hr/explore-long-zidna-lampa-crna-gu10ip205w220-240v/38399/product/) | bedroom-wall-light-2, bedroom-wall-light-3, guest-wall-light-1 |
+| <a href="https://art-rasvjeta.hr/wyatt-philips-led-reflektor-spot-2xgu10-crni/41232/product/"><img src="https://art-rasvjeta.hr/slike/velike/wyatt-philips-led-reflektor-spot-2xgu10-crni-93880-02079111.webp" width="90" alt="Philips Wyatt 2× GU10, black"></a> | [Philips Wyatt ceiling/wall spot 2× GU10, black](https://www.assets.signify.com/is/content/Signify/DE.de_DE.8721103143419): bar 24 × 12 × 9.4 cm, two heads that turn and tilt, hardwired, no switch or USB, bulbs not included. Mounted with one head up and one down | 2 | 49.00 | 98 | [Art Rasvjeta](https://art-rasvjeta.hr/wyatt-philips-led-reflektor-spot-2xgu10-crni/41232/product/) | bedroom-wall-light-2, bedroom-wall-light-3 (Zel, 2026-12-01). **Buy in person**, see the note below |
+| <a href="https://www.nordlux.com/en-GB/product/261248/2612481003"><img src="https://nordluxpimdata.blob.core.windows.net/nordlux-product-images/Explore%202612481003_1.jpg" width="90" alt="Nordlux Explore Long, black"></a> | [Nordlux Explore Long, black](https://www.nordlux.com/en-GB/product/261248/2612481003): 1× GU10, swing arm, aimable head | 1 | 40.00 | 40 | [Art Rasvjeta](https://art-rasvjeta.hr/explore-long-zidna-lampa-crna-gu10ip205w220-240v/38399/product/) | guest-wall-light-1 |
 | <a href="https://www.nordlux.com/en-GB/product/261248/2612481001"><img src="https://nordluxpimdata.blob.core.windows.net/nordlux-product-images/Explore%202612481001_1.jpg" width="90" alt="Nordlux Explore Long, white"></a> | [Nordlux Explore Long, white](https://www.nordlux.com/en-GB/product/261248/2612481001) | 1 | 40.00 | 40 | [Art Rasvjeta](https://art-rasvjeta.hr/explore-long-zidna-lampa-bijela-gu10ip205w220-240v/38400/product/) | kid-wall-light-1 |
-| | | | | **225** | | |
+| | | | | **243** | | |
 
 **Alternatives:**
 
@@ -94,9 +96,16 @@
 | <a href="https://www.nordlux.com/en-GB/product/4972/49721203"><img src="https://nordluxpimdata.blob.core.windows.net/nordlux-product-images/Canto%2049721203_1.jpg" width="90" alt="Nordlux Canto Maxi 2"></a> | [Nordlux Canto Maxi 2, black](https://www.nordlux.com/en-GB/product/4972/49721203): true black, IP44, aluminium | 77.00 | [Art Rasvjeta](https://art-rasvjeta.hr/canto-maxi-2-zidna-svjetiljka-crna/30732/product/) | NYMÅNE up/down (all 5: 385 € in total) |
 | <a href="https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-za-citanje-umrezena-antracit-10415216/"><img src="https://www.ikea.com/hr/hr/images/products/nymane-zidna-lampa-za-citanje-umrezena-antracit__0652464_pe707536_s5.jpg" width="90" alt="IKEA NYMÅNE reading lamp"></a> | [IKEA NYMÅNE reading lamp, hardwired, anthracite](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-za-citanje-umrezena-antracit-10415216/) | 19.99 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-za-citanje-umrezena-antracit-10415216/) | Explore Long |
 
-**Difference from the model:** Explore Long shines down only, but the renders assume a wide shielded **up/down** light at bedroom-wall-light-2, bedroom-wall-light-3, guest-wall-light-1 and kid-wall-light-1. No such fixture was found in Croatian shops. Choose (`OPEN-DECISIONS.md` item 4):
+**Philips Wyatt: buy in person at Art Rasvjeta** (Zel, 2026-12-01). Philips publishes no tilt or turn angles, so check a display piece in the showroom before paying (phone first: is one on display?):
+1. Each head tilts until it lies flat along the wall (about 90°).
+2. Each head turns around its stem far enough that, with the bar on the wall, one head points straight up and the other straight down. If a stop blocks one direction, check whether a vertical bar would free it.
+3. The hinges hold their position (a head must not sag).
+
+If it fails: [Nowodvorski Eye Spot 7022006](https://www.lumories.hr/p/zidni-reflektor-eye-spot-dvije-zarulje-crni-7022006.html) (Lumories, 51.90 €, 6–7 weeks; tilt 85°, turn 315° from its manual; mount the bar vertically if the stop is in the way).
+
+**Difference from the model:** Explore Long shines down only, but the renders assume a wide shielded **up/down** light at guest-wall-light-1 and kid-wall-light-1. No such fixture was found in Croatian shops. Choose (`OPEN-DECISIONS.md` item 4):
 - A: down only (Explore Long, as listed);
-- B: NYMÅNE up/down at those four as well; the shielding is lost.
+- B: NYMÅNE up/down there as well; the shielding is lost.
 
 ## 6 LED strips, profiles, pucks (24 V, 2700 K)
 Lengths:
@@ -192,20 +201,20 @@ Lampenwelt.at prices include a Black Friday discount.
 
 Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for the 7 room ceiling lights of section 4, closet light fittings.
 
-## Total (estimate, v28)
+## Total (estimate, v30)
 | Section | € |
 |---|---|
 | 1 Hub and network | 260 |
 | 2 Switches and modules | 892 |
 | 3 Shutters [9] | 374 |
 | 4 Bulbs | 149 |
-| 5 Wall lights | 225 |
+| 5 Wall lights | 243 |
 | 6 LED strips | 464 |
 | 7 Bathrooms | 339 |
 | 8 Picture lights (Paulmann Xana) | 495 |
 | 9 Sensor and other | 118 |
-| **Total** | **about 3,320** |
+| **Total** | **about 3,340** |
 
 Totals of earlier drafts and what changed: `journal.md`.
 
-**Buy now** (no open point in the way): sections 1, 4 (after the sample), 5 (after the samples), 6 and 9. The rest waits for the site checks (2, 3), a check of the mirror (7), or the pictures (8; one Xana, one Shelly Plus RGBW PM and one LPV-20-24 can be bought now as a sample).
+**Buy now** (no open point in the way): sections 1, 4 (after the sample), 5 (after the samples; the Wyatt after the showroom check), 6 and 9. The rest waits for the site checks (2, 3), a check of the mirror (7), or the pictures (8; one Xana, one Shelly Plus RGBW PM and one LPV-20-24 can be bought now as a sample).
