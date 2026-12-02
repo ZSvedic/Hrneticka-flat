@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-12-02 09:51
+# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-12-02 12:08
 """Files for the electrician, in Croatian: the outlet list (Markdown + printable HTML for a PDF) and a schematic (plan with every
 new outlet and a proposed cable route, plus one elevation per wall with new points).
 Every point is an item CODE (AGENTS.md). Its position comes from the model, never from here: a new outlet or box is an invisible
@@ -22,7 +22,7 @@ WK = os.path.abspath('render/electrician'); os.makedirs(WK, exist_ok=True); DOC 
 root = ET.fromstring(zipfile.ZipFile(SRC).read('Home.xml')) if SRC.endswith('.sh3d') else ET.parse(SRC).getroot()  # read the .sh3d itself: never a stale copy
 CEIL = 280
 TODAY = datetime.date.today().isoformat(); VTXT = f'v{VER} ({TODAY})'
-CHANGES = 'zaslon living-display-1 je vodoravan (178 mm širok, 87 mm visok) i malo pomaknut; mjesto Home Assistant Green je praonica (laundry-hub-1 umjesto corridor-hub-1); LED trake Wi-Fi/Matter; ostala mjesta i visine isti kao u v33'
+CHANGES = 'ventilatori kupaonica: gase se nekoliko minuta nakon izlaska iz kupaonice (senzor prisutnosti), bez senzora vlage; sva mjesta i visine isti kao u v34'
 
 # ---- rooms: walls for the distance references. Main rooms come from the model's room outlines; the hall is split into its
 # parts (entrance, wardrobe niche, corridor, shelf niche) and the guest room's door wall and east wall are separate pieces.
@@ -144,7 +144,7 @@ SRC_POINTS = [
     ('bedroom-switch-3', 'KU1', 'bedroom', 'tipke gore/dolje kupaonice uz spavaću sobu (Shelly Wall Switch 2) + Shelly 2PM Gen4 (strop + ogledala)', 'GK', 'F3 rasvjeta kupaonica', 'modul uključuje obične svjetiljke', 'exist', 'postojeći prekidač južno od vrata kupaonice uz spavaću sobu'),
     ('bedroom-bath-mirror-light-1', 'M1', 'bedroom-bath', 'postojeći izvod za ogledalo sa svjetlom – bez radova', 'GK', 'F3 rasvjeta kupaonica', 'preko bedroom-switch-3', 'exist', 'zapadno ogledalo 70×70 ga pokriva; driver iza ogledala'),
     ('bedroom-bath-mirror-light-2', 'M1b', 'bedroom-bath', 'izvod za istočno ogledalo 70×70 (svjetlosni rub)', 'GK', 'F3 rasvjeta kupaonica', 'preko bedroom-switch-3', 'wait', 'kabel od bedroom-bath-mirror-light-1 – kroz pločice ili drukčije (otvorena točka 14)'),
-    ('bedroom-bath-switch-1', '–', 'bedroom-bath', 'tipke gore/dolje (Shelly Wall Switch 2) + tipka ventilatora (Shelly Wall Switch 1); moduli Shelly i4 Gen4 i Shelly 1PM Mini Gen4 za ventilator (ovdje ili uz ventilator)', '?', 'F3 rasvjeta kupaonica', 'grupa kupaonica uz spavaću sobu; ventilator i na vlagu', 'exist', 'postojeći prekidač iznutra uz vrata; drugi prekidač u kutiji je ventilator (Zel)'),
+    ('bedroom-bath-switch-1', '–', 'bedroom-bath', 'tipke gore/dolje (Shelly Wall Switch 2) + tipka ventilatora (Shelly Wall Switch 1); moduli Shelly i4 Gen4 i Shelly 1PM Mini Gen4 za ventilator (ovdje ili uz ventilator)', '?', 'F3 rasvjeta kupaonica', 'grupa kupaonica uz spavaću sobu; ventilator', 'exist', 'postojeći prekidač iznutra uz vrata; drugi prekidač u kutiji je ventilator (Zel)'),
     ('bath-switch-1', 'KU2', 'bath', 'tipke gore/dolje kupaonice (Shelly Wall Switch 2) + Shelly 2PM Gen4 (strop + ogledalo bath-mirror-light-1); ostaje uz umivaonik', '?', 'F3 rasvjeta kupaonica', 'modul uključuje obične svjetiljke', 'exist', 'postojeći prekidač sjeverno od umivaonika'),
     ('bath-mirror-light-1', 'M2', 'bath', 'izvod za ogledalo sa svjetlosnim rubom (driver iza ogledala)', '?', 'F3 rasvjeta kupaonica', 'preko bath-switch-1', 'ok', 'ogledalo 70×70 ga pokriva; provjeriti postoji li već izvod (el. projekt)'),
     ('living-switch-3', 'R1', 'living', 'tipke rolete (Shelly Wall Switch 2) + Shelly 2PM Gen4 po motoru (bez novih motora)', '?', 'F1 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
@@ -216,7 +216,7 @@ md += ['## Pametna kuća: moduli, tipke i glavni prekidač', '',
        '- **Rolete** (postojeći prekidači roleta, u stupcu upravljanje piše "roleta"; plus praonica prema el. projektu): električne rolete postaju pametne: Shelly 2PM Gen4 iza tipke, jedan po motoru, bez novih motora (odluka 2026-12-01). '
        'Prema el. projektu motori su na krugovima rasvjete F1 (dnevni boravak) i F2 (sobe).',
        '- **Uklopne utičnice za living-floor-lamp-1, living-floor-lamp-2 i living-table-lamp-1 više nisu potrebne:** podne lampe PILSKOTT su pametne i trebaju stalni napon (postojeće utičnice bez radova). bedroom-socket-5 je ukinuta (v31): podne lampe u spavaćoj sobi više nema.',
-       '- **Ventilatori kupaonica** (Zel, 2026-12-01): pametni, Shelly 1PM Mini Gen4 po ventilatoru, rade i na vlagu (senzor vlage u kupaonici). U kupaonici uz spavaću sobu tipka u bedroom-bath-switch-1; u kupaonici provjeriti gdje je prekidač ventilatora.',
+       '- **Ventilatori kupaonica** (Zel, 2026-12-01): pametni, Shelly 1PM Mini Gen4 po ventilatoru; gase se nekoliko minuta nakon izlaska iz kupaonice (senzor prisutnosti). U kupaonici uz spavaću sobu tipka u bedroom-bath-switch-1; u kupaonici provjeriti gdje je prekidač ventilatora.',
        '- **Ormari:** svjetlo u ormaru spavaće sobe napaja se iz postojeće dvostruke utičnice iza ormara (bez novog izvoda); u praonici izvod laundry-cable-end-1 prema stolaru.',
        '- **Noćna svjetla:** IKEA MÖRKRÄDD (utične, sa senzorom svjetla) u dvostrukim utičnicama living-socket-1 i hall-socket-1; bez prekidača.',
        '- **Viseća lampa nad stolom** (living-pendant-1, postojeći stropni izvod) je IKEA PILSKOTT, pametna: stropni izvod treba stalni napon.', '',

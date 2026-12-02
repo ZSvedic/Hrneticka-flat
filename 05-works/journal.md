@@ -93,3 +93,10 @@ History moved from `smart-home.md` (2026-11-29):
 - smart-home v34, brief v34 (24 numbered places: the 8th shutter at the Laundry door and the hub added), electrician **v34** (51 points, 11 wait: living-display-1 too, until its box type is confirmed). The stamps in `brief.py` and `electrician.py` of 2026-12-01 23:30–00:30 were wrong (written about 19:20–19:45); now real.
 - Not verified: whether Shelly Wall Switch 1/2 fits the VIMAR boxes (shelly.com refused the page); box type for the X2i.
 - Next: send the brief; OPEN-DECISIONS 23.
+
+## 2026-12-02: brief v35, shorter (Zel's feedback)
+- Zel: too much text for the consultants, and the scope was wrong: they **also make the layout for the electrician and check and update the shopping list**. Removed: the intro with "in / not in your offer", "decided later", the daylight and radio bullets.
+- Fans: off X minutes after someone leaves the bathroom, instead of humidity (Zel). So the 2 humidity sensors are out (the presence sensors do it).
+- Also cut by Claude for the same reason: the glossary, the "detached mode" and neutral explanations, the long control legend, the line about open items; the hub and hall-switch-2 lines shortened.
+- smart-home v35, electrician **v35** (fan text only; 51 points, 11 wait).
+- Next: send the brief; OPEN-DECISIONS 23.

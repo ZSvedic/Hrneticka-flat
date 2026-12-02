@@ -1,6 +1,6 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v33 (2026-12-02)
+**Version:** v34 (2026-12-02)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
@@ -207,13 +207,12 @@ Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for
 |---|---|---|---|---|---|---|
 | | [Shelly Wall Display X2i](https://www.shelly.com/blogs/documentation/Shelly-Wall-Display-X2i): touch display, fits a standard wall box, 87 mm high × 178 mm wide × 36 mm deep with its power base, 230 V, Wi-Fi + Bluetooth | 1: living-display-1 (new box east of living-switch-1) | 199.53 | 200 | Shelly EU store | price from [Notebookcheck](https://www.notebookcheck.com/Shelly-Wall-Display-X2i-Neuer-Smart-Home-Hub-jetzt-bestellbar.1190979.0.html) (Feb 2026); other EU shops 184–212 |
 | | Flush wall box for the display (drywall) | 1 | – | 5 est. | electrician | |
-| | Presence sensor per room (model to choose; the consultants propose) | about 8: Living room, Hall/Corridor, Bedroom, Bedroom bathroom, Bathroom, Laundry, Kid room, Guest room | 40 est. | 320 est. | – | with the phones: presence for shutters and scenes |
+| | Presence sensor per room (model to choose; the consultants propose) | about 8: Living room, Hall/Corridor, Bedroom, Bedroom bathroom, Bathroom, Laundry, Kid room, Guest room | 40 est. | 320 est. | – | with the phones: presence for shutters, scenes and the bathroom fans |
 | | [Shelly 1PM Mini Gen4](https://www.shelly.com/products/shelly-1pm-mini-gen4) | 3: 2 bathroom fans, balcony-wall-light-1 | 23.99 | 72 | [Conrad.hr](https://www.conrad.hr/hr/p/shelly-1pm-mini-gen4-bezicni-prekidac-wi-fi-3450579.html) | as in section 9 |
-| | Humidity sensor per bathroom (e.g. Shelly H&T) | 2 | 35 est. | 70 est. | – | the fans run on humidity |
 | | Water leak sensor, Wi-Fi or Matter (model to choose) | 1: Laundry | 30 est. | 30 est. | – | Zel, 2026-12-02 |
-| | | | | **697** | | |
+| | | | | **627** | | |
 
-## Total (estimate, v33)
+## Total (estimate, v34)
 | Section | € |
 |---|---|
 | 1 Hub and network | 260 |
@@ -225,8 +224,8 @@ Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for
 | 7 Bathrooms | 339 |
 | 8 Picture lights (Paulmann Xana) | 495 |
 | 9 Sensor and other | 118 |
-| 10 Display, sensors, fans | 697 |
-| **Total** | **about 4,230** |
+| 10 Display, sensors, fans | 627 |
+| **Total** | **about 4,160** |
 
 Totals of earlier drafts and what changed: `journal.md`.
 
