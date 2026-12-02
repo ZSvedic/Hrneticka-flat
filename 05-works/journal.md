@@ -112,3 +112,8 @@ History moved from `smart-home.md` (2026-11-29):
 ## 2026-12-02: electrician v37 (Zel's feedback)
 - Removed: the "replaces all earlier lists, changes" paragraph (and `CHANGES` in `electrician.py`; the version stays in the title) and the introduction sentences. The measuring rules stay.
 - South bed box is smaller, one Schuko (Zel). Zel's idea (narrow switch + narrow socket) fits VIMAR parts: 09066 + 09755 and 09203 (item 24, waits for Zel). Not checked on a sample; that 09066 is 1 module is read from its buttons ("2 half buttons 1M").
+
+## 2026-12-02: electrician v38, rules cut (Zel)
+- "Pametna kuća" + "Rasvjetna tijela" (about 6,200 characters) became "Pravila za sve točke" (30 % or less): rules only, no product lists, nothing twice; what goes where is in the tables. Scenes, hub, fixtures, colour and CRI are in smart-home, light-points and the shopping list.
+- The Shelly Wall Switch is 70×70×12 mm (Shelly documentation), no narrow version, so it cannot share a box with a socket. Item 24 rewritten: both bed sides must look the same.
+- Also removed (Zel: the electrician will not get old plans): the "Stare oznake → nove" section, with it the "stara br." column and the sentence about removed points. `old-codes.md` stays as our own record.
