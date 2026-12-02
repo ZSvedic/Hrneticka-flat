@@ -15,3 +15,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - Render: `render_version.sh v25 v26 64 --full`, 63 renders (20 views + top view, 3 groups), 19:24–19:54 (30 min). Ambient 19,762 lm (v25: 19,210), ceiling 20,058 lm. Bedroom ambient median 98 → 79 lx (floor lamp out); living room 65 → 76 lx (brighter picture lights).
 - Known: `s15_blender.py` removes small meshes (< 6 cm) near light sources as SH3D light markers; this also drops a few end caps and arm-end faces of the Xana bars (seen in a check of the OBJ, not visible at sheet size).
 - Next: Zel looks at v26; the v25 files in `08-renders` are deleted after his OK.
+
+## 2026-12-02: render set v27 (two views, Zel asked)
+- Zel: the Bathroom mirror has light only on the right. Cause: the LED edge was invisible spots that shine straight into the room, so the only lit thing was the niche step 8 cm right of the mirror; and frame.obj's picture sheet covered the mirror glass. Now `s15_blender.py` builds the LED edge (role `mirrorbar`) as small one-sided glowing plates with the same lumens, and the "Picture" sheet of a mirror is mirror too (tolerance of the mirror points 30 → 10 cm, so the Corridor's photo frame behind the wall is not caught).
+- `render_version.sh`: new `VIEWS=` (only the named views, all other renders linked). Set v27 = v26 + `17-bedroom-bed-wall` and `30-bathroom-vanity`, 64 samples. rerender.py can't see the skipped stale views: the next set needs `--full`.

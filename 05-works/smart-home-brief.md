@@ -1,6 +1,6 @@
 # Hrnetička flat: smart-home brief
 
-**Version:** v37 (2026-12-02)
+**Version:** v38 (2026-12-02)
 
 ## 1 What Zel wants
 
@@ -25,7 +25,7 @@
 | Balcony | bedroom-switch-1 | Lantern on |
 
 **Living group:**
-1. **Ambient:** floor lamps, table lamp, picture lights, TV shelf, Hall and Corridor LED strips, kitchen bar at 40 %.
+1. **Ambient:** floor lamp, picture lights, TV shelf, Hall and Corridor LED strips, kitchen bar at 40 %.
 2. **Dining:** + dining pendant.
 3. **Kitchen:** kitchen bar at 100 % + the ceiling lamp by the kitchen.
 4. **Full:** + the other ceiling lamps and the Hall and Corridor spots; every light of the group at 100 %.
@@ -73,8 +73,7 @@ New boxes: living-display-1 and laundry-hub-1 (exact spot to be confirmed). All 
 ### Living group
 | Light | What | Control | Steps |
 |---|---|---|---|
-| living-floor-lamp-1, -2 | floor lamps | IKEA | 1–4 |
-| living-table-lamp-1 | table lamp | Matter bulb | 1–4 |
+| living-floor-lamp-2 | floor lamp | IKEA | 1–4 |
 | living-picture-light-1, -2, -3; hall-picture-light-1 | picture lights Paulmann Xana | 24 V | 1–4 |
 | living-led-strip-1, living-shelf-light-1, -2 | TV shelf: LED strip and 2 small round lights | 24 V (one Shelly, shared with living-picture-light-1) | 1–4 |
 | hall-led-strip-1, corridor-led-strip-1 | LED bar in the wardrobe niche; LED under the niche shelves | 24 V | 1–4 |

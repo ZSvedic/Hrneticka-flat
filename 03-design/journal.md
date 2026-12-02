@@ -35,3 +35,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - design.md v32: the hub moves from the Corridor niche to the Laundry, with a water leak sensor; OD 11 settled.
 
 ## 2026-12-02: no bed buttons in the Kid and Guest rooms (Zel)
+
+## 2026-12-02: Zel's check of the 3D model (v34)
+- Bedside Wyatt bars upright (horizontal looked strange). Bathroom vanity clear of the bath. Living room: living-floor-lamp-1 behind the sofa and living-table-lamp-1 removed; the round side table becomes the Kid room's C side table.
+- Note: the modelled sofa arm is as high as the table (62), so the C table stands beside the arm; it slides over the seat only if the sofa has 3 cm of free height below.

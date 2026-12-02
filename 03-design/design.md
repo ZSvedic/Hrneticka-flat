@@ -1,6 +1,6 @@
 # Hrnetička: design
 
-**Version:** v33 (2026-12-02)
+**Version:** v34 (2026-12-02)
 
 What Zel wants and what is decided, room by room. Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`). Light and electrical points, with their codes: `05-works/light-points.md`. Smart home: `05-works/smart-home.md`. What still waits for Zel: `../OPEN-DECISIONS.md` (numbers below as "OD 1" etc.). History: `journal.md`, and the version log v8–v25 in `../journal-archive.md`.
 
@@ -30,8 +30,8 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 
 **Decided**
 - **TV wall:** TV 85" on an oak TV unit 240, Zel's two speakers and wooden wall panel; accent wall plum-grey #5C5860. TV shelf 250 with a raised lip hiding an LED up-light (`living-led-strip-1`) and two LED pucks under it (`living-shelf-light-1`, `-2`).
-- **Sofa:** one continuous L-shaped corner sofa 300×230, beige fabric; oval coffee table 120×70; Zel's old argentum rug 260×200; side table with a table lamp (`living-table-lamp-1`).
-- **Floor lamps:** `living-floor-lamp-1` behind the sofa, `living-floor-lamp-2` beside the TV.
+- **Sofa:** one continuous L-shaped corner sofa 300×230, beige fabric; oval coffee table 120×70; Zel's old argentum rug 260×200; oak C side table 50×32×62, the same sliding table as in the Kid room, at the sofa's north arm (Zel, 2026-12-02; its foot slides under the sofa only if the sofa has at least 3 cm of free height below).
+- **Floor lamp:** `living-floor-lamp-2` beside the TV (`living-floor-lamp-1` behind the sofa and `living-table-lamp-1` removed; Zel, 2026-12-02).
 - **Desk:** 150×75 with an ergonomic chair, monitor and laptop. Above it the bicycle picture (72×91) with a Paulmann Xana picture light, 35 cm (`living-picture-light-1`).
 - **East wall:** painting about 150×70 (not chosen yet) with two Paulmann Xana picture lights side by side, 70 cm in all (`living-picture-light-2`).
 - **South wall:** the Canadair picture 210×60 with two Paulmann Xana picture lights side by side, 70 cm in all (`living-picture-light-3`); a short cable channel on the wall joins the outlet to both arms. It sits under the AC unit, so the AC throws no shadow on the picture.
@@ -81,7 +81,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - **Bed** 160×200, centred between the two bedside sockets; two wall-mounted black nightstands 45×35: a drawer box and, above an open gap, a top shelf at 55 cm, just below the bedside sockets (like `06-shopping/images/Zidni nocni ormaric.jpeg`; Zel, 2026-12-01). Accent wall behind the bed: Zel's teal-grey feather wallpaper "373733" with his two Desenio prints; a 60×80 print on the south wall. Rug 200×280.
 - **Wardrobe** 160×65 with sliding doors (it leaves the bathroom light switch free). Interior light that switches on with the door, fed from the double socket behind the wardrobe. On top: a raised lip hiding an LED up-light 160 aimed at the wall, 300 lm/m (`bedroom-led-strip-1`).
 - **Corner seat** (quarter-round, r 50) and a clothes rail with 3 black hooks.
-- **Lights:** up/down wall light on the drywall to the bathroom (`bedroom-wall-light-1`); at each side of the bed a Philips Wyatt, black, two GU10 heads on a 24 cm bar, one lighting up and one down onto the nightstand; on a rare reading night the lower head turns towards the pillow (`bedroom-wall-light-2`, `-3`; Zel, 2026-12-01); no floor lamp (`bedroom-floor-lamp-1` and its socket `bedroom-socket-5` removed, Zel, 2026-12-01); as-built ceiling lamp (`bedroom-ceiling-light-1`); bed buttons (`bedroom-button-1`, `-2`).
+- **Lights:** up/down wall light on the drywall to the bathroom (`bedroom-wall-light-1`); at each side of the bed a Philips Wyatt, black, two GU10 heads on a 24 cm bar mounted upright (Zel, 2026-12-02), one lighting up and one down onto the nightstand; on a rare reading night the lower head turns towards the pillow (`bedroom-wall-light-2`, `-3`; Zel, 2026-12-01); no floor lamp (`bedroom-floor-lamp-1` and its socket `bedroom-socket-5` removed, Zel, 2026-12-01); as-built ceiling lamp (`bedroom-ceiling-light-1`); bed buttons (`bedroom-button-1`, `-2`).
 - **Balcony window:** three panels; only the west panel opens.
 
 **Open:** the Wyatt heads must be checked in the Art Rasvjeta showroom before buying (`06-shopping/shopping-list.md` section 5).
@@ -100,7 +100,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 
 **Decided**
 - Layout as built: door in the north wall, basin on the east wall, WC on the west, bath.
-- **Vanity:** floating, black, 90×46, one oval vessel basin 60×40 (black outside, white inside), tall mixer.
+- **Vanity:** floating, black, 90×46, clear of the bath (Zel, 2026-12-02), one oval vessel basin 60×40 (black outside, white inside) on the existing basin centre, tall mixer.
 - **Mirror** 70×70 with LED border, about 1,000 lm, ambient group, clear of the switch (`bath-mirror-light-1`).
 - IP44 ceiling lamp (`bath-ceiling-light-1`). The door has a floor stop near the hinge.
 

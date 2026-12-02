@@ -1,4 +1,4 @@
-# Popis izvoda – rasvjeta i pametna kuća, v39 (2026-12-02)
+# Popis izvoda – rasvjeta i pametna kuća, v40 (2026-12-02)
 
 **Oznake:** svaka točka ima oznaku prostorija-što-broj, npr. `kid-wall-light-2` = dječja soba (kid), zidna svjetiljka (wall light), druga. Prostorije: living = dnevni boravak, hall = hodnik, corridor = hodnik prema sobama, bedroom = spavaća soba, bedroom-bath = kupaonica uz spavaću sobu, bath = kupaonica, laundry = praonica, kid = dječja soba, guest = gostinjska soba. Strana zida je uvijek napisana riječima (sjeverni, južni, istočni, zapadni zid).
 
@@ -15,8 +15,8 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 | status | oznaka | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|
 | **BUŠITI** | **bedroom-wall-light-1** | zapadni zid | 37 od ruba vrata | 205 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | gips-karton | F17 – dvostruka utičnica iza ormara, zapadni zid (bedroom-socket-4) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu | sjeverno od vrata kupaonice uz spavaću sobu; kabel u šupljini GK zida, iznad vrata kupaonice, od utičnice iza ormara |
-| **BUŠITI** | **bedroom-wall-light-2** | istočni zid | 48 od SI kuta | 158 | izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje) | gips-karton | F17 – utičnica uz krevet (sjever), istočni zid (bedroom-socket-1) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku; tipkalo bedroom-button-1 | sjeverna strana kreveta, ravno iznad utičnice |
-| **BUŠITI** | **bedroom-wall-light-3** | istočni zid | 79 od JI kuta | 158 | izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje) | gips-karton | F17 – utičnica uz krevet (jug), istočni zid (bedroom-socket-2) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku; tipkalo bedroom-button-2 | južna strana kreveta, ravno iznad utičnice |
+| **BUŠITI** | **bedroom-wall-light-2** | istočni zid | 48 od SI kuta | 158 | izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: okomita šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje) | gips-karton | F17 – utičnica uz krevet (sjever), istočni zid (bedroom-socket-1) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku; tipkalo bedroom-button-1 | sjeverna strana kreveta, ravno iznad utičnice |
+| **BUŠITI** | **bedroom-wall-light-3** | istočni zid | 79 od JI kuta | 158 | izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: okomita šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje) | gips-karton | F17 – utičnica uz krevet (jug), istočni zid (bedroom-socket-2) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku; tipkalo bedroom-button-2 | južna strana kreveta, ravno iznad utičnice |
 | **BUŠITI** | **bedroom-led-strip-1** | zapadni zid | 85 od JZ kuta | 255 | napajanje LED trake i mjesto za driver (traka 160 cm na vrhu ormara, iza ruba) | provjeriti | F17 – dvostruka utičnica iza ormara, zapadni zid (bedroom-socket-4) | pametni LED driver (Wi-Fi/Matter) | iznad ormara (vrh ormara 236); izvod skriven iza ruba |
 | POSTOJEĆE (bez bušenja) | **bedroom-button-1** | istočni zid | 46 od SI kuta | 62 | PAR tipki gore/dolje uz krevet (VIMAR 09066, 1 modul; žice do modula svjetiljke bedroom-wall-light-2) | gips-karton | – | oba ulaza modula svoje svjetiljke (Shelly Dimmer Gen4): dolje 1× svoja svjetiljka, 2× cijela soba | u postojećoj kutiji bedroom-socket-1 (3 modula): umjesto postojeće tipke, Schuko ostaje |
 | POSTOJEĆE (bez bušenja) | **bedroom-button-2** | istočni zid | 81 od JI kuta | 60 | PAR tipki gore/dolje uz krevet (VIMAR 09066, 1 modul; žice do modula svjetiljke bedroom-wall-light-3) | gips-karton | – | oba ulaza modula svoje svjetiljke (Shelly Dimmer Gen4): dolje 1× svoja svjetiljka, 2× cijela soba | u postojećoj kutiji bedroom-socket-2 (oko 2 modula): Schuko zamijeniti uskom utičnicom VIMAR 09203 (P17/11, 1 modul) |
@@ -119,7 +119,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 - **Zidne svjetiljke:** modul u kutiji uz svjetiljku ili iza utičnice koja je napaja.
 - **Rolete:** jedan modul po motoru, iza postojećeg prekidača; motori su na F1 (dnevni boravak) i F2 (sobe). Prekidač rolete u praonici pronaći na licu mjesta.
 - **Kabel 24 V** (svjetiljke za slike): 2 × 1,5 mm² s izolacijom za 230 V; smije kroz kutiju rolete, dalje od rolete. Dvije svjetiljke nad istom slikom dijele jedan kabel. Izlaz iza nosača provjeriti na uzorku.
-- **Bez radova:** podne lampe i svjetlo u ormaru spavaće sobe (postojeće utičnice).
+- **Bez radova:** podna lampa i svjetlo u ormaru spavaće sobe (postojeće utičnice).
 
 ## Ne bušiti još (11)
 

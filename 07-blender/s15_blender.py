@@ -1,3 +1,4 @@
+# One-time file, converts the Sweet Home 3D export (OBJ + lights.json) to linear Blender renders per light group, last modified by Opus 5.5 on 2026-12-02 13:36
 # S15 lighting scene for Blender (Cycles). Rebuilt from the Sweet Home 3D export every time; never edit the .blend by hand.
 # One render per light group and view (linear, denoised). Light is additive, so mix.py and the HTML mixer build any on/off
 # combination by summing these renders. From v20 there are three groups (groups.json): ambient, ceiling and day. The lamp
@@ -52,9 +53,9 @@ print('S15 glass materials:', g)
 mm = bpy.data.materials.new('S15 mirror'); mm.use_nodes = True; mb = mm.node_tree.nodes['Principled BSDF']         # real mirrors (points in groups.json)
 mb.inputs['Metallic'].default_value = 1.0; mb.inputs['Roughness'].default_value = 0.02; mb.inputs['Base Color'].default_value = (0.92, 0.92, 0.92, 1); n = 0
 for o in bpy.data.objects:
-    if o.type == 'MESH' and 'window_mirror' in o.name and not o.name.split('window_mirror')[1].startswith('_1_'):
+    if o.type == 'MESH' and (('window_mirror' in o.name and not o.name.split('window_mirror')[1].startswith('_1_')) or ('Picture_' in o.name and 'Picture_1_' not in o.name)):   # frame.obj: the picture sheet lies in front of the glass
         c = sum((o.matrix_world @ Vector(b) for b in o.bound_box), Vector()) / 8
-        if any((c - P3(*p)).length < 0.3 for p in cfg.get('mirrors', [])):
+        if any((c - P3(*p)).length < 0.1 for p in cfg.get('mirrors', [])):
             for sl in o.material_slots: sl.material = mm
             n += 1
 print('S15 mirrors:', n)
@@ -71,8 +72,23 @@ def add(l, tag, kind, energy, cone=None, blend=None):
     try: ld.use_temperature = True; ld.temperature = lamp['kelvin']
     except Exception: pass
     objs.append((l['set'], o))
+def strip(l, tag):
+    """A mirror's LED edge: a small glowing plate per source (one-sided, 5.4 x 2.5 cm, 1 mm in front of the mirror), so the edge shows on all four sides."""
+    lamp = l.get('lamp') or cfg['lamps'][l['role']]; d = Vector((l['dir'][0], -l['dir'][1], l['dir'][2])).normalized()
+    along = Vector((0, 0, 1)) if ' bar z' in l['name'] else d.cross(Vector((0, 0, 1))).normalized(); side = d.cross(along).normalized()
+    c = P3(l['x'], l['y'], l['z']) - d * 0.014; a, b = along * 0.027, side * 0.0125
+    me = bpy.data.meshes.new(l['name'][:40]); me.from_pydata([c - a - b, c + a - b, c + a + b, c - a + b], [], [(0, 1, 2, 3)]); me.update()
+    if me.polygons[0].normal.dot(d) < 0: me.flip_normals()
+    m = bpy.data.materials.new('S15 LED edge'); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear()
+    out = nt.nodes.new('ShaderNodeOutputMaterial'); em = nt.nodes.new('ShaderNodeEmission'); bb = nt.nodes.new('ShaderNodeBlackbody'); geo = nt.nodes.new('ShaderNodeNewGeometry')
+    bb.inputs[0].default_value = lamp['kelvin']; nt.links.new(bb.outputs[0], em.inputs['Color'])
+    k = nt.nodes.new('ShaderNodeMath'); k.operation = 'MULTIPLY_ADD'; e = lamp['lumens'] / (K * math.pi * 0.054 * 0.025)                    # radiance of the plate
+    nt.links.new(geo.outputs['Backfacing'], k.inputs[0]); k.inputs[1].default_value = -e; k.inputs[2].default_value = e
+    nt.links.new(k.outputs[0], em.inputs['Strength']); nt.links.new(em.outputs[0], out.inputs['Surface'])
+    me.materials.append(m); o = bpy.data.objects.new('%s %s' % (tag, l['name'][:50]), me); col.objects.link(o); objs.append((l['set'], o))
 for i, l in enumerate(lights):
     lamp = l.get('lamp') or cfg['lamps'][l['role']]
+    if l['role'] == 'mirrorbar': strip(l, '%03d' % i); flux[l['set']] = flux.get(l['set'], 0) + lamp['lumens']; continue
     if 'profile' in lamp:          # sum of soft cones: peak candela I over a full cone angle, falling smoothly to zero at the edge (blend 1)
         lm = 0
         for j, (cd, cone) in enumerate(lamp['profile']):

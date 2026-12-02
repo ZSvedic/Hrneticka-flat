@@ -18,7 +18,7 @@ Blender (Cycles) is the tool for judging light. Zel found SH3D renders (old engi
 | `journal.md` | Work log of this module |
 
 ## A render (only on request)
-1. `07-blender/render_version.sh vPREV vNN 64 [--full|--keep-day]` from the repo root (`vNN` = the new render set's tag). It copies the model to `render/blender/in/Hrneticka-vNN.sh3d`, so the next set can see what changed. It runs `caffeinate -i` with Blender in the background (`FG=1` waits). Wait for `S15 done` in `render/blender/out/run-vNN.log` (task notification, no polling).
+1. `07-blender/render_version.sh vPREV vNN 64 [--full|--keep-day]` from the repo root (`vNN` = the new render set's tag). `VIEWS=<view,view>` in front renders only those views and links all others from the previous set (the next set then needs `--full`). It copies the model to `render/blender/in/Hrneticka-vNN.sh3d`, so the next set can see what changed. It runs `caffeinate -i` with Blender in the background (`FG=1` waits). Wait for `S15 done` in `render/blender/out/run-vNN.log` (task notification, no polling).
 2. `<venv>/bin/python 07-blender/mix.py render/blender/out 08-renders "Hrnetička lighting – vNN" vNN`
 3. `python3 09-mixer/make_site.py vNN` (site index).
 4. Check the mixer (see `09-mixer/README.md`), then list the previous set's render files in `08-renders` for Zel to delete.
@@ -43,7 +43,7 @@ Groups: 1 ambient = all wall lights, picture lights, TV shelf lights, kitchen st
 It is path tracing (about 0.45 s per sample with about 560 sources). A full set is 63 renders (about 32 min); the only levers are incremental renders and fewer samples.
 
 ## Known limits
-- Lamps are invisible sources: fixtures don't glow, and LED sources show as dots in mirrors.
+- Lamps are invisible sources: fixtures don't glow, and LED sources show as dots in mirrors. The LED edge of the bathroom mirrors is the exception: glowing plates.
 - No IES beam files.
 - The kitchen worktop is partly hidden from the top view by the wall cabinets.
 - `rerender.py` ignores light leaking through open doors into rooms that no stale view lists.

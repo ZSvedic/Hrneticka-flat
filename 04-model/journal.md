@@ -51,3 +51,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-02: switches corrected (Zel)
 - hall-switch-2 moved from the Hall south wall to the west wall, north of the front door (IMG_2474, read off the photo ±5); new hall-socket-2 below it; the old piece is now hall-switch-3 (Bathroom light).
 - Markers kid-button-1 and guest-button-1 removed; bedroom-button-1, -2 moved into the boxes of bedroom-socket-1, -2. SH3D loads it. Plan v33.
+
+## 2026-12-02: Zel's check of the 3D model
+- bedroom-wall-light-2, -3: bar upright, up head on top, down head below; outlet unchanged. Bathroom vanity moved north, off the bath (it overlapped the bath's corner); basin and mixer on the as-built basin centre (36 south of bath-switch-1, IMG_2477); mirror and its LED bars moved with it, clear of the switch and the niche step. Removed living-floor-lamp-1 (7 objects), living-table-lamp-1 (2) and Side table Ø40; added the C table (3 pieces, copied from the Kid room). SH3D loads it. Plan v34.
