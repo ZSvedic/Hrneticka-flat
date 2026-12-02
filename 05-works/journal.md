@@ -125,3 +125,10 @@ History moved from `smart-home.md` (2026-11-29):
 
 ## 2026-12-02: after Zel's check of the 3D model
 - living-floor-lamp-1 and living-table-lamp-1 removed (light-points v34, smart-home v38, brief v38, old-codes); row 18 (smart bulb) out; three PILSKOTT floor lamps owned, one used, two spare. Electrician **v40**: Wyatt "okomita šipka", "podna lampa"; 50 points, outlets unchanged.
+
+## 2026-12-02: site walk (Zel)
+- No switches inside the bathrooms: they are hair-dryer sockets. The fan button moves outside: hall-switch-3 and bedroom-switch-3 get a Shelly Wall Switch 4 (Claude: up/down + fan in one square front). Their 2PM and the fan's 1PM Mini sit there; whether the mirror outlets have their own wire there is not checked.
+- Terrace: one pair in the Living room (living-switch-2), removed from living-switch-1; a second at kid-switch-2 (Zel: "use Shelly 4 buttons?"; the product exists on shelly.com, its fit in the VIMAR box is not checked). kid-switch-2 switches a terrace light today, so two circuits may meet in that box.
+- living-switch-2: two shutters, controlled separately, so 13 motors by the plan count instead of 14.
+- laundry-switch-2 (the eighth shutter switch) and bath-mirror-light-1 (existing outlet) are now "POSTOJEĆE".
+- smart-home v39, brief v39, light-points v35, electrician **v41**: 49 points. Device changes: i4 9 → 8, Wall Switch 2 22 → 15, Wall Switch 1 3 → 1, Wall Switch 4 new 4.

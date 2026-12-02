@@ -39,3 +39,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-02: Zel's check of the 3D model (v34)
 - Bedside Wyatt bars upright (horizontal looked strange). Bathroom vanity clear of the bath. Living room: living-floor-lamp-1 behind the sofa and living-table-lamp-1 removed; the round side table becomes the Kid room's C side table.
 - Note: the modelled sofa arm is as high as the table (62), so the C table stands beside the arm; it slides over the seat only if the sofa has 3 cm of free height below.
+
+## 2026-12-02: site walk (Zel), v35
+- The white cover by the Bathroom basin is a hair-dryer socket, not a switch (`02-as-built/journal.md`).

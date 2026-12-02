@@ -1,6 +1,6 @@
 # Hrnetička: design
 
-**Version:** v34 (2026-12-02)
+**Version:** v35 (2026-12-02)
 
 What Zel wants and what is decided, room by room. Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`). Light and electrical points, with their codes: `05-works/light-points.md`. Smart home: `05-works/smart-home.md`. What still waits for Zel: `../OPEN-DECISIONS.md` (numbers below as "OD 1" etc.). History: `journal.md`, and the version log v8–v25 in `../journal-archive.md`.
 
@@ -101,7 +101,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 **Decided**
 - Layout as built: door in the north wall, basin on the east wall, WC on the west, bath.
 - **Vanity:** floating, black, 90×46, clear of the bath (Zel, 2026-12-02), one oval vessel basin 60×40 (black outside, white inside) on the existing basin centre, tall mixer.
-- **Mirror** 70×70 with LED border, about 1,000 lm, ambient group, clear of the switch (`bath-mirror-light-1`).
+- **Mirror** 70×70 with LED border, about 1,000 lm, ambient group, clear of the hair-dryer socket (`bath-mirror-light-1`).
 - IP44 ceiling lamp (`bath-ceiling-light-1`). The door has a floor stop near the hinge.
 
 **Open:** OD 17 (mirror check).

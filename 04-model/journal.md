@@ -54,3 +54,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-02: Zel's check of the 3D model
 - bedroom-wall-light-2, -3: bar upright, up head on top, down head below; outlet unchanged. Bathroom vanity moved north, off the bath (it overlapped the bath's corner); basin and mixer on the as-built basin centre (36 south of bath-switch-1, IMG_2477); mirror and its LED bars moved with it, clear of the switch and the niche step. Removed living-floor-lamp-1 (7 objects), living-table-lamp-1 (2) and Side table Ø40; added the C table (3 pieces, copied from the Kid room). SH3D loads it. Plan v34.
+
+## 2026-12-02: site walk (Zel), plan v35
+- bedroom-bath-switch-1 and bath-switch-1 renamed to bedroom-bath-socket-1 and bath-socket-1 (positions unchanged); guest-switch-1 moved to the west side of the window; new laundry-switch-2 on the Laundry south wall. SH3D loads it (717 pieces). No renders.
