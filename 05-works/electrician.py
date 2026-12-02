@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-12-02 12:49
+# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-12-02 13:00
 """Files for the electrician, in Croatian: the outlet list (Markdown + printable HTML for a PDF) and a schematic (plan with every
 new outlet and a proposed cable route, plus one elevation per wall with new points).
 Every point is an item CODE (AGENTS.md). Its position comes from the model, never from here: a new outlet or box is an invisible
@@ -22,7 +22,6 @@ WK = os.path.abspath('render/electrician'); os.makedirs(WK, exist_ok=True); DOC 
 root = ET.fromstring(zipfile.ZipFile(SRC).read('Home.xml')) if SRC.endswith('.sh3d') else ET.parse(SRC).getroot()  # read the .sh3d itself: never a stale copy
 CEIL = 280
 TODAY = datetime.date.today().isoformat(); VTXT = f'v{VER} ({TODAY})'
-CHANGES = 'hall-switch-2 je uz ulazna vrata (strana kvake), a ne ispod razdjelnika; prekidač ispod razdjelnika je svjetlo kupaonice (hall-switch-3); tipke uz krevet u spavaćoj sobi idu u postojeće kutije utičnica; ukinute kid-button-1 i guest-button-1'
 
 # ---- rooms: walls for the distance references. Main rooms come from the model's room outlines; the hall is split into its
 # parts (entrance, wardrobe niche, corridor, shelf niche) and the guest room's door wall and east wall are separate pieces.
@@ -138,7 +137,7 @@ SRC_POINTS = [
     ('guest-wall-light-2', '13', 'guestE', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', '?', 'guest-socket-1', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu', 'ok', 'na sredini između otvorenog krila vrata i stola; stara točka 14 je ukinuta'),
     ('guest-switch-2', 'DD', 'guestd', 'tipke gore/dolje (Shelly Wall Switch 2) + modul Shelly i4 Gen4 (gostinjska soba)', '?', 'F2 rasvjeta', 'stropno svjetlo gostinjske sobe (otvorena točka 6)', 'exist', 'postojeća kutija uz vrata'),
     ('bedroom-button-1', 'TB1', 'bedroom', 'PAR tipki gore/dolje uz krevet (Shelly Wall Switch 2; žice do modula svjetiljke bedroom-wall-light-2)', 'GK', '–', 'oba ulaza modula svoje svjetiljke (Shelly Dimmer Gen4): dolje 1× svoja svjetiljka, 2× cijela soba', 'exist', 'u postojećoj kutiji bedroom-socket-1 (tipka + utičnica, IMG_2467)'),
-    ('bedroom-button-2', 'TB2', 'bedroom', 'PAR tipki gore/dolje uz krevet (Shelly Wall Switch 2; žice do modula svjetiljke bedroom-wall-light-3)', 'GK', '–', 'oba ulaza modula svoje svjetiljke (Shelly Dimmer Gen4): dolje 1× svoja svjetiljka, 2× cijela soba', 'exist', 'u postojećoj kutiji bedroom-socket-2; na slici IMG_2467 u njoj je samo utičnica: provjeriti širinu kutije'),
+    ('bedroom-button-2', 'TB2', 'bedroom', 'PAR tipki gore/dolje uz krevet (Shelly Wall Switch 2; žice do modula svjetiljke bedroom-wall-light-3)', 'GK', '–', 'oba ulaza modula svoje svjetiljke (Shelly Dimmer Gen4): dolje 1× svoja svjetiljka, 2× cijela soba', 'exist', 'u postojećoj kutiji bedroom-socket-2; kutija je manja i sada ima samo Schuko; prijedlog (čeka potvrdu): VIMAR Neve Up 09066 + 09755 (gore/dolje, 1 modul) i utičnica 09203 (P17/11, 1 modul) umjesto Schuko'),
     ('bedroom-switch-2', 'DB', 'bedroom', 'tipke gore/dolje (Shelly Wall Switch 2) + modul Shelly i4 Gen4 (spavaća soba)', '?', 'F2 rasvjeta', 'stropno svjetlo spavaće sobe (otvorena točka 6)', 'exist', 'postojeća kutija uz vrata'),
     ('bedroom-switch-3', 'KU1', 'bedroom', 'tipke gore/dolje kupaonice uz spavaću sobu (Shelly Wall Switch 2) + Shelly 2PM Gen4 (strop + ogledala)', 'GK', 'F3 rasvjeta kupaonica', 'modul uključuje obične svjetiljke', 'exist', 'postojeći prekidač južno od vrata kupaonice uz spavaću sobu'),
     ('bedroom-bath-mirror-light-1', 'M1', 'bedroom-bath', 'postojeći izvod za ogledalo sa svjetlom – bez radova', 'GK', 'F3 rasvjeta kupaonica', 'preko bedroom-switch-3', 'exist', 'zapadno ogledalo 70×70 ga pokriva; driver iza ogledala'),
@@ -179,12 +178,10 @@ def status(p): return {'ok': '**BUŠITI**', 'wait': '**NE BUŠITI – čeka potv
 groups = {}
 for p in POINTS: groups.setdefault(ROOMS[p[1]][0], []).append(p)
 md = [f'# Popis izvoda – rasvjeta i pametna kuća, {VTXT}', '',
-      f'**{VTXT}** zamjenjuje sve ranije popise (zadnji: v{VER - 1}). Promjene: {CHANGES}.', '',
       '**Oznake:** svaka točka ima oznaku prostorija-što-broj, npr. `kid-wall-light-2` = dječja soba (kid), zidna svjetiljka (wall light), druga. Prostorije: living = dnevni boravak, hall = hodnik, corridor = hodnik prema sobama, bedroom = spavaća soba, bedroom-bath = kupaonica uz spavaću sobu, bath = kupaonica, laundry = praonica, kid = dječja soba, guest = gostinjska soba. Broj se nikad ne mijenja; ukinuta točka ostaje u tablici kao ukinuta. Strana zida je uvijek napisana riječima (sjeverni, južni, istočni, zapadni zid).', '',
-      'Stan Hrnetička. Novi izvodi za zidnu i skrivenu rasvjetu, kutije za module pametne kuće (tipke scena, glavni prekidač, rolete), '
-      'tipkala uz krevete i mjesto za Home Assistant Green. Strane svijeta prema tlocrtu (gore = sjever). Mjere u cm; visina = sredina '
+      'Mjere u cm; visina = sredina '
       'izvoda od gotovog poda; udaljenost = vodoravno po zidu od najbližeg kuta sobe ili ruba otvora. Tolerancija ±5 cm dok se ne provjeri na licu mjesta.', '',
-      '**Napajanje (v24):** nove zidne svjetiljke napajaju se iz **najbliže postojeće utičnice** (njen strujni krug), ne iz razdjelnika: '
+      '**Napajanje:** nove zidne svjetiljke napajaju se iz **najbliže postojeće utičnice** (njen strujni krug), ne iz razdjelnika: '
       '**bez novih kabela od razdjelnika i bez štemanja betonskog stropa.** Krugovi prema el. projektu (Mapa III, str. 56 i 62, razdjelnik +RS2): '
       'F1 rasvjeta dnevni boravak i kuhinja, F2 rasvjeta hodnik i sobe, F3 rasvjeta kupaonica, F14 utičnice radne ploče, F15 utičnice dnevnog boravka, '
       'F16 i F17 utičnice soba, F18 perilica rublja. **Svaki krug provjeriti ispitivačem prije spajanja.**', '',
