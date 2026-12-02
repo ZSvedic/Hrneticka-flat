@@ -81,3 +81,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-02: v35 (switch corrections)
 - Section 2: i4 8 → 9, Wall Switch 2 23 → 24 (hall-switch-3), Wall Switch 1 5 → 3 and the 4 bed boxes out; 998 → 988. Total about 4,160 → **about 4,150** €.
+
+## 2026-12-02: v36 (bed switches VIMAR)
+- Section 2: Wall Switch 2 24 → 22; + 2 VIMAR 09066 (12 est.) and 1 narrow socket 09203 (6 est.); 988 → 1,000. Total about 4,150 → **about 4,160** €.

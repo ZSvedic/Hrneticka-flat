@@ -117,3 +117,8 @@ History moved from `smart-home.md` (2026-11-29):
 - "Pametna kuća" + "Rasvjetna tijela" (about 6,200 characters) became "Pravila za sve točke" (30 % or less): rules only, no product lists, nothing twice; what goes where is in the tables. Scenes, hub, fixtures, colour and CRI are in smart-home, light-points and the shopping list.
 - The Shelly Wall Switch is 70×70×12 mm (Shelly documentation), no narrow version, so it cannot share a box with a socket. Item 24 rewritten: both bed sides must look the same.
 - Also removed (Zel: the electrician will not get old plans): the "Stare oznake → nove" section, with it the "stara br." column and the sentence about removed points. `old-codes.md` stays as our own record.
+
+## 2026-12-02: bed switches = VIMAR 09066 (Zel)
+- The same switch on both sides, the box width may differ (Zel): 09066 in both existing boxes; north keeps the Schuko, south gets the narrow socket 09203. Item 24 settled and removed; a sample stays in item 16.
+- Checked on Vimar's data sheet: 09066 is 1 module (22.3 mm), 2 rockers, 35 mm minimum box depth. Correction: the half-buttons 09755.2 belong to Vimar's wireless range, so they are dropped (Claude had added them).
+- Brief and smart-home v37 (Wall Switch 2: 24 → 22), electrician **v39**, shopping v36.

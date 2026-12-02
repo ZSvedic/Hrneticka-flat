@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-02 12:50
+# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-02 13:26
 """Smart-home brief for the consultants (English).
 Reads switch, button and display positions from the model by code (never from markdown), draws a plan with one numbered marker per
 switch place, rewrites the numbered switch list between the markers <!-- switch-list --> and <!-- /switch-list --> in
@@ -28,8 +28,8 @@ SW = [
     ('living-switch-3', 'Living room', 'shutter', 'Shutter up/down'),
     ('living-switch-4', 'Living room', 'shutter', 'Shutter up/down'),
     ('bedroom-switch-2', 'Bedroom', 'scene', 'Bedroom up/down (by the door)'),
-    ('bedroom-button-1', 'Bedroom', 'bed', 'Bed up/down pair (north side), in the existing box with the socket'),
-    ('bedroom-button-2', 'Bedroom', 'bed', 'Bed up/down pair (south side), in the existing box with the socket'),
+    ('bedroom-button-1', 'Bedroom', 'bed', 'Bed up/down pair (VIMAR 09066 push-buttons), north side, in the existing box with the Schuko'),
+    ('bedroom-button-2', 'Bedroom', 'bed', 'Bed up/down pair (VIMAR 09066 push-buttons), south side, in the existing box; the Schuko becomes a narrow socket'),
     ('bedroom-switch-1', 'Bedroom', 'shutter', 'Window shutters up/down + Balcony up/down (by the balcony door)'),
     ('bedroom-switch-3', 'Bedroom', 'scene', 'Bedroom-bathroom up/down (outside its door)'),
     ('bedroom-bath-switch-1', 'Bedroom bathroom', 'scene', 'Bedroom-bathroom up/down + fan button (inside, by the door)'),
