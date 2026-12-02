@@ -122,3 +122,6 @@ History moved from `smart-home.md` (2026-11-29):
 - The same switch on both sides, the box width may differ (Zel): 09066 in both existing boxes; north keeps the Schuko, south gets the narrow socket 09203. Item 24 settled and removed; a sample stays in item 16.
 - Checked on Vimar's data sheet: 09066 is 1 module (22.3 mm), 2 rockers, 35 mm minimum box depth. Correction: the half-buttons 09755.2 belong to Vimar's wireless range, so they are dropped (Claude had added them).
 - Brief and smart-home v37 (Wall Switch 2: 24 → 22), electrician **v39**, shopping v36.
+
+## 2026-12-02: after Zel's check of the 3D model
+- living-floor-lamp-1 and living-table-lamp-1 removed (light-points v34, smart-home v38, brief v38, old-codes); row 18 (smart bulb) out; three PILSKOTT floor lamps owned, one used, two spare. Electrician **v40**: Wyatt "okomita šipka", "podna lampa"; 50 points, outlets unchanged.

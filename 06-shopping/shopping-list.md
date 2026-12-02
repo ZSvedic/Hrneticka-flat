@@ -1,6 +1,6 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v36 (2026-12-02)
+**Version:** v37 (2026-12-02)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
@@ -73,8 +73,8 @@
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
 | | [IKEA SOLHETTA GU10 345 lm, dimmable](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/): 2.5 W, 2700 K, plain (not smart). LEDARE (the renders' bulb) is not on IKEA Croatia | 31 = 18 wall lights + 13 ceiling spots (see "GU10 count" below) | 2.49 | 77 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/) | open point 12 B (Zel, 2026-11-30); 31 also covers item 4 B; the price was seen on the IKEA page 2026-11-30 |
-| <a href="https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/"><img src="https://www.ikea.com/hr/hr/images/products/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela__1452572_pe991091_s5.jpg" width="90" alt="IKEA KAJPLATS E27"></a> | [IKEA KAJPLATS E27, 1,055 lm, opal](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | 8: living-ceiling-light-1–3, bedroom-ceiling-light-1, kid-ceiling-light-1–2, guest-ceiling-light-1, living-table-lamp-1 | 8.99 | 72 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | the ceiling fittings themselves are not chosen yet |
-| | | | | **149** | | |
+| <a href="https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/"><img src="https://www.ikea.com/hr/hr/images/products/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela__1452572_pe991091_s5.jpg" width="90" alt="IKEA KAJPLATS E27"></a> | [IKEA KAJPLATS E27, 1,055 lm, opal](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | 7: living-ceiling-light-1–3, bedroom-ceiling-light-1, kid-ceiling-light-1–2, guest-ceiling-light-1 | 8.99 | 63 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | the ceiling fittings themselves are not chosen yet |
+| | | | | **140** | | |
 
 **GU10 count** (counted in the model, 2026-11-30):
 - Ambient wall lights, 9: five up/down (bedroom-wall-light-1, laundry-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3) take 2 bulbs each = 10; the two bedside Philips Wyatt (bedroom-wall-light-2, -3) take 2 each = 4; the other two reading lights (guest-wall-light-1, kid-wall-light-1) take 2 each as modelled (up/down) = 4, or 1 each with the Explore Long of section 5 = 2.
@@ -213,20 +213,20 @@ Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for
 | | Water leak sensor, Wi-Fi or Matter (model to choose) | 1: Laundry | 30 est. | 30 est. | – | Zel, 2026-12-02 |
 | | | | | **627** | | |
 
-## Total (estimate, v36)
+## Total (estimate, v37)
 | Section | € |
 |---|---|
 | 1 Hub and network | 260 |
 | 2 Switches and modules | 1,000 |
 | 3 Shutters | 374 |
-| 4 Bulbs | 149 |
+| 4 Bulbs | 140 |
 | 5 Wall lights | 243 |
 | 6 LED strips | 554 |
 | 7 Bathrooms | 339 |
 | 8 Picture lights (Paulmann Xana) | 495 |
 | 9 Sensor and other | 118 |
 | 10 Display, sensors, fans | 627 |
-| **Total** | **about 4,160** |
+| **Total** | **about 4,150** |
 
 Totals of earlier drafts and what changed: `journal.md`.
 

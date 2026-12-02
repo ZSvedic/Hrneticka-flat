@@ -11,3 +11,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-01: render set v26; smart-home brief link
 - `mix.py` pointed `light-mixer.html` at `../08-renders/mixer-data-v26.js`; `make_site.py v26` rebuilt `index.html`. Checked on `localhost:8765`: title "Hrnetička lighting – v26", bedroom view loads, no console errors.
 - `make_site.py`: the index's note line (lux maps, floor plan) now also links "Smart-home brief for consultants (PDF)" → `05-works/smart-home-brief.pdf` (coordinator's request; the PDF is committed by 05-works).
+
+## 2026-12-02: render set v27
+- `mix.py v27` and `make_site.py v27`: mixer and index point to v27 (two new views, the rest v26).

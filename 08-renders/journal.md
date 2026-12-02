@@ -10,3 +10,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-02: v25 files deleted (Zel)
 - 20 comparison sheets, lux table, lux maps and mixer data of v25 removed; git history keeps them. Root README image points to v26.
+
+## 2026-12-02: render set v27 (two views)
+- v26 with `17-bedroom-bed-wall` and `30-bathroom-vanity` rendered again (Zel). All other views are the v26 renders. Next: delete the v26 files after Zel's OK.

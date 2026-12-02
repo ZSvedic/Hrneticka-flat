@@ -1,6 +1,6 @@
 # Hrnetička light points
 
-**Version:** v33 (2026-12-02)
+**Version:** v34 (2026-12-02)
 
 **Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
@@ -28,8 +28,7 @@
 | living-shelf-light-1, -2 | LED pucks under the TV shelf | IKEA MITTLED (or any 24 V puck) | living group, from step 1 / ambient | decided | TV Shelly output 2 (see living-led-strip-1) |
 | living-led-strip-1 | up-light strip behind a raised 5 cm lip on the TV shelf, full 250 | LED strip, 150 lm/m | living group, from step 1 / ambient | decided | dimmer than the niche. Behind the shelf: one 24 V power supply (60 W) + one Shelly Plus RGBW PM, outputs 1 this strip, 2 the pucks, 3 living-picture-light-1 |
 | living-led-strip-2 | kitchen bar under the wall cabinets, a third of the cabinet depth from the wall | LED bar, 900 lm/m, 2700 K | living group: 40 % at steps 1–2, 100 % from step 3 / ambient | decided | worktop needs 300–500 lx |
-| living-floor-lamp-1, -2 | floor lamps | IKEA PILSKOTT LED floor lamp 112, 700 lm (owned) | living group, from step 1 / ambient | decided | plain always-on sockets; lamp places are free |
-| living-table-lamp-1 | table lamp on the side table | lamp + smart bulb | living group, from step 1 / ambient | decided | always-on socket |
+| living-floor-lamp-2 | floor lamp beside the TV | IKEA PILSKOTT LED floor lamp 112, 700 lm (owned) | living group, from step 1 / ambient | decided | plain always-on socket |
 | living-table-lamp-2 | lamp in the model | – | render: ambient | model only | not in any plan; check what it is |
 | **Hall** | | | | | |
 | hall-spot-1 … -5 | ceiling spots (as built) | GU10, plain bulbs + one Shelly Dimmer Gen4 per circuit (open point 12 B) | living group, step 4 / ceiling | decided | no change |
@@ -41,7 +40,7 @@
 | **Bedroom** | | | | | |
 | bedroom-ceiling-light-1 | ceiling lamp (as built) | smart ceiling lamp | Bedroom group, step 2 / ceiling | decided | |
 | bedroom-wall-light-1 | west drywall, north of the bedroom-bathroom door | up/down | Bedroom group, from step 1 / ambient | decided | on drywall, not the concrete north wall (easier) |
-| bedroom-wall-light-2, -3 | bedside lights either side of the bed: one head up (wall and ceiling), one down (nightstand; turns to the pillow for reading) | Philips Wyatt 2× GU10, black (Zel, 2026-12-01) | Bedroom group, from step 1; own bed up/down pair (bedroom-button-1, -2) / ambient | decided | bed centred between the bedside sockets; balcony door misses the bed |
+| bedroom-wall-light-2, -3 | bedside lights either side of the bed: bar upright, one head up (wall and ceiling), one down (nightstand; turns to the pillow for reading) | Philips Wyatt 2× GU10, black (Zel, 2026-12-01) | Bedroom group, from step 1; own bed up/down pair (bedroom-button-1, -2) / ambient | decided | bed centred between the bedside sockets; balcony door misses the bed |
 | bedroom-led-strip-1 | up-light on the wardrobe top behind a raised 5 cm lip on the front edge, lights the west wall | LED bar 160, 300 lm/m | Bedroom group, from step 1 / ambient | decided | feed and driver above the wardrobe |
 | bedroom-floor-lamp-1 | removed (Zel, 2026-12-01) | – | – | removed | its socket bedroom-socket-5 is removed too |
 | (no code) | wardrobe interior light, on when the door opens | – | own door switch; master "all off" | decided | power from the existing double socket behind the wardrobe (bedroom-socket-4); no new point; not in the model |
@@ -71,7 +70,7 @@
 | balcony-wall-light-1 | outdoor wall lantern (real, Zel 2026-12-01) | – | Balcony group (up/down at bedroom-switch-1) | decided | feed: check on site (likely through bedroom-switch-1); Shelly 1PM Mini Gen4 or smart bulb |
 
 ## Sockets for lamps
-- living-floor-lamp-1, -2 and living-table-lamp-1 use existing sockets. bedroom-floor-lamp-1 and its socket bedroom-socket-5 are removed (2026-12-01).
+- living-floor-lamp-2 uses an existing socket. living-floor-lamp-1 and living-table-lamp-1 are removed (Zel, 2026-12-02). bedroom-floor-lamp-1 and its socket bedroom-socket-5 are removed (2026-12-01).
 - Night lights: living-socket-1 becomes a double socket; new double socket hall-socket-1 (the only other socket in the Hall is hall-socket-2 by the front door).
 - No socket is switched: the PILSKOTT lamps are smart and need constant power.
 

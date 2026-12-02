@@ -84,3 +84,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-02: v36 (bed switches VIMAR)
 - Section 2: Wall Switch 2 24 → 22; + 2 VIMAR 09066 (12 est.) and 1 narrow socket 09203 (6 est.); 988 → 1,000. Total about 4,150 → **about 4,160** €.
+
+## 2026-12-02: v37
+- KAJPLATS 8 → 7 (living-table-lamp-1 removed); section 4 149 → 140; total about 4,160 → **about 4,150** €.

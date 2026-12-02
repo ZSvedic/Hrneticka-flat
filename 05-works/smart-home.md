@@ -1,6 +1,6 @@
 # Hrnetička smart home: decisions, open points, rooms, devices
 
-**Version:** v37 (2026-12-02)
+**Version:** v38 (2026-12-02)
 
 Zel's decisions of 2026-11-29 and 2026-12-01 (control scheme). For the smart-home consultants: `smart-home-brief.md`. Codes (`room-what-number`): `light-points.md`; old labels (DA, MS, R1, 16 …): `old-codes.md`. Positions are in the model (`04-model/Hrneticka.sh3d`) and the electrician files (`Hrneticka-elektricar.md/.pdf`). "Plan" = electrical project `Mapa III_Elektrotehnički projekt.pdf` (Drive, Building-docs; see `01-building`), p. 56 (flat plan, circuit number at every point) and p. 62 (board +RS2).
 
@@ -36,7 +36,7 @@ Zel's decisions of 2026-11-29 and 2026-12-01 (control scheme). For the smart-hom
 | Balcony | Balcony | bedroom-switch-1 (by the balcony door, next to the shutter buttons) | lantern on | – | – | – |
 
 **Living group steps** (Zel, 2026-12-01):
-1. **Ambient:** floor lamps, table lamp, picture lights, TV shelf (strip and pucks), hall-led-strip-1, corridor-led-strip-1, kitchen bar (living-led-strip-2) 40 %.
+1. **Ambient:** floor lamp, picture lights, TV shelf (strip and pucks), hall-led-strip-1, corridor-led-strip-1, kitchen bar (living-led-strip-2) 40 %.
 2. **Dining:** + living-pendant-1; kitchen bar stays 40 %.
 3. **Kitchen:** kitchen bar 100 % + living-ceiling-light-3 (west, by the kitchen).
 4. **Full:** + living-ceiling-light-1, -2 and the Hall and Corridor spots; every light of the group at 100 %.
@@ -59,7 +59,7 @@ Zel's decisions of 2026-11-29 and 2026-12-01 (control scheme). For the smart-hom
 - Plan, technical text p. 22: switches and sockets flush-mounted; single conductors (P/F) in plastic conduits (NYM-J cable in bathrooms); lighting 1.5 mm², sockets 2.5 mm²; switches at 1.2 m; ordinary and two-gang switches in the rooms, two-way switches in the Hall.
 - The plan gives no box depth and no master switch. **Box depth measured (Zel, 2026-11-30, four Living-room boxes): about 50–80 mm** (`02-as-built/as-built.md`), so switch option 1 (Shelly behind the switch) fits. The living-switch-1 box is too small for its modules; the electrician enlarges it.
 - **Switch range: VIMAR Neve Up** (IMG_2541). Shelly modules work behind any brand: the switch only closes a contact into the module's input. Zel's choice for the fronts (2026-12-01): Shelly's own Wall Switch 1 / 2 instead of VIMAR push-buttons (section 1); their fit in these Italian boxes is to be checked. The double sockets stay VIMAR Neve Up.
-- Zel owns an IKEA DIRIGERA hub and IKEA Zigbee lights, including the PILSKOTT lamps (living-pendant-1, living-floor-lamp-1, -2; a third PILSKOTT floor lamp was bedroom-floor-lamp-1, removed 2026-12-01).
+- Zel owns an IKEA DIRIGERA hub and IKEA Zigbee lights, including the PILSKOTT lamps (living-pendant-1, living-floor-lamp-2; two more PILSKOTT floor lamps are spare: bedroom-floor-lamp-1, removed 2026-12-01, and living-floor-lamp-1, removed 2026-12-02).
 - **Board +RS2** (Hall south wall, beside the HD weak-current box). Circuits from p. 62, rooms from p. 56:
 
 | Circuit | Breaker | Feeds (plan) | Used here for |
@@ -143,7 +143,7 @@ Switches that only report presses control smart lights, so the circuit behind th
 **Living group: Living room, Hall, Corridor** (living-switch-1, hall-switch-1, hall-switch-2; the display living-display-1)
 | Light | Fed from | Protocol | 1 Ambient | 2 Dining | 3 Kitchen | 4 Full |
 |---|---|---|---|---|---|---|
-| living-floor-lamp-1, -2, living-table-lamp-1 | F15 sockets (always on) | IKEA (table lamp: Matter bulb) | sensor | sensor | sensor | 100 % |
+| living-floor-lamp-2 | F15 socket (always on) | IKEA | sensor | sensor | sensor | 100 % |
 | living-picture-light-1, -2, -3 (Paulmann Xana) | F15 sockets: -1 from the TV shelf box, -2 from a box at living-socket-6, -3 from a box at living-socket-1 | 24 V | sensor | sensor | sensor | 100 % |
 | living-shelf-light-1, -2 + living-led-strip-1 (TV shelf) | F15, TV socket | 24 V (one Shelly for the strip, the pucks and living-picture-light-1) | sensor | sensor | sensor | 100 % |
 | hall-led-strip-1 | F17, via the Bedroom (route to check) | Wi-Fi LED | sensor | sensor | sensor | 100 % |
@@ -235,7 +235,7 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 15 | ~~boxes at the beds~~ | 0 | the bed pairs go in the existing socket boxes; no Kid and Guest bed buttons | Zel, 2026-12-02 |
 | 16 | Wi-Fi or Matter LED controllers for 24 V strips (proposal: Shelly Plus RGBW PM), with power supplies | 5 (living-led-strip-2; corridor-led-strip-1; hall-led-strip-1; bedroom-led-strip-1; kid-led-strip-1); living-led-strip-1 is on row 17 | strips and profiles | – |
 | 17 | Shelly Plus RGBW PM (24 V dimmer, 4 outputs) + 24 V power supply | 4 Shelly: TV shelf (living-led-strip-1, living-shelf-light-1, -2, living-picture-light-1), living-picture-light-2, -3, hall-picture-light-1; 3 power supplies 20 W in flush boxes (the TV shelf uses the strip's 60 W) | picture lights, TV shelf | – (Zel, 2026-12-01) |
-| 18 | Smart bulb for living-table-lamp-1 | 1 | table lamp | – |
+| 18 | ~~smart bulb for living-table-lamp-1~~ | 0 | lamp removed | Zel, 2026-12-02 |
 | 19 | Shelly 1PM Mini Gen4 for the closet lights | 2 (Bedroom wardrobe, laundry-cable-end-1) | "all off" reaches them | – |
 | 20 | Shelly Dimmer Gen4 (or a plain relay if the lamps are not dimmable) for terrace-wall-light-1, -2 | 1 | Terrace | 12 B |
 | 21 | Outdoor light sensor by a window, Matter or Wi-Fi if possible (mains or AA/AAA; model to choose) | 1 | scenes follow outdoor light | – |
@@ -248,6 +248,6 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 28 | Shelly 1PM Mini Gen4 | 3 (2 bathroom fans, balcony-wall-light-1) | fans, Balcony lantern | – (Zel, 2026-12-01) |
 | 29 | ~~humidity sensors~~ | 0 | the fans use the presence sensors (row 27) | Zel, 2026-12-02 |
 | 30 | Water leak sensor, Wi-Fi or Matter (model to choose; consultants propose) | 1 (Laundry) | leak alarm | – (Zel, 2026-12-02) |
-| – | Already owned: DIRIGERA, PILSKOTT pendant and floor lamps (living-pendant-1, living-floor-lamp-1, -2; a third floor lamp is spare since bedroom-floor-lamp-1 was removed) | – | – | – |
+| – | Already owned: DIRIGERA, PILSKOTT pendant and floor lamp (living-pendant-1, living-floor-lamp-2; two more floor lamps are spare) | – | – | – |
 
 History of these decisions (v23 → v24 → v25 changes, lux figures): `journal.md`.
