@@ -1,6 +1,6 @@
 # Hrnetička smart home: decisions, open points, rooms, devices
 
-**Version:** v34 (2026-12-02)
+**Version:** v35 (2026-12-02)
 
 Zel's decisions of 2026-11-29 and 2026-12-01 (control scheme). For the smart-home consultants: `smart-home-brief.md`. Codes (`room-what-number`): `light-points.md`; old labels (DA, MS, R1, 16 …): `old-codes.md`. Positions are in the model (`04-model/Hrneticka.sh3d`) and the electrician files (`Hrneticka-elektricar.md/.pdf`). "Plan" = electrical project `Mapa III_Elektrotehnički projekt.pdf` (Drive, Building-docs; see `01-building`), p. 56 (flat plan, circuit number at every point) and p. 62 (board +RS2).
 
@@ -10,7 +10,7 @@ Zel's decisions of 2026-11-29 and 2026-12-01 (control scheme). For the smart-hom
 
 **Radios (Zel, 2026-12-02):** control over **Matter and Wi-Fi** is preferred. A Zigbee USB stick on the Home Assistant Green is only a backup.
 
-**Who does what (Zel, 2026-12-02):** the consultants offer the smart-home devices and the Home Assistant setup; Zel's electrician does all wiring and boxes; Zel buys all lamps and bulbs.
+**Who does what (Zel, 2026-12-02):** the consultants offer the smart-home devices and the Home Assistant setup, make the layout for the electrician, and check and update the shopping list; Zel's electrician implements the layout (all wiring and boxes); Zel buys all lamps and bulbs.
 
 **Lights**
 - Every light is smart: either a smart lamp, driver or bulb on constant power, or a plain lamp switched or dimmed by a smart module.
@@ -51,7 +51,7 @@ Zel's decisions of 2026-11-29 and 2026-12-01 (control scheme). For the smart-hom
 
 **Water leak sensor (Zel, 2026-12-02):** one in the Laundry.
 
-**Bathroom fans (Zel, 2026-12-01):** smart. A Shelly module on each fan; it can run on humidity (a humidity sensor in each bathroom) and from the fan button (bedroom-bath-switch-1 has one; the Bathroom fan's switch: check on site).
+**Bathroom fans (Zel, 2026-12-01; rule 2026-12-02):** smart. A Shelly module on each fan; the fan turns off X minutes after someone leaves the bathroom (presence sensor; X to choose, no humidity sensor). Also a fan button (bedroom-bath-switch-1 has one; the Bathroom fan's switch: check on site).
 
 ## 2 Known facts
 
@@ -125,7 +125,7 @@ All boxes exist (as-built switches from the site photos) except living-display-1
 | bedroom-switch-3 | Bedroom, south of the Bedroom-bathroom door | F3 | up/down | Shelly 2PM Gen4, **switches plain lamps**, two channels: bedroom-bath-ceiling-light-1; bedroom-bath-mirror-light-1, -2; its 2 inputs take the buttons | Bedroom-bathroom group |
 | bedroom-bath-switch-1 | Bedroom bathroom, inside, by the door | F3 | up/down + fan button | Shelly i4 Gen4 (3 inputs) + Shelly 1PM Mini Gen4 for the fan (here or at the fan) | Bedroom-bathroom group; fan |
 | bath-switch-1 | Bathroom, north of the basin (stays there) | F3 | up/down | Shelly 2PM Gen4, **switches plain lamps**, two channels: bath-ceiling-light-1; bath-mirror-light-1 | Bathroom group |
-| (Bathroom fan) | where its switch is now (check on site) | F3 | fan button | Shelly 1PM Mini Gen4 | fan, also on humidity |
+| (Bathroom fan) | where its switch is now (check on site) | F3 | fan button | Shelly 1PM Mini Gen4 | fan; off X minutes after the bathroom is empty |
 | laundry-switch-1 | Laundry, by the door | F1 | up/down | Shelly Dimmer Gen4 for the plain spots (12 B); its inputs take the buttons | Laundry group |
 | kid-switch-1 | Kid room, by the door | F2 | up/down | Shelly i4 Gen4 | Kid-room group |
 | kid-switch-2, -3 | Kid room, by the two terrace doors | F2 | shutter up/down | Shelly 2PM Gen4 in cover mode | Kid-room terrace doors |
@@ -184,7 +184,7 @@ Bed pair: up 1× = own bedside light (sensor level), 2× = step 1 Ambient; down 
 |---|---|---|---|---|
 | bedroom-bath-mirror-light-1, -2 | F3, existing mirror outlet (-2: open point 14) | Shelly 2PM channel 1 (plain lamp) | on | on |
 | bedroom-bath-ceiling-light-1 (IP44) | F3 | Shelly 2PM channel 2 (plain lamp) | off | on |
-| fan | F3 | Shelly 1PM Mini Gen4 + humidity sensor | own button and humidity, not in the steps | |
+| fan | F3 | Shelly 1PM Mini Gen4 | own button, off X minutes after the room is empty; not in the steps | |
 
 **Bathroom** (bath-switch-1): the same, with bath-mirror-light-1, bath-ceiling-light-1 and its fan.
 
@@ -245,9 +245,9 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 24 | Double socket for the night lights: VIMAR Neve Up, 2 universal sockets in a bigger box (electrician) | 2 | living-socket-1 (replaces the single one), hall-socket-1 (new) | – |
 | 25 | Paulmann Xana 95575 picture light, 24 V | 6 (living-picture-light-1, hall-picture-light-1: 1 each; living-picture-light-2, -3: 2 each) | picture lights | – (Zel, 2026-12-01) |
 | 26 | Shelly Wall Display X2i + its flush wall box (living-display-1, east of living-switch-1, 230 V from living-socket-1) | 1 | the only display | – (Zel, 2026-12-01) |
-| 27 | Presence sensors, one per room (model to choose; consultants propose) | about 8 (Living room, Hall/Corridor, Bedroom, Bedroom bathroom, Bathroom, Laundry, Kid room, Guest room) | presence for shutters and scenes, with the phones | – (Zel, 2026-12-01) |
+| 27 | Presence sensors, one per room (model to choose; consultants propose) | about 8 (Living room, Hall/Corridor, Bedroom, Bedroom bathroom, Bathroom, Laundry, Kid room, Guest room) | presence for shutters, scenes and the bathroom fans, with the phones | – (Zel, 2026-12-01) |
 | 28 | Shelly 1PM Mini Gen4 | 3 (2 bathroom fans, balcony-wall-light-1) | fans, Balcony lantern | – (Zel, 2026-12-01) |
-| 29 | Humidity sensor per bathroom (e.g. Shelly H&T) | 2 | fans run on humidity | – (Zel, 2026-12-01) |
+| 29 | ~~humidity sensors~~ | 0 | the fans use the presence sensors (row 27) | Zel, 2026-12-02 |
 | 30 | Water leak sensor, Wi-Fi or Matter (model to choose; consultants propose) | 1 (Laundry) | leak alarm | – (Zel, 2026-12-02) |
 | – | Already owned: DIRIGERA, PILSKOTT pendant and floor lamps (living-pendant-1, living-floor-lamp-1, -2; a third floor lamp is spare since bedroom-floor-lamp-1 was removed) | – | – | – |
 

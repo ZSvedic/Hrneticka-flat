@@ -75,3 +75,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-02: v33 (Zel: Matter and Wi-Fi first, leak sensor)
 - Section 6: 5 Gledopto Zigbee (65) → 5 Shelly Plus RGBW PM (155), Claude's proposal; 464 → 554. Section 10: + water leak sensor (30 est.), 667 → 697. ZBT-2 stays as the backup radio. Total about 4,110 → **about 4,230** €.
+
+## 2026-12-02: v34 (fans without humidity sensors)
+- Section 10: − 2 humidity sensors (70 est.), the fans use the presence sensors (Zel); 697 → 627. Total about 4,230 → **about 4,160** €. The consultants will check and update the list (Zel).

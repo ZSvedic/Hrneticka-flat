@@ -1,6 +1,6 @@
-# Popis izvoda – rasvjeta i pametna kuća, v34 (2026-12-02)
+# Popis izvoda – rasvjeta i pametna kuća, v35 (2026-12-02)
 
-**v34 (2026-12-02)** zamjenjuje sve ranije popise (zadnji: v33). Promjene: zaslon living-display-1 je vodoravan (178 mm širok, 87 mm visok) i malo pomaknut; mjesto Home Assistant Green je praonica (laundry-hub-1 umjesto corridor-hub-1); LED trake Wi-Fi/Matter; ostala mjesta i visine isti kao u v33.
+**v35 (2026-12-02)** zamjenjuje sve ranije popise (zadnji: v34). Promjene: ventilatori kupaonica: gase se nekoliko minuta nakon izlaska iz kupaonice (senzor prisutnosti), bez senzora vlage; sva mjesta i visine isti kao u v34.
 
 **Oznake:** svaka točka ima oznaku prostorija-što-broj, npr. `kid-wall-light-2` = dječja soba (kid), zidna svjetiljka (wall light), druga. Prostorije: living = dnevni boravak, hall = hodnik, corridor = hodnik prema sobama, bedroom = spavaća soba, bedroom-bath = kupaonica uz spavaću sobu, bath = kupaonica, laundry = praonica, kid = dječja soba, guest = gostinjska soba. Broj se nikad ne mijenja; ukinuta točka ostaje u tablici kao ukinuta. Strana zida je uvijek napisana riječima (sjeverni, južni, istočni, zapadni zid).
 
@@ -104,7 +104,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 |---|---|---|---|---|---|---|---|---|---|---|
 | POSTOJEĆE (bez bušenja) | **bedroom-bath-mirror-light-1** | M1 | sjeverni zid | 54 od SZ kuta | 200 | postojeći izvod za ogledalo sa svjetlom – bez radova | gips-karton | F3 rasvjeta kupaonica | preko bedroom-switch-3 | zapadno ogledalo 70×70 ga pokriva; driver iza ogledala |
 | **NE BUŠITI – čeka potvrdu** | **bedroom-bath-mirror-light-2** | M1b | sjeverni zid | 51 od SI kuta | 200 | izvod za istočno ogledalo 70×70 (svjetlosni rub) | gips-karton | F3 rasvjeta kupaonica | preko bedroom-switch-3 | kabel od bedroom-bath-mirror-light-1 – kroz pločice ili drukčije (otvorena točka 14) |
-| POSTOJEĆE (bez bušenja) | **bedroom-bath-switch-1** | – | istočni zid | 36 od ruba vrata | 130 | tipke gore/dolje (Shelly Wall Switch 2) + tipka ventilatora (Shelly Wall Switch 1); moduli Shelly i4 Gen4 i Shelly 1PM Mini Gen4 za ventilator (ovdje ili uz ventilator) | provjeriti | F3 rasvjeta kupaonica | grupa kupaonica uz spavaću sobu; ventilator i na vlagu | postojeći prekidač iznutra uz vrata; drugi prekidač u kutiji je ventilator (Zel) |
+| POSTOJEĆE (bez bušenja) | **bedroom-bath-switch-1** | – | istočni zid | 36 od ruba vrata | 130 | tipke gore/dolje (Shelly Wall Switch 2) + tipka ventilatora (Shelly Wall Switch 1); moduli Shelly i4 Gen4 i Shelly 1PM Mini Gen4 za ventilator (ovdje ili uz ventilator) | provjeriti | F3 rasvjeta kupaonica | grupa kupaonica uz spavaću sobu; ventilator | postojeći prekidač iznutra uz vrata; drugi prekidač u kutiji je ventilator (Zel) |
 
 ## Bathroom (kupaonica)
 
@@ -125,7 +125,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 - **Tipkala uz krevete:** u spavaćoj sobi par tipki gore/dolje (bedroom-button-1, -2; dvije žice do oba ulaza modula svoje svjetiljke); u dječjoj i gostinjskoj sobi jedna tipka (kid-button-1, guest-button-1). Žarulje su obične, a svaka svjetiljka ima svoj modul (odlučeno).
 - **Rolete** (postojeći prekidači roleta, u stupcu upravljanje piše "roleta"; plus praonica prema el. projektu): električne rolete postaju pametne: Shelly 2PM Gen4 iza tipke, jedan po motoru, bez novih motora (odluka 2026-12-01). Prema el. projektu motori su na krugovima rasvjete F1 (dnevni boravak) i F2 (sobe).
 - **Uklopne utičnice za living-floor-lamp-1, living-floor-lamp-2 i living-table-lamp-1 više nisu potrebne:** podne lampe PILSKOTT su pametne i trebaju stalni napon (postojeće utičnice bez radova). bedroom-socket-5 je ukinuta (v31): podne lampe u spavaćoj sobi više nema.
-- **Ventilatori kupaonica** (Zel, 2026-12-01): pametni, Shelly 1PM Mini Gen4 po ventilatoru, rade i na vlagu (senzor vlage u kupaonici). U kupaonici uz spavaću sobu tipka u bedroom-bath-switch-1; u kupaonici provjeriti gdje je prekidač ventilatora.
+- **Ventilatori kupaonica** (Zel, 2026-12-01): pametni, Shelly 1PM Mini Gen4 po ventilatoru; gase se nekoliko minuta nakon izlaska iz kupaonice (senzor prisutnosti). U kupaonici uz spavaću sobu tipka u bedroom-bath-switch-1; u kupaonici provjeriti gdje je prekidač ventilatora.
 - **Ormari:** svjetlo u ormaru spavaće sobe napaja se iz postojeće dvostruke utičnice iza ormara (bez novog izvoda); u praonici izvod laundry-cable-end-1 prema stolaru.
 - **Noćna svjetla:** IKEA MÖRKRÄDD (utične, sa senzorom svjetla) u dvostrukim utičnicama living-socket-1 i hall-socket-1; bez prekidača.
 - **Viseća lampa nad stolom** (living-pendant-1, postojeći stropni izvod) je IKEA PILSKOTT, pametna: stropni izvod treba stalni napon.

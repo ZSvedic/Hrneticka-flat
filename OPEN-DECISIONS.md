@@ -2,7 +2,7 @@
 
 The one list of what waits for Zel. Each line points to the file with the details and options. Updated at the end of every session: add new items, and remove settled ones (the decision goes into that module's file and journal).
 
-**Version:** v34 (2026-12-02)
+**Version:** v35 (2026-12-02)
 
 ## Design
 | # | Decision | Options | Details |
@@ -33,6 +33,6 @@ The one list of what waits for Zel. Each line points to the file with the detail
 | 18 | The exact name of the "Prigine Rasvjeta" shop |
 
 ## Waiting on the above
-- **Smart-home consultants:** send them the brief `05-works/smart-home-brief.pdf` (v34; link on the site). Their offer may settle 7, 13, 21, 22.
-- **Electrician (v34: display landscape, hub in the Laundry; v33: new box living-display-1 for the wall display, new fronts and texts after the control scheme, bedroom-bath-switch-1 added, 51 points; v32: a neutral in every switch box, source per box; v31: neutral rule, bedroom-socket-5 removed, 49 points; v30: bedside lights are Philips Wyatt; v29: picture lights are Paulmann Xana, 24 V, with three new "24 V boxes" next to their sockets):** 11 points marked "don't drill": living-display-1 (box type and depth of the Wall Display X2i to confirm), living-picture-light-1, -2, -3 and hall-picture-light-1 and the three 24 V boxes (item 3), laundry-cable-end-1 (carpenter), laundry-hub-1 (item 23), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
-- **Shopping list (v33, about 4,230 €):** sections 2, 3 and 7 wait on items 1–17 and 21; section 8 (Paulmann Xana) waits on item 3 and the sample (item 16).
+- **Smart-home consultants:** send them the brief `05-works/smart-home-brief.pdf` (v35; link on the site). Their offer may settle 7, 13, 21, 22.
+- **Electrician (v35: fan text; v34: display landscape, hub in the Laundry; v33: new box living-display-1 for the wall display, new fronts and texts after the control scheme, bedroom-bath-switch-1 added, 51 points; v32: a neutral in every switch box, source per box; v31: neutral rule, bedroom-socket-5 removed, 49 points; v30: bedside lights are Philips Wyatt; v29: picture lights are Paulmann Xana, 24 V, with three new "24 V boxes" next to their sockets):** 11 points marked "don't drill": living-display-1 (box type and depth of the Wall Display X2i to confirm), living-picture-light-1, -2, -3 and hall-picture-light-1 and the three 24 V boxes (item 3), laundry-cable-end-1 (carpenter), laundry-hub-1 (item 23), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
+- **Shopping list (v34, about 4,160 €):** sections 2, 3 and 7 wait on items 1–17 and 21; section 8 (Paulmann Xana) waits on item 3 and the sample (item 16).
