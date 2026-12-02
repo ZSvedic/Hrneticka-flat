@@ -42,3 +42,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - New invisible marker `living-display-1: outlet (new flush wall box for the Shelly Wall Display X2i …)` in the ELECTRICIAN group: Living room south wall (drywall), x 742, east of the living-switch-1 column (intercom, thermostat, switch, socket), box 8.7 × 17.8 upright, centre 145 high (at the thermostat and intercom). It stays 17 cm west of the Canadair picture (from x 767) and above the living-picture-light-3 24 V box. My placement; move the marker to move the box. Fed from living-socket-1 below.
 - New "what" `display` in the codes (AGENTS.md). Zel's control scheme of the same day (room groups, up/down steps): `05-works/smart-home.md`.
 - Script: one-time, in the session scratchpad (not kept). SH3D loads it (723 pieces). Plan v31.
+
+## 2026-12-02: display turned, hub in the Laundry (Zel)
+- Correction of 2026-12-01: Shelly's page gives the Wall Display X2i as H×W×D 87×178×36 mm, so it is landscape; my marker was upright. Now 17.8 wide × 8.7 high, moved a little east so it is about 10 cm clear of the thermostat and of the Canadair picture (the old "17 cm" in this journal was wrong). Box type and depth are not stated on the page: check before drilling.
+- corridor-hub-1 → laundry-hub-1 (Zel: the hub goes in the Laundry). Spot is Claude's proposal: above the shelf over the machines. SH3D loads it (723 pieces). Plan v32.
+- Next: Zel confirms the hub's spot (OPEN-DECISIONS 23).
