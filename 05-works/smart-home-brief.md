@@ -1,6 +1,6 @@
 # Hrnetička flat: smart-home brief
 
-**Version:** v36 (2026-12-02)
+**Version:** v37 (2026-12-02)
 
 ## 1 What Zel wants
 
@@ -50,8 +50,8 @@ New boxes: living-display-1 and laundry-hub-1 (exact spot to be confirmed). All 
 | 7 | living-switch-3 | Living room | Shutter up/down |
 | 8 | living-switch-4 | Living room | Shutter up/down |
 | 9 | bedroom-switch-2 | Bedroom | Bedroom up/down (by the door) |
-| 10 | bedroom-button-1 | Bedroom | Bed up/down pair (north side), in the existing box with the socket |
-| 11 | bedroom-button-2 | Bedroom | Bed up/down pair (south side), in the existing box with the socket |
+| 10 | bedroom-button-1 | Bedroom | Bed up/down pair (VIMAR 09066 push-buttons), north side, in the existing box with the Schuko |
+| 11 | bedroom-button-2 | Bedroom | Bed up/down pair (VIMAR 09066 push-buttons), south side, in the existing box; the Schuko becomes a narrow socket |
 | 12 | bedroom-switch-1 | Bedroom | Window shutters up/down + Balcony up/down (by the balcony door) |
 | 13 | bedroom-switch-3 | Bedroom | Bedroom-bathroom up/down (outside its door) |
 | 14 | bedroom-bath-switch-1 | Bedroom bathroom | Bedroom-bathroom up/down + fan button (inside, by the door) |
@@ -126,7 +126,7 @@ New boxes: living-display-1 and laundry-hub-1 (exact spot to be confirmed). All 
 
 ## 5 Switches, modules, hub
 
-- **Fronts (Zel's choice):** Shelly Wall Switch 2 (up/down) and 1 (one button). The boxes are Italian (VIMAR Neve Up, 2–4 modules), about 50–80 mm deep (measured in the Living room).
+- **Fronts (Zel's choice):** Shelly Wall Switch 2 (up/down) and 1 (one button); at the bed VIMAR 09066 push-buttons. The boxes are Italian (VIMAR Neve Up, 2–4 modules), about 50–80 mm deep (measured in the Living room).
 - **Our module per box:** [smart-home.md](smart-home.md) section 4. Every switch box gets a neutral wire.
 - **hall-switch-2** (by the front door) is now one end of a two-way pair with hall-switch-1; which lights it cuts must be checked on site.
 - **Hub:** Home Assistant Green in the Laundry, network cable from the weak-current (HD) box in the Hall.
@@ -139,8 +139,9 @@ New boxes: living-display-1 and laundry-hub-1 (exact spot to be confirmed). All 
 | Home Assistant Green | 1 | hub, Laundry |
 | Home Assistant Connect ZBT-2 | 1 | Zigbee stick, backup only |
 | Shelly Wall Display X2i | 1 | living-display-1 |
-| Shelly Wall Switch 2 | 24 | 16 scene pairs + 8 shutter pairs |
+| Shelly Wall Switch 2 | 22 | 14 scene pairs + 8 shutter pairs |
 | Shelly Wall Switch 1 | 3 | "all off", 2 fan buttons |
+| VIMAR 09066 (two push-buttons, 1 module) | 2 | bed pairs |
 | Shelly i4 Gen4 | 9 | switches that only send signals |
 | Shelly 2PM Gen4 | 2 + about 14 | bathroom lights; one per shutter motor |
 | Shelly Dimmer Gen4 | 12 | 9 wall lights, 2 spot circuits, Terrace lamps |

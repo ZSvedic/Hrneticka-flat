@@ -1,6 +1,6 @@
 # Hrnetička smart home: decisions, open points, rooms, devices
 
-**Version:** v36 (2026-12-02)
+**Version:** v37 (2026-12-02)
 
 Zel's decisions of 2026-11-29 and 2026-12-01 (control scheme). For the smart-home consultants: `smart-home-brief.md`. Codes (`room-what-number`): `light-points.md`; old labels (DA, MS, R1, 16 …): `old-codes.md`. Positions are in the model (`04-model/Hrneticka.sh3d`) and the electrician files (`Hrneticka-elektricar.md/.pdf`). "Plan" = electrical project `Mapa III_Elektrotehnički projekt.pdf` (Drive, Building-docs; see `01-building`), p. 56 (flat plan, circuit number at every point) and p. 62 (board +RS2).
 
@@ -41,7 +41,7 @@ Zel's decisions of 2026-11-29 and 2026-12-01 (control scheme). For the smart-hom
 3. **Kitchen:** kitchen bar 100 % + living-ceiling-light-3 (west, by the kitchen).
 4. **Full:** + living-ceiling-light-1, -2 and the Hall and Corridor spots; every light of the group at 100 %.
 
-**Bed switches in the Bedroom** (bedroom-button-1, -2; Zel, 2026-12-01): an up/down pair at each side. Up 1× = own bedside light, 2× = Bedroom ambient. Down 1× = own bedside light off, 2× = the whole Bedroom off. Both go in the existing socket boxes, no new boxes (Zel, 2026-12-02). The Kid room and Guest room are small and get **no bed button** (Zel, 2026-12-02; kid-button-1 and guest-button-1 removed): their reading lights follow the room steps.
+**Bed switches in the Bedroom** (bedroom-button-1, -2; Zel, 2026-12-01): an up/down pair at each side. Up 1× = own bedside light, 2× = Bedroom ambient. Down 1× = own bedside light off, 2× = the whole Bedroom off. Both go in the existing socket boxes, no new boxes; the same switch on both sides: **VIMAR Neve Up [09066](https://www.vimar.com/en/int/catalog/product/index/code/09066)** (two push-buttons, 1 module), because the Shelly Wall Switch (70×70 mm) cannot share a box with a socket (Zel, 2026-12-02). North: next to the Schuko, which stays. South (smaller box): the Schuko becomes a narrow socket [09203](https://www.vimar.com/en/int/catalog/product/index/code/09203) (P17/11 with earth, takes a Euro plug). The dimmer goes at the lamp. The Kid room and Guest room are small and get **no bed button** (Zel, 2026-12-02; kid-button-1 and guest-button-1 removed): their reading lights follow the room steps.
 
 **Master switch (hall-switch-2, by the front door; Zel, 2026-12-01):** two switches in that place. A one-button **"all off"** (Shelly Wall Switch 1): when you leave, it turns off everything Home Assistant controls: every light (closet lights, kitchen bar, mirrors, Terrace and Balcony included), the 2 Daikin AC units, the TV (probably Samsung or LG) and devices bought later. Decided later (Zel, 2026-12-02): the TV model, and whether the separate Daikin heat pump joins. Next to it an **up/down** pair for the living group.
 
@@ -109,7 +109,7 @@ Numbered as in `OPEN-DECISIONS.md` (5–14; 5, 8, 9, 10, 11 and 12 are decided).
 
 ## 4 Switch positions and modules
 
-All boxes exist (as-built switches from the site photos) except living-display-1 (new box). Front: Shelly Wall Switch 2 (up/down pair) or Wall Switch 1 (one button) (section 1). The module behind reads the buttons; in "detached" mode it only reports presses to Home Assistant, which steps the scenes. Open points 6 and 8 apply to every row.
+All boxes exist (as-built switches from the site photos) except living-display-1 (new box). Front: Shelly Wall Switch 2 (up/down pair) or Wall Switch 1 (one button); at the bed VIMAR 09066 (section 1). The module behind reads the buttons; in "detached" mode it only reports presses to Home Assistant, which steps the scenes. Open points 6 and 8 apply to every row.
 
 | Code | Place | Circuit | Front | Module behind | Controls |
 |---|---|---|---|---|---|
@@ -121,7 +121,7 @@ All boxes exist (as-built switches from the site photos) except living-display-1
 | hall-switch-1 | Hall, by the Bedroom door | F2 | living up/down | Shelly Dimmer Gen4 for the Hall + Corridor spots (12 B); its 2 inputs take the buttons | living group |
 | bedroom-switch-2 | Bedroom, by the door | F2 | up/down | Shelly i4 Gen4 | Bedroom group |
 | bedroom-switch-1 | Bedroom, window corner, by the balcony door | F2 | 2 pairs: shutter up/down, Balcony up/down | Shelly 2PM Gen4 in cover mode (plan: 3 shutters) + Shelly i4 Gen4; balcony-wall-light-1: a Shelly 1PM Mini Gen4 here if its feed passes this box (check on site), else at the lantern | Bedroom window shutters; Balcony group |
-| bedroom-button-1, -2 | Bedroom, one at each bed side, in the existing boxes of bedroom-socket-1, -2 | from bedroom-wall-light-2 / -3 | up/down pair each | the 2 inputs of that light's Shelly Dimmer Gen4 (12) | up 1× own light, 2× Bedroom ambient; down 1× own light off, 2× Bedroom off |
+| bedroom-button-1, -2 | Bedroom, one at each bed side, in the existing boxes of bedroom-socket-1, -2 | from bedroom-wall-light-2 / -3 | up/down pair each (VIMAR 09066) | the 2 inputs of that light's Shelly Dimmer Gen4 (12) | up 1× own light, 2× Bedroom ambient; down 1× own light off, 2× Bedroom off |
 | bedroom-switch-3 | Bedroom, south of the Bedroom-bathroom door | F3 | up/down | Shelly 2PM Gen4, **switches plain lamps**, two channels: bedroom-bath-ceiling-light-1; bedroom-bath-mirror-light-1, -2; its 2 inputs take the buttons | Bedroom-bathroom group |
 | bedroom-bath-switch-1 | Bedroom bathroom, inside, by the door | F3 | up/down + fan button | Shelly i4 Gen4 (3 inputs) + Shelly 1PM Mini Gen4 for the fan (here or at the fan) | Bedroom-bathroom group; fan |
 | bath-switch-1 | Bathroom, north of the basin (stays there) | F3 | up/down | Shelly 2PM Gen4, **switches plain lamps**, two channels: bath-ceiling-light-1; bath-mirror-light-1 (here or at hall-switch-3, where the lamp wires are: check on site; the other box gets a Shelly i4 Gen4) | Bathroom group |
@@ -222,7 +222,7 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 4 | CAT6 cable + RJ45 socket + box at the hub (laundry-hub-1) | 1 set | hub network | 11 decided (exact spot to confirm) |
 | 5 | Shelly i4 Gen4 (4 inputs, no relay) behind scene switches that only report presses | 9 (living-switch-1, living-switch-2 Terrace pair, hall-switch-2, hall-switch-3 or bath-switch-1, bedroom-switch-2, bedroom-switch-1 Balcony pair, bedroom-bath-switch-1, kid-switch-1, guest-switch-2) | scene buttons | [8] |
 | 6 | Shelly 2PM Gen4 (two channels; its 2 inputs take the up/down buttons) | 2 (bedroom-switch-3, bath-switch-1 or hall-switch-3) | bathroom ceiling + mirrors | [8] |
-| 7 | Shelly Wall Switch 2 (wired, 2 buttons) in front of the modules; check the fit in the Italian VIMAR boxes | 24: 16 scene pairs (living-switch-1 ×2, living-switch-2 Terrace, hall-switch-1, -2, -3, bedroom-switch-1 Balcony, -2, -3, bedroom-button-1, -2, bedroom-bath-switch-1, bath-switch-1, laundry-switch-1, kid-switch-1, guest-switch-2) + 8 shutter pairs (living-switch-2, -3, -4, bedroom-switch-1, kid-switch-2, -3, guest-switch-1, Laundry door) | all switches | Zel, 2026-12-01 |
+| 7 | Shelly Wall Switch 2 (wired, 2 buttons) in front of the modules; check the fit in the Italian VIMAR boxes | 22: 14 scene pairs (living-switch-1 ×2, living-switch-2 Terrace, hall-switch-1, -2, -3, bedroom-switch-1 Balcony, -2, -3, bedroom-bath-switch-1, bath-switch-1, laundry-switch-1, kid-switch-1, guest-switch-2) + 8 shutter pairs (living-switch-2, -3, -4, bedroom-switch-1, kid-switch-2, -3, guest-switch-1, Laundry door) | all switches | Zel, 2026-12-01 |
 | 7a | Shelly Wall Switch 1 (wired, 1 button) | 3 (hall-switch-2 "all off", bedroom-bath-switch-1 fan, Bathroom fan) | single buttons | Zel, 2026-12-01 |
 | 8 | Fallback if no module fits: battery remotes (BILRESA, or kinetic) | only for a box that is too shallow | – | [13] |
 | 9 | Shelly 2PM Gen4 in cover mode, one per shutter motor | about 14 (plan: 14 outlets; count on site) | shutters | 9 decided (Zel, 2026-12-01) |
@@ -231,6 +231,7 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 12 | Plain dimmable GU10 bulbs (LEDARE / SOLHETTA) + 2 Shelly Dimmer Gen4 (Hall + Corridor; Laundry) | 13 bulbs, 2 dimmers | ceiling spots | 12 B |
 | 13 | Plain dimmable GU10 bulbs (LEDARE / SOLHETTA, 2700 K) | 18 (up/down: bedroom-wall-light-1, laundry-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3 × 2; bedside Philips Wyatt: bedroom-wall-light-2, -3 × 2; reading: guest-wall-light-1, kid-wall-light-1 × 2); 16 if those two are Explore Long (1 bulb, `OPEN-DECISIONS.md` item 4 A) | wall lights | 12 B, [4] |
 | 14 | Shelly Dimmer Gen4, one per wall light | 9 | wall lights | 12 B |
+| 7b | VIMAR Neve Up 09066 (two push-buttons, 1 module) + 1 socket 09203 (south) | 2 + 1 | bed pairs | Zel, 2026-12-02 |
 | 15 | ~~boxes at the beds~~ | 0 | the bed pairs go in the existing socket boxes; no Kid and Guest bed buttons | Zel, 2026-12-02 |
 | 16 | Wi-Fi or Matter LED controllers for 24 V strips (proposal: Shelly Plus RGBW PM), with power supplies | 5 (living-led-strip-2; corridor-led-strip-1; hall-led-strip-1; bedroom-led-strip-1; kid-led-strip-1); living-led-strip-1 is on row 17 | strips and profiles | – |
 | 17 | Shelly Plus RGBW PM (24 V dimmer, 4 outputs) + 24 V power supply | 4 Shelly: TV shelf (living-led-strip-1, living-shelf-light-1, -2, living-picture-light-1), living-picture-light-2, -3, hall-picture-light-1; 3 power supplies 20 W in flush boxes (the TV shelf uses the strip's 60 W) | picture lights, TV shelf | – (Zel, 2026-12-01) |
