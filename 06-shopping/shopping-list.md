@@ -1,6 +1,6 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v37 (2026-12-02)
+**Version:** v38 (2026-12-02)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
@@ -45,17 +45,18 @@
 ## 2 Switches and modules
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| <a href="https://www.shelly.com/products/shelly-i4-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466" width="90" alt="Shelly i4 Gen4"></a> | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4): 4 inputs, 37×42×15, **needs a neutral** | 9: living-switch-1, living-switch-2 (Terrace pair), hall-switch-2, hall-switch-3 or bath-switch-1, bedroom-switch-1 (Balcony pair), bedroom-switch-2, bedroom-bath-switch-1, kid-switch-1, guest-switch-2 (hall-switch-1 and laundry-switch-1 get a Dimmer Gen4) | 16.90 | 152 | [Shelly EU store](https://www.shelly.com/products/shelly-i4-gen4) | [8] |
-| <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4): 2 channels, 37×42×16, needs a neutral | 2: bedroom-switch-3 (Bedroom bathroom), bath-switch-1 or hall-switch-3 (Bathroom) | 26.74 | 53 | [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) | bathroom ceiling light + mirror; shipping €15 per order |
+| <a href="https://www.shelly.com/products/shelly-i4-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466" width="90" alt="Shelly i4 Gen4"></a> | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4): 4 inputs, 37×42×15, **needs a neutral** | 8: living-switch-1, living-switch-2 (Terrace pair), hall-switch-2, bedroom-switch-1 (Balcony pair), bedroom-switch-2, kid-switch-1, kid-switch-2 (Terrace pair), guest-switch-2 (hall-switch-1 and laundry-switch-1 get a Dimmer Gen4) | 16.90 | 135 | [Shelly EU store](https://www.shelly.com/products/shelly-i4-gen4) | [8] |
+| <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4): 2 channels, 37×42×16, needs a neutral | 2: bedroom-switch-3 (Bedroom bathroom), hall-switch-3 (Bathroom) | 26.74 | 53 | [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) | bathroom ceiling light + mirror; shipping €15 per order |
 | | Blue 1.5 mm² wire, for the neutral in the switch boxes | 30 m | – | 15 est. | local | [8] |
-| | [Shelly Wall Switch 2](https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white): wired 2-button wall switch (up, down) for Shelly modules, white or black | 22: 14 scene pairs + 8 shutter pairs (list in `05-works/smart-home.md` section 6, row 7) | 8.95 | 197 | [Shelly EU store](https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white) | Zel, 2026-12-01: Shelly's own switches instead of VIMAR push-buttons. **Check on one sample that it fits the Italian VIMAR boxes** (adapter or frame) |
-| | Shelly Wall Switch 1: the 1-button version | 3: hall-switch-2 "all off", bedroom-bath-switch-1 fan, Bathroom fan | 8 est. | 24 | Shelly EU store | Zel, 2026-12-01 |
+| | [Shelly Wall Switch 2](https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white): wired 2-button wall switch (up, down) for Shelly modules, white or black | 15: 9 scene pairs + 6 shutter pairs (list in `05-works/smart-home.md` section 6, row 7) | 8.95 | 134 | [Shelly EU store](https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white) | Zel, 2026-12-01: Shelly's own switches instead of VIMAR push-buttons. **Check on one sample that it fits the Italian VIMAR boxes** (adapter or frame) |
+| | [Shelly Wall Switch 4](https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white): the 4-button version | 4: living-switch-2 (2 shutters), kid-switch-2 (shutter + Terrace), hall-switch-3 and bedroom-switch-3 (up/down + fan) | 10 est. | 40 est. | Shelly EU store | Zel, 2026-12-02 |
+| | Shelly Wall Switch 1: the 1-button version | 1: hall-switch-2 "all off" | 8 est. | 8 | Shelly EU store | Zel, 2026-12-01 |
 | | VIMAR Neve Up [09066](https://www.vimar.com/en/int/catalog/product/index/code/09066): two push-buttons in 1 module, white | 2: bedroom-button-1, -2 | 12 est. | 24 est. | local (VIMAR dealer) | Zel, 2026-12-02; same switch on both sides |
 | | VIMAR Neve Up [09203](https://www.vimar.com/en/int/catalog/product/index/code/09203): narrow socket P17/11 with earth, 1 module, white | 1: south side of the bed, instead of the Schuko | 6 est. | 6 est. | local (VIMAR dealer) | takes a Euro plug, not a Schuko plug |
-| | Bigger box for living-switch-1 (drywall, room for the module behind 4 buttons) | 1 | – | 10 est. | electrician | Zel: the box is too small (IMG_2540) |
+| | Bigger box for living-switch-1 (drywall, room for the module) | 1 | – | 10 est. | electrician | Zel: the box is too small (IMG_2540) |
 | | Double socket: VIMAR Neve Up, 2 universal sockets, 4-module box, carrier, plate | 2: living-socket-1 (replaces the single one), hall-socket-1 (new, fed from bedroom-socket-3) | 20 est. | 40 est. | local (VIMAR dealer) | for the night lights (section 9) |
 | | [Shelly Dimmer Gen4](https://www.shelly.com/products/shelly-dimmer-gen4): dimmer for plain lamps, 2 inputs, works without a neutral (bypass under 20 W) | 12: 9 wall lights + 2 spot circuits (hall-switch-1 box: Hall + Corridor; laundry-switch-1 box) + 1 terrace (terrace-wall-light-1, -2) | 39.90 | 479 | [Shelly EU store](https://www.shelly.com/products/shelly-dimmer-gen4) | open point 12 B (Zel, 2026-11-30). In the two spot boxes it replaces the i4 (its inputs take the up/down buttons). Price on shelly.com 2026-11-30; no Croatian shop found yet |
-| | | | | **1,000** | | |
+| | | | | **944** | | |
 
 **If there is no neutral and none can be pulled:** the i4 can't be used. The only Gen4 modules without a neutral are the 1L, 2L and Dimmer Gen4; they work only with a plain lamp behind them, not a smart bulb.
 
@@ -67,7 +68,7 @@
 ## 3 Shutters (open point 9 decided: a module per motor, no new motors)
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4) in cover mode, one per motor | 14 (plan; count on site) | 26.74 | 374 | [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) | no Gen4 "Shutter" model exists; the 2PM does it |
+| <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4) in cover mode, one per motor | 13 (plan, with 2 at the Living-room terrace door; count on site) | 26.74 | 348 | [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) | no Gen4 "Shutter" model exists; the 2PM does it |
 
 ## 4 Bulbs
 | Picture | Item | Qty | € each | € | Shop | Note |
@@ -213,12 +214,12 @@ Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for
 | | Water leak sensor, Wi-Fi or Matter (model to choose) | 1: Laundry | 30 est. | 30 est. | – | Zel, 2026-12-02 |
 | | | | | **627** | | |
 
-## Total (estimate, v37)
+## Total (estimate, v38)
 | Section | € |
 |---|---|
 | 1 Hub and network | 260 |
-| 2 Switches and modules | 1,000 |
-| 3 Shutters | 374 |
+| 2 Switches and modules | 944 |
+| 3 Shutters | 348 |
 | 4 Bulbs | 140 |
 | 5 Wall lights | 243 |
 | 6 LED strips | 554 |
@@ -226,7 +227,7 @@ Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for
 | 8 Picture lights (Paulmann Xana) | 495 |
 | 9 Sensor and other | 118 |
 | 10 Display, sensors, fans | 627 |
-| **Total** | **about 4,150** |
+| **Total** | **about 4,070** |
 
 Totals of earlier drafts and what changed: `journal.md`.
 

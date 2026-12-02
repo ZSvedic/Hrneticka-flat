@@ -1,6 +1,6 @@
 # Hrnetička light points
 
-**Version:** v34 (2026-12-02)
+**Version:** v35 (2026-12-02)
 
 **Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
@@ -45,11 +45,11 @@
 | bedroom-floor-lamp-1 | removed (Zel, 2026-12-01) | – | – | removed | its socket bedroom-socket-5 is removed too |
 | (no code) | wardrobe interior light, on when the door opens | – | own door switch; master "all off" | decided | power from the existing double socket behind the wardrobe (bedroom-socket-4); no new point; not in the model |
 | **Bedroom bathroom** | | | | | |
-| bedroom-bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | Bedroom-bathroom group (bedroom-switch-3, bedroom-bath-switch-1), step 2 / ceiling | decided | |
+| bedroom-bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | Bedroom-bathroom group (bedroom-switch-3), step 2 / ceiling | decided | |
 | bedroom-bath-mirror-light-1 | west mirror on the existing mirror outlet | mirror 70×70 with LED border, about 1,000 lm, 2700 K | Bedroom-bathroom group, from step 1 / ambient | decided | |
 | bedroom-bath-mirror-light-2 | east mirror | as -1 | Bedroom-bathroom group, from step 1 / ambient | **waits: open point 14** | how the feed gets there (`smart-home.md`) |
 | **Bathroom** | | | | | |
-| bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | Bathroom group (hall-switch-3, bath-switch-1), step 2 / ceiling | decided | |
+| bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | Bathroom group (hall-switch-3), step 2 / ceiling | decided | |
 | bath-mirror-light-1 | mirror over the basin | mirror 70×70 with LED border, about 1,000 lm, 2700 K | Bathroom group, from step 1 / ambient | decided | |
 | **Laundry** | | | | | |
 | laundry-spot-1 … -6 | ceiling spots (as built) | GU10, as hall | Laundry group (laundry-switch-1), step 2 / ceiling | decided | |
@@ -66,7 +66,7 @@
 | guest-wall-light-1 | reading light over the sofa bed, straight across from guest-wall-light-2 | shielded | Guest-room group, from step 1 / ambient | decided | |
 | guest-table-lamp-1 | lamp in the model | – | render: ambient | model only | not in any plan; check what it is |
 | **Terrace, Balcony** | | | | | |
-| terrace-wall-light-1, -2 | facade lamps (installed) | smart bulbs or one module | Terrace group (up/down at living-switch-1 and living-switch-2) | decided | |
+| terrace-wall-light-1, -2 | facade lamps (installed) | smart bulbs or one module | Terrace group (up/down at living-switch-2 and kid-switch-2) | decided | |
 | balcony-wall-light-1 | outdoor wall lantern (real, Zel 2026-12-01) | – | Balcony group (up/down at bedroom-switch-1) | decided | feed: check on site (likely through bedroom-switch-1); Shelly 1PM Mini Gen4 or smart bulb |
 
 ## Sockets for lamps

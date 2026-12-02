@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-02 13:26
+# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-02 15:05
 """Smart-home brief for the consultants (English).
 Reads switch, button and display positions from the model by code (never from markdown), draws a plan with one numbered marker per
 switch place, rewrites the numbered switch list between the markers <!-- switch-list --> and <!-- /switch-list --> in
@@ -21,31 +21,29 @@ root = ET.fromstring(zipfile.ZipFile(SRC).read('Home.xml')) if SRC.endswith('.sh
 SW = [
     ('hall-switch-2', 'Hall', 'master', 'By the front door (handle side): "ALL OFF" button (Shelly Wall Switch 1) + living group up/down (Wall Switch 2)'),
     ('hall-switch-1', 'Hall', 'scene', 'Living group up/down (by the Bedroom door)'),
-    ('hall-switch-3', 'Hall', 'scene', 'Bathroom up/down (outside its door; now 2 rockers, the second probably the fan)'),
-    ('living-switch-1', 'Living room', 'scene', 'Living group up/down + Terrace up/down (by the Hall door)'),
+    ('hall-switch-3', 'Hall', 'scene', 'Bathroom up/down + fan button (outside its door): Shelly Wall Switch 4'),
+    ('living-switch-1', 'Living room', 'scene', 'Living group up/down (by the Hall door)'),
     ('living-display-1', 'Living room', 'display', 'NEW box: Shelly Wall Display X2i, next to living-switch-1'),
-    ('living-switch-2', 'Living room', 'shutter', 'Terrace-door shutter up/down + Terrace up/down'),
+    ('living-switch-2', 'Living room', 'shutter', 'East and west shutter of the terrace door, each with its own up/down (Wall Switch 4) + Terrace up/down (Wall Switch 2)'),
     ('living-switch-3', 'Living room', 'shutter', 'Shutter up/down'),
     ('living-switch-4', 'Living room', 'shutter', 'Shutter up/down'),
     ('bedroom-switch-2', 'Bedroom', 'scene', 'Bedroom up/down (by the door)'),
     ('bedroom-button-1', 'Bedroom', 'bed', 'Bed up/down pair (VIMAR 09066 push-buttons), north side, in the existing box with the Schuko'),
     ('bedroom-button-2', 'Bedroom', 'bed', 'Bed up/down pair (VIMAR 09066 push-buttons), south side, in the existing box; the Schuko becomes a narrow socket'),
     ('bedroom-switch-1', 'Bedroom', 'shutter', 'Window shutters up/down + Balcony up/down (by the balcony door)'),
-    ('bedroom-switch-3', 'Bedroom', 'scene', 'Bedroom-bathroom up/down (outside its door)'),
-    ('bedroom-bath-switch-1', 'Bedroom bathroom', 'scene', 'Bedroom-bathroom up/down + fan button (inside, by the door)'),
-    ('bath-switch-1', 'Bathroom', 'scene', 'Bathroom up/down (by the basin)'),
+    ('bedroom-switch-3', 'Bedroom', 'scene', 'Bedroom-bathroom up/down + fan button (outside its door): Shelly Wall Switch 4'),
     ('laundry-switch-1', 'Laundry', 'scene', 'Laundry up/down (by the door)'),
     ('kid-switch-1', 'Kid room', 'scene', 'Kid room up/down (by the door)'),
-    ('kid-switch-2', 'Kid room', 'shutter', 'Terrace-door shutter up/down'),
+    ('kid-switch-2', 'Kid room', 'shutter', 'East terrace door: shutter up/down + Terrace up/down (Shelly Wall Switch 4)'),
     ('kid-switch-3', 'Kid room', 'shutter', 'Terrace-door shutter up/down'),
     ('guest-switch-2', 'Guest room', 'scene', 'Guest room up/down (by the door)'),
-    ('guest-switch-1', 'Guest room', 'shutter', 'Window shutter up/down'),
-    ('laundry terrace door', 'Laundry', 'check', 'Terrace-door shutter up/down: on the electrical plan only, place to check on site (drawn at the door)'),
+    ('guest-switch-1', 'Guest room', 'shutter', 'Window shutter up/down (west of the window)'),
+    ('laundry-switch-2', 'Laundry', 'shutter', 'Terrace-door shutter up/down (south wall, by the door)'),
     ('laundry-hub-1', 'Laundry', 'hub', 'Home Assistant Green with power and network socket (exact spot to be confirmed)'),
 ]
 STYLE = {'master': ('s', '#c62828', 'master "all off" + scenes'), 'scene': ('s', '#1565c0', 'room-group up/down'),
          'display': ('*', '#6a1b9a', 'wall display'), 'bed': ('o', '#2e7d32', 'bed switch'),
-         'check': ('D', '#9e9e9e', 'shutter switch, place to check on site'), 'hub': ('P', '#00838f', 'hub (Home Assistant Green)'),
+         'hub': ('P', '#00838f', 'hub (Home Assistant Green)'),
          'shutter': ('^', '#ef6c00', 'shutter (+ Terrace / Balcony pair where noted)')}
 
 POS = {}
@@ -53,8 +51,6 @@ for e in root.iter('pieceOfFurniture'):
     n = e.get('name', ''); m = re.match(r'([a-z]+(?:-[a-z]+)*-\d+)(: outlet| – as built)', n)
     if m and (m.group(2) == ': outlet' or m.group(1) not in POS):
         POS[m.group(1)] = (float(e.get('x')), float(e.get('y')))
-for d in root.iter('doorOrWindow'):   # no code in the model: the 8th shutter switch is drawn at its door
-    if d.get('name', '').startswith('Terrace door – laundry'): POS['laundry terrace door'] = (float(d.get('x')), float(d.get('y')))
 missing = [c for c, *_ in SW if c not in POS]
 if missing: sys.exit(f'not in the model: {missing}')
 

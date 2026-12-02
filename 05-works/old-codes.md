@@ -44,7 +44,7 @@ For old printouts and files (electrician lists v22–v25, renders, journals): ea
 | HB | hall-switch-1 |
 | MS | hall-switch-2 |
 | KU1 | bedroom-switch-3 |
-| KU2 | bath-switch-1 |
+| KU2 | bath-switch-1: removed (2026-12-02), it is a hair-dryer socket, now bath-socket-1 |
 | S10 | laundry-switch-1 |
 | R1 | living-switch-3 |
 | R2 | living-switch-4 |
