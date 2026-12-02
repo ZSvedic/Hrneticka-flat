@@ -55,7 +55,7 @@ For old printouts and files (electrician lists v22–v25, renders, journals): ea
 | R7 | guest-switch-1 |
 | TB1 | bedroom-button-1 |
 | TB2 | bedroom-button-2 |
-| TC | kid-button-1 |
-| TD | guest-button-1 |
+| TC | kid-button-1 (removed 2026-12-02) |
+| TD | guest-button-1 (removed 2026-12-02) |
 
 No code yet (not in the model): 4 = Bedroom wardrobe interior light (fed from bedroom-socket-4, no new point); R8 = Laundry shutter switch by the terrace door (plan only).

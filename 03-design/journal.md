@@ -33,3 +33,5 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-02: hub in the Laundry (Zel)
 - design.md v32: the hub moves from the Corridor niche to the Laundry, with a water leak sensor; OD 11 settled.
+
+## 2026-12-02: no bed buttons in the Kid and Guest rooms (Zel)

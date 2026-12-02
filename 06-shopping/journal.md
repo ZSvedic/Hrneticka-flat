@@ -78,3 +78,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-02: v34 (fans without humidity sensors)
 - Section 10: − 2 humidity sensors (70 est.), the fans use the presence sensors (Zel); 697 → 627. Total about 4,230 → **about 4,160** €. The consultants will check and update the list (Zel).
+
+## 2026-12-02: v35 (switch corrections)
+- Section 2: i4 8 → 9, Wall Switch 2 23 → 24 (hall-switch-3), Wall Switch 1 5 → 3 and the 4 bed boxes out; 998 → 988. Total about 4,160 → **about 4,150** €.
