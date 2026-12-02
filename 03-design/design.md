@@ -1,6 +1,6 @@
 # Hrnetička: design
 
-**Version:** v31 (2026-12-01)
+**Version:** v32 (2026-12-02)
 
 What Zel wants and what is decided, room by room. Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`). Light and electrical points, with their codes: `05-works/light-points.md`. Smart home: `05-works/smart-home.md`. What still waits for Zel: `../OPEN-DECISIONS.md` (numbers below as "OD 1" etc.). History: `journal.md`, and the version log v8–v25 in `../journal-archive.md`.
 
@@ -69,9 +69,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - **Niche:** 5 oak shelves 60×27 with art pieces (books, vases). LED profile with opal cover under the front edge of each shelf and the niche ceiling, 200 lm/m (`corridor-led-strip-1`).
 - A runner and two photo frames 40×50.
 - Ceiling: two as-built recessed spots (`corridor-spot-1`, `-2`).
-- The smart-home hub goes here (`corridor-hub-1`).
-
-**Open:** OD 11 (hub place: niche, HD box or other wall).
+- The smart-home hub is not here any more: it goes in the Laundry (Zel, 2026-12-02).
 
 ## Bedroom
 
@@ -116,6 +114,8 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - In a row: heat pump, washer, dryer, tall oak cabinet. Oak shelf over the machines, ceiling drying rack (clear of the terrace door's swing), laundry basket.
 - Closets on the north wall with an interior light that switches on with the door; the feed is agreed with the carpenter (`laundry-cable-end-1`).
 - **Lights:** up/down wall light with its own switch (`laundry-wall-light-1`); six as-built recessed spots (`laundry-spot-1` to `-6`).
+
+- **Smart-home hub** (`laundry-hub-1`) and a water leak sensor (Zel, 2026-12-02).
 
 **Open:** the closet feed waits for the carpenter.
 

@@ -1,6 +1,6 @@
-# Popis izvoda – rasvjeta i pametna kuća, v33 (2026-12-01)
+# Popis izvoda – rasvjeta i pametna kuća, v34 (2026-12-02)
 
-**v33 (2026-12-01)** zamjenjuje sve ranije popise (zadnji: v32). Promjene: nova kutija living-display-1 (zaslon Shelly Wall Display X2i uz living-switch-1); novi raspored tipki (Zel 2026-12-01): tipke Shelly Wall Switch, grupe soba, terasa na living-switch-1 i -2, balkon na bedroom-switch-1, par tipki gore/dolje uz krevet u spavaćoj sobi, glavni prekidač = dva prekidača, rolete samo modul (bez novih motora), pametni ventilatori kupaonica; bedroom-bath-switch-1 dodan; ostala mjesta i visine isti kao u v32.
+**v34 (2026-12-02)** zamjenjuje sve ranije popise (zadnji: v33). Promjene: zaslon living-display-1 je vodoravan (178 mm širok, 87 mm visok) i malo pomaknut; mjesto Home Assistant Green je praonica (laundry-hub-1 umjesto corridor-hub-1); LED trake Wi-Fi/Matter; ostala mjesta i visine isti kao u v33.
 
 **Oznake:** svaka točka ima oznaku prostorija-što-broj, npr. `kid-wall-light-2` = dječja soba (kid), zidna svjetiljka (wall light), druga. Prostorije: living = dnevni boravak, hall = hodnik, corridor = hodnik prema sobama, bedroom = spavaća soba, bedroom-bath = kupaonica uz spavaću sobu, bath = kupaonica, laundry = praonica, kid = dječja soba, guest = gostinjska soba. Broj se nikad ne mijenja; ukinuta točka ostaje u tablici kao ukinuta. Strana zida je uvijek napisana riječima (sjeverni, južni, istočni, zapadni zid).
 
@@ -19,7 +19,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 | **BUŠITI** | **bedroom-wall-light-1** | 1 | zapadni zid | 37 od ruba vrata | 205 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | gips-karton | F17 – dvostruka utičnica iza ormara, zapadni zid (bedroom-socket-4) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu | sjeverno od vrata kupaonice uz spavaću sobu; kabel u šupljini GK zida, iznad vrata kupaonice, od utičnice iza ormara |
 | **BUŠITI** | **bedroom-wall-light-2** | 2 | istočni zid | 48 od SI kuta | 158 | izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje) | gips-karton | F17 – utičnica uz krevet (sjever), istočni zid (bedroom-socket-1) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo bedroom-button-1 | sjeverna strana kreveta, ravno iznad utičnice |
 | **BUŠITI** | **bedroom-wall-light-3** | 3 | istočni zid | 79 od JI kuta | 158 | izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje) | gips-karton | F17 – utičnica uz krevet (jug), istočni zid (bedroom-socket-2) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo bedroom-button-2 | južna strana kreveta, ravno iznad utičnice |
-| **BUŠITI** | **bedroom-led-strip-1** | 20 | zapadni zid | 85 od JZ kuta | 255 | napajanje LED trake i mjesto za driver (traka 160 cm na vrhu ormara, iza ruba) | provjeriti | F17 – dvostruka utičnica iza ormara, zapadni zid (bedroom-socket-4) | pametni LED driver (Zigbee/Matter) | iznad ormara (vrh ormara 236); izvod skriven iza ruba |
+| **BUŠITI** | **bedroom-led-strip-1** | 20 | zapadni zid | 85 od JZ kuta | 255 | napajanje LED trake i mjesto za driver (traka 160 cm na vrhu ormara, iza ruba) | provjeriti | F17 – dvostruka utičnica iza ormara, zapadni zid (bedroom-socket-4) | pametni LED driver (Wi-Fi/Matter) | iznad ormara (vrh ormara 236); izvod skriven iza ruba |
 | **BUŠITI** | **bedroom-button-1** | TB1 | istočni zid | 50 od SI kuta | 80 | PAR tipki gore/dolje uz krevet (Shelly Wall Switch 2; kutija, žice do modula svjetiljke bedroom-wall-light-2) | gips-karton | – | oba ulaza modula svoje svjetiljke (Shelly Dimmer Gen4): dolje 1× svoja svjetiljka, 2× cijela soba | iznad postojeće utičnice uz krevet |
 | **BUŠITI** | **bedroom-button-2** | TB2 | istočni zid | 81 od JI kuta | 80 | PAR tipki gore/dolje uz krevet (Shelly Wall Switch 2; kutija, žice do modula svjetiljke bedroom-wall-light-3) | gips-karton | – | oba ulaza modula svoje svjetiljke (Shelly Dimmer Gen4): dolje 1× svoja svjetiljka, 2× cijela soba | iznad postojeće utičnice uz krevet |
 | POSTOJEĆE (bez bušenja) | **bedroom-switch-2** | DB | južni zid | 18 od ruba vrata | 110 | tipke gore/dolje (Shelly Wall Switch 2) + modul Shelly i4 Gen4 (spavaća soba) | provjeriti | F2 rasvjeta | stropno svjetlo spavaće sobe (otvorena točka 6) | postojeća kutija uz vrata |
@@ -38,7 +38,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 | **NE BUŠITI – čeka potvrdu** | **living-picture-light-3 (kutija 24 V)** | – | južni zid | 128 od JZ kuta | 42 | podžbukna kutija s bijelim poklopcem oko 16×10×7 cm: napajanje 24 V 20 W (Mean Well LPV-20-24) + Shelly Plus RGBW PM | gips-karton | F15 – utičnica uz vrata hodnika, južni zid (living-socket-1) | Shelly Plus RGBW PM (Wi-Fi) | istočno od utičnice (prema slici), ista visina; kabel 24 V kroz šupljinu GK zida do living-picture-light-3 |
 | **BUŠITI** | **living-led-strip-2** | K | zapadni zid | 73 od SZ kuta | 160 | napajanje LED letvi ispod gornjih kuhinjskih elemenata i mjesto za driver | gips-karton | F14 – utičnica iznad radne ploče, zapadni zid kuhinje (living-socket-7) | pametni LED driver | unutar gornjeg elementa (dno elementa 150), ravno iznad utičnice |
 | **BUŠITI** | **living-switch-1** | DA | južni zid | 111 od JZ kuta | 111 | 2 para tipki gore/dolje (Shelly Wall Switch 2): dnevni boravak + hodnik, terasa; modul Shelly i4 Gen4; kutiju povećati | gips-karton | F1 rasvjeta | grupa dnevni boravak/hodnik i grupa terasa (izlazi premošteni, stalni napon; otvorena točka 6) | postojeća kutija uz vrata hodnika (VIMAR Neve Up, 4 modula) je premala za modul: zamijeniti većom kutijom za gips-karton; plava žica vidljiva (IMG_2540), nulvodič provjeriti ispitivačem |
-| **BUŠITI** | **living-display-1** | – | južni zid | 129 od JZ kuta | 145 | NOVA podžbukna kutija za zaslon Shelly Wall Display X2i (87×178 mm, uspravno; standardna okrugla kutija za prekidač) | gips-karton | F15 – utičnica uz vrata hodnika, južni zid (living-socket-1) | Shelly Wall Display X2i (Wi-Fi), napajanje 230 V | istočno od stupca portafon / termostat / prekidač / utičnica, sredina na visini termostata; 17 cm zapadno od slike Canadair; 230 V iz utičnice living-socket-1 ispod, kroz šupljinu GK zida |
+| **NE BUŠITI – čeka potvrdu** | **living-display-1** | – | južni zid | 135 od JZ kuta | 145 | NOVA kutija u zidu za zaslon Shelly Wall Display X2i (178 mm širok, 87 mm visok, dubina s napajanjem 36 mm) | gips-karton | F15 – utičnica uz vrata hodnika, južni zid (living-socket-1) | Shelly Wall Display X2i (Wi-Fi), faza i nula | istočno od stupca portafon / termostat / prekidač / utičnica; kutija za prekidač, vrstu provjeriti u uputama uređaja prije bušenja; 230 V iz utičnice living-socket-1 ispod, kroz šupljinu GK zida (mimo kutije 24 V) |
 | **BUŠITI** | **living-socket-1** | – | južni zid | 111 od JZ kuta | 42 | zamjena: jednostruka utičnica → dvostruka (2 univerzalne utičnice, VIMAR Neve Up, kutija 4 modula) | gips-karton | F15 utičnice dnevnog boravka | bez prekidača (noćno svjetlo IKEA MÖRKRÄDD sa senzorom svjetla) | postojeća utičnica ispod portafona (IMG_2537); proširiti kutiju u gips-kartonu; ista utičnica napaja i kutiju 24 V za living-picture-light-3 |
 | POSTOJEĆE (bez bušenja) | **living-switch-3** | R1 | sjeverni zid | 28 od ruba prozora | 110 | tipke rolete (Shelly Wall Switch 2) + Shelly 2PM Gen4 po motoru (bez novih motora) | provjeriti | F1 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
 | POSTOJEĆE (bez bušenja) | **living-switch-4** | R2 | istočni zid | 30 od ruba prozora | 109 | tipke rolete (Shelly Wall Switch 2) + Shelly 2PM Gen4 po motoru (bez novih motora) | provjeriti | F1 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta |
@@ -65,7 +65,6 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 | status | oznaka | stara br. | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|---|
 | **BUŠITI** | **corridor-led-strip-1** | 11 | zapadni zid | 27 od SZ kuta | 265 | napajanje LED profila (5 × 58 cm) i mjesto za driver 24 V | provjeriti | F16 – utičnica uz vrata gostinjske sobe (zapadno od vrata) (guest-socket-2) | pametni LED driver | na vrhu niše, iznad gornje police; od utičnice u gostinjskoj sobi uz vrata, kroz zid na kraju hodnika (61 cm) |
-| **NE BUŠITI – čeka potvrdu** | **corridor-hub-1** | HUB | zapadni zid | 15 od JZ kuta | 245 | utičnica + mrežna utičnica RJ45 za Home Assistant Green (kabel CAT6 od HD ormara) | provjeriti | F16 – utičnica uz vrata gostinjske sobe (zapadno od vrata) (guest-socket-2) | – | prijedlog A za otvorenu točku 7: u niši iznad gornje police (232), sredina stana; isti dovod kao corridor-led-strip-1 |
 
 ## Laundry (praonica)
 
@@ -73,6 +72,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 |---|---|---|---|---|---|---|---|---|---|---|
 | **BUŠITI** | **laundry-wall-light-1** | 10 | južni zid | 120 od JZ kuta | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | gips-karton | F16 – utičnica, sjeverni zid dječje sobe (kid-socket-2) | modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; vlastite tipke laundry-switch-1 | utičnica dječje sobe je s druge strane GK zida |
 | POSTOJEĆE (bez bušenja) | **laundry-switch-1** | S10 | zapadni zid | 15 od ruba vrata | 110 | tipke gore/dolje praonice (Shelly Wall Switch 2) + Shelly Dimmer Gen4 za spotove | provjeriti | F1 rasvjeta | stropna svjetla praonice | umjesto postojećeg prekidača |
+| **NE BUŠITI – čeka potvrdu** | **laundry-hub-1** | HUB | sjeverni zid | 132 od SI kuta | 165 | utičnica + mrežna utičnica RJ45 za Home Assistant Green (kabel CAT6 od HD ormara u hodniku) | gips-karton | F18 – utičnica perilice/sušilice, sjeverni zid praonice (zapadna) (laundry-socket-1) | – | prijedlog: iznad police nad strojevima; Zel potvrđuje točno mjesto i krug (F18 je krug perilice) |
 | **NE BUŠITI – čeka potvrdu** | **laundry-cable-end-1** | T | sjeverni zid | 32 od SI kuta | 210 | napajanje svjetla u ormaru (uključuje se otvaranjem vrata) | gips-karton | F18 – utičnica perilice/sušilice, sjeverni zid praonice (laundry-socket-2) | senzor vrata u svjetiljci | točno mjesto prema stolaru; krug F18 je krug perilice (malo opterećenje, dopušteno) |
 
 ## Kid room (dječja soba)
@@ -115,7 +115,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 
 ## Pametna kuća: moduli, tipke i glavni prekidač
 
-- **Sva svjetla su pametna** (Zigbee, Matter ili Wi-Fi). Upravlja ih **Home Assistant Green** u hodniku prema sobama (corridor-hub-1; mjesto još otvoreno).
+- **Sva svjetla su pametna** (Matter ili Wi-Fi). Upravlja ih **Home Assistant Green** u praonici (laundry-hub-1; točno mjesto čeka potvrdu). Prednost imaju Matter i Wi-Fi, Zigbee je samo rezerva.
 - **Pametna svjetla trebaju stalni napon:** prekidač ne smije prekidati njihov krug i ispred njih ne smije biti dimer. Modul iza tipke tada samo javlja pritiske (odvojeni način rada), a izlaz modula ostaje stalno uključen ili premošten. Modul koji uključuje obično svjetlo (npr. kupaonice: bedroom-switch-3, bath-switch-1) radi kao relej.
 - **Tipke scena po grupi soba (Zel, 2026-12-01):** uz vrata svake grupe jedan par tipki: gore = sljedeća jača scena, dolje = sljedeća slabija, pa ugasi; držanje = prigušivanje. Grupe: dnevni boravak + hodnik (4 koraka), spavaća soba, kupaonica uz spavaću sobu, kupaonica, praonica, dječja soba, gostinjska soba (po 2 koraka), terasa, balkon. Postojeće kutije prekidača (status POSTOJEĆE) dobivaju tipke i module. Opis za konzultante pametne kuće: smart-home-brief.md (engleski).
 - **Redoslijed rješenja za tipke:** 1. Shelly modul iza postojeće tipke ako je kutija dovoljno duboka; 2. ako je kutija 40 mm: Shelly Mini (29×34×16 mm) ili drugi modul te dubine; 3. ako ni to ne stane: bežični daljinski na **jednu AA bateriju** (ne CR2032). **Dubina izmjerena u dnevnom boravku: oko 50–80 mm**, dakle rješenje 1; kutiju living-switch-1 povećati. Pri otvaranju provjeriti jednu kutiju po sobi.
@@ -136,15 +136,16 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 - **Svjetiljke za slike: Paulmann Xana, 24 V** (living-picture-light-1, -2, -3, hall-picture-light-1). Lanac: utičnica 230 V → napajanje 24 V → Shelly Plus RGBW PM (prigušuje 24 V) → tanki kabel 24 V u zidu → svjetiljka. Napajanje i Shelly su u podžbukoj kutiji s bijelim poklopcem uz utičnicu ("kutija 24 V", oko 16×10×7 cm); za living-picture-light-1 iza TV police, zajedno s LED trakom (living-led-strip-1). Kabel 24 V: 2 × 1,5 mm² s izolacijom za 230 V (smije ići kroz kutiju rolete, dalje od rolete). Dvije svjetiljke nad istom slikom dijele jedan kabel. Kako kabel izlazi iza nosača svjetiljke, provjeriti na uzorku.
 - **Ambijent 2700 K**; stropna svjetla mogu biti 3000 K.
 - Žarulje GU10 u zidnim svjetiljkama: IKEA LEDARE 345 lm, 2700 K, 36° (i iznad stolova u dječjoj i gostinjskoj sobi), obične prigušive žarulje; svaka zidna svjetiljka ima svoj modul za prigušivanje Shelly Dimmer Gen4 (u kutiji uz svjetiljku ili iza utičnice koja je napaja).
-- LED trake i profili: pametni driveri (Zigbee/Matter), napajanje iz utičnice; living-led-strip-1 na Shelly Plus RGBW PM iza TV police.
+- LED trake i profili: pametni driveri (Wi-Fi/Matter), napajanje iz utičnice; living-led-strip-1 na Shelly Plus RGBW PM iza TV police.
 
-## Ne bušiti još (10)
+## Ne bušiti još (11)
 
 - living-picture-light-1, living-picture-light-3: potvrditi stvarnu veličinu slika (bicikl, Canadair).
 - living-picture-light-2, hall-picture-light-1: slike još nisu odabrane.
 - Kutije 24 V čekaju zajedno sa svojom svjetiljkom.
+- living-display-1: potvrditi vrstu i dubinu kutije za Shelly Wall Display X2i.
 - laundry-cable-end-1: mjesto prema stolaru.
-- corridor-hub-1: mjesto Home Assistant Green još nije odlučeno (otvorena točka 11).
+- laundry-hub-1: Home Assistant Green ide u praonicu; točno mjesto i krug još potvrditi.
 - bedroom-bath-mirror-light-2: kako dovesti kabel (otvorena točka 14).
 
 ## Materijal zidova
@@ -194,7 +195,7 @@ Za stare popise (v22–v25). Ista mjesta, nove oznake.
 | R7 | guest-switch-1 |
 | TC | kid-button-1 |
 | TD | guest-button-1 |
-| HUB | corridor-hub-1 |
+| HUB | laundry-hub-1 |
 | KU1 | bedroom-switch-3 |
 | KU2 | bath-switch-1 |
 | M1b | bedroom-bath-mirror-light-2 |

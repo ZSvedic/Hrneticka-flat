@@ -62,14 +62,15 @@ Decisions are written once, in their current state, in the file that owns them. 
 
 **Renders only on request.** A model, works, shopping or mixer change never starts Blender (a full render takes about 32 min).
 
-## Current state (2026-12-01, night)
+## Current state (2026-12-02)
 - **Model** `04-model/Hrneticka.sh3d` (one file; git keeps history). Codes and canonical names since 2026-11-30.
-- **Render set v26** (full, 2026-12-01: Paulmann Xana picture lights, Philips Wyatt bedside lights, no Bedroom floor lamp); mixer `09-mixer/light-mixer.html`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map. The v25 files in `08-renders` wait for Zel to delete.
-- **Control scheme (Zel, 2026-12-01):** room groups with one up/down pair per door (up = next brighter scene); living group = Living room + Hall + Corridor, 4 steps; other rooms 2; Terrace and Balcony groups; master "all off" + living up/down at hall-switch-2; Shelly Wall Display X2i (living-display-1); Shelly Wall Switch fronts; shutters = Shelly 2PM per motor (point 9 decided). `05-works/smart-home.md` v33.
+- **Render set v26** (full, 2026-12-01: Paulmann Xana picture lights, Philips Wyatt bedside lights, no Bedroom floor lamp); mixer `09-mixer/light-mixer.html`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map. The v25 files are deleted (Zel, 2026-12-02; git history keeps them).
+- **Control scheme (Zel, 2026-12-01):** room groups with one up/down pair per door (up = next brighter scene); living group = Living room + Hall + Corridor, 4 steps; other rooms 2; Terrace and Balcony groups; master "all off" + living up/down at hall-switch-2; Shelly Wall Display X2i (living-display-1); Shelly Wall Switch fronts; shutters = Shelly 2PM per motor (point 9 decided). `05-works/smart-home.md` v34.
+- **Hub and radios (Zel, 2026-12-02):** Home Assistant Green in the Laundry (laundry-hub-1); Matter and Wi-Fi first, Zigbee stick only a backup. Consultants: devices and Home Assistant setup; Zel's electrician: all wiring and boxes; Zel: lamps and bulbs.
 - **Brief for the smart-home consultants:** `05-works/smart-home-brief.md/.pdf` (English; switch list and plan written by `05-works/brief.py` from the model).
-- **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v33 (51 points; v33: living-display-1 box and the new switch texts; v32: a neutral in every switch box; v31: neutral rule, bedroom-socket-5 removed). 10 points wait (picture lights and their boxes, laundry-cable-end-1, corridor-hub-1, bedroom-bath-mirror-light-2).
+- **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v34 (51 points; v34: display landscape, hub in the Laundry; v33: living-display-1 box and the new switch texts; v32: a neutral in every switch box; v31: neutral rule, bedroom-socket-5 removed). 11 points wait (living-display-1 box type, picture lights and their boxes, laundry-cable-end-1, laundry-hub-1, bedroom-bath-mirror-light-2).
 - **Picture lights:** Paulmann Xana 24 V (Zel, 2026-12-01): power supply + Shelly Plus RGBW PM in a flush box next to the feeding socket; living-picture-light-1 shares the TV shelf's power supply and Shelly.
-- **Smart home:** `05-works/smart-home.md`, open points 6–14 (same numbers as `OPEN-DECISIONS.md`; 5, 8, 9 and 12 decided). Boxes are VIMAR Neve Up (Italian, about 50–80 mm deep); fronts become Shelly Wall Switch 1 / 2.
+- **Smart home:** `05-works/smart-home.md`, open points 6–14 (same numbers as `OPEN-DECISIONS.md`; 5 and 8–12 decided). Boxes are VIMAR Neve Up (Italian, about 50–80 mm deep); fronts become Shelly Wall Switch 1 / 2.
 - **Bedside lights (Bedroom):** Philips Wyatt 2× GU10, one head up, one down (Zel, 2026-12-01); bought in person at Art Rasvjeta after checking the heads.
 - **Shopping list:** `06-shopping/shopping-list.md`.
 - **Next:** send the brief to the consultants; `OPEN-DECISIONS.md`, then the drill sheet for the electrician.
@@ -82,7 +83,7 @@ Decisions are written once, in their current state, in the file that owns them. 
   3. old files, the marketing catalogue and screenshots.
 - If a conflict can't be settled by evidence, list it and ask. Never pick silently.
 - Short answers, metric units, options labelled A/B/C, steps 1/2/3.
-- **No version numbers in file names** for the model, plan and electrician files: one file each, git keeps history. Render sets keep their tag (`08-renders/*-v25*`).
+- **No version numbers in file names** for the model, plan and electrician files: one file each, git keeps history. Render sets keep their tag (`08-renders/*-v26*`).
 - **Versions inside the files** (Zel, 2026-11-30): the documents (plan PNG title, electrician .md/.pdf, `design.md`, `light-points.md`, `smart-home.md`, `shopping-list.md`, `as-built.md`, `OPEN-DECISIONS.md`) carry a line `**Version:** v26 (2026-11-30)` at the top. Each file counts on its own: +1 and today's date when its content changes. All started at v26 on 2026-11-30 (after the v25 render and electrician set).
 - **Naming (2026-11-28):** no "S15" in file names, page titles or the repo name. Internal code names (`S15Tool.java`, `s15_blender.py`) stay.
 - **Commit and push by default** when a task is finished (Zel, 2026-11-28).
