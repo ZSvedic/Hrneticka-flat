@@ -47,3 +47,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - Correction of 2026-12-01: Shelly's page gives the Wall Display X2i as H×W×D 87×178×36 mm, so it is landscape; my marker was upright. Now 17.8 wide × 8.7 high, moved a little east so it is about 10 cm clear of the thermostat and of the Canadair picture (the old "17 cm" in this journal was wrong). Box type and depth are not stated on the page: check before drilling.
 - corridor-hub-1 → laundry-hub-1 (Zel: the hub goes in the Laundry). Spot is Claude's proposal: above the shelf over the machines. SH3D loads it (723 pieces). Plan v32.
 - Next: Zel confirms the hub's spot (OPEN-DECISIONS 23).
+
+## 2026-12-02: switches corrected (Zel)
+- hall-switch-2 moved from the Hall south wall to the west wall, north of the front door (IMG_2474, read off the photo ±5); new hall-socket-2 below it; the old piece is now hall-switch-3 (Bathroom light).
+- Markers kid-button-1 and guest-button-1 removed; bedroom-button-1, -2 moved into the boxes of bedroom-socket-1, -2. SH3D loads it. Plan v33.

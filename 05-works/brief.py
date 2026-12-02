@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-02 09:51
+# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-02 12:50
 """Smart-home brief for the consultants (English).
 Reads switch, button and display positions from the model by code (never from markdown), draws a plan with one numbered marker per
 switch place, rewrites the numbered switch list between the markers <!-- switch-list --> and <!-- /switch-list --> in
@@ -19,27 +19,26 @@ root = ET.fromstring(zipfile.ZipFile(SRC).read('Home.xml')) if SRC.endswith('.sh
 
 # ---- switch places, in the order of the list. kind: scene, master, display, bed, shutter. Text: what the front does.
 SW = [
-    ('hall-switch-2', 'Hall', 'master', 'Front door: "ALL OFF" button (Shelly Wall Switch 1) + living group up/down (Wall Switch 2)'),
+    ('hall-switch-2', 'Hall', 'master', 'By the front door (handle side): "ALL OFF" button (Shelly Wall Switch 1) + living group up/down (Wall Switch 2)'),
     ('hall-switch-1', 'Hall', 'scene', 'Living group up/down (by the Bedroom door)'),
+    ('hall-switch-3', 'Hall', 'scene', 'Bathroom up/down (outside its door; now 2 rockers, the second probably the fan)'),
     ('living-switch-1', 'Living room', 'scene', 'Living group up/down + Terrace up/down (by the Hall door)'),
     ('living-display-1', 'Living room', 'display', 'NEW box: Shelly Wall Display X2i, next to living-switch-1'),
     ('living-switch-2', 'Living room', 'shutter', 'Terrace-door shutter up/down + Terrace up/down'),
     ('living-switch-3', 'Living room', 'shutter', 'Shutter up/down'),
     ('living-switch-4', 'Living room', 'shutter', 'Shutter up/down'),
     ('bedroom-switch-2', 'Bedroom', 'scene', 'Bedroom up/down (by the door)'),
-    ('bedroom-button-1', 'Bedroom', 'bed', 'Bed up/down pair (north side)'),
-    ('bedroom-button-2', 'Bedroom', 'bed', 'Bed up/down pair (south side)'),
+    ('bedroom-button-1', 'Bedroom', 'bed', 'Bed up/down pair (north side), in the existing box with the socket'),
+    ('bedroom-button-2', 'Bedroom', 'bed', 'Bed up/down pair (south side), in the existing box with the socket'),
     ('bedroom-switch-1', 'Bedroom', 'shutter', 'Window shutters up/down + Balcony up/down (by the balcony door)'),
     ('bedroom-switch-3', 'Bedroom', 'scene', 'Bedroom-bathroom up/down (outside its door)'),
     ('bedroom-bath-switch-1', 'Bedroom bathroom', 'scene', 'Bedroom-bathroom up/down + fan button (inside, by the door)'),
     ('bath-switch-1', 'Bathroom', 'scene', 'Bathroom up/down (by the basin)'),
     ('laundry-switch-1', 'Laundry', 'scene', 'Laundry up/down (by the door)'),
     ('kid-switch-1', 'Kid room', 'scene', 'Kid room up/down (by the door)'),
-    ('kid-button-1', 'Kid room', 'bed', 'Reading-light button at the bed'),
     ('kid-switch-2', 'Kid room', 'shutter', 'Terrace-door shutter up/down'),
     ('kid-switch-3', 'Kid room', 'shutter', 'Terrace-door shutter up/down'),
     ('guest-switch-2', 'Guest room', 'scene', 'Guest room up/down (by the door)'),
-    ('guest-button-1', 'Guest room', 'bed', 'Reading-light button at the sofa bed'),
     ('guest-switch-1', 'Guest room', 'shutter', 'Window shutter up/down'),
     ('laundry terrace door', 'Laundry', 'check', 'Terrace-door shutter up/down: on the electrical plan only, place to check on site (drawn at the door)'),
     ('laundry-hub-1', 'Laundry', 'hub', 'Home Assistant Green with power and network socket (exact spot to be confirmed)'),
@@ -103,7 +102,6 @@ fig.savefig(f'{DOC}-plan.png', dpi=130, bbox_inches='tight'); plt.close(fig)
 # ---- the numbered list inside the markdown
 rows = ['| # | Code | Room | Front and purpose |', '|---|---|---|---|']
 rows += [f'| {i} | {c} | {r} | {t} |' for i, (c, r, k, t) in enumerate(SW, 1)]
-rows += ['| – | (Bathroom fan) | Bathroom | Fan button: where its switch is now, to check on site |']
 md = open(f'{DOC}.md').read()
 md = re.sub(r'(<!-- switch-list -->\n).*?(<!-- /switch-list -->)', lambda m: m.group(1) + '\n'.join(rows) + '\n' + m.group(2), md, flags=re.S)
 assert rows[2] in md, 'switch list not written'
@@ -146,7 +144,7 @@ page = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Hrn
 h1{{font-size:17pt;margin:0 0 6px}} h2{{font-size:13pt;margin:16px 0 5px;break-after:avoid;border-bottom:1px solid #ccc}}
 h3{{font-size:11pt;margin:12px 0 4px;break-after:avoid}} p,li{{margin:3px 0}} img{{width:100%;break-inside:avoid}}
 table{{border-collapse:collapse;width:100%;font-size:8.6pt;margin:4px 0 8px}} th,td{{border:1px solid #aaa;padding:3px 5px;vertical-align:top;text-align:left}}
-th{{background:#eee}} tr{{break-inside:avoid}} code{{font-size:8.6pt}} a{{color:#1565c0}}
+th{{background:#eee}} tr{{break-inside:avoid}} tr:first-child,tr:nth-child(2){{break-after:avoid}} code{{font-size:8.6pt}} a{{color:#1565c0}}
 </style></head><body>{''.join(out)}</body></html>'''
 open(f'{WK}/brief.html', 'w').write(page)
 subprocess.run(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '--headless=new', '--no-pdf-header-footer',

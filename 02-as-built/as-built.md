@@ -1,6 +1,6 @@
 # Hrnetička as built: the flat today
 
-**Version:** v27 (2026-11-30)
+**Version:** v28 (2026-12-02)
 
 From Zel's site photos (`photos/<room>/`) and his word. Outranks `01-building`. Change a fact only with a new photo or Zel's word.
 
@@ -21,11 +21,12 @@ From Zel's site photos (`photos/<room>/`) and his word. Outranks `01-building`. 
 - **Dining point** (Zel measured 2026-11-30): 295 from the west wall (kitchen side), 232 from the north wall, 238 from the south wall. In the model as `living-pendant-1 – as built: dining ceiling outlet`. It is about 60 off the model's living-pendant-1 (which hangs over the table centre), over the table's north edge. Mapa III p. 56 shows the same point, with its table centred on it. Fix: open (`OPEN-DECISIONS.md`).
 - **Video intercom** (living-intercom-1): Living room south wall, 152 high, 163 from the west corner by the hall door (2026-11-26).
 - **Fuse and network boxes:** Hall south wall, west of the bathroom door (IMG_1958, IMG_2019; 2026-11-19). Board +RS2 and circuits: `05-works/smart-home.md` section 2.
-- **Switches:** no cover plates yet. Range **VIMAR Neve Up** (white rockers on black carriers, IMG_2541; hall-switch-2 looks the same, IMG_1958): Italian modular boxes (3 or 4 modules). living-switch-1 is a 4-module oval box with 4 rockers (IMG_2540, IMG_2541).
+- **Switches:** no cover plates yet. Range **VIMAR Neve Up** (white rockers on black carriers, IMG_2541; hall-switch-3 looks the same, IMG_1958): Italian modular boxes (2, 3 or 4 modules; the square ones, e.g. hall-switch-3 with 2 rockers, IMG_2475, look like 2 modules). living-switch-1 is a 4-module oval box with 4 rockers (IMG_2540, IMG_2541).
 - **Box depths** (Zel, 2026-11-30; tape in the box, read off oblique photos, ±1 cm; Zel to correct): living-switch-3 about 6 (IMG_2534), living-switch-2 about 7 (IMG_2535), living-socket-6 about 8 (IMG_2536), living-switch-1 about 5–6 (IMG_2540). All are deeper than the 40 mm assumed in `05-works/smart-home.md`. Zel: the living-switch-1 box is too small for the Shelly modules; the electrician enlarges it.
 - **Wires seen in the boxes:** blue and green-yellow next to brown in living-switch-3 (IMG_2534) and living-switch-1 (IMG_2540), so a neutral is likely there (confirm with a tester). The shutter switch living-switch-2 shows brown, black, grey and green-yellow, no blue (IMG_2535).
 - **Sockets:** VIMAR universal sockets (Schuko + Italian pins), e.g. living-socket-1, single (IMG_2537).
-- **Hall north wall (Bedroom south wall)** is drywall on metal studs: cut edge at a door jamb (IMG_2538). No socket in the Hall or Corridor (IMG_2539).
+- **Hall north wall (Bedroom south wall)** is drywall on metal studs: cut edge at a door jamb (IMG_2538). No socket in the Corridor or at the T (IMG_2539); the Hall has one by the front door (hall-socket-2, IMG_2474).
+- **Bed sides (IMG_2467, IMG_2468):** bedroom-socket-1 (north) is a 3-module box with one rocker and one Schuko socket; bedroom-socket-2 (south) looks like a 2-module box with one Schuko socket only.
 
 ## Zel's lamps and preferences
 Other decisions (Blender as the light tool, PILSKOTT lamps, picture lights, closet-light feeds) are in `07-blender/README.md`, `05-works/light-points.md` and `03-design/furnishing-notes.md`.
@@ -41,7 +42,7 @@ From photos IMG_2455–2488, scaled from door and window openings: ±15 along th
 | Living room, north wall | socket (living-socket-3) 47, 39 from the NW corner · switch (living-switch-3) 110, 28 east of the window · 2 sockets (living-socket-4, living-socket-5) 43 behind the TV unit (87 and 118 from the NE corner) · kitchen exhaust duct under the ceiling, 50 from the NW corner |
 | Living room, east wall | switch (living-switch-4) 109 and socket (living-socket-6) 35, 301 from the north wall (30 south of the window) |
 | Living room (kitchen), west wall | sockets: living-socket-7 119 (73 from the north wall), living-socket-8 58 (159), living-socket-9 57 (320, fridge) · sink water connections 48 (184) |
-| Hall | north wall: switch (hall-switch-1) 110, 10 east of the bedroom door · south wall: switch (hall-switch-2) ~100 under the distribution board |
+| Hall | north wall: switch (hall-switch-1) 110, 10 east of the bedroom door · west wall, north of the front door (handle side; Zel 2026-12-02, IMG_2474): switch (hall-switch-2) ~110, socket (hall-socket-2) ~37, both about 12 from the door opening · south wall: switch with 2 rockers (hall-switch-3) ~100 under the distribution board, outside the Bathroom door: the Bathroom light (Zel 2026-12-02) |
 | Bedroom | east wall: switch (bedroom-switch-1) 109 (14 from the north wall), sockets bedroom-socket-1 62 (50) and bedroom-socket-2 60 (263) · south wall, between door and shaft: thermostat (bedroom-thermostat-1) 140, switch (bedroom-switch-2) 110, socket (bedroom-socket-3) 30 · west wall: switch (bedroom-switch-3) 110, 13 south of the Bedroom bathroom door; double socket (bedroom-socket-4) 39, 57 south of the door |
 | Bedroom bathroom | north wall: mirror-light outlet (bedroom-bath-mirror-light-1) 200, 54 from the west wall (above the west basin) · east wall, between corner and door: switch (bedroom-bath-switch-1) and thermostat (bedroom-bath-thermostat-1) (~120–130, ±20) |
 | Bathroom | north wall, west of the door: thermostat (bath-thermostat-1) 140 · east wall: switch (bath-switch-1) ~130, 36 north of the basin centre |

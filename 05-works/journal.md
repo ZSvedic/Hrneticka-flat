@@ -100,3 +100,11 @@ History moved from `smart-home.md` (2026-11-29):
 - Also cut by Claude for the same reason: the glossary, the "detached mode" and neutral explanations, the long control legend, the line about open items; the hub and hall-switch-2 lines shortened.
 - smart-home v35, electrician **v35** (fan text only; 51 points, 11 wait).
 - Next: send the brief; OPEN-DECISIONS 23.
+
+## 2026-12-02: brief v36, switch corrections (Zel)
+- **hall-switch-2** was drawn under the distribution board; it is by the front door, handle side (Zel; IMG_2474 and Mapa III p. 56 agree). The switch under the board is the Bathroom light (Zel): new code **hall-switch-3**. Its photo shows 2 rockers; the second is probably the fan (Claude's guess, to check). Claude's reading: it becomes a Bathroom up/down pair, like bedroom-switch-3.
+- hall-switch-2 has a socket straight below (hall-socket-2, F17 on the plan), so its phase and neutral come from there, not from the board.
+- kid-button-1 and guest-button-1 removed (Zel: small rooms). They were left over from the November plan.
+- bedroom-button-1, -2: in the existing socket boxes (Zel). IMG_2467: the north box is 3 modules (rocker + Schuko), the south box looks like 2 modules (Schuko only): to check. Open: an up/down front next to a Schuko in one box (item 21).
+- Zel's own edits in the brief kept (title, "Claude proposal"); "check the fit" removed.
+- smart-home v36, light-points and design +1, electrician **v36** (50 points, 11 wait), shopping v35.

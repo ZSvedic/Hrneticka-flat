@@ -1,6 +1,6 @@
-# Hrnetička flat: smart-home brief for an offer
+# Hrnetička flat: smart-home brief
 
-**Version:** v35 (2026-12-02)
+**Version:** v36 (2026-12-02)
 
 ## 1 What Zel wants
 
@@ -17,7 +17,7 @@
 | Living (Living room with kitchen and dining, Hall, Corridor) | living-switch-1, hall-switch-1, hall-switch-2 | Ambient → Dining → Kitchen → Full |
 | Bedroom | bedroom-switch-2; bed pairs bedroom-button-1, -2 | Ambient → Full |
 | Bedroom bathroom | bedroom-switch-3 (outside the door), bedroom-bath-switch-1 (inside, + fan button) | Mirrors → + ceiling |
-| Bathroom | bath-switch-1 (by the basin) | Mirror → + ceiling |
+| Bathroom | hall-switch-3 (outside the door), bath-switch-1 (by the basin) | Mirror → + ceiling |
 | Laundry | laundry-switch-1 | Wall light → + spots |
 | Kid room | kid-switch-1 | Ambient → + ceiling lamps |
 | Guest room | guest-switch-2 | Ambient → + ceiling lamp |
@@ -30,42 +30,40 @@
 3. **Kitchen:** kitchen bar at 100 % + the ceiling lamp by the kitchen.
 4. **Full:** + the other ceiling lamps and the Hall and Corridor spots; every light of the group at 100 %.
 
-**Bed pairs in the Bedroom:** up 1× = own bedside light, 2× = Bedroom ambient; down 1× = own bedside light off, 2× = the whole Bedroom off. In the Kid room and Guest room the bed has one button for its reading light.
+**Bed pairs in the Bedroom:** up 1× = own bedside light, 2× = Bedroom ambient; down 1× = own bedside light off, 2× = the whole Bedroom off.
 
 ## 3 Switch places
 
 ![Switch places](smart-home-brief-plan.png)
 
-New boxes: living-display-1 and the four bed switches; hall-switch-2 may need a bigger box. The hub point is new too (exact spot to be confirmed). All other places exist.
+New boxes: living-display-1 and laundry-hub-1 (exact spot to be confirmed). All other places exist; the bed switches go in the existing socket boxes.
 
 <!-- switch-list -->
 | # | Code | Room | Front and purpose |
 |---|---|---|---|
-| 1 | hall-switch-2 | Hall | Front door: "ALL OFF" button (Shelly Wall Switch 1) + living group up/down (Wall Switch 2) |
+| 1 | hall-switch-2 | Hall | By the front door (handle side): "ALL OFF" button (Shelly Wall Switch 1) + living group up/down (Wall Switch 2) |
 | 2 | hall-switch-1 | Hall | Living group up/down (by the Bedroom door) |
-| 3 | living-switch-1 | Living room | Living group up/down + Terrace up/down (by the Hall door) |
-| 4 | living-display-1 | Living room | NEW box: Shelly Wall Display X2i, next to living-switch-1 |
-| 5 | living-switch-2 | Living room | Terrace-door shutter up/down + Terrace up/down |
-| 6 | living-switch-3 | Living room | Shutter up/down |
-| 7 | living-switch-4 | Living room | Shutter up/down |
-| 8 | bedroom-switch-2 | Bedroom | Bedroom up/down (by the door) |
-| 9 | bedroom-button-1 | Bedroom | Bed up/down pair (north side) |
-| 10 | bedroom-button-2 | Bedroom | Bed up/down pair (south side) |
-| 11 | bedroom-switch-1 | Bedroom | Window shutters up/down + Balcony up/down (by the balcony door) |
-| 12 | bedroom-switch-3 | Bedroom | Bedroom-bathroom up/down (outside its door) |
-| 13 | bedroom-bath-switch-1 | Bedroom bathroom | Bedroom-bathroom up/down + fan button (inside, by the door) |
-| 14 | bath-switch-1 | Bathroom | Bathroom up/down (by the basin) |
-| 15 | laundry-switch-1 | Laundry | Laundry up/down (by the door) |
-| 16 | kid-switch-1 | Kid room | Kid room up/down (by the door) |
-| 17 | kid-button-1 | Kid room | Reading-light button at the bed |
+| 3 | hall-switch-3 | Hall | Bathroom up/down (outside its door; now 2 rockers, the second probably the fan) |
+| 4 | living-switch-1 | Living room | Living group up/down + Terrace up/down (by the Hall door) |
+| 5 | living-display-1 | Living room | NEW box: Shelly Wall Display X2i, next to living-switch-1 |
+| 6 | living-switch-2 | Living room | Terrace-door shutter up/down + Terrace up/down |
+| 7 | living-switch-3 | Living room | Shutter up/down |
+| 8 | living-switch-4 | Living room | Shutter up/down |
+| 9 | bedroom-switch-2 | Bedroom | Bedroom up/down (by the door) |
+| 10 | bedroom-button-1 | Bedroom | Bed up/down pair (north side), in the existing box with the socket |
+| 11 | bedroom-button-2 | Bedroom | Bed up/down pair (south side), in the existing box with the socket |
+| 12 | bedroom-switch-1 | Bedroom | Window shutters up/down + Balcony up/down (by the balcony door) |
+| 13 | bedroom-switch-3 | Bedroom | Bedroom-bathroom up/down (outside its door) |
+| 14 | bedroom-bath-switch-1 | Bedroom bathroom | Bedroom-bathroom up/down + fan button (inside, by the door) |
+| 15 | bath-switch-1 | Bathroom | Bathroom up/down (by the basin) |
+| 16 | laundry-switch-1 | Laundry | Laundry up/down (by the door) |
+| 17 | kid-switch-1 | Kid room | Kid room up/down (by the door) |
 | 18 | kid-switch-2 | Kid room | Terrace-door shutter up/down |
 | 19 | kid-switch-3 | Kid room | Terrace-door shutter up/down |
 | 20 | guest-switch-2 | Guest room | Guest room up/down (by the door) |
-| 21 | guest-button-1 | Guest room | Reading-light button at the sofa bed |
-| 22 | guest-switch-1 | Guest room | Window shutter up/down |
-| 23 | laundry terrace door | Laundry | Terrace-door shutter up/down: on the electrical plan only, place to check on site (drawn at the door) |
-| 24 | laundry-hub-1 | Laundry | Home Assistant Green with power and network socket (exact spot to be confirmed) |
-| – | (Bathroom fan) | Bathroom | Fan button: where its switch is now, to check on site |
+| 21 | guest-switch-1 | Guest room | Window shutter up/down |
+| 22 | laundry terrace door | Laundry | Terrace-door shutter up/down: on the electrical plan only, place to check on site (drawn at the door) |
+| 23 | laundry-hub-1 | Laundry | Home Assistant Green with power and network socket (exact spot to be confirmed) |
 <!-- /switch-list -->
 
 ## 4 Lights per room group
@@ -107,9 +105,9 @@ New boxes: living-display-1 and the four bed switches; hall-switch-2 may need a 
 |---|---|---|---|
 | bedroom-bath-mirror-light-1, -2 | 2 mirrors with an LED edge (power for the second one: still open) | Shelly 2PM Gen4, channel 1 (bedroom-switch-3) | 1–2 |
 | bedroom-bath-ceiling-light-1 | ceiling lamp | same Shelly, channel 2 | 2 |
-| bath-mirror-light-1 | mirror with an LED edge | Shelly 2PM Gen4, channel 1 (bath-switch-1) | 1–2 |
+| bath-mirror-light-1 | mirror with an LED edge | Shelly 2PM Gen4, channel 1 (bath-switch-1 or hall-switch-3) | 1–2 |
 | bath-ceiling-light-1 | ceiling lamp | same Shelly, channel 2 | 2 |
-| 2 fans | existing | Shelly 1PM Mini Gen4 each, off X minutes after the bathroom is empty (presence sensor); fan button in bedroom-bath-switch-1; the Bathroom fan's switch: check on site | – |
+| 2 fans | existing | Shelly 1PM Mini Gen4 each, off X minutes after the bathroom is empty (presence sensor); fan buttons: bedroom-bath-switch-1 and probably hall-switch-3 (2 rockers today; check on site) | – |
 
 ### Laundry
 | Light | What | Control | Steps |
@@ -121,29 +119,29 @@ New boxes: living-display-1 and the four bed switches; hall-switch-2 may need a 
 ### Kid room and Guest room
 | Light | What | Control | Steps |
 |---|---|---|---|
-| kid-wall-light-1, guest-wall-light-1 | reading lights at the beds | Dimmer each; own button at the bed | 1–2 |
+| kid-wall-light-1, guest-wall-light-1 | reading lights at the beds | Dimmer each | 1–2 |
 | kid-wall-light-2, -3; guest-wall-light-2 | up/down wall lights | Dimmer each | 1–2 |
 | kid-led-strip-1 | LED on top of the wardrobe | 24 V | 1–2 |
 | kid-ceiling-light-1, -2; guest-ceiling-light-1 | ceiling lamps | Matter | 2 |
 
 ## 5 Switches, modules, hub
 
-- **Fronts (Zel's choice):** Shelly Wall Switch 2 (up/down) and 1 (one button). The boxes are Italian (VIMAR Neve Up, 3–4 modules), about 50–80 mm deep (measured in the Living room). Please check the fit, or propose another switch.
+- **Fronts (Zel's choice):** Shelly Wall Switch 2 (up/down) and 1 (one button). The boxes are Italian (VIMAR Neve Up, 2–4 modules), about 50–80 mm deep (measured in the Living room).
 - **Our module per box:** [smart-home.md](smart-home.md) section 4. Every switch box gets a neutral wire.
-- **hall-switch-2** (under the distribution board) is now one end of a two-way pair with hall-switch-1; which lights it cuts must be checked on site.
+- **hall-switch-2** (by the front door) is now one end of a two-way pair with hall-switch-1; which lights it cuts must be checked on site.
 - **Hub:** Home Assistant Green in the Laundry, network cable from the weak-current (HD) box in the Hall.
 - **Shutters:** about 14 motors at 8 switch places (count on site); one Shelly 2PM Gen4 per motor, no new motors.
 
-## 6 Devices (our proposal)
+## 6 Devices (Claude proposal)
 
 | Device | Qty | For |
 |---|---|---|
 | Home Assistant Green | 1 | hub, Laundry |
 | Home Assistant Connect ZBT-2 | 1 | Zigbee stick, backup only |
 | Shelly Wall Display X2i | 1 | living-display-1 |
-| Shelly Wall Switch 2 | 23 | 15 scene pairs + 8 shutter pairs |
-| Shelly Wall Switch 1 | 5 | "all off", 2 fan buttons, 2 reading-light buttons |
-| Shelly i4 Gen4 | 8 | switches that only send signals |
+| Shelly Wall Switch 2 | 24 | 16 scene pairs + 8 shutter pairs |
+| Shelly Wall Switch 1 | 3 | "all off", 2 fan buttons |
+| Shelly i4 Gen4 | 9 | switches that only send signals |
 | Shelly 2PM Gen4 | 2 + about 14 | bathroom lights; one per shutter motor |
 | Shelly Dimmer Gen4 | 12 | 9 wall lights, 2 spot circuits, Terrace lamps |
 | Shelly Plus RGBW PM (Wi-Fi) | 9 | 24 V lights: 4 for picture lights and the TV shelf, 5 for the other LED strips |

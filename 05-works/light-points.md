@@ -1,6 +1,6 @@
 # Hrnetička light points
 
-**Version:** v32 (2026-12-01)
+**Version:** v33 (2026-12-02)
 
 **Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
@@ -50,7 +50,7 @@
 | bedroom-bath-mirror-light-1 | west mirror on the existing mirror outlet | mirror 70×70 with LED border, about 1,000 lm, 2700 K | Bedroom-bathroom group, from step 1 / ambient | decided | |
 | bedroom-bath-mirror-light-2 | east mirror | as -1 | Bedroom-bathroom group, from step 1 / ambient | **waits: open point 14** | how the feed gets there (`smart-home.md`) |
 | **Bathroom** | | | | | |
-| bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | Bathroom group (bath-switch-1), step 2 / ceiling | decided | |
+| bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | Bathroom group (hall-switch-3, bath-switch-1), step 2 / ceiling | decided | |
 | bath-mirror-light-1 | mirror over the basin | mirror 70×70 with LED border, about 1,000 lm, 2700 K | Bathroom group, from step 1 / ambient | decided | |
 | **Laundry** | | | | | |
 | laundry-spot-1 … -6 | ceiling spots (as built) | GU10, as hall | Laundry group (laundry-switch-1), step 2 / ceiling | decided | |
@@ -58,13 +58,13 @@
 | laundry-cable-end-1 | feed for the closet interior light, on when the door opens | – | own door switch; master "all off" | **waits: carpenter** | inside the planned closets |
 | **Kid room (Sara, 17)** | | | | | |
 | kid-ceiling-light-1, -2 | ceiling lamps (as built) | smart ceiling lamp | Kid-room group (kid-switch-1), step 2 / ceiling | decided | |
-| kid-wall-light-1 | reading light above the pillow at the bed's south end | shielded | Kid-room group, from step 1; own button kid-button-1 / ambient | decided | reads for the bed and the corner chair |
+| kid-wall-light-1 | reading light above the pillow at the bed's south end | shielded | Kid-room group, from step 1 / ambient | decided | reads for the bed and the corner chair |
 | kid-wall-light-2, -3 | desk lights left (north) and right (south) of the desk | up/down (white) | Kid-room group, from step 1 / ambient | decided | pinboard between them |
 | kid-led-strip-1 | up-light on the wardrobe top behind a raised 5 cm lip on the front edge, lights the north wall | LED bar 150, 300 lm/m | Kid-room group, from step 1 / ambient | decided | |
 | **Guest room** | | | | | |
 | guest-ceiling-light-1 | ceiling lamp (as built) | smart ceiling lamp | Guest-room group (guest-switch-2), step 2 / ceiling | decided | |
 | guest-wall-light-2 | east wall, halfway between the open door leaf and the desk | up/down | Guest-room group, from step 1 / ambient | decided | no light south of the desk (old 14 removed) |
-| guest-wall-light-1 | reading light over the sofa bed, straight across from guest-wall-light-2 | shielded | Guest-room group, from step 1; own button guest-button-1 / ambient | decided | |
+| guest-wall-light-1 | reading light over the sofa bed, straight across from guest-wall-light-2 | shielded | Guest-room group, from step 1 / ambient | decided | |
 | guest-table-lamp-1 | lamp in the model | – | render: ambient | model only | not in any plan; check what it is |
 | **Terrace, Balcony** | | | | | |
 | terrace-wall-light-1, -2 | facade lamps (installed) | smart bulbs or one module | Terrace group (up/down at living-switch-1 and living-switch-2) | decided | |
@@ -72,7 +72,7 @@
 
 ## Sockets for lamps
 - living-floor-lamp-1, -2 and living-table-lamp-1 use existing sockets. bedroom-floor-lamp-1 and its socket bedroom-socket-5 are removed (2026-12-01).
-- Night lights: living-socket-1 becomes a double socket; new double socket hall-socket-1 (there was no socket in the Hall or Corridor).
+- Night lights: living-socket-1 becomes a double socket; new double socket hall-socket-1 (the only other socket in the Hall is hall-socket-2 by the front door).
 - No socket is switched: the PILSKOTT lamps are smart and need constant power.
 
 ## Open
