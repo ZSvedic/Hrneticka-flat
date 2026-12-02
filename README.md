@@ -6,7 +6,7 @@ Where should the wall lights go before the electrician drills? This project rend
 
 The page has the comparison sheets, the lux table and an interactive light mixer with three light groups (ambient, ceiling, day) in every view. It works on a phone too.
 
-![Living room from the sofa corner in the four scenes](08-renders/compare-v25_19-living-from-sofa-corner.jpg)
+![Living room from the sofa corner in the four scenes](08-renders/compare-v26_19-living-from-sofa-corner.jpg)
 
 ## What is in here
 
@@ -21,7 +21,7 @@ The repo is split into modules by project phase (2026-11-29). Each folder has it
 | `05-works/` | Planned installation work: light points, smart-home decisions, and the files for the electrician in Croatian (`Hrneticka-elektricar.md` and `.pdf`) |
 | `06-shopping/` | Shopping list for fixtures, switches and smart-home devices |
 | `07-blender/` | The Blender pipeline: lamp data, cameras, scene builder, incremental renders |
-| `08-renders/` | Current results (render set v25): 20 comparison sheets, lux maps, lux table, the light mixer's data |
+| `08-renders/` | Current results (render set v26): 20 comparison sheets, lux maps, lux table, the light mixer's data |
 | `09-mixer/` | The light mixer (`light-mixer.html`) and the site index generator |
 | `AGENTS.md`, `journal-archive.md` | Working rules and the work journal up to 2026-11-29; the project was built with Claude |
 

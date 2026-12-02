@@ -1,6 +1,6 @@
 # 08-renders: render results
 
-Output only. Everything here is written by `07-blender/mix.py`; don't edit it by hand. The current render set is **v26** (full render, 2026-12-01); the v25 files wait for Zel's OK to be deleted. The model `04-model/Hrneticka.sh3d` may be newer than the set; a new set is made only when Zel asks. Raw renders (`.npy`) live in the git-ignored `render/blender/out/`.
+Output only. Everything here is written by `07-blender/mix.py`; don't edit it by hand. The current render set is **v26** (full render, 2026-12-01). The model `04-model/Hrneticka.sh3d` may be newer than the set; a new set is made only when Zel asks. Raw renders (`.npy`) live in the git-ignored `render/blender/out/`.
 
 | File | What |
 |---|---|

@@ -5,7 +5,7 @@ What gets drilled, chased, wired and made smart: new wall-light points, feeds fr
 | File | What |
 |---|---|
 | `light-points.md` | Every light by code: what it is, product, control and group, decided or waiting |
-| `smart-home.md` | Smart-home decisions (Zel, 2026-11-29), known facts, open points 5–14, 5 and 12 decided (numbered as in `OPEN-DECISIONS.md`), circuits, switches and modules, per-room scenes, device list |
+| `smart-home.md` | Smart-home decisions (Zel, 2026-11-29), known facts, open points 5–14, 5 and 8–12 decided (numbered as in `OPEN-DECISIONS.md`), circuits, switches and modules, per-room scenes, device list |
 | `smart-home-brief.md` / `.pdf` | **For the smart-home consultants** (English): the control idea, room groups and their up/down steps, the numbered switch places with a plan (`smart-home-brief-plan.png`), lights per group, modules, devices, what we ask. The switch list and the plan are written by `brief.py` from the model; the rest is written by hand from `smart-home.md` |
 | `brief.py` | Writes the brief's switch list, plan PNG and PDF: `<venv>/bin/python 05-works/brief.py 04-model/Hrneticka.sh3d` (headless Chrome) |
 | `old-codes.md` | Old labels (1–21, A16, D, M1b, DA, TB1 …) → codes, for printouts v22–v25 |
@@ -17,7 +17,7 @@ What gets drilled, chased, wired and made smart: new wall-light points, feeds fr
 ## Electrician files
 From the repo root: `<venv>/bin/python 05-works/electrician.py 04-model/Hrneticka.sh3d <version>` (reads the .sh3d itself, so an unsaved-to-git change is included). Needs headless Chrome and `pdfunite`. In-between files go to `render/electrician/` (ignored). Raise the version by one each time the list changes (v26 → v27); file names stay the same.
 
-- Points that wait print as "NE BUŠITI" (don't drill) until their open point is settled: the picture lights (living-picture-light-1, -2, -3, hall-picture-light-1), laundry-cable-end-1 (carpenter), corridor-hub-1 (open point 11), bedroom-bath-mirror-light-2 (open point 14).
+- Points that wait print as "NE BUŠITI" (don't drill) until their open point is settled: living-display-1 (box type), the picture lights (living-picture-light-1, -2, -3, hall-picture-light-1), laundry-cable-end-1 (carpenter), laundry-hub-1 (exact spot), bedroom-bath-mirror-light-2 (open point 14).
 - Walls marked "provjeriti" stay so until Zel confirms the material.
 - Distances are along the wall to the nearest corner or opening edge, computed from the model.
 

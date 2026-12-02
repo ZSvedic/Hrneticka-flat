@@ -36,7 +36,7 @@ For old printouts and files (electrician lists v22–v25, renders, journals): ea
 | M1b | bedroom-bath-mirror-light-2 |
 | M2 | bath-mirror-light-1 |
 | T | laundry-cable-end-1 |
-| HUB | corridor-hub-1 |
+| HUB | corridor-hub-1: removed (2026-12-02), now laundry-hub-1 |
 | DA | living-switch-1 |
 | DB | bedroom-switch-2 |
 | DC | kid-switch-1 |

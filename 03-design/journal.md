@@ -30,3 +30,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-01 (evening): Bedroom without floor lamp, wall-mounted nightstands (Zel)
 - design.md v31: bedroom-floor-lamp-1 (SE corner) removed, with its socket bedroom-socket-5. The nightstands become wall-mounted, black, 45×35: a drawer box, an open gap and a top shelf at 55 cm, just below the bedside sockets, like Zel's photo `06-shopping/images/Zidni nocni ormaric.jpeg`. Size and colour: Zel chose 45×35, black.
+
+## 2026-12-02: hub in the Laundry (Zel)
+- design.md v32: the hub moves from the Corridor niche to the Laundry, with a water leak sensor; OD 11 settled.

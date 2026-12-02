@@ -2,7 +2,7 @@
 
 The one list of what waits for Zel. Each line points to the file with the details and options. Updated at the end of every session: add new items, and remove settled ones (the decision goes into that module's file and journal).
 
-**Version:** v33 (2026-12-01)
+**Version:** v34 (2026-12-02)
 
 ## Design
 | # | Decision | Options | Details |
@@ -18,11 +18,10 @@ The one list of what waits for Zel. Each line points to the file with the detail
 |---|---|
 | 6 | Constant power to smart lights at each switch position |
 | 7 | Master-switch wiring (cuts the ceiling circuits?); the box under the board must take two switches ("all off" + living up/down) |
-| 10 | Radios: ZBT-2 dongles or DIRIGERA as the bridge (IKEA is now Matter over Thread) |
-| 11 | Hub place (corridor-hub-1): A niche, B HD box, C other wall |
 | 13 | Remotes if no module fits: A RODRET (AAA) · B kinetic · C keep looking |
 | 21 | Shelly Wall Switch 1 / 2 in the Italian VIMAR boxes: fits, needs an adapter or frame, or another switch (one sample; the consultants check too) |
-| 22 | Presence sensor model (one per room) and how the AC and TV join "all off": the consultants propose |
+| 22 | Presence sensor model (one per room), the TV model (Samsung or LG); does the Daikin heat pump join "all off"? Decided later (Zel, 2026-12-02) |
+| 23 | Exact spot and circuit of laundry-hub-1: proposed above the shelf over the machines, on the washing machine's circuit (F18) |
 | 14 | Feed for the second Bedroom bathroom mirror (bedroom-bath-mirror-light-2): A chase · B low-voltage cable · C one wide mirror |
 
 ## Site checks and samples (Zel)
@@ -34,6 +33,6 @@ The one list of what waits for Zel. Each line points to the file with the detail
 | 18 | The exact name of the "Prigine Rasvjeta" shop |
 
 ## Waiting on the above
-- **Smart-home consultants:** send them the brief `05-works/smart-home-brief.pdf` (v33; link on the site). Their offer may settle 7, 10, 11, 13, 21, 22.
-- **Electrician (v33: new box living-display-1 for the wall display, new fronts and texts after the control scheme, bedroom-bath-switch-1 added, 51 points; v32: a neutral in every switch box, source per box; v31: neutral rule, bedroom-socket-5 removed, 49 points; v30: bedside lights are Philips Wyatt; v29: picture lights are Paulmann Xana, 24 V, with three new "24 V boxes" next to their sockets):** 10 points marked "don't drill": living-picture-light-1, -2, -3 and hall-picture-light-1 and the three 24 V boxes (item 3), laundry-cable-end-1 (carpenter), corridor-hub-1 (item 11), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
-- **Shopping list (v32, about 4,110 €):** sections 2, 3 and 7 wait on items 1–17 and 21; section 8 (Paulmann Xana) waits on item 3 and the sample (item 16).
+- **Smart-home consultants:** send them the brief `05-works/smart-home-brief.pdf` (v34; link on the site). Their offer may settle 7, 13, 21, 22.
+- **Electrician (v34: display landscape, hub in the Laundry; v33: new box living-display-1 for the wall display, new fronts and texts after the control scheme, bedroom-bath-switch-1 added, 51 points; v32: a neutral in every switch box, source per box; v31: neutral rule, bedroom-socket-5 removed, 49 points; v30: bedside lights are Philips Wyatt; v29: picture lights are Paulmann Xana, 24 V, with three new "24 V boxes" next to their sockets):** 11 points marked "don't drill": living-display-1 (box type and depth of the Wall Display X2i to confirm), living-picture-light-1, -2, -3 and hall-picture-light-1 and the three 24 V boxes (item 3), laundry-cable-end-1 (carpenter), laundry-hub-1 (item 23), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
+- **Shopping list (v33, about 4,230 €):** sections 2, 3 and 7 wait on items 1–17 and 21; section 8 (Paulmann Xana) waits on item 3 and the sample (item 16).

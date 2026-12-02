@@ -85,3 +85,11 @@ History moved from `smart-home.md` (2026-11-29):
 - New `smart-home-brief.md/.pdf` + `brief.py` (plan with 22 numbered switch places from the model).
 - Review by a consultant-role agent: the switch list was empty (marker regex in `brief.py` needed a blank line; fixed, now asserted); Wall Switch 2 23 not 24; 4 Shelly RGBW + 3 power supplies; presence sensors: Hall and Corridor share one; the "Hall + Corridor" plan label moved out of the Bathroom. Its other points (scope of the offer, shutter grouping, terrace dimmer place, AC/TV details, shorter tables) wait for Zel.
 - Next: send the brief link; Zel's site checks (Shelly Wall Switch sample in a VIMAR box, the Balcony lantern feed, the Bathroom fan switch).
+
+## 2026-12-02: Zel's answers to the review of the brief
+- Scope: consultants offer the devices and the Home Assistant setup; Zel's electrician does all wiring and boxes; Zel buys lamps and bulbs. Claude's reading: strips, their power supplies and picture lights count as lamps; the Shelly modules are in the offer.
+- Bedroom shutters move together (one pair). "All off" keeps the AC (2 Daikin) and TV; TV model and the Daikin heat pump later. Up at the last step does nothing; hold up/down = brighter/darker. Brief shortened; night lights stay listed.
+- Point 10 decided: Matter and Wi-Fi first, Zigbee only backup; so the strips go from Zigbee controllers to Wi-Fi (proposal Shelly Plus RGBW PM). Point 11 decided: hub in the Laundry (laundry-hub-1), plus a water leak sensor there.
+- smart-home v34, brief v34 (24 numbered places: the 8th shutter at the Laundry door and the hub added), electrician **v34** (51 points, 11 wait: living-display-1 too, until its box type is confirmed). The stamps in `brief.py` and `electrician.py` of 2026-12-01 23:30–00:30 were wrong (written about 19:20–19:45); now real.
+- Not verified: whether Shelly Wall Switch 1/2 fits the VIMAR boxes (shelly.com refused the page); box type for the X2i.
+- Next: send the brief; OPEN-DECISIONS 23.

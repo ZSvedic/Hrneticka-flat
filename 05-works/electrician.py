@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-12-01 23:30
+# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-12-02 09:51
 """Files for the electrician, in Croatian: the outlet list (Markdown + printable HTML for a PDF) and a schematic (plan with every
 new outlet and a proposed cable route, plus one elevation per wall with new points).
 Every point is an item CODE (AGENTS.md). Its position comes from the model, never from here: a new outlet or box is an invisible
@@ -22,7 +22,7 @@ WK = os.path.abspath('render/electrician'); os.makedirs(WK, exist_ok=True); DOC 
 root = ET.fromstring(zipfile.ZipFile(SRC).read('Home.xml')) if SRC.endswith('.sh3d') else ET.parse(SRC).getroot()  # read the .sh3d itself: never a stale copy
 CEIL = 280
 TODAY = datetime.date.today().isoformat(); VTXT = f'v{VER} ({TODAY})'
-CHANGES = 'nova kutija living-display-1 (zaslon Shelly Wall Display X2i uz living-switch-1); novi raspored tipki (Zel 2026-12-01): tipke Shelly Wall Switch, grupe soba, terasa na living-switch-1 i -2, balkon na bedroom-switch-1, par tipki gore/dolje uz krevet u spavaćoj sobi, glavni prekidač = dva prekidača, rolete samo modul (bez novih motora), pametni ventilatori kupaonica; bedroom-bath-switch-1 dodan; ostala mjesta i visine isti kao u v32'
+CHANGES = 'zaslon living-display-1 je vodoravan (178 mm širok, 87 mm visok) i malo pomaknut; mjesto Home Assistant Green je praonica (laundry-hub-1 umjesto corridor-hub-1); LED trake Wi-Fi/Matter; ostala mjesta i visine isti kao u v33'
 
 # ---- rooms: walls for the distance references. Main rooms come from the model's room outlines; the hall is split into its
 # parts (entrance, wardrobe niche, corridor, shelf niche) and the guest room's door wall and east wall are separate pieces.
@@ -91,7 +91,7 @@ CIRC = {  # socket code: (circuit, Croatian description)
     'kid-socket-2': ('F16', 'utičnica, sjeverni zid dječje sobe'), 'kid-socket-1': ('F16', 'utičnica uz vrata, zapadni zid dječje sobe'),
     'kid-socket-3': ('F16', 'dvostruka utičnica ispod stola, istočni zid dječje sobe'),
     'guest-socket-3': ('F16', 'utičnica, zapadni zid gostinjske sobe (sjeverni kraj)'), 'guest-socket-1': ('F16', 'dvostruka utičnica ispod stola, istočni zid gostinjske sobe'),
-    'guest-socket-2': ('F16', 'utičnica uz vrata gostinjske sobe (zapadno od vrata)'), 'laundry-socket-2': ('F18', 'utičnica perilice/sušilice, sjeverni zid praonice'),
+    'guest-socket-2': ('F16', 'utičnica uz vrata gostinjske sobe (zapadno od vrata)'), 'laundry-socket-1': ('F18', 'utičnica perilice/sušilice, sjeverni zid praonice (zapadna)'), 'laundry-socket-2': ('F18', 'utičnica perilice/sušilice, sjeverni zid praonice'),
     'hall-socket-1': ('F17', 'nova dvostruka utičnica hodnika (iz bedroom-socket-3)')}
 SOCK = {k: POS[k] + v for k, v in CIRC.items()}   # code: (x, y, height, circuit, description)
 # 24 V sources for the picture lights (Zel 2026-12-01): a flush box with the power supply and a Shelly Plus RGBW PM, or the TV shelf
@@ -106,7 +106,7 @@ SRC_POINTS = [
     ('bedroom-wall-light-1', '1', 'bedroom', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'bedroom-socket-4', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu', 'ok', 'sjeverno od vrata kupaonice uz spavaću sobu; kabel u šupljini GK zida, iznad vrata kupaonice, od utičnice iza ormara'),
     ('bedroom-wall-light-2', '2', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje)', 'GK', 'bedroom-socket-1', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo bedroom-button-1', 'ok', 'sjeverna strana kreveta, ravno iznad utičnice'),
     ('bedroom-wall-light-3', '3', 'bedroom', 'izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje)', 'GK', 'bedroom-socket-2', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo bedroom-button-2', 'ok', 'južna strana kreveta, ravno iznad utičnice'),
-    ('bedroom-led-strip-1', '20', 'bedroom', 'napajanje LED trake i mjesto za driver (traka 160 cm na vrhu ormara, iza ruba)', '?', 'bedroom-socket-4', 'pametni LED driver (Zigbee/Matter)', 'ok', 'iznad ormara (vrh ormara 236); izvod skriven iza ruba'),
+    ('bedroom-led-strip-1', '20', 'bedroom', 'napajanje LED trake i mjesto za driver (traka 160 cm na vrhu ormara, iza ruba)', '?', 'bedroom-socket-4', 'pametni LED driver (Wi-Fi/Matter)', 'ok', 'iznad ormara (vrh ormara 236); izvod skriven iza ruba'),
     ('living-picture-light-1', '5', 'living', 'izvod 24 V za svjetiljku za sliku Paulmann Xana 35 (nosač oko 25 cm), iznad slike bicikla', 'AB', 'living-led-strip-1', 'Shelly Plus RGBW PM iza TV police (izlaz 3)', 'wait', 'kabel 24 V od mjesta za napajanje iza TV police (living-led-strip-1); trasa na licu mjesta (smije kroz kutiju rolete, kabel pričvrstiti dalje od rolete); visina ovisi o stvarnoj veličini slike'),
     ('living-led-strip-1', '7a', 'living', 'mjesto za napajanje 24 V 60 W i Shelly Plus RGBW PM iza ruba TV police: LED traka, LED točke living-shelf-light-1 i -2 ispod police, kabel 24 V do living-picture-light-1', 'AB', 'living-socket-4', 'Shelly Plus RGBW PM (izlaz 1 traka, 2 LED točke, 3 living-picture-light-1)', 'ok', 'točna visina prema polici (vrh police 189); izvod skriven iza ruba police'),
     ('living-picture-light-2', '8', 'living', 'izvod 24 V za 2 svjetiljke za sliku Paulmann Xana jedna do druge (70 cm, nosači oko 25 cm)', 'AB', 'living-picture-light-2 (kutija 24 V)', 'Shelly Plus RGBW PM u kutiji 24 V', 'wait', 'slika još nije odabrana; od izvoda tanki kanal na zidu do oba nosača (±18 cm)'),
@@ -115,7 +115,7 @@ SRC_POINTS = [
     ('living-picture-light-3 (kutija 24 V)', '–', 'living', 'podžbukna kutija s bijelim poklopcem oko 16×10×7 cm: napajanje 24 V 20 W (Mean Well LPV-20-24) + Shelly Plus RGBW PM', 'GK', 'living-socket-1', 'Shelly Plus RGBW PM (Wi-Fi)', 'wait', 'istočno od utičnice (prema slici), ista visina; kabel 24 V kroz šupljinu GK zida do living-picture-light-3'),
     ('living-led-strip-2', 'K', 'living', 'napajanje LED letvi ispod gornjih kuhinjskih elemenata i mjesto za driver', 'GK', 'living-socket-7', 'pametni LED driver', 'ok', 'unutar gornjeg elementa (dno elementa 150), ravno iznad utičnice'),
     ('living-switch-1', 'DA', 'living', '2 para tipki gore/dolje (Shelly Wall Switch 2): dnevni boravak + hodnik, terasa; modul Shelly i4 Gen4; kutiju povećati', 'GK', 'F1 rasvjeta', 'grupa dnevni boravak/hodnik i grupa terasa (izlazi premošteni, stalni napon; otvorena točka 6)', 'ok', 'postojeća kutija uz vrata hodnika (VIMAR Neve Up, 4 modula) je premala za modul: zamijeniti većom kutijom za gips-karton; plava žica vidljiva (IMG_2540), nulvodič provjeriti ispitivačem'),
-    ('living-display-1', '–', 'living', 'NOVA podžbukna kutija za zaslon Shelly Wall Display X2i (87×178 mm, uspravno; standardna okrugla kutija za prekidač)', 'GK', 'living-socket-1', 'Shelly Wall Display X2i (Wi-Fi), napajanje 230 V', 'ok', 'istočno od stupca portafon / termostat / prekidač / utičnica, sredina na visini termostata; 17 cm zapadno od slike Canadair; 230 V iz utičnice living-socket-1 ispod, kroz šupljinu GK zida'),
+    ('living-display-1', '–', 'living', 'NOVA kutija u zidu za zaslon Shelly Wall Display X2i (178 mm širok, 87 mm visok, dubina s napajanjem 36 mm)', 'GK', 'living-socket-1', 'Shelly Wall Display X2i (Wi-Fi), faza i nula', 'wait', 'istočno od stupca portafon / termostat / prekidač / utičnica; kutija za prekidač, vrstu provjeriti u uputama uređaja prije bušenja; 230 V iz utičnice living-socket-1 ispod, kroz šupljinu GK zida (mimo kutije 24 V)'),
     ('living-socket-1', '–', 'living', 'zamjena: jednostruka utičnica → dvostruka (2 univerzalne utičnice, VIMAR Neve Up, kutija 4 modula)', 'GK', 'F15 utičnice dnevnog boravka', 'bez prekidača (noćno svjetlo IKEA MÖRKRÄDD sa senzorom svjetla)', 'ok', 'postojeća utičnica ispod portafona (IMG_2537); proširiti kutiju u gips-kartonu; ista utičnica napaja i kutiju 24 V za living-picture-light-3'),
     ('hall-switch-2', 'MS', 'hall', 'DVA prekidača: "sve ugasi" (Shelly Wall Switch 1) + tipke gore/dolje grupe dnevni boravak/hodnik (Shelly Wall Switch 2); modul Shelly i4 Gen4', '?', 'F2 rasvjeta', 'tipka šalje "sve ugasi" u Home Assistant; krug premostiti (otvorena točka 7)', 'exist', 'postojeća kutija ispod razdjelnika (izmjenični prekidač hodnika); možda treba kutija za dva prekidača'),
     ('hall-switch-1', 'HB', 'hall', 'tipke gore/dolje grupe dnevni boravak/hodnik (Shelly Wall Switch 2) + Shelly Dimmer Gen4 za spotove (drugo mjesto izmjeničnog prekidača)', '?', 'F2 rasvjeta', 'stropni spotovi hodnika i hodnika prema sobama', 'exist', 'postojeća kutija istočno od vrata spavaće sobe'),
@@ -124,9 +124,9 @@ SRC_POINTS = [
     ('hall-socket-1', '–', 'hall', 'nova dvostruka utičnica (2 univerzalne utičnice, VIMAR Neve Up) za noćno svjetlo', 'GK', 'bedroom-socket-3', 'bez prekidača (noćno svjetlo IKEA MÖRKRÄDD sa senzorom svjetla)', 'ok', 'u hodniku nema utičnice; sjeverni zid na T-spoju, nasuprot hodnika prema sobama, ispod slike; kabel kroz šupljinu GK zida (IMG_2538) od utičnice u spavaćoj sobi; iza zida je instalacijsko okno; napaja i kutiju 24 V za hall-picture-light-1'),
     ('hall-led-strip-1', '19', 'niche', 'napajanje LED trake (140 cm) i driver u gornjem ormariću', '?', 'bedroom-socket-4', 'pametni LED driver', 'ok', 'unutar gornjeg ormarića (190 – strop); utičnica u spavaćoj sobi iza ormara – trasu provjeriti na licu mjesta'),
     ('corridor-led-strip-1', '11', 'cniche', 'napajanje LED profila (5 × 58 cm) i mjesto za driver 24 V', '?', 'guest-socket-2', 'pametni LED driver', 'ok', 'na vrhu niše, iznad gornje police; od utičnice u gostinjskoj sobi uz vrata, kroz zid na kraju hodnika (61 cm)'),
-    ('corridor-hub-1', 'HUB', 'cniche', 'utičnica + mrežna utičnica RJ45 za Home Assistant Green (kabel CAT6 od HD ormara)', '?', 'guest-socket-2', '–', 'wait', 'prijedlog A za otvorenu točku 7: u niši iznad gornje police (232), sredina stana; isti dovod kao corridor-led-strip-1'),
     ('laundry-wall-light-1', '10', 'laundry', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'kid-socket-2', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; vlastite tipke laundry-switch-1', 'ok', 'utičnica dječje sobe je s druge strane GK zida'),
     ('laundry-switch-1', 'S10', 'laundry', 'tipke gore/dolje praonice (Shelly Wall Switch 2) + Shelly Dimmer Gen4 za spotove', '?', 'F1 rasvjeta', 'stropna svjetla praonice', 'exist', 'umjesto postojećeg prekidača'),
+    ('laundry-hub-1', 'HUB', 'laundry', 'utičnica + mrežna utičnica RJ45 za Home Assistant Green (kabel CAT6 od HD ormara u hodniku)', 'GK', 'laundry-socket-1', '–', 'wait', 'prijedlog: iznad police nad strojevima; Zel potvrđuje točno mjesto i krug (F18 je krug perilice)'),
     ('laundry-cable-end-1', 'T', 'laundry', 'napajanje svjetla u ormaru (uključuje se otvaranjem vrata)', 'GK', 'laundry-socket-2', 'senzor vrata u svjetiljci', 'wait', 'točno mjesto prema stolaru; krug F18 je krug perilice (malo opterećenje, dopušteno)'),
     ('kid-wall-light-1', '15', 'kid', 'izvod za zidnu svjetiljku (za čitanje, zasjenjena)', '?', 'kid-socket-1', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu; tipkalo kid-button-1', 'ok', 'iznad uzglavlja; kabel vodoravno u zoni 15–45 cm iznad poda od utičnice uz vrata'),
     ('kid-wall-light-2', '16', 'kid', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'AB', 'kid-socket-3', 'modul za prigušivanje (Shelly Dimmer Gen4) uz svjetiljku ili utičnicu', 'ok', 'lijevo (sjeverno) od stola, iznad prekidača rolete'),
@@ -200,7 +200,7 @@ for name, ps in groups.items():
     md.append('')
 nwait = sum(p[9] == 'wait' for p in POINTS)
 md += ['## Pametna kuća: moduli, tipke i glavni prekidač', '',
-       '- **Sva svjetla su pametna** (Zigbee, Matter ili Wi-Fi). Upravlja ih **Home Assistant Green** u hodniku prema sobama (corridor-hub-1; mjesto još otvoreno).',
+       '- **Sva svjetla su pametna** (Matter ili Wi-Fi). Upravlja ih **Home Assistant Green** u praonici (laundry-hub-1; točno mjesto čeka potvrdu). Prednost imaju Matter i Wi-Fi, Zigbee je samo rezerva.',
        '- **Pametna svjetla trebaju stalni napon:** prekidač ne smije prekidati njihov krug i ispred njih ne smije biti dimer. Modul iza tipke tada samo javlja pritiske '
        '(odvojeni način rada), a izlaz modula ostaje stalno uključen ili premošten. Modul koji uključuje obično svjetlo (npr. kupaonice: bedroom-switch-3, bath-switch-1) radi kao relej.',
        '- **Tipke scena po grupi soba (Zel, 2026-12-01):** uz vrata svake grupe jedan par tipki: gore = sljedeća jača scena, dolje = sljedeća slabija, pa ugasi; držanje = prigušivanje. '
@@ -227,10 +227,10 @@ md += ['## Pametna kuća: moduli, tipke i glavni prekidač', '',
        'Kabel 24 V: 2 × 1,5 mm² s izolacijom za 230 V (smije ići kroz kutiju rolete, dalje od rolete). Dvije svjetiljke nad istom slikom dijele jedan kabel. Kako kabel izlazi iza nosača svjetiljke, provjeriti na uzorku.',
        '- **Ambijent 2700 K**; stropna svjetla mogu biti 3000 K.',
        '- Žarulje GU10 u zidnim svjetiljkama: IKEA LEDARE 345 lm, 2700 K, 36° (i iznad stolova u dječjoj i gostinjskoj sobi), obične prigušive žarulje; svaka zidna svjetiljka ima svoj modul za prigušivanje Shelly Dimmer Gen4 (u kutiji uz svjetiljku ili iza utičnice koja je napaja).',
-       '- LED trake i profili: pametni driveri (Zigbee/Matter), napajanje iz utičnice; living-led-strip-1 na Shelly Plus RGBW PM iza TV police.', '',
+       '- LED trake i profili: pametni driveri (Wi-Fi/Matter), napajanje iz utičnice; living-led-strip-1 na Shelly Plus RGBW PM iza TV police.', '',
        f'## Ne bušiti još ({nwait})', '',
        '- living-picture-light-1, living-picture-light-3: potvrditi stvarnu veličinu slika (bicikl, Canadair).', '- living-picture-light-2, hall-picture-light-1: slike još nisu odabrane.', '- Kutije 24 V čekaju zajedno sa svojom svjetiljkom.',
-       '- laundry-cable-end-1: mjesto prema stolaru.', '- corridor-hub-1: mjesto Home Assistant Green još nije odlučeno (otvorena točka 11).',
+       '- living-display-1: potvrditi vrstu i dubinu kutije za Shelly Wall Display X2i.', '- laundry-cable-end-1: mjesto prema stolaru.', '- laundry-hub-1: Home Assistant Green ide u praonicu; točno mjesto i krug još potvrditi.',
        '- bedroom-bath-mirror-light-2: kako dovesti kabel (otvorena točka 14).', '',
        '## Materijal zidova', '',
        'Iz arhitektonskog nacrta 1:50: šrafirani zidovi su AB (pročelja, zid prema susjednom stanu u gostinjskoj sobi); zidovi s oznakom GK10/GK12 su gips-karton '
@@ -298,7 +298,7 @@ for p in POINTS:
     off = (-60, -14) if o.startswith('T') and o != 'T' else ((8, -14) if o in ('K', '3', '15') else
           ((-70, 4) if o in ('13', 'R1', 'R5', 'HB') else (6, 6)))
     off = {'bedroom-bath-mirror-light-1': (-4, -16), 'living-switch-2': (6, -14), 'living-picture-light-3': (-40, 8),
-           'laundry-cable-end-1': (-30, 8), 'corridor-hub-1': (8, -10)}.get(p[0], off)
+           'laundry-cable-end-1': (-30, 8), 'laundry-hub-1': (-40, 14)}.get(p[0], off)
     ax.annotate(p[0], (x, y), xytext=off, textcoords='offset points', fontsize=5.5, weight='bold', color='#111')
 ax.set_xlim(20, 1490); ax.set_ylim(1380, 280); ax.set_aspect('equal'); ax.axis('off')
 ax.plot([40, 140], [1370, 1370], color='k', lw=2); ax.text(90, 1362, '1 m', ha='center', fontsize=8)
@@ -359,6 +359,8 @@ def elevation(ax, room, side, ps):
         ax.plot(uu, p[4], 'o', ms=8, mfc=fc, mec=col, mew=2)
         d, t = reference(room, side, p[3])
         bx = 'kutija' in p[0]   # 24 V box: label to the left and lower, clear of its socket's label
+        if p[0] == 'living-display-1':   # label above and left, clear of living-switch-1
+            ax.annotate(f'{p[0]}\n{d} {t.replace("od ", "")}\nh {p[4]}', (uu, p[4]), xytext=(-7, 0), textcoords='offset points', fontsize=6.5, va='top', ha='right'); continue
         ax.annotate(f'{p[0]}\n{d} {t.replace("od ", "")}\nh {p[4]}', (uu, p[4]), xytext=(-6, -8) if bx else (5, -4), textcoords='offset points', fontsize=6.5, va='top', ha='right' if bx else 'left')
     ax.set_xlim(-10, L + 10); ax.set_ylim(-10, CEIL + 12); ax.set_aspect('equal'); ax.axis('off')
     ends = {'N': ('Z', 'I'), 'S': ('I', 'Z'), 'E': ('S', 'J'), 'W': ('J', 'S')}[side]

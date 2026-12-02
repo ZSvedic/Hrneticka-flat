@@ -1,6 +1,6 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v32 (2026-12-01)
+**Version:** v33 (2026-12-02)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
@@ -32,14 +32,14 @@
    - which switch boxes already have a neutral (point 8 decided: the rest get one from the socket below, `05-works/smart-home.md`);
    - number of shutter motors (open point 9 decided: one Shelly 2PM per motor);
    - ~~the brand~~: **VIMAR Neve Up** (IMG_2541) boxes. The switch fronts are now Shelly Wall Switch 1 / 2 (Zel, 2026-12-01): one sample first, to check the fit in these boxes.
-3. **Radios** (open point 10): IKEA's current smart range is **Matter over Thread**, not Zigbee: KAJPLATS, BILRESA, DUBBELKISEL. Your DIRIGERA serves these (to confirm on it) and shares them with Home Assistant. Proposal: **DIRIGERA for the IKEA parts, one ZBT-2 as a Zigbee radio** for the rest (Hue sensor, Gledopto controllers).
+3. **Radios** (open point 10 decided, Zel 2026-12-02): **Matter and Wi-Fi first; the ZBT-2 Zigbee stick is only a backup.** The DIRIGERA keeps the owned IKEA Zigbee lamps and the IKEA Matter-over-Thread bulbs (KAJPLATS; to confirm on it) and passes them to Home Assistant over Matter.
 
 ## 1 Hub and network
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
 | <a href="https://www.home-assistant.io/green/"><img src="https://www.home-assistant.io/images/blog/2023-09-ha10/green-intro.png" width="90" alt="Home Assistant Green"></a> | [Home Assistant Green](https://www.home-assistant.io/green/) | 1 | 188.03 | 188 | [reichelt HR](https://www.reichelt.com/hr/en/shop/product/home_assistant_green-441682) | out of stock on 2026-11-29; no radio built in |
-| <a href="https://www.home-assistant.io/connect/zbt-2/"><img src="https://www.home-assistant.io/images/connect/zbt-2/og.jpg" width="90" alt="Home Assistant Connect ZBT-2"></a> | [Home Assistant Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/) + 1 m USB extension cable | 1 | 47.27 | 47 | [reichelt HR](https://www.reichelt.com/hr/en/shop/product/home_assistant_connect_zbt-2-441685) | out of stock; Zigbee [10] |
-| | CAT6 cable, RJ45 socket, box | 1 set | – | 25 est. | local | hub place (corridor-hub-1) [11] |
+| <a href="https://www.home-assistant.io/connect/zbt-2/"><img src="https://www.home-assistant.io/images/connect/zbt-2/og.jpg" width="90" alt="Home Assistant Connect ZBT-2"></a> | [Home Assistant Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/) + 1 m USB extension cable | 1 | 47.27 | 47 | [reichelt HR](https://www.reichelt.com/hr/en/shop/product/home_assistant_connect_zbt-2-441685) | out of stock; Zigbee, backup only (Zel, 2026-12-02) |
+| | CAT6 cable, RJ45 socket, box | 1 set | – | 25 est. | local | hub in the Laundry (laundry-hub-1) |
 | | | | | **260** | | |
 
 ## 2 Switches and modules
@@ -122,10 +122,10 @@ Lengths:
 | <a href="https://www.1-light.eu/en/product/7844ew"><img src="https://www.1-light.eu/Assets/materials/images/NEW2022EDITION3/7844.jpg" width="90" alt="One Light COB strip 680 lm/m"></a> | [One Light COB strip 7844/EW](https://www.1-light.eu/en/product/7844ew): 8 W/m, 680 lm/m, CRI 90, 5 m | 2 rolls (9.9 m: all strips except living-led-strip-2) | 43.90 | 88 | [Art Rasvjeta](https://art-rasvjeta.hr/led-traka-24vdc-8wm-cob-led-680lmm-2700k-ip20-8mm-5m-cri90/4907/product/) | dimmed to 150–300 lm/m |
 | <a href="https://www.1-light.eu/en/product/7843eew"><img src="https://www.1-light.eu/Assets/materials/images/NEW%202025%20EDITION%202/7843E.jpg" width="90" alt="One Light COB strip 790 lm/m"></a> | [One Light COB strip 7843E/EW](https://www.1-light.eu/en/product/7843eew): 10 W/m, 790 lm/m, CRI 90, 5 m | 1 roll (living-led-strip-2, 3.0 m) | 30.40 | 30 | [Art Rasvjeta](https://art-rasvjeta.hr/led-traka-cob-24vdc-10wm-400ledm-790lmm-2700k-ip20-5mm-cri90/30022/product/) | 790 instead of the planned 900 lm/m: about 12 % less light on the worktop |
 | <a href="https://www.1-light.eu/en/product/7909tral"><img src="https://www.1-light.eu/Assets/materials/images/NEW2022EDITION3/7909TR.jpg" width="90" alt="One Light aluminium profile"></a> | [One Light aluminium profile 7909TR/AL](https://www.1-light.eu/en/product/7909tral), 2 m, opal cover | 7 (12.9 m) | 26.20 | 183 | [Art Rasvjeta](https://art-rasvjeta.hr/alu-profil-2m-pc-opal-diffuser/5113/product/) | |
-| <a href="https://www.gledopto.com/GL-C-009P.html"><img src="https://10558736.s21i.faiusr.com/2/ABUIABACGAAgq4WwyAYor-G29QEw6Ac46Ac.jpg" width="90" alt="Gledopto GL-C-009P"></a> | [Gledopto GL-C-009P](https://www.gledopto.com/GL-C-009P.html): Zigbee dimmer, 12–54 V | 5 (one per strip; living-led-strip-1 is on the TV Shelly, section 8) | 12.99 | 65 | [Domadoo](https://www.domadoo.fr/en/smart-home-products/9700-gledopto-gl-c-009p-zigbee-pro-ultra-thin-single-colour-led-controller.html) | back in stock 11 Dec 2026; shipping €20.90 to HR |
+| | [Shelly Plus RGBW PM](https://www.shelly.com/products/shelly-plus-rgbw-pm): Wi-Fi 24 V dimmer (as in section 8) | 5 (one per strip; living-led-strip-1 is on the TV Shelly, section 8) | 30.90 | 155 | [Shelly EU store](https://www.shelly.com/products/shelly-plus-rgbw-pm) | replaces the Gledopto GL-C-009P (Zigbee, 12.99), because Zel prefers Matter and Wi-Fi (2026-12-02); Claude's proposal |
 | <a href="https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-60"><img src="https://cdn-reichelt.de/resize/600%2F-/web/xxl_ws/A500%2FLPV-60.png?type=ProductXxl&resize=600%252F-&" width="90" alt="Mean Well LPV-60-24"></a> | [Mean Well LPV-60-24](https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-60): 24 V, 60 W, IP67 | 6 | 12.92 | 78 | [reichelt HR](https://www.reichelt.com/hr/en/shop/product/switching_power_supply_for_led_60_w_24_v_0_25_a-100627) | in stock; check the watts per run when ordering. The one behind the TV shelf also feeds the pucks and living-picture-light-1 (about 29 W in all) |
 | <a href="https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/"><img src="https://www.ikea.com/hr/hr/images/products/mittled-led-reflektor-prigusivo-bijela__0869946_pe781540_s5.jpg" width="90" alt="IKEA MITTLED"></a> | [IKEA MITTLED LED spot](https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/): 150 lm, 2700 K, CRI > 90 | 2: living-shelf-light-1, living-shelf-light-2 | 9.99 | 20 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/) | on the TV Shelly (section 8), not IKEA's driver; if IKEA's plug can't be cut and wired, any 24 V puck |
-| | | | | **464** | | |
+| | | | | **554** | | |
 
 ## 7 Bathrooms
 | Picture | Item | Qty | € each | € | Shop | Note |
@@ -202,17 +202,18 @@ Lampenwelt.at prices include a Black Friday discount.
 
 Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for the 7 room ceiling lights of section 4, closet light fittings, 2 wall-mounted black nightstands 45×35 for the Bedroom (drawer + top shelf, like `images/Zidni nocni ormaric.jpeg`; Zel, 2026-12-01).
 
-## 10 Display, presence, fans (Zel, 2026-12-01)
+## 10 Display, sensors, fans (Zel, 2026-12-01)
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| | [Shelly Wall Display X2i](https://www.shelly.com/blogs/documentation/Shelly-Wall-Display-X2i): touch display, fits a standard wall box, 87×178×36 mm with its power base, 230 V, Wi-Fi + Bluetooth | 1: living-display-1 (new box east of living-switch-1) | 199.53 | 200 | Shelly EU store | price from [Notebookcheck](https://www.notebookcheck.com/Shelly-Wall-Display-X2i-Neuer-Smart-Home-Hub-jetzt-bestellbar.1190979.0.html) (Feb 2026); other EU shops 184–212 |
+| | [Shelly Wall Display X2i](https://www.shelly.com/blogs/documentation/Shelly-Wall-Display-X2i): touch display, fits a standard wall box, 87 mm high × 178 mm wide × 36 mm deep with its power base, 230 V, Wi-Fi + Bluetooth | 1: living-display-1 (new box east of living-switch-1) | 199.53 | 200 | Shelly EU store | price from [Notebookcheck](https://www.notebookcheck.com/Shelly-Wall-Display-X2i-Neuer-Smart-Home-Hub-jetzt-bestellbar.1190979.0.html) (Feb 2026); other EU shops 184–212 |
 | | Flush wall box for the display (drywall) | 1 | – | 5 est. | electrician | |
 | | Presence sensor per room (model to choose; the consultants propose) | about 8: Living room, Hall/Corridor, Bedroom, Bedroom bathroom, Bathroom, Laundry, Kid room, Guest room | 40 est. | 320 est. | – | with the phones: presence for shutters and scenes |
 | | [Shelly 1PM Mini Gen4](https://www.shelly.com/products/shelly-1pm-mini-gen4) | 3: 2 bathroom fans, balcony-wall-light-1 | 23.99 | 72 | [Conrad.hr](https://www.conrad.hr/hr/p/shelly-1pm-mini-gen4-bezicni-prekidac-wi-fi-3450579.html) | as in section 9 |
 | | Humidity sensor per bathroom (e.g. Shelly H&T) | 2 | 35 est. | 70 est. | – | the fans run on humidity |
-| | | | | **667** | | |
+| | Water leak sensor, Wi-Fi or Matter (model to choose) | 1: Laundry | 30 est. | 30 est. | – | Zel, 2026-12-02 |
+| | | | | **697** | | |
 
-## Total (estimate, v32)
+## Total (estimate, v33)
 | Section | € |
 |---|---|
 | 1 Hub and network | 260 |
@@ -220,12 +221,12 @@ Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for
 | 3 Shutters | 374 |
 | 4 Bulbs | 149 |
 | 5 Wall lights | 243 |
-| 6 LED strips | 464 |
+| 6 LED strips | 554 |
 | 7 Bathrooms | 339 |
 | 8 Picture lights (Paulmann Xana) | 495 |
 | 9 Sensor and other | 118 |
-| 10 Display, presence, fans | 667 |
-| **Total** | **about 4,110** |
+| 10 Display, sensors, fans | 697 |
+| **Total** | **about 4,230** |
 
 Totals of earlier drafts and what changed: `journal.md`.
 

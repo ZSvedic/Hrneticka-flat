@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-02 00:30
+# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-02 09:51
 """Smart-home brief for the consultants (English).
 Reads switch, button and display positions from the model by code (never from markdown), draws a plan with one numbered marker per
 switch place, rewrites the numbered switch list between the markers <!-- switch-list --> and <!-- /switch-list --> in
@@ -41,9 +41,12 @@ SW = [
     ('guest-switch-2', 'Guest room', 'scene', 'Guest room up/down (by the door)'),
     ('guest-button-1', 'Guest room', 'bed', 'Reading-light button at the sofa bed'),
     ('guest-switch-1', 'Guest room', 'shutter', 'Window shutter up/down'),
+    ('laundry terrace door', 'Laundry', 'check', 'Terrace-door shutter up/down: on the electrical plan only, place to check on site (drawn at the door)'),
+    ('laundry-hub-1', 'Laundry', 'hub', 'Home Assistant Green with power and network socket (exact spot to be confirmed)'),
 ]
 STYLE = {'master': ('s', '#c62828', 'master "all off" + scenes'), 'scene': ('s', '#1565c0', 'room-group up/down'),
          'display': ('*', '#6a1b9a', 'wall display'), 'bed': ('o', '#2e7d32', 'bed switch'),
+         'check': ('D', '#9e9e9e', 'shutter switch, place to check on site'), 'hub': ('P', '#00838f', 'hub (Home Assistant Green)'),
          'shutter': ('^', '#ef6c00', 'shutter (+ Terrace / Balcony pair where noted)')}
 
 POS = {}
@@ -51,6 +54,8 @@ for e in root.iter('pieceOfFurniture'):
     n = e.get('name', ''); m = re.match(r'([a-z]+(?:-[a-z]+)*-\d+)(: outlet| – as built)', n)
     if m and (m.group(2) == ': outlet' or m.group(1) not in POS):
         POS[m.group(1)] = (float(e.get('x')), float(e.get('y')))
+for d in root.iter('doorOrWindow'):   # no code in the model: the 8th shutter switch is drawn at its door
+    if d.get('name', '').startswith('Terrace door – laundry'): POS['laundry terrace door'] = (float(d.get('x')), float(d.get('y')))
 missing = [c for c, *_ in SW if c not in POS]
 if missing: sys.exit(f'not in the model: {missing}')
 
@@ -62,7 +67,7 @@ for rm in root.iter('room'):
     pts = [(f(p, 'x'), f(p, 'y')) for p in rm.iter('point')]
     ax.add_patch(Polygon(pts, closed=True, fc=GROUPCOL.get(rm.get('name'), '#f6f4ef'), ec='none', zorder=0))
     cx = sum(p[0] for p in pts) / len(pts); cy = sum(p[1] for p in pts) / len(pts)
-    if rm.get('name') == 'Hall': cx, cy = 327, 713   # centre of the Hall's entrance part (the outline's centroid falls in the Bathroom)
+    if rm.get('name') == 'Hall': cx, cy = 150, 700   # centre of the Hall's entrance part (the outline's centroid falls in the Bathroom)
     name = {'Hall': 'Hall + Corridor', 'Bedroom bathroom': 'Bedroom\nbathroom'}.get(rm.get('name'), rm.get('name'))
     ax.text(cx, cy, name, ha='center', va='center', fontsize=9, color='#666', style='italic', zorder=2,
             path_effects=[patheffects.withStroke(linewidth=3, foreground='white')])
@@ -78,9 +83,10 @@ for d in root.iter('doorOrWindow'):
     hw, hd = w / 2, dp / 2 + 1
     ax.add_patch(Polygon([(x + u * c - v * s, y + u * s + v * c) for u, v in ((-hw, -hd), (hw, -hd), (hw, hd), (-hw, hd))],
                          closed=True, fc='white', ec='#999', lw=0.5, zorder=4))
-OFF = {'hall-switch-1': (-22, -14), 'bedroom-switch-2': (4, 9), 'living-switch-1': (-24, -6), 'living-display-1': (9, -12)}  # label offsets (points) where two places touch
+MOVE = {'hall-switch-1': (-4, 14), 'bedroom-switch-2': (4, -10), 'living-display-1': (10, 0)}  # drawing only (cm): pulls apart markers that touch
+OFF = {'hall-switch-1': (-18, -5), 'bedroom-switch-2': (4, 9), 'living-switch-1': (-4, 9), 'laundry-hub-1': (-18, -14), 'living-display-1': (9, -12)}  # label offsets (points) where two places touch
 for i, (code, room, kind, text) in enumerate(SW, 1):
-    x, y = POS[code]; mk, col, _ = STYLE[kind]
+    x, y = POS[code]; dx, dy = MOVE.get(code, (0, 0)); x, y = x + dx, y + dy; mk, col, _ = STYLE[kind]
     ax.plot(x, y, mk, ms=15 if mk == '*' else 11, color=col, mec='white', mew=1.2, zorder=6)
     ax.annotate(str(i), (x, y), xytext=OFF.get(code, (9, -9)), textcoords='offset points', fontsize=9, weight='bold', color=col, zorder=7,
                 path_effects=[patheffects.withStroke(linewidth=3, foreground='white')])
@@ -97,7 +103,7 @@ fig.savefig(f'{DOC}-plan.png', dpi=130, bbox_inches='tight'); plt.close(fig)
 # ---- the numbered list inside the markdown
 rows = ['| # | Code | Room | Front and purpose |', '|---|---|---|---|']
 rows += [f'| {i} | {c} | {r} | {t} |' for i, (c, r, k, t) in enumerate(SW, 1)]
-rows += ['| – | (no code) | Laundry | Terrace-door shutter up/down (on the electrical plan only; check on site) |']
+rows += ['| – | (Bathroom fan) | Bathroom | Fan button: where its switch is now, to check on site |']
 md = open(f'{DOC}.md').read()
 md = re.sub(r'(<!-- switch-list -->\n).*?(<!-- /switch-list -->)', lambda m: m.group(1) + '\n'.join(rows) + '\n' + m.group(2), md, flags=re.S)
 assert rows[2] in md, 'switch list not written'
