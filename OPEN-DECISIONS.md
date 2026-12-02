@@ -2,7 +2,7 @@
 
 The one list of what waits for Zel. Each line points to the file with the details and options. Updated at the end of every session: add new items, and remove settled ones (the decision goes into that module's file and journal).
 
-**Version:** v36 (2026-12-02)
+**Version:** v37 (2026-12-02)
 
 ## Design
 | # | Decision | Options | Details |
@@ -19,20 +19,21 @@ The one list of what waits for Zel. Each line points to the file with the detail
 | 6 | Constant power to smart lights at each switch position |
 | 7 | Master-switch wiring (cuts the ceiling circuits?); the box by the front door must take two switches ("all off" + living up/down) |
 | 13 | Remotes if no module fits: A RODRET (AAA) · B kinetic · C keep looking |
-| 21 | Shelly Wall Switch 1 / 2 in the Italian VIMAR boxes: fits, needs an adapter or frame, or another switch (one sample). Also at the bed: an up/down pair next to a Schuko socket in one box (bedroom-button-1, -2) |
+| 21 | Shelly Wall Switch 1 / 2 in the Italian VIMAR boxes: fits, needs an adapter or frame, or another switch (one sample). |
 | 22 | Presence sensor model (one per room), the TV model (Samsung or LG); does the Daikin heat pump join "all off"? Decided later (Zel, 2026-12-02) |
 | 23 | Exact spot and circuit of laundry-hub-1: proposed above the shelf over the machines, on the washing machine's circuit (F18) |
+| 24 | Bed switches in the existing boxes (bedroom-button-1, -2). Proposed: VIMAR [09066](https://www.vimar.com/en/int/catalog/product/index/code/09066) (two push-buttons, 1 module) with half-buttons [09755.2](https://www.vimar.com/en/int/catalog/product/index/code/09755.2) (arrows); north: next to the Schuko that stays; south (small box): Schuko → [09203](https://www.vimar.com/en/int/catalog/product/index/code/09203) (P17/11, 1 module, with earth; takes a Euro plug, not a Schuko plug). The Shelly dimmer goes at the lamp |
 | 14 | Feed for the second Bedroom bathroom mirror (bedroom-bath-mirror-light-2): A chase · B low-voltage cable · C one wide mirror |
 
 ## Site checks and samples (Zel)
 | # | What |
 |---|---|
-| 15 | Check: which switch boxes already have a neutral (blue wire seen in living-switch-1 and -3, confirm with a tester; the rest get one, smart-home point 8), number of shutters (one Shelly 2PM per motor, point 9 decided); where the Balcony lantern (balcony-wall-light-1) is fed from (through bedroom-switch-1?); whether the second rocker of hall-switch-3 is the Bathroom fan; what the rocker in bedroom-socket-1 switches, and whether the south box (bedroom-socket-2) has room for a switch (IMG_2467 shows only a socket); correct the box depths read from IMG_2534–2540 if they are wrong (`02-as-built/as-built.md`) |
+| 15 | Check: which switch boxes already have a neutral (blue wire seen in living-switch-1 and -3, confirm with a tester; the rest get one, smart-home point 8), number of shutters (one Shelly 2PM per motor, point 9 decided); where the Balcony lantern (balcony-wall-light-1) is fed from (through bedroom-switch-1?); whether the second rocker of hall-switch-3 is the Bathroom fan; what the rocker in bedroom-socket-1 switches; correct the box depths read from IMG_2534–2540 if they are wrong (`02-as-built/as-built.md`) |
 | 16 | Buy samples: SOLHETTA GU10 + one Shelly Dimmer Gen4 (smooth dimming at 2 × 2.5 W?), NYMÅNE (black enough? cable entry?), Explore Long; Philips Wyatt in the Art Rasvjeta showroom before buying (heads flat to the wall, one up and one down, hinges hold: `06-shopping` section 5); Paulmann Xana + Shelly Plus RGBW PM + Mean Well LPV-20-24 (smooth dimming? cable from the wall behind the bracket? does the head tilt?) |
 | 17 | REA 70×70 mirror: colour temperature, IP44, hardwired, light at the edge (`06-shopping` section 7) |
 | 18 | The exact name of the "Prigine Rasvjeta" shop |
 
 ## Waiting on the above
 - **Smart-home consultants:** send them the brief `05-works/smart-home-brief.pdf` (v36; link on the site). Their offer may settle 7, 13, 21, 22.
-- **Electrician (v36: hall-switch-2 at the front door, hall-switch-3 added, bed pairs in existing boxes, Kid and Guest bed buttons removed, 50 points; v35: fan text; v34: display landscape, hub in the Laundry; v33: new box living-display-1 for the wall display, new fronts and texts after the control scheme, bedroom-bath-switch-1 added, 51 points; v32: a neutral in every switch box, source per box; v31: neutral rule, bedroom-socket-5 removed, 49 points; v30: bedside lights are Philips Wyatt; v29: picture lights are Paulmann Xana, 24 V, with three new "24 V boxes" next to their sockets):** 11 points marked "don't drill": living-display-1 (box type and depth of the Wall Display X2i to confirm), living-picture-light-1, -2, -3 and hall-picture-light-1 and the three 24 V boxes (item 3), laundry-cable-end-1 (carpenter), laundry-hub-1 (item 23), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
+- **Electrician (v37: shorter intro; v36: hall-switch-2 at the front door, hall-switch-3 added, bed pairs in existing boxes, Kid and Guest bed buttons removed, 50 points; v35: fan text; v34: display landscape, hub in the Laundry; v33: new box living-display-1 for the wall display, new fronts and texts after the control scheme, bedroom-bath-switch-1 added, 51 points; v32: a neutral in every switch box, source per box; v31: neutral rule, bedroom-socket-5 removed, 49 points; v30: bedside lights are Philips Wyatt; v29: picture lights are Paulmann Xana, 24 V, with three new "24 V boxes" next to their sockets):** 11 points marked "don't drill": living-display-1 (box type and depth of the Wall Display X2i to confirm), living-picture-light-1, -2, -3 and hall-picture-light-1 and the three 24 V boxes (item 3), laundry-cable-end-1 (carpenter), laundry-hub-1 (item 23), bedroom-bath-mirror-light-2 (item 14). Then the drill sheet. `05-works/Hrneticka-elektricar.pdf`.
 - **Shopping list (v35, about 4,150 €):** sections 2, 3 and 7 wait on items 1–17 and 21; section 8 (Paulmann Xana) waits on item 3 and the sample (item 16).

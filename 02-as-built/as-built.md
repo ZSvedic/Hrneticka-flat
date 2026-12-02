@@ -1,6 +1,6 @@
 # Hrnetička as built: the flat today
 
-**Version:** v28 (2026-12-02)
+**Version:** v29 (2026-12-02)
 
 From Zel's site photos (`photos/<room>/`) and his word. Outranks `01-building`. Change a fact only with a new photo or Zel's word.
 
@@ -26,7 +26,7 @@ From Zel's site photos (`photos/<room>/`) and his word. Outranks `01-building`. 
 - **Wires seen in the boxes:** blue and green-yellow next to brown in living-switch-3 (IMG_2534) and living-switch-1 (IMG_2540), so a neutral is likely there (confirm with a tester). The shutter switch living-switch-2 shows brown, black, grey and green-yellow, no blue (IMG_2535).
 - **Sockets:** VIMAR universal sockets (Schuko + Italian pins), e.g. living-socket-1, single (IMG_2537).
 - **Hall north wall (Bedroom south wall)** is drywall on metal studs: cut edge at a door jamb (IMG_2538). No socket in the Corridor or at the T (IMG_2539); the Hall has one by the front door (hall-socket-2, IMG_2474).
-- **Bed sides (IMG_2467, IMG_2468):** bedroom-socket-1 (north) is a 3-module box with one rocker and one Schuko socket; bedroom-socket-2 (south) looks like a 2-module box with one Schuko socket only.
+- **Bed sides (IMG_2467, IMG_2468):** bedroom-socket-1 (north) is a 3-module box with one rocker and one Schuko socket; bedroom-socket-2 (south) is a smaller box with one Schuko socket only (Zel, 2026-12-02; about 2 modules).
 
 ## Zel's lamps and preferences
 Other decisions (Blender as the light tool, PILSKOTT lamps, picture lights, closet-light feeds) are in `07-blender/README.md`, `05-works/light-points.md` and `03-design/furnishing-notes.md`.

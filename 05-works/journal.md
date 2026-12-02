@@ -108,3 +108,7 @@ History moved from `smart-home.md` (2026-11-29):
 - bedroom-button-1, -2: in the existing socket boxes (Zel). IMG_2467: the north box is 3 modules (rocker + Schuko), the south box looks like 2 modules (Schuko only): to check. Open: an up/down front next to a Schuko in one box (item 21).
 - Zel's own edits in the brief kept (title, "Claude proposal"); "check the fit" removed.
 - smart-home v36, light-points and design +1, electrician **v36** (50 points, 11 wait), shopping v35.
+
+## 2026-12-02: electrician v37 (Zel's feedback)
+- Removed: the "replaces all earlier lists, changes" paragraph (and `CHANGES` in `electrician.py`; the version stays in the title) and the introduction sentences. The measuring rules stay.
+- South bed box is smaller, one Schuko (Zel). Zel's idea (narrow switch + narrow socket) fits VIMAR parts: 09066 + 09755 and 09203 (item 24, waits for Zel). Not checked on a sample; that 09066 is 1 module is read from its buttons ("2 half buttons 1M").

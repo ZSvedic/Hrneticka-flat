@@ -36,3 +36,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-02: v28, Hall switches (Zel + IMG_2474)
 - hall-switch-2 and hall-socket-2 by the front door; hall-switch-3 (2 rockers) is the Bathroom light; the "no socket in the Hall" line was wrong. Bed-side boxes described from IMG_2467/2468. Boxes are 2–4 modules, not 3–4 (square 2-rocker box in IMG_2475).
+
+## 2026-12-02: v29, south bed box (Zel)
+- bedroom-socket-2 is a smaller box with one Schuko only.
