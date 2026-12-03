@@ -1,6 +1,6 @@
 # Hrnetička: design
 
-**Version:** v35 (2026-12-02)
+**Version:** v36 (2026-12-03)
 
 What Zel wants and what is decided, room by room. Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`). Light and electrical points, with their codes: `05-works/light-points.md`. Smart home: `05-works/smart-home.md`. What still waits for Zel: `../OPEN-DECISIONS.md` (numbers below as "OD 1" etc.). History: `journal.md`, and the version log v8–v25 in `../journal-archive.md`.
 
@@ -12,7 +12,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 
 **Decided**
 - **Walls:** warm off-white #F0EFE6. Ceilings #F7F6F2 (ceiling height 280). Outside render #E6E1D8.
-- **Floors:** Pozga Arctic oak parquet in the living spaces and bedrooms; grey ceramic tiles in the laundry. Both bathrooms (as built): beige stone-look tiles, floor to ceiling.
+- **Floors:** Pozga Arctic oak parquet in the living spaces and bedrooms; grey ceramic tiles in the technical room. Both bathrooms (as built): beige stone-look tiles, floor to ceiling.
 - **Materials:** oak for all wooden pieces, all new surfaces matte. No curtains.
 - **Doors:** interior doors 80×210; the hinge is on the side away from the switch.
 - **Lights:** warm white, 2700 K. "Up/down" wall light = cylinder with two GU10 lamps (IKEA LEDARE, 345 lm, 36°): plain bulbs, each wall light with its own smart dimmer module (Zel, 2026-11-30). Every light is smart (Home Assistant scenes per room, master "all off", buttons at the beds); new wall lights are fed from the nearest socket. Floor lamps are IKEA PILSKOTT LED (112 high, 700 lm, smart) on plain sockets. Picture lights: Paulmann Xana, 24 V, dimmed by a Shelly (Zel, 2026-12-01). Night lights: IKEA MÖRKRÄDD plug-in, light sensor (Living room, Hall). Switches stay VIMAR Neve Up (as built); the rockers become push-buttons with Shelly modules behind. No cuts in the ceiling.
@@ -55,9 +55,9 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - **Mirror** 120×170 opposite the seat. The front door gets a floor stop, so it opens to about 80° and its handle stays off the mirror.
 - **At the T:** vertical artwork about 90×140 (not chosen yet) with a Paulmann Xana picture light, 35 cm (`hall-picture-light-1`).
 - **Door to the living room** 82×210, opens into the living room; needs a magnetic holder or floor stop.
-- Fuse and network boxes stay where they are (west of the bathroom door).
+- Fuse and network boxes stay where they are (west of the guest bathroom door).
 - Ceiling: five as-built recessed spots (`hall-spot-1` to `-5`).
-- **Night light:** IKEA MÖRKRÄDD (light sensor) in a new double socket on the north wall at the T, below the artwork (`hall-socket-1`, fed from the Bedroom socket behind the wall).
+- **Night light:** IKEA MÖRKRÄDD (light sensor) in a new double socket on the north wall at the T, below the artwork (`hall-socket-1`, fed from the Master bedroom socket behind the wall).
 
 **Open:** OD 3 (the artwork).
 
@@ -69,53 +69,53 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - **Niche:** 5 oak shelves 60×27 with art pieces (books, vases). LED profile with opal cover under the front edge of each shelf and the niche ceiling, 200 lm/m (`corridor-led-strip-1`).
 - A runner and two photo frames 40×50.
 - Ceiling: two as-built recessed spots (`corridor-spot-1`, `-2`).
-- The smart-home hub is not here any more: it goes in the Laundry (Zel, 2026-12-02).
+- The smart-home hub is not here any more: it goes in the Technical room (Zel, 2026-12-02).
 
-## Bedroom
+## Master bedroom
 
 **Wishes**
-- The wardrobe must not block the door to the Bedroom bathroom.
+- The wardrobe must not block the door to the Master bathroom.
 - No BESTA cabinet (no space). Standard-size nightstands.
 
 **Decided**
 - **Bed** 160×200, centred between the two bedside sockets; two wall-mounted black nightstands 45×35: a drawer box and, above an open gap, a top shelf at 55 cm, just below the bedside sockets (like `06-shopping/images/Zidni nocni ormaric.jpeg`; Zel, 2026-12-01). Accent wall behind the bed: Zel's teal-grey feather wallpaper "373733" with his two Desenio prints; a 60×80 print on the south wall. Rug 200×280.
-- **Wardrobe** 160×65 with sliding doors (it leaves the bathroom light switch free). Interior light that switches on with the door, fed from the double socket behind the wardrobe. On top: a raised lip hiding an LED up-light 160 aimed at the wall, 300 lm/m (`bedroom-led-strip-1`).
+- **Wardrobe** 160×65 with sliding doors (it leaves the master bathroom light switch free). Interior light that switches on with the door, fed from the double socket behind the wardrobe. On top: a raised lip hiding an LED up-light 160 aimed at the wall, 300 lm/m (`masbed-led-strip-1`).
 - **Corner seat** (quarter-round, r 50) and a clothes rail with 3 black hooks.
-- **Lights:** up/down wall light on the drywall to the bathroom (`bedroom-wall-light-1`); at each side of the bed a Philips Wyatt, black, two GU10 heads on a 24 cm bar mounted upright (Zel, 2026-12-02), one lighting up and one down onto the nightstand; on a rare reading night the lower head turns towards the pillow (`bedroom-wall-light-2`, `-3`; Zel, 2026-12-01); no floor lamp (`bedroom-floor-lamp-1` and its socket `bedroom-socket-5` removed, Zel, 2026-12-01); as-built ceiling lamp (`bedroom-ceiling-light-1`); bed buttons (`bedroom-button-1`, `-2`).
+- **Lights:** up/down wall light on the drywall to the Master bathroom (`masbed-wall-light-1`); at each side of the bed a Philips Wyatt, black, two GU10 heads on a 24 cm bar mounted upright (Zel, 2026-12-02), one lighting up and one down onto the nightstand; on a rare reading night the lower head turns towards the pillow (`masbed-wall-light-2`, `-3`; Zel, 2026-12-01); no floor lamp (`masbed-floor-lamp-1` and its socket `masbed-socket-5` removed, Zel, 2026-12-01); as-built ceiling lamp (`masbed-ceiling-light-1`); bed buttons (`masbed-button-1`, `-2`).
 - **Balcony window:** three panels; only the west panel opens.
 
 **Open:** the Wyatt heads must be checked in the Art Rasvjeta showroom before buying (`06-shopping/shopping-list.md` section 5).
 
-## Bedroom bathroom
+## Master bathroom
 
 **Decided**
 - Walk-in shower 160×80 instead of a bath: glass panel 100×200, rain head. Tiled WC ledge (as built).
 - **Vanity:** floating, black, 160×46, with two oval vessel basins 50×35 (black outside, white inside) and tall mixers.
-- **Mirrors:** two 70×70 with LED border, about 1,000 lm each, ambient group (`bedroom-bath-mirror-light-1`, `-2`).
-- IP44 ceiling lamp (`bedroom-bath-ceiling-light-1`).
+- **Mirrors:** two 70×70 with LED border, about 1,000 lm each, ambient group (`masbath-mirror-light-1`, `-2`).
+- IP44 ceiling lamp (`masbath-ceiling-light-1`).
 
 **Open:** OD 14 (feed for the second mirror); OD 17 (check the REA 70×70 mirror).
 
-## Bathroom
+## Guest bathroom
 
 **Decided**
 - Layout as built: door in the north wall, basin on the east wall, WC on the west, bath.
 - **Vanity:** floating, black, 90×46, clear of the bath (Zel, 2026-12-02), one oval vessel basin 60×40 (black outside, white inside) on the existing basin centre, tall mixer.
-- **Mirror** 70×70 with LED border, about 1,000 lm, ambient group, clear of the hair-dryer socket (`bath-mirror-light-1`).
-- IP44 ceiling lamp (`bath-ceiling-light-1`). The door has a floor stop near the hinge.
+- **Mirror** 70×70 with LED border, about 1,000 lm, ambient group, clear of the hair-dryer socket (`guesbath-mirror-light-1`).
+- IP44 ceiling lamp (`guesbath-ceiling-light-1`). The door has a floor stop near the hinge.
 
 **Open:** OD 17 (mirror check).
 
-## Laundry
+## Technical room
 
 **Wishes:** washer and dryer away from the heat-pump unit.
 
 **Decided**
 - In a row: heat pump, washer, dryer, tall oak cabinet. Oak shelf over the machines, ceiling drying rack (clear of the terrace door's swing), laundry basket.
-- Closets on the north wall with an interior light that switches on with the door; the feed is agreed with the carpenter (`laundry-cable-end-1`).
-- **Lights:** up/down wall light with its own switch (`laundry-wall-light-1`); six as-built recessed spots (`laundry-spot-1` to `-6`).
+- Closets on the north wall with an interior light that switches on with the door; the feed is agreed with the carpenter (`tech-cable-end-1`).
+- **Lights:** up/down wall light with its own switch (`tech-wall-light-1`); six as-built recessed spots (`tech-spot-1` to `-6`).
 
-- **Smart-home hub** (`laundry-hub-1`) and a water leak sensor (Zel, 2026-12-02).
+- **Smart-home hub** (`tech-hub-1`) and a water leak sensor (Zel, 2026-12-02).
 
 **Open:** the closet feed waits for the carpenter.
 
@@ -156,7 +156,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - Shade: A fixed pergola with open slats, or B retractable sails with rain and wind sensors. Note: rain often comes with wind, so a sail that retracts in wind won't protect from stormy rain.
 
 **Decided (in the model)**
-- Along the house: BBQ, outdoor sink (water from the laundry; there is a tap), two installed wall lights (`terrace-wall-light-1`, `-2`).
+- Along the house: BBQ, outdoor sink (water from the technical room; there is a tap), two installed wall lights (`terrace-wall-light-1`, `-2`).
 - **Dining:** table 180×90 for 5. **Lounge:** outdoor sofa 220×100 with cushions, oval table, lounge chair and sunbed on a 200×300 rug. Cushion box 130×50 at the south end of the sofa.
 - **Trees:** Pinus nigra and olive trees in Corten planters 60×60×60.
 - **Shade:** two triangular sails that roll onto a diagonal beam, plus one post. Retract the north-west sail while grilling.

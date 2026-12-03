@@ -18,10 +18,10 @@ Decisions are written once, in their current state, in the file that owns them. 
 | Living room (with kitchen and dining) | `living` | Kuhinja i dnevni boravak |
 | Hall | `hall` | Hodnik (entrance part) |
 | Corridor (the hall's narrow south arm) | `corridor` | Hodnik (south part) |
-| Bedroom | `bedroom` | Spavaća soba 1 |
-| Bedroom bathroom | `bedroom-bath` | Kupaonica 2 |
-| Bathroom | `bath` | Kupaonica |
-| Laundry | `laundry` | Praonica |
+| Master bedroom | `masbed` | Spavaća soba 1 |
+| Master bathroom | `masbath` | Kupaonica 2 |
+| Guest bathroom | `guesbath` | Kupaonica |
+| Technical room | `tech` | Praonica |
 | Kid room (Sara's) | `kid` | Spavaća soba 3 |
 | Guest room | `guest` | Spavaća soba 2 |
 | Terrace | `terrace` | Terasa 9 |
@@ -30,7 +30,7 @@ Decisions are written once, in their current state, in the file that owns them. 
 ## Item codes: `room-what-number`
 - **what:** lights `wall-light`, `ceiling-light`, `spot`, `pendant`, `picture-light`, `led-strip`, `shelf-light`, `mirror-light`, `floor-lamp`, `table-lamp`; electrics `socket`, `switch`, `button`, `thermostat`, `intercom`, `hub`, `display` (a wall touch display), `cable-end` (a cable for something else, e.g. a closet light).
 - **number:** 1, 2, … in the order the items were created. Never renumbered, never reused; a removed item is written as "removed".
-- Examples: `kid-wall-light-2`, `living-pendant-1`, `bedroom-bath-mirror-light-2`, `laundry-cable-end-1`.
+- Examples: `kid-wall-light-2`, `living-pendant-1`, `masbath-mirror-light-2`, `tech-cable-end-1`.
 - The same code is used in the model, plan, electrician files, light points, smart home, shopping list and notes. Old labels (16, A13, D, M1b, DA …): `05-works/old-codes.md`.
 - A new item: the next free number for its room and type.
 
@@ -62,16 +62,16 @@ Decisions are written once, in their current state, in the file that owns them. 
 
 **Renders only on request.** A model, works, shopping or mixer change never starts Blender (a full render takes about 32 min).
 
-## Current state (2026-12-02)
-- **Model** `04-model/Hrneticka.sh3d` (one file; git keeps history). Codes and canonical names since 2026-11-30.
-- **Render set v27** (2026-12-02): v26 (full, 2026-12-01) with two views re-rendered: `17-bedroom-bed-wall` (Wyatt bars upright) and `30-bathroom-vanity` (vanity off the bath, mirror edge glows, real mirror). The other views still show the v26 model (living-floor-lamp-1, living-table-lamp-1, horizontal Wyatt bars, dark mirror edges in the Bedroom bathroom); **the next set needs `--full`**; mixer `09-mixer/light-mixer.html`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map. The v25 files are deleted (Zel, 2026-12-02; git history keeps them).
-- **Control scheme (Zel, 2026-12-01):** room groups with one up/down pair per door (up = next brighter scene); living group = Living room + Hall + Corridor, 4 steps; other rooms 2; Terrace and Balcony groups; master "all off" + living up/down at hall-switch-2 (by the front door, handle side); hall-switch-3 = Bathroom (light + fan); no switches inside the bathrooms; Terrace pairs at living-switch-2 and kid-switch-2 (Zel, 2026-12-02); no bed buttons in the Kid and Guest rooms; Shelly Wall Display X2i (living-display-1); Shelly Wall Switch fronts (beds: VIMAR 09066 push-buttons in the existing boxes); shutters = Shelly 2PM per motor (point 9 decided). `05-works/smart-home.md` v39.
-- **Hub and radios (Zel, 2026-12-02):** Home Assistant Green in the Laundry (laundry-hub-1); Matter and Wi-Fi first, Zigbee stick only a backup. Consultants: devices, Home Assistant setup, the layout for the electrician, and a check of the shopping list; Zel's electrician: implements it (all wiring and boxes); Zel: lamps and bulbs.
+## Current state (2026-12-03)
+- **Model** `04-model/Hrneticka.sh3d` (one file; git keeps history). Codes and canonical names since 2026-11-30; four rooms renamed on 2026-12-03 (Zel): Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`); old → new codes in `05-works/old-codes.md`. Render views and files renamed with them.
+- **Render set v27** (2026-12-02): v26 (full, 2026-12-01) with two views re-rendered: `17-master-bedroom-bed-wall` (Wyatt bars upright) and `30-guest-bathroom-vanity` (vanity off the bath, mirror edge glows, real mirror). The other views still show the v26 model (living-floor-lamp-1, living-table-lamp-1, horizontal Wyatt bars, dark mirror edges in the Master bathroom); **the next set needs `--full`**; mixer `09-mixer/light-mixer.html`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map. The v25 files are deleted (Zel, 2026-12-02; git history keeps them).
+- **Control scheme (Zel, 2026-12-01):** room groups with one up/down pair per door (up = next brighter scene); living group = Living room + Hall + Corridor, 4 steps; other rooms 2; Terrace and Balcony groups; master "all off" + living up/down at hall-switch-2 (by the front door, handle side); hall-switch-3 = Guest bathroom (light + fan); no switches inside the bathrooms; Terrace pairs at living-switch-2 and kid-switch-2 (Zel, 2026-12-02); no bed buttons in the Kid and Guest rooms; Shelly Wall Display X2i (living-display-1); Shelly Wall Switch fronts (beds: VIMAR 09066 push-buttons in the existing boxes); shutters = Shelly 2PM per motor (point 9 decided). `05-works/smart-home.md` v40.
+- **Hub and radios (Zel, 2026-12-02):** Home Assistant Green in the Technical room (tech-hub-1); Matter and Wi-Fi first, Zigbee stick only a backup. Consultants: devices, Home Assistant setup, the layout for the electrician, and a check of the shopping list; Zel's electrician: implements it (all wiring and boxes); Zel: lamps and bulbs.
 - **Brief for the smart-home consultants:** `05-works/smart-home-brief.md/.pdf` (English; switch list and plan written by `05-works/brief.py` from the model).
-- **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v41 (49 points; v41: site walk of 2026-12-02, switch corrections; v40: Wyatt bar upright; v39: bed switches VIMAR 09066; v38: rules cut to 30 %; v37: shorter intro; v36: switch corrections; v35: fan text; v34: display landscape, hub in the Laundry; v33: living-display-1 box and the new switch texts; v32: a neutral in every switch box; v31: neutral rule, bedroom-socket-5 removed). 11 points wait (living-display-1 box type, picture lights and their boxes, laundry-cable-end-1, laundry-hub-1, bedroom-bath-mirror-light-2).
+- **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v42 (49 points; v42: room rename; v41: site walk of 2026-12-02, switch corrections; v40: Wyatt bar upright; v39: bed switches VIMAR 09066; v38: rules cut to 30 %; v37: shorter intro; v36: switch corrections; v35: fan text; v34: display landscape, hub in the Technical room; v33: living-display-1 box and the new switch texts; v32: a neutral in every switch box; v31: neutral rule, masbed-socket-5 removed). 11 points wait (living-display-1 box type, picture lights and their boxes, tech-cable-end-1, tech-hub-1, masbath-mirror-light-2).
 - **Picture lights:** Paulmann Xana 24 V (Zel, 2026-12-01): power supply + Shelly Plus RGBW PM in a flush box next to the feeding socket; living-picture-light-1 shares the TV shelf's power supply and Shelly.
 - **Smart home:** `05-works/smart-home.md`, open points 6–14 (same numbers as `OPEN-DECISIONS.md`; 5 and 8–12 decided). Boxes are VIMAR Neve Up (Italian, about 50–80 mm deep); fronts become Shelly Wall Switch 1 / 2.
-- **Bedside lights (Bedroom):** Philips Wyatt 2× GU10, bar upright, one head up, one down (Zel, 2026-12-01, 2026-12-02); bought in person at Art Rasvjeta after checking the heads.
+- **Bedside lights (Master bedroom):** Philips Wyatt 2× GU10, bar upright, one head up, one down (Zel, 2026-12-01, 2026-12-02); bought in person at Art Rasvjeta after checking the heads.
 - **Shopping list:** `06-shopping/shopping-list.md`.
 - **Next:** send the brief to the consultants; `OPEN-DECISIONS.md`, then the drill sheet for the electrician.
 

@@ -132,3 +132,7 @@ History moved from `smart-home.md` (2026-11-29):
 - living-switch-2: two shutters, controlled separately, so 13 motors by the plan count instead of 14.
 - laundry-switch-2 (the eighth shutter switch) and bath-mirror-light-1 (existing outlet) are now "POSTOJEĆE".
 - smart-home v39, brief v39, light-points v35, electrician **v41**: 49 points. Device changes: i4 9 → 8, Wall Switch 2 22 → 15, Wall Switch 1 3 → 1, Wall Switch 4 new 4.
+
+## 2026-12-03: room rename (Zel)
+- Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`). Item codes keep type and number (e.g. bedroom-wall-light-2 → masbed-wall-light-2); full old → new table in `05-works/old-codes.md`. Earlier entries in this journal keep the old names.
+- `electrician.py`: room dictionary (Croatian: glavna spavaća soba, glavna kupaonica, kupaonica za goste, tehnička prostorija), `ORDER`, all rows and texts; `brief.py`: switch rows and plan labels. Electrician **v42** (49 points, 11 wait, outlets unchanged), brief v40, light-points v36, smart-home v40; `old-codes.md`: Code column is today's code, new table "Room rename".

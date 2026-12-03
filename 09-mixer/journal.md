@@ -14,3 +14,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-02: render set v27
 - `mix.py v27` and `make_site.py v27`: mixer and index point to v27 (two new views, the rest v26).
+
+## 2026-12-03: room rename (Zel)
+- Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`). Item codes keep type and number (e.g. bedroom-wall-light-2 → masbed-wall-light-2); full old → new table in `05-works/old-codes.md`. Earlier entries in this journal keep the old names.
+- `make_site.py v27`: index rebuilt with the new view names. Checked on localhost:8765: mixer opens at `#view=17-master-bedroom-bed-wall`, new labels, no console errors.
