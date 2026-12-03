@@ -153,7 +153,7 @@
  "groups": [
   {
    "id": "ambient",
-   "label": "1 Ambient: wall lights, picture lights, TV pucks and shelf up-light, wardrobe-top up-lights, kitchen bar, dining pendant, floor/table lamps, hall bar, niche, laundry wall light, bathroom mirror border lights (v25) (dimmed per area: living + kitchen + hall, bedroom, Kid room, guest room; the laundry light has its own switch)",
+   "label": "1 Ambient: wall lights, picture lights, TV pucks and shelf up-light, wardrobe-top up-lights, kitchen bar, dining pendant, floor/table lamps, hall bar, niche, technical room wall light, bathroom mirror border lights (v25) (dimmed per area: living + kitchen + hall, master bedroom, Kid room, guest room; the technical room light has its own switch)",
    "members": [
     "wall",
     "artE",
@@ -169,7 +169,7 @@
     "artD",
     "xamb",
     "wardtop",
-    "laundrywall",
+    "techwall",
     "mirrorbar"
    ]
   },
@@ -211,13 +211,13 @@
    1465,
    774
   ],
-  "bedroom": [
+  "masbed": [
    233,
    306,
    603,
    650
   ],
-  "ensuite": [
+  "masbath": [
    41,
    306,
    223,
@@ -235,13 +235,13 @@
    537,
    1061
   ],
-  "bathroom": [
+  "guesbath": [
    225,
    778,
    425,
    1001
   ],
-  "laundry": [
+  "tech": [
    547,
    784,
    822,
@@ -288,42 +288,42 @@
    "rooms": [
     "living",
     "outside",
-    "laundry"
+    "tech"
    ]
   },
   "04-master-bedroom": {
-   "area": "Bedroom",
+   "area": "Master bedroom",
    "rooms": [
-    "bedroom",
+    "masbed",
     "outside",
     "hall"
    ]
   },
-  "17-bedroom-bed-wall": {
-   "area": "Bedroom",
+  "17-master-bedroom-bed-wall": {
+   "area": "Master bedroom",
    "rooms": [
-    "bedroom",
-    "ensuite"
+    "masbed",
+    "masbath"
    ]
   },
-  "21-bedroom-nw-corner": {
-   "area": "Bedroom",
+  "21-master-bedroom-nw-corner": {
+   "area": "Master bedroom",
    "rooms": [
-    "bedroom",
+    "masbed",
     "outside",
-    "ensuite"
+    "masbath"
    ]
   },
-  "27-bedroom-from-bed": {
-   "area": "Bedroom",
+  "27-master-bedroom-from-bed": {
+   "area": "Master bedroom",
    "rooms": [
-    "bedroom",
-    "ensuite",
+    "masbed",
+    "masbath",
     "outside"
    ]
   },
   "11-kid-room": {
-   "area": "Kid room, guest room, laundry",
+   "area": "Kid room, Guest room, Technical room",
    "rooms": [
     "kid",
     "outside",
@@ -331,7 +331,7 @@
    ]
   },
   "28-kid-room-from-south-door": {
-   "area": "Kid room, guest room, laundry",
+   "area": "Kid room, Guest room, Technical room",
    "rooms": [
     "kid",
     "corridor",
@@ -339,23 +339,23 @@
    ]
   },
   "18-guest-room-desk-wall": {
-   "area": "Kid room, guest room, laundry",
+   "area": "Kid room, Guest room, Technical room",
    "rooms": [
     "guest",
     "outside"
    ]
   },
-  "25-laundry-from-door": {
-   "area": "Kid room, guest room, laundry",
+  "25-technical-room-from-door": {
+   "area": "Kid room, Guest room, Technical room",
    "rooms": [
-    "laundry",
+    "tech",
     "outside"
    ]
   },
-  "26-laundry-from-terrace-door": {
-   "area": "Kid room, guest room, laundry",
+  "26-technical-room-from-terrace-door": {
+   "area": "Kid room, Guest room, Technical room",
    "rooms": [
-    "laundry",
+    "tech",
     "corridor",
     "hall"
    ]
@@ -366,7 +366,7 @@
     "hall",
     "corridor",
     "living",
-    "bedroom"
+    "masbed"
    ]
   },
   "14-corridor-niche": {
@@ -374,9 +374,9 @@
    "rooms": [
     "corridor",
     "hall",
-    "bathroom",
+    "guesbath",
     "guest",
-    "laundry",
+    "tech",
     "kid"
    ]
   },
@@ -385,18 +385,18 @@
    "rooms": [
     "corridor",
     "hall",
-    "bathroom",
+    "guesbath",
     "guest",
-    "laundry",
+    "tech",
     "kid",
-    "bedroom"
+    "masbed"
    ]
   },
   "23-hall-seat": {
    "area": "Hall + corridor",
    "rooms": [
     "hall",
-    "bedroom",
+    "masbed",
     "corridor"
    ]
   },
@@ -407,16 +407,16 @@
     "corridor"
    ]
   },
-  "29-ensuite-vanity": {
+  "29-master-bathroom-vanity": {
    "area": "Bathrooms",
    "rooms": [
-    "ensuite"
+    "masbath"
    ]
   },
-  "30-bathroom-vanity": {
+  "30-guest-bathroom-vanity": {
    "area": "Bathrooms",
    "rooms": [
-    "bathroom"
+    "guesbath"
    ]
   }
  },

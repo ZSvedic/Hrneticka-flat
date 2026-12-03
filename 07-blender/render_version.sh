@@ -5,7 +5,7 @@
 # Renders run ONLY when Zel asks for them (reorg 2026-11-29); a model change alone never renders.
 # Usage (from the repo root): 07-blender/render_version.sh <prev tag> <new tag> [samples=128] [--full|--keep-day]
 #   --keep-day: the change is lights only, so the day renders of vPREV are linked (no day re-render)
-#   VIEWS=17-bedroom-bed-wall,30-bathroom-vanity (env): render only these views; every other render is linked from vPREV, stale or not
+#   VIEWS=17-master-bedroom-bed-wall,30-guest-bathroom-vanity (env): render only these views; every other render is linked from vPREV, stale or not
 #   (the next set then needs --full, because rerender.py can't see what was skipped)
 #   e.g. 07-blender/render_version.sh v25 v26 64
 # Then, when render/blender/out/run-<new tag>.log ends with "S15 done":

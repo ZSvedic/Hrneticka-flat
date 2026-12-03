@@ -57,3 +57,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-02: site walk (Zel), plan v35
 - bedroom-bath-switch-1 and bath-switch-1 renamed to bedroom-bath-socket-1 and bath-socket-1 (positions unchanged); guest-switch-1 moved to the west side of the window; new laundry-switch-2 on the Laundry south wall. SH3D loads it (717 pieces). No renders.
+
+## 2026-12-03: room rename (Zel)
+- Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`). Item codes keep type and number (e.g. bedroom-wall-light-2 → masbed-wall-light-2); full old → new table in `05-works/old-codes.md`. Earlier entries in this journal keep the old names.
+- Model: the 4 room names, every coded piece, light source and `: outlet` marker, and the room word in plain furniture names ("Laundry basket" and "Fitted bath" stay). Positions unchanged; SH3D loads it (717 pieces). Plan v36. `nano_banana.py`: view ids and prompt text (header line added).

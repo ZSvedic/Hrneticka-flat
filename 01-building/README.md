@@ -18,17 +18,17 @@ The building as designed. Site photos (`02-as-built`) beat these; these beat old
 |---|---|
 | Kuhinja i dnevni boravak | Living room |
 | Hodnik | Hall and Corridor |
-| Spavaća soba 1 | Bedroom |
-| Kupaonica 2 | Bedroom bathroom |
-| Kupaonica | Bathroom |
+| Spavaća soba 1 | Master bedroom |
+| Kupaonica 2 | Master bathroom |
+| Kupaonica | Guest bathroom |
 | Spavaća soba 2 | Guest room |
 | Spavaća soba 3 | Kid room |
-| Praonica | Laundry |
+| Praonica | Technical room |
 | Terasa 9 | Terrace |
 | Terasa 10 | Balcony |
 
 ## Known errors in the documents
-- **Bathroom door:** north wall, from the hall, 70 wide (plans: east wall).
+- **Guest bathroom door:** north wall, from the hall, 70 wide (plans: east wall).
 - **Living → terrace door:** 300×240, two panels (plan: three).
 - **Light points:** the count differs from the plan (`02-as-built/as-built.md`), but the Living room points (kitchen, living, dining) match; check the plan before asking for a site measurement.
 - **Switch boxes:** neutral not specified (Mapa III p. 22). `OPEN-DECISIONS.md` item 8.

@@ -1,6 +1,6 @@
 # Hrnetička light points
 
-**Version:** v35 (2026-12-02)
+**Version:** v36 (2026-12-03)
 
 **Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
@@ -14,7 +14,7 @@
 - Ambient lights 2700 K; ceiling lights may be 3000 K. (The model still renders the TV pucks, kitchen bar and hall bar at 3000 K.)
 - Picture lights: tube about 10 cm above the picture's top edge; width one third to one half of a landscape picture, about half of a portrait one.
 - Picture lights (Zel, 2026-12-01): Paulmann Xana 95575, 35.3 cm, 420 lm, 2700 K, 24 V, arm about 25 cm. Chain: socket circuit 230 V → 24 V power supply → Shelly Plus RGBW PM (dims the 24 V) → thin 24 V cable in the wall → lamp. The power supply and the Shelly sit in a flush box with a cover next to the socket that feeds the light (marker `<code>: 24 V box` in the model). For living-picture-light-1 they sit behind the TV shelf, shared with living-led-strip-1. Where two bars light one picture, they share one cable and dim together.
-- Night lights (Zel, 2026-11-30): IKEA MÖRKRÄDD LED plug-in night lights with a light sensor (on when dark), white, in two double sockets: living-socket-1 (Living room south wall, below the intercom, made double) and the new hall-socket-1 (Hall north wall at the T, fed from bedroom-socket-3). No light codes; not smart.
+- Night lights (Zel, 2026-11-30): IKEA MÖRKRÄDD LED plug-in night lights with a light sensor (on when dark), white, in two double sockets: living-socket-1 (Living room south wall, below the intercom, made double) and the new hall-socket-1 (Hall north wall at the T, fed from masbed-socket-3). No light codes; not smart.
 
 ## Lights
 | Code | What | Product | Control / group | Status | Note |
@@ -33,28 +33,28 @@
 | **Hall** | | | | | |
 | hall-spot-1 … -5 | ceiling spots (as built) | GU10, plain bulbs + one Shelly Dimmer Gen4 per circuit (open point 12 B) | living group, step 4 / ceiling | decided | no change |
 | hall-picture-light-1 | over the vertical artwork at the T | Paulmann Xana 35 (1 bar) | living group, from step 1 / ambient | **waits: artwork not chosen** | 24 V box next to hall-socket-1 (drywall); artwork assumed 90×140; replaces two lights by the front door |
-| hall-led-strip-1 | bar hidden behind the front of the top cabinet in the wardrobe niche | LED bar 140, 300 lm/m, 2700 K | living group, from step 1 / ambient | decided | feed route from the bedroom to check on site |
+| hall-led-strip-1 | bar hidden behind the front of the top cabinet in the wardrobe niche | LED bar 140, 300 lm/m, 2700 K | living group, from step 1 / ambient | decided | feed route from the master bedroom to check on site |
 | **Corridor** | | | | | |
 | corridor-spot-1, -2 | ceiling spots (as built) | GU10, as hall | living group, step 4 / ceiling | decided | |
 | corridor-led-strip-1 | shelf niche: profiles under 4 shelves and the niche ceiling (5 × 58), one feed plus room for the 24 V driver | LED profile with opal cover, 200 lm/m | living group, from step 1 / ambient | decided | |
-| **Bedroom** | | | | | |
-| bedroom-ceiling-light-1 | ceiling lamp (as built) | smart ceiling lamp | Bedroom group, step 2 / ceiling | decided | |
-| bedroom-wall-light-1 | west drywall, north of the bedroom-bathroom door | up/down | Bedroom group, from step 1 / ambient | decided | on drywall, not the concrete north wall (easier) |
-| bedroom-wall-light-2, -3 | bedside lights either side of the bed: bar upright, one head up (wall and ceiling), one down (nightstand; turns to the pillow for reading) | Philips Wyatt 2× GU10, black (Zel, 2026-12-01) | Bedroom group, from step 1; own bed up/down pair (bedroom-button-1, -2) / ambient | decided | bed centred between the bedside sockets; balcony door misses the bed |
-| bedroom-led-strip-1 | up-light on the wardrobe top behind a raised 5 cm lip on the front edge, lights the west wall | LED bar 160, 300 lm/m | Bedroom group, from step 1 / ambient | decided | feed and driver above the wardrobe |
-| bedroom-floor-lamp-1 | removed (Zel, 2026-12-01) | – | – | removed | its socket bedroom-socket-5 is removed too |
-| (no code) | wardrobe interior light, on when the door opens | – | own door switch; master "all off" | decided | power from the existing double socket behind the wardrobe (bedroom-socket-4); no new point; not in the model |
-| **Bedroom bathroom** | | | | | |
-| bedroom-bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | Bedroom-bathroom group (bedroom-switch-3), step 2 / ceiling | decided | |
-| bedroom-bath-mirror-light-1 | west mirror on the existing mirror outlet | mirror 70×70 with LED border, about 1,000 lm, 2700 K | Bedroom-bathroom group, from step 1 / ambient | decided | |
-| bedroom-bath-mirror-light-2 | east mirror | as -1 | Bedroom-bathroom group, from step 1 / ambient | **waits: open point 14** | how the feed gets there (`smart-home.md`) |
-| **Bathroom** | | | | | |
-| bath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | Bathroom group (hall-switch-3), step 2 / ceiling | decided | |
-| bath-mirror-light-1 | mirror over the basin | mirror 70×70 with LED border, about 1,000 lm, 2700 K | Bathroom group, from step 1 / ambient | decided | |
-| **Laundry** | | | | | |
-| laundry-spot-1 … -6 | ceiling spots (as built) | GU10, as hall | Laundry group (laundry-switch-1), step 2 / ceiling | decided | |
-| laundry-wall-light-1 | south wall, opposite the kid-room socket | up/down | Laundry group, from step 1; render: ambient | decided | not on the ambient scenes: an empty laundry shouldn't light up |
-| laundry-cable-end-1 | feed for the closet interior light, on when the door opens | – | own door switch; master "all off" | **waits: carpenter** | inside the planned closets |
+| **Master bedroom** | | | | | |
+| masbed-ceiling-light-1 | ceiling lamp (as built) | smart ceiling lamp | Master bedroom group, step 2 / ceiling | decided | |
+| masbed-wall-light-1 | west drywall, north of the master bathroom door | up/down | Master bedroom group, from step 1 / ambient | decided | on drywall, not the concrete north wall (easier) |
+| masbed-wall-light-2, -3 | bedside lights either side of the bed: bar upright, one head up (wall and ceiling), one down (nightstand; turns to the pillow for reading) | Philips Wyatt 2× GU10, black (Zel, 2026-12-01) | Master bedroom group, from step 1; own bed up/down pair (masbed-button-1, -2) / ambient | decided | bed centred between the bedside sockets; balcony door misses the bed |
+| masbed-led-strip-1 | up-light on the wardrobe top behind a raised 5 cm lip on the front edge, lights the west wall | LED bar 160, 300 lm/m | Master bedroom group, from step 1 / ambient | decided | feed and driver above the wardrobe |
+| masbed-floor-lamp-1 | removed (Zel, 2026-12-01) | – | – | removed | its socket masbed-socket-5 is removed too |
+| (no code) | wardrobe interior light, on when the door opens | – | own door switch; master "all off" | decided | power from the existing double socket behind the wardrobe (masbed-socket-4); no new point; not in the model |
+| **Master bathroom** | | | | | |
+| masbath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | Master bathroom group (masbed-switch-3), step 2 / ceiling | decided | |
+| masbath-mirror-light-1 | west mirror on the existing mirror outlet | mirror 70×70 with LED border, about 1,000 lm, 2700 K | Master bathroom group, from step 1 / ambient | decided | |
+| masbath-mirror-light-2 | east mirror | as -1 | Master bathroom group, from step 1 / ambient | **waits: open point 14** | how the feed gets there (`smart-home.md`) |
+| **Guest bathroom** | | | | | |
+| guesbath-ceiling-light-1 | ceiling lamp Ø30, IP44 | plain lamp on a Shelly channel | Guest bathroom group (hall-switch-3), step 2 / ceiling | decided | |
+| guesbath-mirror-light-1 | mirror over the basin | mirror 70×70 with LED border, about 1,000 lm, 2700 K | Guest bathroom group, from step 1 / ambient | decided | |
+| **Technical room** | | | | | |
+| tech-spot-1 … -6 | ceiling spots (as built) | GU10, as hall | Technical room group (tech-switch-1), step 2 / ceiling | decided | |
+| tech-wall-light-1 | south wall, opposite the kid-room socket | up/down | Technical room group, from step 1; render: ambient | decided | not on the ambient scenes: an empty technical room shouldn't light up |
+| tech-cable-end-1 | feed for the closet interior light, on when the door opens | – | own door switch; master "all off" | **waits: carpenter** | inside the planned closets |
 | **Kid room (Sara, 17)** | | | | | |
 | kid-ceiling-light-1, -2 | ceiling lamps (as built) | smart ceiling lamp | Kid-room group (kid-switch-1), step 2 / ceiling | decided | |
 | kid-wall-light-1 | reading light above the pillow at the bed's south end | shielded | Kid-room group, from step 1 / ambient | decided | reads for the bed and the corner chair |
@@ -67,10 +67,10 @@
 | guest-table-lamp-1 | lamp in the model | – | render: ambient | model only | not in any plan; check what it is |
 | **Terrace, Balcony** | | | | | |
 | terrace-wall-light-1, -2 | facade lamps (installed) | smart bulbs or one module | Terrace group (up/down at living-switch-2 and kid-switch-2) | decided | |
-| balcony-wall-light-1 | outdoor wall lantern (real, Zel 2026-12-01) | – | Balcony group (up/down at bedroom-switch-1) | decided | feed: check on site (likely through bedroom-switch-1); Shelly 1PM Mini Gen4 or smart bulb |
+| balcony-wall-light-1 | outdoor wall lantern (real, Zel 2026-12-01) | – | Balcony group (up/down at masbed-switch-1) | decided | feed: check on site (likely through masbed-switch-1); Shelly 1PM Mini Gen4 or smart bulb |
 
 ## Sockets for lamps
-- living-floor-lamp-2 uses an existing socket. living-floor-lamp-1 and living-table-lamp-1 are removed (Zel, 2026-12-02). bedroom-floor-lamp-1 and its socket bedroom-socket-5 are removed (2026-12-01).
+- living-floor-lamp-2 uses an existing socket. living-floor-lamp-1 and living-table-lamp-1 are removed (Zel, 2026-12-02). masbed-floor-lamp-1 and its socket masbed-socket-5 are removed (2026-12-01).
 - Night lights: living-socket-1 becomes a double socket; new double socket hall-socket-1 (the only other socket in the Hall is hall-socket-2 by the front door).
 - No socket is switched: the PILSKOTT lamps are smart and need constant power.
 

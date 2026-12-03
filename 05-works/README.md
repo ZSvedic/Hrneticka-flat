@@ -17,7 +17,7 @@ What gets drilled, chased, wired and made smart: new wall-light points, feeds fr
 ## Electrician files
 From the repo root: `<venv>/bin/python 05-works/electrician.py 04-model/Hrneticka.sh3d <version>` (reads the .sh3d itself, so an unsaved-to-git change is included). Needs headless Chrome and `pdfunite`. In-between files go to `render/electrician/` (ignored). Raise the version by one each time the list changes (v26 → v27); file names stay the same.
 
-- Points that wait print as "NE BUŠITI" (don't drill) until their open point is settled: living-display-1 (box type), the picture lights (living-picture-light-1, -2, -3, hall-picture-light-1), laundry-cable-end-1 (carpenter), laundry-hub-1 (exact spot), bedroom-bath-mirror-light-2 (open point 14).
+- Points that wait print as "NE BUŠITI" (don't drill) until their open point is settled: living-display-1 (box type), the picture lights (living-picture-light-1, -2, -3, hall-picture-light-1), tech-cable-end-1 (carpenter), tech-hub-1 (exact spot), masbath-mirror-light-2 (open point 14).
 - Walls marked "provjeriti" stay so until Zel confirms the material.
 - Distances are along the wall to the nearest corner or opening edge, computed from the model.
 

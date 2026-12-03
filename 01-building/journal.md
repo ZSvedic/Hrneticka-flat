@@ -27,3 +27,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-11-30 (evening): versions inside files, one open-point numbering
 - README: neutral-wire reference now points to `OPEN-DECISIONS.md` item 8 (smart-home open points renumbered 1–10 → 5–14, same as OPEN-DECISIONS).
+
+## 2026-12-03: room rename (Zel)
+- Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`). Item codes keep type and number (e.g. bedroom-wall-light-2 → masbed-wall-light-2); full old → new table in `05-works/old-codes.md`. Earlier entries in this journal keep the old names.
+- README: room-name table updated.

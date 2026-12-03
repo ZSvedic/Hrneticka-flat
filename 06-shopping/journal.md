@@ -90,3 +90,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-02: v38 (site walk)
 - Section 2: i4 9 → 8, Wall Switch 2 22 → 15, Wall Switch 1 3 → 1, Wall Switch 4 new 4 (10 est. each); 1,000 → 944. Section 3: 14 → 13 motors, 374 → 348. Total about 4,150 → **about 4,070** €.
+
+## 2026-12-03: room rename (Zel)
+- Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`). Item codes keep type and number (e.g. bedroom-wall-light-2 → masbed-wall-light-2); full old → new table in `05-works/old-codes.md`. Earlier entries in this journal keep the old names.
+- `shopping-list.md` v39: codes and room names; no quantity or price change.

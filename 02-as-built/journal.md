@@ -43,3 +43,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-02: short site walk (Zel), v30
 - Zel had 20 minutes, so most checks stay open (OPEN-DECISIONS 15). Confirmed in words: the white covers in both bathrooms are sockets, not switches (bath-switch-1 and bedroom-bath-switch-1 removed; now bath-socket-1 and bedroom-bath-socket-1; the plan p. 56 shows hair-dryer sockets there). The outside switches (hall-switch-3, bedroom-switch-3) are light and fan. living-switch-2: 2 shutters, 2 switches. kid-switch-2: two narrow switches, shutter and terrace light. guest-switch-1 is west of the window (IMG_2460, IMG_1963). laundry-switch-2 is on the south wall by the terrace door (IMG_2031).
 - Read from photos by Claude, not measured: guest-switch-1 distance, laundry-switch-2 position, the round cover over the Bathroom basin as the mirror outlet (IMG_2477).
+
+## 2026-12-03: room rename (Zel)
+- Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`). Item codes keep type and number (e.g. bedroom-wall-light-2 → masbed-wall-light-2); full old → new table in `05-works/old-codes.md`. Earlier entries in this journal keep the old names.
+- `as-built.md` v31: names and codes. Photo folders `photos/Bedroom` → `photos/Master-bedroom`, `photos/Laundry` → `photos/Technical-room` (no document linked into them).

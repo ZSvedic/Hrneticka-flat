@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-02 15:05
+# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-03 20:50
 """Smart-home brief for the consultants (English).
 Reads switch, button and display positions from the model by code (never from markdown), draws a plan with one numbered marker per
 switch place, rewrites the numbered switch list between the markers <!-- switch-list --> and <!-- /switch-list --> in
@@ -20,26 +20,26 @@ root = ET.fromstring(zipfile.ZipFile(SRC).read('Home.xml')) if SRC.endswith('.sh
 # ---- switch places, in the order of the list. kind: scene, master, display, bed, shutter. Text: what the front does.
 SW = [
     ('hall-switch-2', 'Hall', 'master', 'By the front door (handle side): "ALL OFF" button (Shelly Wall Switch 1) + living group up/down (Wall Switch 2)'),
-    ('hall-switch-1', 'Hall', 'scene', 'Living group up/down (by the Bedroom door)'),
-    ('hall-switch-3', 'Hall', 'scene', 'Bathroom up/down + fan button (outside its door): Shelly Wall Switch 4'),
+    ('hall-switch-1', 'Hall', 'scene', 'Living group up/down (by the Master bedroom door)'),
+    ('hall-switch-3', 'Hall', 'scene', 'Guest bathroom up/down + fan button (outside its door): Shelly Wall Switch 4'),
     ('living-switch-1', 'Living room', 'scene', 'Living group up/down (by the Hall door)'),
     ('living-display-1', 'Living room', 'display', 'NEW box: Shelly Wall Display X2i, next to living-switch-1'),
     ('living-switch-2', 'Living room', 'shutter', 'East and west shutter of the terrace door, each with its own up/down (Wall Switch 4) + Terrace up/down (Wall Switch 2)'),
     ('living-switch-3', 'Living room', 'shutter', 'Shutter up/down'),
     ('living-switch-4', 'Living room', 'shutter', 'Shutter up/down'),
-    ('bedroom-switch-2', 'Bedroom', 'scene', 'Bedroom up/down (by the door)'),
-    ('bedroom-button-1', 'Bedroom', 'bed', 'Bed up/down pair (VIMAR 09066 push-buttons), north side, in the existing box with the Schuko'),
-    ('bedroom-button-2', 'Bedroom', 'bed', 'Bed up/down pair (VIMAR 09066 push-buttons), south side, in the existing box; the Schuko becomes a narrow socket'),
-    ('bedroom-switch-1', 'Bedroom', 'shutter', 'Window shutters up/down + Balcony up/down (by the balcony door)'),
-    ('bedroom-switch-3', 'Bedroom', 'scene', 'Bedroom-bathroom up/down + fan button (outside its door): Shelly Wall Switch 4'),
-    ('laundry-switch-1', 'Laundry', 'scene', 'Laundry up/down (by the door)'),
+    ('masbed-switch-2', 'Master bedroom', 'scene', 'Master bedroom up/down (by the door)'),
+    ('masbed-button-1', 'Master bedroom', 'bed', 'Bed up/down pair (VIMAR 09066 push-buttons), north side, in the existing box with the Schuko'),
+    ('masbed-button-2', 'Master bedroom', 'bed', 'Bed up/down pair (VIMAR 09066 push-buttons), south side, in the existing box; the Schuko becomes a narrow socket'),
+    ('masbed-switch-1', 'Master bedroom', 'shutter', 'Window shutters up/down + Balcony up/down (by the balcony door)'),
+    ('masbed-switch-3', 'Master bedroom', 'scene', 'Master bathroom up/down + fan button (outside its door): Shelly Wall Switch 4'),
+    ('tech-switch-1', 'Technical room', 'scene', 'Technical room up/down (by the door)'),
     ('kid-switch-1', 'Kid room', 'scene', 'Kid room up/down (by the door)'),
     ('kid-switch-2', 'Kid room', 'shutter', 'East terrace door: shutter up/down + Terrace up/down (Shelly Wall Switch 4)'),
     ('kid-switch-3', 'Kid room', 'shutter', 'Terrace-door shutter up/down'),
     ('guest-switch-2', 'Guest room', 'scene', 'Guest room up/down (by the door)'),
     ('guest-switch-1', 'Guest room', 'shutter', 'Window shutter up/down (west of the window)'),
-    ('laundry-switch-2', 'Laundry', 'shutter', 'Terrace-door shutter up/down (south wall, by the door)'),
-    ('laundry-hub-1', 'Laundry', 'hub', 'Home Assistant Green with power and network socket (exact spot to be confirmed)'),
+    ('tech-switch-2', 'Technical room', 'shutter', 'Terrace-door shutter up/down (south wall, by the door)'),
+    ('tech-hub-1', 'Technical room', 'hub', 'Home Assistant Green with power and network socket (exact spot to be confirmed)'),
 ]
 STYLE = {'master': ('s', '#c62828', 'master "all off" + scenes'), 'scene': ('s', '#1565c0', 'room-group up/down'),
          'display': ('*', '#6a1b9a', 'wall display'), 'bed': ('o', '#2e7d32', 'bed switch'),
@@ -62,8 +62,8 @@ for rm in root.iter('room'):
     pts = [(f(p, 'x'), f(p, 'y')) for p in rm.iter('point')]
     ax.add_patch(Polygon(pts, closed=True, fc=GROUPCOL.get(rm.get('name'), '#f6f4ef'), ec='none', zorder=0))
     cx = sum(p[0] for p in pts) / len(pts); cy = sum(p[1] for p in pts) / len(pts)
-    if rm.get('name') == 'Hall': cx, cy = 150, 700   # centre of the Hall's entrance part (the outline's centroid falls in the Bathroom)
-    name = {'Hall': 'Hall + Corridor', 'Bedroom bathroom': 'Bedroom\nbathroom'}.get(rm.get('name'), rm.get('name'))
+    if rm.get('name') == 'Hall': cx, cy = 150, 700   # centre of the Hall's entrance part (the outline's centroid falls in the Guest bathroom)
+    name = {'Hall': 'Hall + Corridor', 'Master bedroom': 'Master\nbedroom', 'Master bathroom': 'Master\nbathroom', 'Guest bathroom': 'Guest\nbathroom', 'Technical room': 'Technical\nroom'}.get(rm.get('name'), rm.get('name'))
     ax.text(cx, cy, name, ha='center', va='center', fontsize=9, color='#666', style='italic', zorder=2,
             path_effects=[patheffects.withStroke(linewidth=3, foreground='white')])
 for w in root.iter('wall'):
@@ -78,8 +78,8 @@ for d in root.iter('doorOrWindow'):
     hw, hd = w / 2, dp / 2 + 1
     ax.add_patch(Polygon([(x + u * c - v * s, y + u * s + v * c) for u, v in ((-hw, -hd), (hw, -hd), (hw, hd), (-hw, hd))],
                          closed=True, fc='white', ec='#999', lw=0.5, zorder=4))
-MOVE = {'hall-switch-1': (-4, 14), 'bedroom-switch-2': (4, -10), 'living-display-1': (10, 0)}  # drawing only (cm): pulls apart markers that touch
-OFF = {'hall-switch-1': (-18, -5), 'bedroom-switch-2': (4, 9), 'living-switch-1': (-4, 9), 'laundry-hub-1': (-18, -14), 'living-display-1': (9, -12)}  # label offsets (points) where two places touch
+MOVE = {'hall-switch-1': (-4, 14), 'masbed-switch-2': (4, -10), 'living-display-1': (10, 0)}  # drawing only (cm): pulls apart markers that touch
+OFF = {'hall-switch-1': (-18, -5), 'masbed-switch-2': (4, 9), 'living-switch-1': (-4, 9), 'tech-hub-1': (-18, -14), 'living-display-1': (9, -12)}  # label offsets (points) where two places touch
 for i, (code, room, kind, text) in enumerate(SW, 1):
     x, y = POS[code]; dx, dy = MOVE.get(code, (0, 0)); x, y = x + dx, y + dy; mk, col, _ = STYLE[kind]
     ax.plot(x, y, mk, ms=15 if mk == '*' else 11, color=col, mec='white', mew=1.2, zorder=6)
