@@ -31,8 +31,9 @@ flowchart LR
     roomspy[["rooms.py"]]:::script
     rooms("rooms/<room>.gen.md<br/>page per room + wall drawings"):::gen
     sheetspy[["sheets.py"]]:::script
-    printpdf("print.gen.pdf<br/>A4 wall sheets + real-size cut-outs"):::gen
+    printpdf("print.gen.pdf<br/>first page + A4 wall sheets + real-size cut-outs"):::gen
     sh["smart-home.md"]:::hand
+    wk["05-works/README.md<br/>terms, rules"]:::hand
   end
   subgraph S5["5 · Shopping (06-shopping)"]
     prod["products.md<br/>link, shop, price"]:::hand
@@ -84,6 +85,10 @@ flowchart LR
   datapy --> shoppy
   shoppy --> shop
   gj -. checked by .-> datapy
+  wk -- terms --> datapy
+  wk -- rules --> sheetspy
+  design -- link per room --> roomspy
+  photos -- photo links --> roomspy
   shop ~~~ LEG
   sh3d --> rv --> exp --> obj --> bl
   rv --> ml --> lj --> bl
@@ -91,6 +96,11 @@ flowchart LR
   gj --> bl
   cams --> bl
   rv --> rr --> bl
+  gj --> rr
+  cams --> rr
+  lights --> rr
+  gj --> mix
+  out -- last set number --> rv
   bl --> raw --> mix --> out
   out --> mixer
 
@@ -110,6 +120,7 @@ flowchart LR
   click sheetspy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/sheets.py" _blank
   click printpdf href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/print.gen.pdf" _blank
   click rooms href "https://github.com/ZSvedic/Hrneticka-flat/tree/main/05-works/rooms" _blank
+  click wk href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/README.md" _blank
   click sh href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home.md" _blank
   click prod href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/products.md" _blank
   click shoppy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/scripts/shopping.py" _blank
