@@ -54,3 +54,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - Next: the walls table for all rooms (stage 3).
 - Same day, stage 2: `as-built.md` v32 has a new table "Walls" (material and other side per wall), Kid room rows only; `05-works/scripts/rooms.py` reads it. South and west wall of the Kid room: material not known (knock test, item 15).
 - Same day (Zel): `as-built.md` v33: Kid room south wall = concrete, west wall = drywall. Read from the architect's plan: a thick hatched wall is concrete, a thin plain wall is drywall. `?` is only for walls the plan does not show.
+
+## 2026-12-04: "Walls" is now a rule, not a table (simpler repo, stage 3)
+- What: `as-built.md` v34: the Walls section states the rule from the architect's plan (thick hatched = concrete, thin = drywall; in this flat: another room behind = drywall, else concrete). The four Kid room rows are gone: the room pages work the material out from the model. The table stays, empty, for walls checked on site (they win over the rule).
+- Why: Zel: the material is known from the architect's drawing, no need to "check". One rule instead of 40 rows.
+- Open: two places where the old electrician list said something else (`OPEN-DECISIONS.md` item 27). Knock on the wall at the next visit.

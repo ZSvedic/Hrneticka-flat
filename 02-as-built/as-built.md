@@ -1,6 +1,6 @@
 # Hrnetička as built: the flat today
 
-**Version:** v33 (2026-12-04)
+**Version:** v34 (2026-12-04)
 
 From Zel's site photos (`photos/<room>/`) and his word. Outranks `01-building`. Change a fact only with a new photo or Zel's word.
 
@@ -17,14 +17,14 @@ From Zel's site photos (`photos/<room>/`) and his word. Outranks `01-building`. 
 - **Balcony furniture:** normal-height table and chairs, no bar furniture.
 
 ## Walls
-What each wall is made of, and what is behind it. The room pages (`05-works/rooms/`) read this table. On the architect's plan (`01-building/Architect-plan.png`) a thick hatched wall is concrete and a thin plain wall is drywall. `?` = the plan does not show it: check on site before drilling.
+What a wall is made of decides the work: a cable goes through the hollow of a drywall ("knauf") wall, a concrete ("beton") wall must be cut.
+- **The rule (architect's plan, [`Architect-plan.png`](../01-building/Architect-plan.png)):** a thick hatched wall is concrete, a thin plain wall is drywall. In this flat that means: a wall with another room of the flat behind it is drywall; an outside wall (also to the Terrace, the Balcony and the neighbours) is concrete.
+- **The room pages** ([`05-works/rooms/`](../05-works/rooms/)) work this out from the model for every stretch of every wall.
+- **A wall checked on site** goes in the table below and wins over the rule. "Wall" is the heading on the room page, for example `North wall`.
+- Two places where an older list said something else: [open decision 27](../OPEN-DECISIONS.md#d27).
 
 | Room | Wall | Material | Other side | How we know |
 |---|---|---|---|---|
-| Kid room | north | drywall | Technical room | architect's plan |
-| Kid room | east | concrete | Terrace | architect's plan |
-| Kid room | south | concrete | Terrace, outside wall | architect's plan |
-| Kid room | west | drywall | Corridor and Guest room | architect's plan |
 
 ## Electrics as built
 - **Ceiling points** from the photos, not the plan count: Hall 5 spots (hall-spot-1…5), Corridor 2 (corridor-spot-1, 2), Technical room 6 (tech-spot-1…6), Kid room 2 (kid-ceiling-light-1, 2), Living room 3 (living-ceiling-light-1…3) + dining. Positions confirmed by Zel.
@@ -39,7 +39,7 @@ What each wall is made of, and what is behind it. The room pages (`05-works/room
 - **Bed sides (IMG_2467, IMG_2468):** masbed-socket-1 (north) is a 3-module box with one rocker and one Schuko socket; masbed-socket-2 (south) is a smaller box with one Schuko socket only (Zel, 2026-12-02; about 2 modules).
 
 ## Zel's lamps and preferences
-Other decisions (Blender as the light tool, PILSKOTT lamps, picture lights, closet-light feeds) are in `07-blender/README.md`, `05-works/light-points.md` and `03-design/furnishing-notes.md`.
+Other decisions (Blender as the light tool, PILSKOTT lamps, picture lights, closet-light feeds) are in `07-blender/README.md`, `05-works/lights.md` and `03-design/furnishing-notes.md`.
 - **GU10 lamp:** IKEA LEDARE LED1931R5, 4.1 W, 345 lm, 2700 K, 36°, 600 cd, dimmable; no narrow-beam variant. Modelled as a narrow core plus wide spill (half the light outside the 36° cone), matching Zel's "wide beam" (photo, 2026-11-19).
 - **Wall-light style in Zel's current flat:** up/down cylinders (black; white in Sara's room there), wider shielded up/down lights at the bed, LED pucks under the TV shelf, an LED bar under the kitchen wall cabinets.
 

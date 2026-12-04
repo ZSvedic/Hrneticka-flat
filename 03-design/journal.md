@@ -54,3 +54,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - What: the product and floor pictures moved here from `06-shopping/images/` (`images/`).
 - Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
 - Next: `README.md` and `design.md` become one file (stage 5).
+
+## 2026-12-04: links only (simpler repo, stage 3)
+- `design.md` and `README.md` point to `05-works/lights.md`, `boxes.md` and the room pages instead of the removed `light-points.md` and shopping-list section. No decision changed.
