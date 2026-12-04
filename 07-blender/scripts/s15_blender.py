@@ -1,4 +1,4 @@
-# One-time file, converts the Sweet Home 3D export (OBJ + lights.json) to linear Blender renders per light group, last modified by Fable 5.2 on 2026-12-04 18:05
+# One-time file, converts the Sweet Home 3D export (OBJ + lights.json) to linear Blender renders per light group, last modified by Fable 5.2 on 2026-12-04 18:56
 # S15 lighting scene for Blender (Cycles). Rebuilt from the Sweet Home 3D export every time; never edit the .blend by hand.
 # One render per light group and view (linear, denoised). Light is additive, so mix.py and the HTML mixer build any on/off
 # combination by summing these renders. From v20 there are three groups (groups.json): ambient, ceiling and day. The lamp
@@ -17,7 +17,7 @@ W, H, SAMPLES = int(argv[3]), int(argv[4]), int(argv[5])
 ONLYV = argv[6].split(',') if len(argv) > 6 and argv[6] != '-' else None
 ONLYG = argv[7].split(',') if len(argv) > 7 else None
 TAG = ('-' + os.environ['S15_TAG']) if os.environ.get('S15_TAG') else ''
-K = 683.0                      # lm/W convention; cancels out in lux results (measured: E = P / (4 pi d^2), see calib.py)
+K = 683.0                      # lm/W convention; cancels out in lux results (measured: E = P / (4 pi d^2), checked once, see journal.md)
 def P3(x, y, z): return Vector((x / 100.0, -y / 100.0, z / 100.0))     # model cm (x, y south, elevation) -> Blender m
 
 bpy.ops.wm.read_factory_settings(use_empty=True)

@@ -14,7 +14,6 @@ Blender (Cycles) is the tool for judging light. Zel found SH3D renders (old engi
 | `scripts/rerender.py` | Incremental renders: compares the model with `render/blender/in/last-rendered.sh3d`, finds the views (and groups) the change makes stale and **deletes** their raw renders; writes `render/blender/out/state.json` (set number, cameras, lamp data) |
 | `scripts/render_version.sh` | One command: export, lights, inputs, `scripts/rerender.py`, Blender in the background. No tags: the new set's number = the last one in `08-renders/render-state.gen.json` + 1 |
 | `scripts/mix.py`, `scripts/tm.py` | Sums group renders into `08-renders`: `luxmaps.gen.png`, `lux-table.gen.md`, `mixer-data.gen.js` (fixed names), and the per-view stamps in `render-state.gen.json` (3 s, no Blender) |
-| `scripts/calib.py` | Unit check of the lux values against a scene with a known answer |
 | [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, facts checked once |
 
 ## A render (only on request)
@@ -29,7 +28,7 @@ Groups: 1 ambient, 2 ceiling, 3 day. Which light is in which group: the first wo
 `scripts/rerender.py` works per view and per light group. A changed light re-renders only its own group in the views that see its room. A moved piece, door or room re-renders all groups. A small piece (≤ 20 cm) moved with its lights adds nothing. Use `--full` before a final set.
 
 ## Units and exposure
-- Lux values are exact for the given lamp data (`scripts/calib.py`).
+- Lux values are exact for the given lamp data (checked once: [journal](journal.md#facts-checked-once)).
 - Night pictures use one fixed exposure and white balance (`scripts/tm.py`). Day pictures get a neutral white balance and one fixed exposure for all views and versions: `DAYK = 0.0234` in `scripts/mix.py`.
 
 ## Speed (measured 2026-11-28, one view at 1440×1080, Apple M4 GPU, Metal)

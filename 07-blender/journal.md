@@ -18,7 +18,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Switch-over to `lights.md`:** `lights.json` was byte for byte the same before and after (534 sources).
 - **Test first:** before a full set with new kinds of objects, render three views at 16 samples, look, then delete them.
 - **Trap:** raw files from before 2026-12-04 are linked copies of each other. So `scripts/s15_blender.py` replaces the `_lux.npy` file; writing into it would also change the old copy.
-- **Units** (`scripts/calib.py`, 2026-11-18): a known lamp at 1 m gives 542 lux in Blender, 544 by formula.
+- **Units** (a test scene, 2026-11-18): a known lamp at 1 m gives 542 lux in Blender, 544 by formula.
 - **GU10 shape:** core 456 cd over a 47° soft cone plus spill 144 cd over 120° = 345 lm, 600 cd, half strength 18° off axis. A plain 36° cone at 600 cd holds only 184 lm.
 - **Sun** on 15 May, 13:00: bearing 184°, 63° above the horizon. Blender sky: `sun_rotation` 0 = +Y, 90° = +X (tested with a shadow).
 - **Sky strength** is set in each run: a top render of the open Terrace floor must read 15,000 lux (first run: 6,183 lux at strength 1, so 2.43).
@@ -37,4 +37,4 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-04: check after the simplification
 - The label of the ambient group in `groups.json` said the Technical room light has its own switch: corrected. `scripts/mix.py` rewrote the mixer data (text only, no render).
 - **The renders are older than the lamp data:** 11 light sources of today's model differ from the last set (the NYMÅNE reading lights, lamp data as bought). A new set only when Zel asks.
-- `scripts/calib.py` is not part of the chain: Zel decides whether it goes.
+- `scripts/calib.py` (the unit check) removed: it was not part of the chain (Zel, 2026-12-04). Its result stays under "Facts checked once".
