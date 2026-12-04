@@ -1,4 +1,4 @@
-# One-time file, converts the rows of lights.md and boxes.md plus products.md into the shopping list, last modified by Fable 5.2 on 2026-12-04 19:30
+# One-time file, converts the rows of lights.md and boxes.md plus products.md into the shopping list, last modified by Fable 5.2 on 2026-12-04 18:50
 """The shopping list, counted: nothing in it is typed by hand.
 Reads  05-works/lights.md, 05-works/boxes.md (which products each light and box takes), 06-shopping/products.md (link, shop, price, and the
        things not tied to one box or light), through 05-works/scripts/data.py.
@@ -18,7 +18,7 @@ rows = {}                                    # product -> count, used-in text, o
 for p, uses in need.items():
     by = {}
     for c, n in uses: by[D.room_code(c)] = by.get(D.room_code(c), 0) + n
-    used = ' · '.join(f'[{D.ROOMS[r]}](../05-works/rooms/{r}.gen.md) {n}' for r, n in by.items())
+    used = ' · '.join(f'[{D.ROOMS[r]}](../05-works/rooms/{r}.gen.md#parts-for-this-room) {n}' for r, n in by.items())
     waits = sorted({int(w) for c, n in uses for w in re.findall(r'\d+', (D.LIGHTS.get(c) or D.BOXES.get(c))['Waits'])})
     rows[p] = [sum(n for c, n in uses), [used], waits]
 for r in D.EXTRAS:

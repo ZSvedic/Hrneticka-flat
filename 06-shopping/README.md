@@ -9,7 +9,7 @@
 | `scripts/shopping.py` | The agent's tool: counts the products from [`lights.md`](../05-works/lights.md) and [`boxes.md`](../05-works/boxes.md) and writes the list |
 | [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, price dates, shop checks |
 
-- **A quantity is never typed.** A product is on the list because a light or a box needs it. To change a quantity, change the row of that light or box, then run `python3 06-shopping/scripts/shopping.py` (no libraries needed).
+- **A quantity is counted, not typed.** A product is on the list because a light or a box needs it. The exception: the few things not tied to one box or light, typed in the last table of [`products.md`](products.md#not-tied-to-one-box-or-light). To change a quantity, change the row of that light or box, then run `python3 06-shopping/scripts/shopping.py` (no libraries needed).
 - **A new product** needs a row in `products.md`: the script warns when one is missing or not used.
 - Prices: "est." = not seen on the shop's own page. The dates are in the journal.
 - Prefer Croatian shops (IKEA, Art Rasvjeta), then EU shops that deliver to Croatia.
