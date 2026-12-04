@@ -128,7 +128,7 @@ L 325.8 414.846
    </g>
    <g id="text_9">
     <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(190.719125 443.830922)">South wall</text>
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(170.051 451.428578)">(Terrace, outside wall)</text>
+    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(193.172875 451.428578)">(Terrace)</text>
    </g>
    <g id="line2d_4">
     <path d="M 85.5 74.43 
@@ -137,7 +137,7 @@ L 85.5 146.43
    </g>
    <g id="text_10">
     <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(53.284922 258.216125) rotate(-90)">West wall</text>
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(60.882578 288.073625) rotate(-90)">(Corridor and Guest room)</text>
+    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(60.882578 281.4005) rotate(-90)">(Guest room, Corridor)</text>
    </g>
    <g id="text_11">
     <text style="font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="130.5" y="461.646" transform="rotate(-0 130.5 461.646)">1 m</text>

@@ -116,3 +116,133 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-04: products.md (Zel: part names should link to the product page)
 - What: new `products.md`, one row per product (link, shop, price), Kid room parts so far; links and prices copied from `shopping-list.md`. `05-works/scripts/rooms.py` links the part names on the room pages to it.
 - Next: all products move here and `shopping-list.md` is generated from it and the room tables (stage 3).
+
+## 2026-12-04: simpler repo, stage 3: the shopping list is counted, not typed (Zel)
+- What: `products.md` now holds every product once (link, shop, price) plus the few things not tied to one box or light. New `scripts/shopping.py` counts the products from the rows of `05-works/lights.md` and `05-works/boxes.md` and writes `shopping-list.gen.md` (one table per shop, with the rooms that use each product). Removed: `shopping-list.md` (v42), `lamps.md`, `scripts/lamps.py`.
+- Why: the same quantities were typed in four files and drifted. Now a product is on the list because a light or a box needs it.
+- Check against the old list v42: every quantity is the same (31 GU10, Wall Switch 2 × 15, 4 × 4, 1 × 1, frames 14 + 3, i4 × 8, Dimmer Gen3 × 12, Presence × 8 …). Total about 4,548 € (old: 4,551 €; the old list rounded per section).
+- One thing to settle on site: the old list had 13 shutter modules (Shelly 2PM), the boxes add up to 11. The 2 others are a hand row in `products.md` until the shutters are counted (open decision 15).
+- Next: Zel checks the list; prices are still those of 2026-11-29 (Shelly: 2026-12-03).
+
+## 2026-12-04: notes kept from the old hand-written shopping list (v42)
+The product tables moved to `products.md`. What follows is the rest: checks before buying, alternatives, options not chosen. Section names are those of the old list; old file names in it (`shopping-list.md`, `lamps.md`, `light-points.md`, the electrician PDF) no longer exist.
+
+**Shops:**
+- **In Zagreb or Croatia:** IKEA Zagreb, Art Rasvjeta, iPoncomp, Protis, Conrad.hr, mall.hr, Lumories (online).
+- **EU shops that deliver to Croatia:**
+  - reichelt (Croatian store front);
+  - shelly.com (EU store);
+  - Domadoo (FR; €20.90 shipping to HR);
+  - Amazon.de;
+  - Wunschlicht (DE).
+- Conrad.hr, mall.hr, Domadoo, shelly.com and sonoff.tech block automated checks, so I confirmed those pages through the research agents, not myself. They open normally in a browser.
+
+### From section "Before buying in bulk"
+1. **One sample each first:**
+   - SOLHETTA GU10 + Shelly Dimmer Gen3 on one wall light: does it dim smoothly down to low levels with only 2 × 2.5 W? Beam angle is not published (the renders assume LEDARE, 36°).
+   - NYMÅNE up/down light: is anthracite black enough? Where does the cable enter?
+   - Philips Wyatt (masbed-wall-light-2, -3): buy in person at Art Rasvjeta after checking the heads on a display piece (section 5).
+   - Paulmann Xana + Shelly Plus RGBW PM + Mean Well LPV-20-24 (section 8): smooth dimming, cable from the wall behind the bracket, does the head tilt?
+2. **Site checks**, about 15 minutes with the power off:
+   - ~~box depth~~: done, about 50–80 mm in the Living room (Zel, 2026-11-30): the modules fit behind the switches;
+   - which switch boxes already have a neutral (point 8 decided: the rest get one from the socket below, `05-works/smart-home.md`);
+   - number of shutter motors (open point 9 decided: one Shelly 2PM per motor);
+   - ~~the brand~~: **VIMAR Neve Up** (IMG_2541) boxes. The switch fronts are now Shelly Wall Switch 1 / 2 / 4 with Shelly frames (Zel, 2026-12-01, 2026-12-03); box sizes and shapes still to measure (list in `OPEN-DECISIONS.md` item 15; drawings in the electrician PDF): one front and frame first, to check the fit;
+   - free module in the bathroom hair-dryer socket boxes (masbath-socket-1, guesbath-socket-1): if there is one, the USB-C outlet for the presence sensor goes there (2 fewer box sets in section 10).
+4. **Plates:** the builder fits plates on all boxes after the second painting (end of December). Only the Shelly frames (section 2) and the two double-socket plates are bought here; the USB-C boxes take a VIMAR plate only if the builder has none (Zel, 2026-12-03).
+3. **Radios** (open point 10 decided, Zel 2026-12-02): **Matter and Wi-Fi first; the ZBT-2 Zigbee stick is only a backup.** The DIRIGERA keeps the owned IKEA Zigbee lamps and the IKEA Matter-over-Thread bulbs (KAJPLATS; to confirm on it) and passes them to Home Assistant over Matter.
+
+### From section "Switches and modules"
+
+**If there is no neutral and none can be pulled:** the i4 can't be used. The only Shelly modules without a neutral are the 1L, 2L and the dimmers (Gen3, Gen4); they work only with a plain lamp behind them, not a smart bulb.
+
+| Fallback | € | Shop | Note |
+|---|---|---|---|
+| [Sonoff ZBMINI-L2](https://sonoff.tech/en-eu/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminil2): Zigbee, no neutral, 40×32×19 | 21.10 | [Protis](https://www.protis.hr/products/details/sonoff-zigbee-smart-switch-zbminil2/226159) | for plain lamps only, like the 1L/2L |
+| [IKEA BILRESA remote, 2 buttons](https://www.ikea.com/hr/hr/p/bilresa-daljinski-upravljac-bijela-pametno-dvije-tipke-70617872/): 2× AAA, Thread | 4.99 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/bilresa-daljinski-upravljac-bijela-pametno-dvije-tipke-70617872/) | battery option 3. RODRET (1× AAA) is discontinued; [BILRESA scroll wheel](https://www.ikea.com/hr/hr/p/bilresa-daljinski-upravljac-bijela-pametno-pokretni-kotacic-90617456/) 7.99 replaces it. No single-AA remote exists |
+
+### From section "Bulbs"
+
+GU10: the reading lights guest-wall-light-1 and kid-wall-light-1 are NYMÅNE up/down with 2 bulbs each (Zel, 2026-12-04).
+
+### From section "Wall lights"
+
+**Alternatives:**
+
+| Item | € each | Shop | Instead of |
+|---|---|---|---|
+| [Nordlux Canto Maxi 2, black](https://www.nordlux.com/en-GB/product/4972/49721203): true black, IP44, aluminium | 77.00 | [Art Rasvjeta](https://art-rasvjeta.hr/canto-maxi-2-zidna-svjetiljka-crna/30732/product/) | NYMÅNE up/down (all 5: 385 € in total) |
+| [IKEA NYMÅNE reading lamp, hardwired, anthracite](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-za-citanje-umrezena-antracit-10415216/) | 19.99 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-za-citanje-umrezena-antracit-10415216/) | Explore Long |
+
+**Philips Wyatt: buy in person at Art Rasvjeta** (Zel, 2026-12-01). Philips publishes no tilt or turn angles, so check a display piece in the showroom before paying (phone first: is one on display?):
+1. Each head tilts until it lies flat along the wall (about 90°).
+2. Each head turns around its stem far enough that, with the bar on the wall, one head points straight up and the other straight down. If a stop blocks one direction, check whether a vertical bar would free it.
+3. The hinges hold their position (a head must not sag).
+
+If it fails: [Nowodvorski Eye Spot 7022006](https://www.lumories.hr/p/zidni-reflektor-eye-spot-dvije-zarulje-crni-7022006.html) (Lumories, 51.90 €, 6–7 weeks; tilt 85°, turn 315° from its manual; mount the bar vertically if the stop is in the way).
+
+**Reading lights** guest-wall-light-1 and kid-wall-light-1 (Zel, 2026-12-04): NYMÅNE up/down, like the other wall lights; no shielding (no shielded up/down light was found in Croatian shops; the Nordlux Explore Long shone down only).
+
+### From section "LED strips, profiles, pucks (24 V, 2700 K)"
+Lengths:
+- corridor-led-strip-1 (shelf niche): 5 × 0.58 = 2.9 m
+- hall-led-strip-1 (under the top cabinet): 1.4 m
+- masbed-led-strip-1 (wardrobe top): 1.6 m
+- kid-led-strip-1 (wardrobe top): 1.5 m
+- living-led-strip-1 (TV shelf): 2.5 m
+- living-led-strip-2 (kitchen cabinets): 0.56 + 0.78 + 1.68 = 3.0 m
+
+### From section "Picture lights: Paulmann Xana (Zel, 2026-12-01)"
+The four paintings and their lights (`05-works/light-points.md`):
+
+| Light | Painting | Painting size | Xana bars | Width |
+|---|---|---|---|---|
+| living-picture-light-1 | Living room, bicycle | 72×91 | 1 | 35 cm |
+| hall-picture-light-1 | Hall, not chosen yet | about 90×140 | 1 | 35 cm |
+| living-picture-light-2 | Living room, not chosen yet | about 150×70 | 2 side by side | 70 cm |
+| living-picture-light-3 | Living room, Canadair | 210×60 | 2 side by side | 70 cm |
+
+**How it is wired:** socket circuit 230 V → 24 V power supply → Shelly Plus RGBW PM (dims the 24 V) → thin cable in the wall → lamp. The power supply and the Shelly sit in a flush box with a white cover next to the socket that feeds the light. For living-picture-light-1 they sit behind the TV shelf and are shared with the TV strip (section 6). Two bars over one picture share one cable and dim together.
+
+**Lux check** (target 150–250 lx on the painting; method in `journal.md`, 2026-11-30; 40–60 % of 420 lm per bar lands on the painting), at full power: living-picture-light-1 255–380, hall-picture-light-1 135–200, living-picture-light-2 (2 bars) 320–480, living-picture-light-3 (2 bars) 265–400. The Shelly dims them into the target.
+
+**Check on one sample first** (section 0):
+1. The Shelly dims it smoothly to low levels.
+2. A cable can come out of the wall behind the bracket (Paulmann shows a flat stick-on cable running over the wall).
+3. The head tilts (the spec table says "fixed", the text says "adjustable").
+4. Paulmann reviews (2.4/5) mention missing parts and a stick-on cable that won't hold; we use neither.
+
+**Not chosen:** Paulmann Galeria Beam Fifty/Sixty at Bauhaus HR (old plan A, 502 €: 2–4× too bright, can't be dimmed); Astro Renoir (about 3,290 €); [Freelight Matisse 45](https://www.lumories.hr/p/led-zidna-svjetiljka-matisse-sirina-45-cm-crna-3563259.html) (156.51 €: CRI not given, its own dimmer on the lamp, 34 and 45 cm only).
+
+**Other options looked at (2026-11-29, not chosen)**
+| Option | Width cm | lm | K | CRI | Dim | € each | Shop | Fits | Note |
+|---|---|---|---|---|---|---|---|---|---|
+| P3 [Paulmann Galeria Beam Sixty, chrome](https://www.amazon.de/dp/B01DOOPEZE) | 58.5 | 1,050 | 2700 | n/a | no | 82.99 | [Amazon.de](https://www.amazon.de/dp/B01DOOPEZE) | living-picture-light-2; 2× for living-picture-light-3 | free delivery to Croatia |
+| P4 [Paulmann Mingo 61.5](https://uk.paulmann.com/p/led-picture-light-mingo-3000k-810lm-230v-11w-black/95565) | 61.5 | 810 | 3000 | > 80 | no | 154.90 | [Lampenwelt.at](https://www.lampenwelt.at/p/paulmann-mingo-led-bilderleuchte-61-5-cm-alu-geb-7602863.html) | living-picture-light-2 | delivers in Austria only |
+| P5 [Lucande Thibaud 84](https://www.lampenwelt.at/p/lucande-led-bilderleuchte-thibaud-84-cm-nickel-aluminium-9626110.html) | 83.4 | 1,393 | 3000 | 80 | no | 129.90 | [Lampenwelt.at](https://www.lampenwelt.at/p/lucande-led-bilderleuchte-thibaud-84-cm-nickel-aluminium-9626110.html) | living-picture-light-3 | the brightest single bar found for it; Austria only |
+| P6 [Lucande Thibaud 51.4](https://www.lampenwelt.at/p/lucande-thibaud-led-bilderleuchte-nickel-51-4-cm-9626109.html) | 51.4 | 920 | 3000 | 80 | no | 99.90 | [Lampenwelt.at](https://www.lampenwelt.at/p/lucande-thibaud-led-bilderleuchte-nickel-51-4-cm-9626109.html) | living-picture-light-1, hall-picture-light-1 | Austria only |
+| P7 [Lucande Dimitrij 54](https://www.lampenwelt.at/p/lucande-led-bilderleuchte-dimitrij-nickel-metall-54cm-9626111.html) | 54.1 | 960 | 3000 | 80 | no | 89.90 | [Lampenwelt.at](https://www.lampenwelt.at/p/lucande-led-bilderleuchte-dimitrij-nickel-metall-54cm-9626111.html) | living-picture-light-1, hall-picture-light-1 | curved arm 24 cm; switch on the lamp; Austria only |
+| P8 [Lindby Mailine 69](https://www.lampenwelt.at/p/lindby-led-bilderleuchte-mailine-69-cm-nickel-schalter-9624434.html) | 69 | 678 | 3000 | 80 | no | 64.90 | [Lampenwelt.at](https://www.lampenwelt.at/p/lindby-led-bilderleuchte-mailine-69-cm-nickel-schalter-9624434.html) | living-picture-light-2 | the cheapest proper picture light; Austria only |
+| P9 [Searchlight Piktura](https://www.lampenwelt.at/p/piktura-led-bilderleuchte-mit-schalter-silber-8570216.html) | 68 | 600 | 3000 | n/a | no | 111.36 | [Lampenwelt.at](https://www.lampenwelt.at/p/piktura-led-bilderleuchte-mit-schalter-silber-8570216.html) | living-picture-light-2 | switch on the lamp; Austria only |
+| P11 [Pooky Dimmable Larger Blake](https://www.pooky.com/products/dimmable-larger-blake-picture-light-in-antique-brass-finish) | 75.5 | 390 | 2700 | 80 | yes | about 125 est. (£108) | [Pooky (UK)](https://www.pooky.com/products/dimmable-larger-blake-picture-light-in-antique-brass-finish) | living-picture-light-2 | the Pooky look you liked; delivers to Europe, but you pay import tax and duty |
+| L1 [Xiaomi Mi Computer Monitor Light Bar](https://www.mi.com/hu/product/mi-computer-monitor-light-bar/) | 44.8 | 270 | 2700–6500 | **95** | yes, dial (not smart) | 58.99 | [Links](https://www.links.hr/hr/svjetiljka-xiaomi-mi-computer-monitor-light-bar-740505006) | living-picture-light-1, hall-picture-light-1 | asymmetric beam meant for a desk; turn the head to the wall; needs USB power at the wall; weak |
+| L2 [Yeelight Screen Light Bar Pro Libra 2](https://www.anodas.lt/en/yeelight-screen-light-bar-pro-libra-2-monitor-lamp) | 48.6 | 350 | 2700–6000 | **95+** | yes, **Matter** | 79.90 | [Anodas (LT)](https://www.anodas.lt/en/yeelight-screen-light-bar-pro-libra-2-monitor-lamp) | living-picture-light-1, hall-picture-light-1 | smart and high CRI; USB-C power at the wall; delivery to Croatia not confirmed |
+| L3 [BenQ ScreenBar Halo 2](https://www.benq.eu/en-eu/lighting/monitor-light/screenbar-halo-2.html) | 50 | n/a | 2700–6500 | **96** | yes, puck (not smart) | 202 | [Croatian shops (nabava.net)](https://www.nabava.net/svjetiljke-za-monitore/benq-screenbar-halo-2-cijena-1015872311) | living-picture-light-1, hall-picture-light-1 | best optics of the monitor bars; expensive, not smart |
+| L4 [IKEA FLASKPOST](https://www.ikea.com/hr/hr/p/flaskpost-led-rasvjeta-za-element-zid-kromirano-20591087/), chrome, hardwired | 82 (56: 24.99) | 1,100 | 2700 | > 90 | no | 34.99 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/flaskpost-led-rasvjeta-za-element-zid-kromirano-20591087/) | living-picture-light-3 (82); living-picture-light-2 (56) | over-mirror light with a tilting head; cheap, local, high CRI; chrome look; on/off only |
+| L5 [Nordlux Marlee 80, black](https://www.nordlux.com/product/251035/2510351003) (also 50 cm, 800 lm) | 80 | 1,000 | 3000 | 90 | no | 59.95 | [Nordlux](https://www.nordlux.com/product/251035/2510351003) | living-picture-light-3; 50 cm for living-picture-light-1, hall-picture-light-1 | black bar on a 14 cm arm; ask Art Rasvjeta to order it (they stock Nordlux) |
+| L8 [IKEA SILVERGLANS 40 / 60](https://www.ikea.com/hr/hr/p/silverglans-led-rasvjetna-traka-za-kupaonicu-prigusivo-bijela-10529227/) + smart driver 39.99 | 40 / 60 | 320–360 (60) | 2700 | > 90 | yes, IKEA smart | 14.99 (60) | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/silverglans-led-rasvjetna-traka-za-kupaonicu-prigusivo-bijela-10529227/) | living-picture-light-1, hall-picture-light-1, living-picture-light-2 | IP44 (bathroom); dearer driver |
+
+Monitor bars (L1–L3) hang on the top edge of a canvas frame like on a monitor; they need USB power at the wall. Dropped as DIY (they need home-made brackets or a ledge): One Light 100 cm bar, IKEA SKYDRAG with MOSSLANDA ledges (plan B), One Light Ra97 strip (plan C).
+
+**Not found:**
+- "Prigine Rasvjeta": no shop by that name or a similar one (Prigo, Pragma, Prima, Prigorje, Prizma); the nearest lighting shops in Zagreb are Interlamp (Savska 159) and Art Rasvjeta. What is the shop's exact name?
+- IKEA HR, Pevex and Emmezeta sell no picture lights. Art Rasvjeta has only a 4000 K Rabalux and bulb-type ones.
+- Not checked (blocked or unreachable): mall.hr, lampe.hr, lampandlight.eu, Elipso, Lumenart, Lampa.hr.
+
+Lampenwelt.at prices include a Black Friday discount.
+
+### From section "Sensor and other"
+
+Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for the 7 room ceiling lights of section 4, closet light fittings, 2 wall-mounted black nightstands 45×35 for the Master bedroom (drawer + top shelf, like `images/Zidni nocni ormaric.jpeg`; Zel, 2026-12-01).
+
+### From section "Display, sensors, fans (Zel, 2026-12-01; presence 2026-12-03)"

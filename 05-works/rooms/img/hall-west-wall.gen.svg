@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="274.27356pt" height="425.304pt" viewBox="0 0 274.27356 425.304" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 425.304 
+L 274.27356 425.304 
+L 274.27356 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.58 365.904 
+L 232.69356 365.904 
+L 232.69356 33.264 
+L 41.58 33.264 
+z
+" clip-path="url(#p148472ce27)" style="fill: #f7f5f0; stroke: #444444; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 42.42348 365.904 
+L 167.16348 365.904 
+L 167.16348 110.484 
+L 42.42348 110.484 
+z
+" clip-path="url(#p148472ce27)" style="fill: #dbe9f5; stroke: #7a9cc0; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 41.58 365.904 
+L 41.58 371.844 
+" clip-path="url(#p148472ce27)" style="fill: none; stroke: #888888; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 160.38 365.904 
+L 160.38 371.844 
+" clip-path="url(#p148472ce27)" style="fill: none; stroke: #888888; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #555577" transform="translate(89.814027 236.900299)">front door</text>
+    <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #555577" transform="translate(91.071293 243.548248)">105×215</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #777777" x="41.58" y="380.283" transform="rotate(-0 41.58 380.283)">0 m</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #777777" x="160.38" y="380.283" transform="rotate(-0 160.38 380.283)">1 m</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="41.58" y="26.136" transform="rotate(-0 41.58 26.136)">SW corner</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #555555" x="232.69356" y="26.136" transform="rotate(-0 232.69356 26.136)">NW corner</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 181.44324 245.322 
+C 184.121261 245.322 186.689958 244.258011 188.583604 242.364364 
+C 190.477251 240.470718 191.54124 237.902021 191.54124 235.224 
+C 191.54124 232.545979 190.477251 229.977282 188.583604 228.083636 
+C 186.689958 226.189989 184.121261 225.126 181.44324 225.126 
+C 178.765219 225.126 176.196522 226.189989 174.302876 228.083636 
+C 172.409229 229.977282 171.34524 232.545979 171.34524 235.224 
+C 171.34524 237.902021 172.409229 240.470718 174.302876 242.364364 
+C 176.196522 244.258011 178.765219 245.322 181.44324 245.322 
+z
+" clip-path="url(#p148472ce27)" style="fill: #ffffff; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 181.44324 332.046 
+C 184.121261 332.046 186.689958 330.982011 188.583604 329.088364 
+C 190.477251 327.194718 191.54124 324.626021 191.54124 321.948 
+C 191.54124 319.269979 190.477251 316.701282 188.583604 314.807636 
+C 186.689958 312.913989 184.121261 311.85 181.44324 311.85 
+C 178.765219 311.85 176.196522 312.913989 174.302876 314.807636 
+C 172.409229 316.701282 171.34524 319.269979 171.34524 321.948 
+C 171.34524 324.626021 172.409229 327.194718 174.302876 329.088364 
+C 176.196522 330.982011 178.765219 332.046 181.44324 332.046 
+z
+" clip-path="url(#p148472ce27)" style="fill: #e4e4e4; stroke: #999999; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="181.44324" y="237.874493" transform="rotate(-0 181.44324 237.874493)">8</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="195.69924" y="237.584454" transform="rotate(-0 195.69924 237.584454)">switch · 110</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="181.44324" y="324.598493" transform="rotate(-0 181.44324 324.598493)">9</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="195.69924" y="324.308454" transform="rotate(-0 195.69924 324.308454)">socket · 37</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p148472ce27">
+   <rect x="0" y="0" width="274.27356" height="425.304"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -18,3 +18,9 @@
 - What: the seven scripts moved to `scripts/`; `groups.json` and `cams.txt` stay on top. Next render: `07-blender/scripts/render_version.sh`. No render run.
 - Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
 - Next: nothing.
+
+## 2026-12-04: the render rules come from `lights.md` (simpler repo, stage 3)
+- What: `scripts/make_lights.py` no longer has the table `RULES`. It reads the column "Render" of `05-works/lights.md` ("light group, lamp type", for example `wall gu10`; `–` = not rendered). The bathroom ceiling lights say `ceiling bath` there, so the IP44 rule is gone.
+- Why: one home per fact. A new light gets its render group in the same row as its product.
+- Test: `lights.json` from the current model is byte for byte the same as before (534 sources). No render was started.
+- Next: nothing. A new lamp type still needs its data in `groups.json`.

@@ -1,28 +1,21 @@
-#!/usr/bin/env python3
+# One-time file, converts Home.xml (the model) and the Render column of 05-works/lights.md to lights.json for Blender, last modified by Fable 5.2 on 2026-12-04 21:25
 # Converts Home.xml to lights.json for Blender (light set and role from the item code), last modified by Opus 5.5 on 2026-12-04 16:20
 """Home.xml -> lights.json for Blender: position, direction, light group ("set") and lamp role of every light source.
 Lamp data (lumens, beam, colour) is NOT here: it is in groups.json.  Usage: make_lights.py Home.xml lights.json
-Light names are "<code>: <part>" (codes: AGENTS.md). The code decides set and role (RULES); the part says "up" (shines up,
-else down), "bar x|y|z" (a strip), "IP44", lamp data {lm= beam= k= r=}, and "-> x,y,z" (aimed at that model point).
+Light names are "<code>: <part>" (codes: AGENTS.md). The code decides set and role: the column "Render" of 05-works/lights.md
+("set role"; "–" = not rendered). The part says "up" (shines up, else down), "bar x|y|z" (a strip), lamp data {lm= beam= k= r=},
+and "-> x,y,z" (aimed at that model point).
 Bars and strips: each SH3D source stands for 20 cm of LED strip and becomes 4 sources 5 cm apart along the named axis."""
-import sys, json, math, re, xml.etree.ElementTree as ET
-RULES = [  # code pattern (regex, full match) -> set, role. First match wins: special lamps first, then by type.
-    (r'tech-wall-light-\d+', 'techwall', 'gu10'),                                             # technical room wall light on its own switch
-    (r'terrace-wall-light-\d+', 'other', 'terrace'), (r'.*-wall-light-\d+', 'wall', 'gu10'),
-    (r'living-picture-light-1', 'artD', 'piclight'), (r'living-picture-light-2', 'artE', 'piclight'),
-    (r'living-picture-light-3', 'artS', 'piclight'), (r'hall-picture-light-1', 'artH', 'piclight'),
-    (r'living-shelf-light-\d+', 'tv', 'puck'), (r'living-led-strip-1', 'tvshelf', 'shelfup'), (r'living-led-strip-2', 'kitchen', 'bar'),
-    (r'hall-led-strip-1', 'hallbench', 'hbar'), (r'corridor-led-strip-1', 'niche', 'profile'), (r'(masbed|kid)-led-strip-\d+', 'wardtop', 'topup'),
-    (r'.*-pendant-\d+', 'pendant', 'pbar'), (r'.*-floor-lamp-\d+', 'low', 'lowbar'), (r'living-table-lamp-1', 'low', 'tablelamp'),
-    (r'.*-table-lamp-\d+', 'other', 'desk'), (r'.*-mirror-light-\d+', 'mirrorbar', 'mirrorbar'),
-    (r'tech-spot-\d+', 'ceiling', 'gu10'), (r'hall-spot-\d+', 'hallspots', 'gu10'), (r'corridor-spot-\d+', 'corrspots', 'gu10'),  # SOLHETTA GU10 bought (Zel, 2026-12-04)
-    (r'.*-ceiling-light-\d+', 'ceiling', 'ceiling')]
+import sys, os, json, math, re, xml.etree.ElementTree as ET
+RULES = {}                                                              # code -> (set, role), read from lights.md: never typed here
+for _l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '05-works', 'lights.md'), encoding='utf-8'):
+    _c = [v.strip() for v in _l.strip().strip('|').split('|')]
+    if _l.startswith('|') and re.fullmatch(r'[a-z]+(-[a-z]+)+-\d+', _c[0]) and len(_c[-1].split()) == 2: RULES[_c[0]] = tuple(_c[-1].split())
 OFFSET = [  # code pattern -> cm to move an "up" source up and the others down, out of the fixture body (the SH3D source sits inside it)
     (r'masbed-wall-light-[23]', 4.5, -5)]                              # Philips Wyatt heads (5.5 x 5.5 x 9.5): past the head end plus the GU10 radius
 def classify(name):
     """(set, role) of a light name "<code>: <part>", or None."""
-    code = name.split(':')[0].strip()
-    return next(((s, r) for p, s, r in RULES if re.fullmatch(p, code)), None)
+    return RULES.get(name.split(':')[0].strip())
 out = []
 for l in (ET.parse(sys.argv[1]).getroot().iter('light') if __name__ == '__main__' else []):
     a = l.attrib; name = a.get('name', '')
@@ -30,7 +23,6 @@ for l in (ET.parse(sys.argv[1]).getroot().iter('light') if __name__ == '__main__
     if hit is None: print('unclassified light:', name); continue
     st, role = hit
     part = name.split(':', 1)[1] if ':' in name else ''
-    if role == 'ceiling' and 'IP44' in part: role = 'bath'
     lampdata = None
     if role == 'custom' or re.search(r'\{[^}]*lm=', name):              # lamp data in the name overrides the role (XA:/XC:, mirror bars)
         kv = dict(re.findall(r'(\w+)=([\d.]+)', re.search(r'\{([^}]*)\}', name).group(1)))

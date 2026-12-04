@@ -2,7 +2,7 @@
 
 **Version:** v37 (2026-12-04)
 
-What Zel wants and what is decided, room by room. Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`). Light and electrical points, with their codes: `05-works/light-points.md`. Smart home: `05-works/smart-home.md`. What still waits for Zel: `../OPEN-DECISIONS.md` (numbers below as "OD 1" etc.). History: `journal.md`, and the version log v8–v25 in `../journal-archive.md`.
+What Zel wants and what is decided, room by room. Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`). Lights and boxes, with their codes: `05-works/lights.md`, `05-works/boxes.md`; drawings per room: `05-works/rooms/`. Smart home: `05-works/smart-home.md`. What still waits for Zel: `../OPEN-DECISIONS.md` (numbers below as "OD 1" etc.). History: `journal.md`, and the version log v8–v25 in `../journal-archive.md`.
 
 ## Whole flat
 
@@ -84,7 +84,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - **Lights:** up/down wall light on the drywall to the Master bathroom (`masbed-wall-light-1`); at each side of the bed a Philips Wyatt, black, two GU10 heads on a 24 cm bar mounted upright (Zel, 2026-12-02), one lighting up and one down onto the nightstand; on a rare reading night the lower head turns towards the pillow (`masbed-wall-light-2`, `-3`; Zel, 2026-12-01); no floor lamp (`masbed-floor-lamp-1` and its socket `masbed-socket-5` removed, Zel, 2026-12-01); as-built ceiling lamp (`masbed-ceiling-light-1`); bed buttons (`masbed-button-1`, `-2`).
 - **Balcony window:** three panels; only the west panel opens.
 
-**Open:** the Wyatt heads must be checked in the Art Rasvjeta showroom before buying (`06-shopping/shopping-list.md` section 5).
+**Open:** the Wyatt heads must be checked in the Art Rasvjeta showroom before buying (`06-shopping/journal.md`).
 
 ## Master bathroom
 

@@ -1,6 +1,6 @@
 # How the files fit together
 
-**Version:** v3 (2026-12-04)
+**Version:** v4 (2026-12-04)
 
 What is made by hand, what a script makes from what, and what is never committed. Click a box to open the file on GitHub. Update this diagram when a script or a generated file is added, removed or renamed (`AGENTS.md`).
 
@@ -29,23 +29,15 @@ flowchart LR
   subgraph S4["4 · Works (05-works)"]
     lights["lights.md<br/>one row per light"]:::hand
     boxt["boxes.md<br/>one row per box"]:::hand
+    datapy[["data.py<br/>reads the tables + the model, checks"]]:::script
     roomspy[["rooms.py"]]:::script
     rooms("rooms/<room>.gen.md<br/>page per room + wall drawings"):::gen
-    lp["light-points.md"]:::hand
     sh["smart-home.md"]:::hand
-    epts["electrician-points.md<br/>Croatian text per point"]:::hand
-    elpy[["electrician.py"]]:::script
-    boxes[["boxes.py<br/>box front views"]]:::script
-    el("Hrneticka-elektricar<br/>.md + .pdf"):::gen
-    briefmd["smart-home-brief.md<br/>switch list part generated"]:::hand
-    brpy[["brief.py"]]:::script
-    brief("smart-home-brief<br/>.pdf + plan .png"):::gen
   end
   subgraph S5["5 · Shopping (06-shopping)"]
     prod["products.md<br/>link, shop, price"]:::hand
-    lamps["lamps.md<br/>one row per light code"]:::hand
-    lpy[["lamps.py<br/>counts + checks"]]:::script
-    shop["shopping-list.md<br/>lamp counts part generated"]:::hand
+    shoppy[["shopping.py<br/>counts"]]:::script
+    shop("shopping-list.gen.md<br/>one table per shop"):::gen
   end
   subgraph LEG["Legend"]
     direction TB
@@ -74,31 +66,26 @@ flowchart LR
   bld -. by hand .-> sh3d
   asb -. by hand .-> sh3d
   design -. by hand .-> sh3d
-  design -. by hand .-> lp
+  design -. by hand .-> lights
+  design -. by hand .-> boxt
+  sh -. by hand .-> boxt
   sh3d --> sync --> unz
   sh3d --> plansvg --> plan
-  lp -. by hand .-> sh
-  sh3d --> roomspy
-  asb -- walls --> roomspy
-  lights --> roomspy
-  sh -- circuits --> roomspy
-  prod -- links --> roomspy
-  boxt --> roomspy --> rooms
-  sh3d --> elpy
-  epts --> elpy --> el
-  sh3d --> boxes --> el
-  sh3d --> brpy
-  briefmd --> brpy --> brief
-  brpy -. rewrites switch list .-> briefmd
-  boxes --> brief
-  lp -. by hand .-> lamps
-  sh -. by hand .-> shop
-  lamps --> lpy --> shop
-  sh3d --> lpy
-  gj -. checked by .-> lpy
+  asb -- walls checked on site --> datapy
+  sh -- circuits --> datapy
+  prod -- links, prices --> datapy
+  roomspy --> rooms
+  lights --> datapy
+  boxt --> datapy
+  sh3d --> datapy
+  datapy --> roomspy
+  datapy --> shoppy
+  shoppy --> shop
+  gj -. checked by .-> datapy
   shop ~~~ LEG
   sh3d --> rv --> exp --> obj --> bl
   rv --> ml --> lj --> bl
+  lights -- light group, lamp type --> ml
   gj --> bl
   cams --> bl
   rv --> rr --> bl
@@ -116,21 +103,13 @@ flowchart LR
   click plan href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/Hrneticka-plan.gen.png" _blank
   click lights href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/lights.md" _blank
   click boxt href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/boxes.md" _blank
+  click datapy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/data.py" _blank
   click roomspy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/rooms.py" _blank
   click rooms href "https://github.com/ZSvedic/Hrneticka-flat/tree/main/05-works/rooms" _blank
-  click lp href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/light-points.md" _blank
   click sh href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home.md" _blank
-  click epts href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/electrician-points.md" _blank
-  click elpy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/electrician.py" _blank
-  click boxes href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/boxes.py" _blank
-  click el href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/Hrneticka-elektricar.pdf" _blank
-  click briefmd href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home-brief.md" _blank
-  click brpy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/brief.py" _blank
-  click brief href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home-brief.pdf" _blank
   click prod href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/products.md" _blank
-  click lamps href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/lamps.md" _blank
-  click lpy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/scripts/lamps.py" _blank
-  click shop href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/shopping-list.md" _blank
+  click shoppy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/scripts/shopping.py" _blank
+  click shop href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/shopping-list.gen.md" _blank
   click rv href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/07-blender/scripts/render_version.sh" _blank
   click exp href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/scripts/ExportObj.java" _blank
   click ml href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/07-blender/scripts/make_lights.py" _blank
@@ -148,8 +127,8 @@ flowchart LR
 |---|---|
 | `01-building`, `02-as-built`, `03-design` | All hand-made |
 | `04-model` | `Hrneticka.sh3d` by hand; `Home.gen.xml` and `Hrneticka-plan.gen.png` generated |
-| `05-works` | Generated: `rooms/` (pages and drawings), `Hrneticka-elektricar.md/.pdf`, `smart-home-brief.pdf/-plan.png`, the switch list inside `smart-home-brief.md`. The rest by hand |
-| `06-shopping` | By hand, except the lamp counts inside `shopping-list.md` |
+| `05-works` | Generated: `rooms/` (pages and drawings). The rest by hand |
+| `06-shopping` | `products.md` by hand; `shopping-list.gen.md` generated |
 | `07-blender` | All hand-made (scripts, `groups.json`, `cams.txt`) |
 | `08-renders` | All generated (except README and journal) |
 | `09-mixer` | Hand-made web page |

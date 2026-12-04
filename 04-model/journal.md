@@ -83,3 +83,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - What: tools moved to `scripts/` (`plan_svg.py`, `make_sh3d.py`, `sync_model.sh`, Java, `models/`, local `jars/`); the unpacked folder `Hrneticka/` (166 files) is replaced by one readable copy `Home.gen.xml`, kept equal to the model by the commit hook; the plan is `Hrneticka-plan.gen.png`. Relink the hook once per clone: `ln -sf ../../04-model/scripts/sync_model.sh .git/hooks/pre-commit`.
 - Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
 - Next: nothing.
+
+## 2026-12-04: nothing moved (simpler repo, stage 3)
+- The model is unchanged. `README.md`: the outlet markers are now read by `05-works/scripts/rooms.py` (the electrician script is gone).
+- Found while drawing the walls: the marker `living-picture-light-3: outlet` sits between the two bars, on the concrete part of the Living room south wall; the group name says "from the drywall outlet". Not changed: `OPEN-DECISIONS.md` item 27.
+- Found: the Terrace wall lamps are at 283 high in the model (as built, outside wall). Shutters are not objects in the model: the drawings add one above every outside opening.
