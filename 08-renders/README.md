@@ -1,6 +1,6 @@
 # 08-renders: render results
 
-Output only. Everything here is written by `07-blender/mix.py`; don't edit it by hand. The current render set is **v27** (2026-12-02): v26 (full render, 2026-12-01) with the views 17 and 30 rendered again after model changes; the other views, the lux maps and the lux table rows of the other rooms are v26 and don't show the later changes. The model `04-model/Hrneticka.sh3d` may be newer than the set; a new set is made only when Zel asks. Raw renders (`.npy`) live in the git-ignored `render/blender/out/`.
+Output only. Everything here is written by `07-blender/mix.py`; don't edit it by hand. The current render set is **v28** (2026-12-04, full render of the whole model, with the finished fronts and the presence sensors). Older sets are deleted once Zel has looked at the new one (git history keeps them). The model `04-model/Hrneticka.sh3d` may be newer than the set; a new set is made only when Zel asks. Raw renders (`.npy`) live in the git-ignored `render/blender/out/`.
 
 | File | What |
 |---|---|
