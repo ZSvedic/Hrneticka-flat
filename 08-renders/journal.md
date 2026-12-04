@@ -15,3 +15,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-04: the repo was simplified
 - Every file here is generated and says so in its name: `luxmaps.gen.png`, `lux-table.gen.md`, `mixer-data.gen.js`, `render-state.gen.json`.
+
+### 2026-12-04: check after the simplification
+- `mixer-data.gen.js` rewritten by `mix.py`: one group label changed, the pictures are the same.

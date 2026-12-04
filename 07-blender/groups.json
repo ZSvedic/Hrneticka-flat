@@ -139,7 +139,7 @@
  "groups": [
   {
    "id": "ambient",
-   "label": "1 Ambient: wall lights, picture lights, TV pucks and shelf up-light, wardrobe-top up-lights, kitchen bar, dining pendant, floor/table lamps, hall bar, niche, technical room wall light, bathroom mirror border lights (v25) (dimmed per area: living + kitchen + hall, master bedroom, Kid room, guest room; the technical room light has its own switch)",
+   "label": "1 Ambient: wall lights, picture lights, TV pucks and shelf up-light, wardrobe-top up-lights, kitchen bar, dining pendant, floor/table lamps, hall bar, niche, technical room wall light, bathroom mirror lights (dimmed per area: Living room + kitchen + Hall, Master bedroom, Kid room, Guest room, Technical room)",
    "members": [
     "wall",
     "artE",

@@ -2,7 +2,7 @@
 
 Blender (Cycles) is the tool for judging light. Zel found SH3D renders (old engine and YafaRay) and Nano Banana unusable for lighting decisions. The scene is rebuilt by script from the model `04-model/Hrneticka.sh3d` (one file, no version; git keeps the history); nothing in Blender is edited by hand.
 
-**Renders run only when Zel asks for them** (reorg, 2026-11-29). A model, works, shopping or mixer change never starts Blender. Render sets are numbered (`v28` is the last one), but no file name carries the number (Zel, 2026-12-04): every output has one fixed name and git keeps the history. Instead, every view shows a stamp such as `v28 (2026-12-04 14:05)`: the set and the time when **that** view was last rendered (with incremental renders, views differ). The model may be newer than the latest set.
+**Renders run only when Zel asks for them** (reorg, 2026-11-29). A model, works, shopping or mixer change never starts Blender. Render sets are numbered (the last number is in [`render-state.gen.json`](../08-renders/render-state.gen.json)), but no file name carries the number (Zel, 2026-12-04): every output has one fixed name and git keeps the history. Instead, every view shows a stamp such as `v28 (2026-12-04 14:05)`: the set and the time when **that** view was last rendered (with incremental renders, views differ). The model may be newer than the latest set.
 
 ## Files
 | File | What |
@@ -24,7 +24,7 @@ Blender (Cycles) is the tool for judging light. Zel found SH3D renders (old engi
 
 Raw files on the Mac (git-ignored, fixed names): `render/blender/in/last-rendered.sh3d` (the model the last set rendered), `Home.xml`, `obj/`, `lights.json`; `render/blender/out/<group>/<view>.npy` (+ `_lux.npy` for the top view), `lumens.json`, `state.json`, `run.log`, `s15.blend`. Older tagged files (`*-v25…v28*`, `vtest`) are left from before 2026-12-04; they are not used.
 
-Groups: 1 ambient = all wall lights, picture lights, TV shelf lights, kitchen strip (living-led-strip-2), dining pendant (living-pendant-1), floor and table lamps, hall strip (hall-led-strip-1), corridor niche (corridor-led-strip-1), mirror lights in Guest bathroom and Master bathroom; 2 ceiling = all other lamps; 3 day = no lamps; sun and clear sky on 15 May at 13:00, sky calibrated to 15,000 lx on open ground, sun 95,000 lx. Only the GU10 (IKEA LEDARE, 345 lm, 36°, modelled as a narrow core plus a wide spill; also in the Philips Wyatt bedside lights), PILSKOTT and Paulmann Xana (picture lights, 420 lm per bar) data are real.
+Groups: 1 ambient, 2 ceiling, 3 day. Which light is in which group: the first word of its column "Render" in [`lights.md`](../05-works/lights.md), sorted into groups in `groups.json`. 3 day = no lamps; sun and clear sky on 15 May at 13:00, sky calibrated to 15,000 lx on open ground, sun 95,000 lx. Only the GU10 bulb (345 lm, 36°, modelled as a narrow core plus a wide spill; also in the Philips Wyatt bedside lights), PILSKOTT and Paulmann Xana (picture lights, 420 lm per bar) data are real.
 
 `scripts/rerender.py` works per view and per light group. A changed light re-renders only its own group in the views that see its room. A moved piece, door or room re-renders all groups. A small piece (≤ 20 cm) moved with its lights adds nothing. Use `--full` before a final set.
 

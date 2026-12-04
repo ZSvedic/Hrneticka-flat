@@ -1,4 +1,4 @@
-# One-time file, converts Home.xml (the model) and the Render column of 05-works/lights.md to lights.json for Blender, last modified by Fable 5.2 on 2026-12-04 21:25
+# One-time file, converts Home.xml (the model) and the Render column of 05-works/lights.md to lights.json for Blender, last modified by Fable 5.2 on 2026-12-04 18:50
 # Converts Home.xml to lights.json for Blender (light set and role from the item code), last modified by Opus 5.5 on 2026-12-04 16:20
 """Home.xml -> lights.json for Blender: position, direction, light group ("set") and lamp role of every light source.
 Lamp data (lumens, beam, colour) is NOT here: it is in groups.json.  Usage: make_lights.py Home.xml lights.json
