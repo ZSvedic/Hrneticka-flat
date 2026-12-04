@@ -1,7 +1,7 @@
 # One-time file, converts the hand tables (lights.md, boxes.md, products.md) and the model (.sh3d) to Python data for the other scripts, last modified by Fable 5.2 on 2026-12-04 19:10
 """The shared reader. No libraries needed (system python3 works).
 Hand tables: 05-works/lights.md, 05-works/boxes.md (one row per light, per box), 06-shopping/products.md (one row per product),
-             05-works/smart-home.md (table of circuits), 05-works/README.md (table "Terms"), 02-as-built/as-built.md (table "Walls": site checks).
+             05-works/smart-home.md (table of circuits), 05-works/README.md (table "Terms"), 02-as-built/README.md (table "Walls": site checks).
 Model:       04-model/Hrneticka.sh3d: every position and size.
 Used by 05-works/scripts/rooms.py (room pages), 06-shopping/scripts/shopping.py (shopping list), 07-blender/scripts/make_lights.py (render lamps).
 Run it alone to check the tables against the model: python3 05-works/scripts/data.py"""
@@ -43,7 +43,7 @@ PRODUCTS = {r['Product']: r for rows in _prod.values() for r in rows if 'Price â
 EXTRAS = [r for rows in _prod.values() for r in rows if 'For' in r]          # things not tied to one box or light
 CIRCUITS = {r['Circuit']: r for rows in tables(os.path.join(W5, 'smart-home.md'), strict=False).values() for r in rows if 'Circuit' in r and 'Short name' in r}
 TERMS = {r['English']: r['Croatian'] for r in tables(os.path.join(W5, 'README.md'), strict=False).get('Terms', [])}
-WALLS = {(r['Room'], r['Wall']): r for r in tables(os.path.join(ROOT, '02-as-built', 'as-built.md'), strict=False).get('Walls', [])}
+WALLS = {(r['Room'], r['Wall']): r for r in tables(os.path.join(ROOT, '02-as-built', 'README.md'), strict=False).get('Walls', [])}
 
 def nothing(v): return v.strip() in ('', 'â€“', '-', '?')
 def parts(cell): return [] if nothing(cell) else [p.strip() for p in cell.split(';') if p.strip()]

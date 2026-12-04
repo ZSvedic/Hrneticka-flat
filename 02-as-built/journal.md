@@ -59,3 +59,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - What: `as-built.md` v34: the Walls section states the rule from the architect's plan (thick hatched = concrete, thin = drywall; in this flat: another room behind = drywall, else concrete). The four Kid room rows are gone: the room pages work the material out from the model. The table stays, empty, for walls checked on site (they win over the rule).
 - Why: Zel: the material is known from the architect's drawing, no need to "check". One rule instead of 40 rows.
 - Open: two places where the old electrician list said something else (`OPEN-DECISIONS.md` item 27). Knock on the wall at the next visit.
+
+## 2026-12-04: one file (simpler repo, stage 5)
+- `as-built.md` and `README.md` are now one `README.md`: opening the folder shows the facts. No fact changed. The version line is gone (git keeps the dates).

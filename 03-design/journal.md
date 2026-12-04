@@ -57,3 +57,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-04: links only (simpler repo, stage 3)
 - `design.md` and `README.md` point to `05-works/lights.md`, `boxes.md` and the room pages instead of the removed `light-points.md` and shopping-list section. No decision changed.
+
+## 2026-12-04: one file (simpler repo, stage 5)
+- `design.md` and `README.md` are now one `README.md`. Each room starts with a link to its room page (every light, switch and socket with drawings).
+- Stale lines fixed: the "Lights" line of "Whole flat" no longer names LEDARE bulbs or VIMAR push-buttons (the lamps are in `05-works/lights.md`, the switches are Shelly fronts); "OD 4 (reading light)" removed from the Kid room and Guest room (decided 2026-12-04: NYMÅNE up/down).
+- No decision changed.
