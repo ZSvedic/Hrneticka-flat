@@ -2,7 +2,7 @@
 
 **Version:** v38 (2026-12-04)
 
-**Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
+**Positions are in the model** (`04-model/Hrneticka.sh3d`); `scripts/electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
 - Codes: `room-what-number`; old labels (1–21, A16, D, K, M1 …) in `old-codes.md`.
 - Control: every light is smart. Each room group has up/down switches; up steps to the next brighter scene, down to the next darker (Zel, 2026-12-01; groups and steps in `smart-home.md` sections 1 and 5). In the "Control / group" column: room group and step, then the render group in the mixer (ambient, ceiling, day).

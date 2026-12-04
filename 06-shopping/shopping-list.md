@@ -7,7 +7,7 @@
 - **Shop** links to the product at a shop in Zagreb or Croatia, or one that ships to Croatia.
 - Prices are from the shop pages on 2026-11-29; **Shelly prices from the Shelly EU store on 2026-12-03, VAT included** (Zel). "est." = not seen on the shop's own page.
 - **[n]** = waits for open point n (`OPEN-DECISIONS.md`, same numbers in `05-works/smart-home.md`).
-- Quantities come from `05-works/smart-home.md` (section 6); lamps and bulbs from `lamps.md` (one row per light code; `lamps.py` writes the counts in section 4 and checks the Qty cells).
+- Quantities come from `05-works/smart-home.md` (section 6); lamps and bulbs from `lamps.md` (one row per light code; `scripts/lamps.py` writes the counts in section 4 and checks the Qty cells).
 - Codes (`kid-wall-light-2` …) are the light and point codes of the model; see `05-works/light-points.md`.
 
 **Shops:**
@@ -80,7 +80,7 @@
 | <a href="https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/"><img src="https://www.ikea.com/hr/hr/images/products/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela__1452572_pe991091_s5.jpg" width="90" alt="IKEA KAJPLATS E27"></a> | [IKEA KAJPLATS E27, 1,055 lm, opal](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | 7: living-ceiling-light-1–3, masbed-ceiling-light-1, kid-ceiling-light-1–2, guest-ceiling-light-1 | 8.99 | 63 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | the ceiling fittings themselves are not chosen yet |
 | | | | | **140** | | |
 
-**Lamp and bulb counts** (written by `lamps.py` from `lamps.md`, one row per light code; don't edit between the markers, edit `lamps.md` and run the script):
+**Lamp and bulb counts** (written by `scripts/lamps.py` from `lamps.md`, one row per light code; don't edit between the markers, edit `lamps.md` and run the script):
 <!-- lamp-counts -->
 | Product | Qty | For |
 |---|---|---|

@@ -6,18 +6,18 @@ What gets drilled, chased, wired and made smart: new wall-light points, feeds fr
 |---|---|
 | `light-points.md` | Every light by code: what it is, product, control and group, decided or waiting |
 | `smart-home.md` | Smart-home decisions (Zel, 2026-11-29), known facts, open points 5–14, 5 and 8–12 decided (numbered as in `OPEN-DECISIONS.md`), circuits, switches and modules, per-room scenes, device list |
-| `smart-home-brief.md` / `.pdf` | **For the smart-home consultants** (English): the control idea, room groups and their up/down steps, the numbered switch places with a plan (`smart-home-brief-plan.png`), lights per group, modules, devices, what we ask. The switch list and the plan are written by `brief.py` from the model; the rest is written by hand from `smart-home.md` |
-| `brief.py` | Writes the brief's switch list, plan PNG and PDF: `<venv>/bin/python 05-works/brief.py 04-model/Hrneticka.sh3d` (headless Chrome) |
+| `smart-home-brief.md` / `.pdf` | **For the smart-home consultants** (English): the control idea, room groups and their up/down steps, the numbered switch places with a plan (`smart-home-brief-plan.png`), lights per group, modules, devices, what we ask. The switch list and the plan are written by `scripts/brief.py` from the model; the rest is written by hand from `smart-home.md` |
+| `scripts/brief.py` | Writes the brief's switch list, plan PNG and PDF: `<venv>/bin/python 05-works/scripts/brief.py 04-model/Hrneticka.sh3d` (headless Chrome) |
 | `old-codes.md` | Old labels (1–21, A16, D, M1b, DA, TB1 …) → codes, for printouts v22–v25 |
 | `Hrneticka-elektricar.md` | Outlet list for the electrician, Croatian (readable on GitHub); version and date inside, e.g. "v26 (2026-11-30)" |
-| `Hrneticka-elektricar.pdf` | **The one file for the electrician**: the list, the plan with cable routes from the feeding socket, the wall elevations, the box front views (`boxes.py`) |
+| `Hrneticka-elektricar.pdf` | **The one file for the electrician**: the list, the plan with cable routes from the feeding socket, the wall elevations, the box front views (`scripts/boxes.py`) |
 | `electrician-points.md` | **The electrician data**, one row per code: Croatian description, wall material, feeding socket, control, status, frame, note; plus the feeding sockets (circuit) and the 24 V sources. Edit it by hand; how to add a point is at its top |
-| `electrician.py` | Writes both: positions from the model, the text per code from `electrician-points.md` |
-| `boxes.py` | Front view of every switch, socket, USB-C and display box (width in modules, Shelly fronts 70×70, modules behind, plate or frame, height, distance to the nearest corner or door; red = doesn't fit, orange "?" = box not measured). Positions from the model, box contents from its table `BOX`. Called by `electrician.py` (Croatian pages) and `brief.py` (English pages); alone: `<venv>/bin/python 05-works/boxes.py 04-model/Hrneticka.sh3d hr\|en <out.pdf> "v43 (date)"` |
+| `scripts/electrician.py` | Writes both: positions from the model, the text per code from `electrician-points.md` |
+| `scripts/boxes.py` | Front view of every switch, socket, USB-C and display box (width in modules, Shelly fronts 70×70, modules behind, plate or frame, height, distance to the nearest corner or door; red = doesn't fit, orange "?" = box not measured). Positions from the model, box contents from its table `BOX`. Called by `scripts/electrician.py` (Croatian pages) and `scripts/brief.py` (English pages); alone: `<venv>/bin/python 05-works/scripts/boxes.py 04-model/Hrneticka.sh3d hr\|en <out.pdf> "v43 (date)"` |
 | `journal.md` | Work log of this module |
 
 ## Electrician files
-From the repo root: `<venv>/bin/python 05-works/electrician.py 04-model/Hrneticka.sh3d <version>` (reads the .sh3d itself, so an unsaved-to-git change is included). Needs headless Chrome and `pdfunite`. In-between files go to `render/electrician/` (ignored). Raise the version by one each time the list changes (v26 → v27); file names stay the same.
+From the repo root: `<venv>/bin/python 05-works/scripts/electrician.py 04-model/Hrneticka.sh3d <version>` (reads the .sh3d itself, so an unsaved-to-git change is included). Needs headless Chrome and `pdfunite`. In-between files go to `render/electrician/` (ignored). Raise the version by one each time the list changes (v26 → v27); file names stay the same.
 
 **Add or change a point:** 1. put it in the model (`<code>: outlet` marker or the as-built item); 2. add or edit its row in `electrician-points.md` (and its feeding socket in the table "Feeding sockets" if new); 3. regenerate with the next version.
 

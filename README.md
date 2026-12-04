@@ -3,7 +3,7 @@
 Everything about fitting out a flat in Hrnetička street, Zagreb: the 3D model, the lighting study, the files for the electrician, the smart home, the shopping list and photos of the flat today.
 
 ## Start here
-- **Plan:** [04-model/Hrneticka-plan.png](04-model/Hrneticka-plan.png)
+- **Plan:** [04-model/Hrneticka-plan.gen.png](04-model/Hrneticka-plan.gen.png)
 - **Light mixer** (the lighting study in the browser, also on a phone): [open the mixer](https://zsvedic.github.io/Hrneticka-flat/09-mixer/light-mixer.html)
 - **Electrician** (Croatian): [05-works/Hrneticka-elektricar.pdf](05-works/Hrneticka-elektricar.pdf)
 - **Smart-home brief** (for the consultants): [05-works/smart-home-brief.pdf](05-works/smart-home-brief.pdf)
@@ -13,7 +13,7 @@ Everything about fitting out a flat in Hrnetička street, Zagreb: the 3D model, 
 - **How the files fit together** (diagram: what is made by hand, what is generated from what): [pipeline.md](https://github.com/ZSvedic/Hrneticka-flat/blob/main/pipeline.md)
 
 ## Folders
-Each folder has its own README and journal.
+Each folder has its own README and journal. In every folder: `scripts/` holds the tools of the AI agent, a file with `.gen.` in its name is generated (never edited by hand), and everything else is written by hand.
 
 | Folder | What |
 |---|---|

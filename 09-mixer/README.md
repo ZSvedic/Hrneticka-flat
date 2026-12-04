@@ -4,7 +4,7 @@ The light mixer (GitHub Pages: https://zsvedic.github.io/Hrneticka-flat/09-mixer
 
 | File | What |
 |---|---|
-| `light-mixer.html` | **The app**: plain HTML + JS. It loads its pictures from `../08-renders/mixer-data.js` (fixed name; `07-blender/mix.py` rewrites the data, never the page). Edit it directly: no build step, no re-mix |
+| `light-mixer.html` | **The app**: plain HTML + JS. It loads its pictures from `../08-renders/mixer-data.gen.js` (fixed name; `07-blender/scripts/mix.py` rewrites the data, never the page). Edit it directly: no build step, no re-mix |
 | `journal.md` | Work log of this module |
 
 ## Fixed URLs (Zel)
