@@ -30,7 +30,7 @@ The building as designed. Site photos (`02-as-built`) beat these; these beat old
 ## Known errors in the documents
 - **Guest bathroom door:** north wall, from the hall, 70 wide (plans: east wall).
 - **Living → terrace door:** 300×240, two panels (plan: three).
-- **Light points:** the count differs from the plan (`02-as-built/as-built.md`), but the Living room points (kitchen, living, dining) match; check the plan before asking for a site measurement.
+- **Light points:** the count differs from the plan (`02-as-built/README.md`), but the Living room points (kitchen, living, dining) match; check the plan before asking for a site measurement.
 - **Switch boxes:** neutral not specified (Mapa III p. 22). `OPEN-DECISIONS.md` item 8.
 
 ## Coordinates (tool data: PDF points → model cm, y south; anchor = Living room NE inner corner 1464.71, 305.88)

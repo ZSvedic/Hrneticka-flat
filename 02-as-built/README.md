@@ -1,12 +1,66 @@
 # 02-as-built: the flat today
 
-The real, finished flat: what Zel's site photos and measurements show. **This is the top source**: when files disagree, this wins (then `01-building`, then old files).
+[Flat](../README.md) › As built · [photos](photos/)
 
-| File | What |
+The real, finished flat: what Zel's site photos and measurements show. **This is the top source:** when files disagree, this wins (then [`01-building`](../01-building/README.md), then old files). Change a fact only with a new photo or Zel's word, and name the source (photo number or date).
+
+## Shell (confirmed by Zel)
+- **Ceiling** 280. **Windows** 170 high, 90 sill.
+- **Hall → living:** door 82×210 (2026-11-25), hinged on the south jamb, opens into the living room.
+- **Door hinges:** Guest bathroom door hinged west, opens clockwise inwards, floor stop before the WC; front door floor stop off the mirror. Other hinges are Claude's choice (latch side at the switch) until Zel says otherwise.
+- **Guest bathroom:** door in the north wall from the hall, 70 wide (both plans wrong); WC west, basin east, bath across the south.
+- **Guest bathroom and Master bathroom:** beige stone-look tiles floor to ceiling.
+- **Master bedroom north opening:** 300×245 three-panel window, 15 sill; only the west panel opens to the balcony, hinge west (IMG_1956, 2026-11-26).
+- **Kid room:** east door 80×240 on a 20 threshold; south double door 160×250 on a 10 sill, only the west leaf opens (inwards, hinge west) (IMG_1962, 2026-11-26).
+- **Technical room terrace door** 80×240 on a 20 threshold. **Living → terrace door** 300×240, two panels (plan: three).
+- **Terrace and balcony floor** +16 above inside. **Balcony parapet** 100. **Terrace railing** 60 upstand + glass = 117.
+- **Balcony furniture:** normal-height table and chairs, no bar furniture.
+
+## Walls
+What a wall is made of decides the work: a cable goes through the hollow of a drywall ("knauf") wall, a concrete ("beton") wall must be cut.
+- **The rule (architect's plan, [`Architect-plan.png`](../01-building/Architect-plan.png)):** a thick hatched wall is concrete, a thin plain wall is drywall. In this flat that means: a wall with another room of the flat behind it is drywall; an outside wall (also to the Terrace, the Balcony and the neighbours) is concrete.
+- **The room pages** ([`05-works/rooms/`](../05-works/rooms/)) work this out from the model for every stretch of every wall.
+- **A wall checked on site** goes in the table below and wins over the rule. "Wall" is the heading on the room page, for example `North wall`.
+- Two places where an older list said something else: [open decision 27](../OPEN-DECISIONS.md#d27).
+
+| Room | Wall | Material | Other side | How we know |
+|---|---|---|---|---|
+
+## Electrics as built
+- **Ceiling points** from the photos, not the plan count: Hall 5 spots (hall-spot-1…5), Corridor 2 (corridor-spot-1, 2), Technical room 6 (tech-spot-1…6), Kid room 2 (kid-ceiling-light-1, 2), Living room 3 (living-ceiling-light-1…3) + dining. Positions confirmed by Zel.
+- **Dining point** (Zel measured 2026-11-30): 295 from the west wall (kitchen side), 232 from the north wall, 238 from the south wall. In the model as `living-pendant-1 – as built: dining ceiling outlet`. It is about 60 off the model's living-pendant-1 (which hangs over the table centre), over the table's north edge. Mapa III p. 56 shows the same point, with its table centred on it. Fix: open (`OPEN-DECISIONS.md`).
+- **Video intercom** (living-intercom-1): Living room south wall, 152 high, 163 from the west corner by the hall door (2026-11-26).
+- **Fuse and network boxes:** Hall south wall, west of the guest bathroom door (IMG_1958, IMG_2019; 2026-11-19). Board +RS2 and circuits: `05-works/smart-home.md` section 2.
+- **Switches:** no cover plates yet. Range **VIMAR Neve Up** (white rockers on black carriers, IMG_2541; hall-switch-3 looks the same, IMG_1958): Italian modular boxes (2, 3 or 4 modules; the square ones, e.g. hall-switch-3 with 2 rockers, IMG_2475, look like 2 modules). living-switch-1 is a 4-module oval box with 4 rockers (IMG_2540, IMG_2541).
+- **Box depths** (Zel, 2026-11-30; tape in the box, read off oblique photos, ±1 cm; Zel to correct): living-switch-3 about 6 (IMG_2534), living-switch-2 about 7 (IMG_2535), living-socket-6 about 8 (IMG_2536), living-switch-1 about 5–6 (IMG_2540). All are deeper than the 40 mm assumed in `05-works/smart-home.md`. Zel: the living-switch-1 box is too small for the Shelly modules; the electrician enlarges it.
+- **Wires seen in the boxes:** blue and green-yellow next to brown in living-switch-3 (IMG_2534) and living-switch-1 (IMG_2540), so a neutral is likely there (confirm with a tester). The shutter switch living-switch-2 shows brown, black, grey and green-yellow, no blue (IMG_2535).
+- **Sockets:** VIMAR universal sockets (Schuko + Italian pins), e.g. living-socket-1, single (IMG_2537).
+- **Hall north wall (Master bedroom south wall)** is drywall on metal studs: cut edge at a door jamb (IMG_2538). No socket in the Corridor or at the T (IMG_2539); the Hall has one by the front door (hall-socket-2, IMG_2474).
+- **Bed sides (IMG_2467, IMG_2468):** masbed-socket-1 (north) is a 3-module box with one rocker and one Schuko socket; masbed-socket-2 (south) is a smaller box with one Schuko socket only (Zel, 2026-12-02; about 2 modules).
+
+## Zel's lamps and preferences
+Other decisions (Blender as the light tool, PILSKOTT lamps, picture lights, closet-light feeds) are in `07-blender/README.md`, `05-works/lights.md` and `03-design/furnishing-notes.md`.
+- **GU10 lamp:** IKEA LEDARE LED1931R5, 4.1 W, 345 lm, 2700 K, 36°, 600 cd, dimmable; no narrow-beam variant. Modelled as a narrow core plus wide spill (half the light outside the 36° cone), matching Zel's "wide beam" (photo, 2026-11-19).
+- **Wall-light style in Zel's current flat:** up/down cylinders (black; white in Sara's room there), wider shielded up/down lights at the bed, LED pucks under the TV shelf, an LED bar under the kitchen wall cabinets.
+
+## Wall points from the site photos (2026-11-25)
+From photos IMG_2455–2488, scaled from door and window openings: ±15 along the wall, heights ±10 unless marked. Distance from the named corner. Each item carries its code; in the model they are the "– as built:" items (group "AS BUILT", red dots). Items without a code (pipes, ducts, AC) are not electrical points.
+
+| Room, wall | Item (code), height |
 |---|---|
-| `as-built.md` | Fixed facts confirmed by Zel (doors, windows, ceiling, lights as built, intercom), as-built wall points with their codes (switches, sockets, outlets with heights) |
-| `journal.md` | Work log of this module |
+| Living room, south wall | video intercom (living-intercom-1) 152, thermostat (living-thermostat-1) 142, switch (living-switch-1) 111, socket (living-socket-1) 42: 163–177 from the west corner by the hall door · switch (living-switch-2; 2 shutters, 2 switches: Zel 2026-12-02) 111, 29 west of the terrace door · socket (living-socket-2) 44, 101 from the east wall · AC unit 228–261 |
+| Living room, north wall | socket (living-socket-3) 47, 39 from the NW corner · switch (living-switch-3) 110, 28 east of the window · 2 sockets (living-socket-4, living-socket-5) 43 behind the TV unit (87 and 118 from the NE corner) · kitchen exhaust duct under the ceiling, 50 from the NW corner |
+| Living room, east wall | switch (living-switch-4) 109 and socket (living-socket-6) 35, 301 from the north wall (30 south of the window) |
+| Living room (kitchen), west wall | sockets: living-socket-7 119 (73 from the north wall), living-socket-8 58 (159), living-socket-9 57 (320, fridge) · sink water connections 48 (184) |
+| Hall | north wall: switch (hall-switch-1) 110, 10 east of the master bedroom door · west wall, north of the front door (handle side; Zel 2026-12-02, IMG_2474): switch (hall-switch-2) ~110, socket (hall-socket-2) ~37, both about 12 from the door opening · south wall: switch with 2 rockers (hall-switch-3) ~100 under the distribution board, outside the Guest bathroom door: the Guest bathroom light and fan (Zel 2026-12-02) |
+| Master bedroom | east wall: switch (masbed-switch-1) 109 (14 from the north wall), sockets masbed-socket-1 62 (50) and masbed-socket-2 60 (263) · south wall, between door and shaft: thermostat (masbed-thermostat-1) 140, switch (masbed-switch-2) 110, socket (masbed-socket-3) 30 · west wall: switch (masbed-switch-3: light and fan, Zel 2026-12-02) 110, 13 south of the Master bathroom door; double socket (masbed-socket-4) 39, 57 south of the door |
+| Master bathroom | north wall: mirror-light outlet (masbath-mirror-light-1) 200, 54 from the west wall (above the west basin) · east wall, between corner and door: hair-dryer socket with a white flap (masbath-socket-1; Zel 2026-12-02, IMG_2472) and thermostat (masbath-thermostat-1) (~120–130, ±20) |
+| Guest bathroom | north wall, west of the door: thermostat (guesbath-thermostat-1) 140 · east wall: hair-dryer socket with a white flap (guesbath-socket-1; Zel 2026-12-02, IMG_2477) ~130, 36 north of the basin centre · round white cover over the basin: mirror outlet (guesbath-mirror-light-1; read from IMG_2477) |
+| Technical room | west wall, north of the door: switch (tech-switch-1) 110, round cover 150 (covered outlet or planned floor-heating control) · north wall: tap 88, drain 36, sockets 100 at 126 (tech-socket-1) and 187 (tech-socket-2) from the west wall · south wall: floor-heating manifold box 90×55, west end, 5–60 high; shutter switch (tech-switch-2) ~105, about 15 from the terrace-door corner (±15; IMG_2031, Zel 2026-12-02) |
+| Guest room | south wall: switch (guest-switch-1) 105, 27 west of the window (Zel 2026-12-02, IMG_2460, IMG_1963) · east wall: double socket (guest-socket-1) 40 under the desk (62 from the south wall) · face west of the door: thermostat (guest-thermostat-1) 140, switch (guest-switch-2) 110, socket (guest-socket-2) 30 · west wall: socket (guest-socket-3) 30 near the north end |
+| Kid room | west wall, just south of the door: thermostat (kid-thermostat-1) 139, switch (kid-switch-1) 110, socket (kid-socket-1) 39 · north wall: socket (kid-socket-2) 30, 110 from the west wall · east wall: switch (kid-switch-2, two narrow ones: shutter up/down and terrace light on/off; Zel 2026-12-02) ~100 (15 south of the terrace door), double socket (kid-socket-3) 40 under the desk · south wall: switch (kid-switch-3) 110 west of the double door |
 
-- **Photos:** `photos/<room>/`, folders by canonical room name (`Master-bedroom`, `Kid-room`, `Technical-room`, …) (public; moved from Drive 2026-11-30 with the GPS location removed). Many have tape measures. New photos go in as they are: the GPS may stay (Zel, 2026-11-30). Check that a photo shows no people or readable papers. Door and lock photos are fine (Zel, 2026-11-30). People in IMG_2034 and IMG_2018 are covered with black boxes.
-- **To read a photo:** make a small copy in the session scratchpad with ImageMagick (`magick in.jpeg -auto-orient -resize 1200x1200 out.jpg`).
-- **Rule:** add a fact here only from a photo or Zel's words, and name the source (photo number or date).
+## This folder
+- **Photos:** `photos/<room>/`, one folder per room. Many show a tape measure. New photos go in as they are (the GPS may stay; Zel, 2026-11-30). Check that a photo shows no people and no readable papers.
+- **To read a photo:** make a small copy in the session scratchpad (`magick in.jpeg -auto-orient -resize 1200x1200 out.jpg`).
+- [`journal.md`](journal.md): work log of this folder.

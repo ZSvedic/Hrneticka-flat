@@ -88,3 +88,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - The model is unchanged. `README.md`: the outlet markers are now read by `05-works/scripts/rooms.py` (the electrician script is gone).
 - Found while drawing the walls: the marker `living-picture-light-3: outlet` sits between the two bars, on the concrete part of the Living room south wall; the group name says "from the drywall outlet". Not changed: `OPEN-DECISIONS.md` item 27.
 - Found: the Terrace wall lamps are at 283 high in the model (as built, outside wall). Shutters are not objects in the model: the drawings add one above every outside opening.
+
+## 2026-12-04: no version in the plan title (simpler repo, stage 5)
+- `README.md`: the plan PNG is drawn with a date in its title, not a version (Zel's decision 1 of the simplification: no version numbers). The current PNG still says v39: it changes at the next model change.

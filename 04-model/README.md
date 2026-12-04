@@ -7,7 +7,7 @@
 |---|---|
 | `Hrneticka.sh3d` | The model. Open it in Sweet Home 3D 7, change it, save. Git keeps the history (no version numbers in the name) |
 | `Home.gen.xml` | The model's `Home.xml`, readable and diffable. **Generated, read-only**: rebuilt from the .sh3d on every commit |
-| `Hrneticka-plan.gen.png` | Plan drawing of the model; its title carries the version and date, e.g. "v26 (2026-11-30)" |
+| `Hrneticka-plan.gen.png` | Plan drawing of the model; its title carries the date it was drawn |
 | `scripts/sync_model.sh` | Rebuilds `Home.gen.xml` from the .sh3d. It is the git pre-commit hook; install once per clone: `ln -sf ../../04-model/scripts/sync_model.sh .git/hooks/pre-commit` |
 | `scripts/make_sh3d.py` | For agents: packs an edited Home.xml into the .sh3d (`scripts/make_sh3d.py Hrneticka.sh3d new-Home.xml Hrneticka.sh3d [entry=path …]`; writing over the input is safe) |
 | `scripts/plan_svg.py` | Home.xml → plan PNG (`--svg` also writes an SVG) |
@@ -34,7 +34,7 @@
    J=(/opt/homebrew/opt/openjdk/bin/java --add-exports java.desktop/com.apple.eio=ALL-UNNAMED -Duser.home=$PWD/../render/.jhome -Djava.awt.headless=true -Dj3d.rend=noop -cp "$(ls $PWD/jars/*.jar | tr '\n' ':')")
    $J scripts/S15Tool.java check Hrneticka.sh3d
    ```
-4. The plan, with the next version: `<venv>/bin/python 04-model/scripts/plan_svg.py 04-model/Hrneticka.sh3d 04-model/Hrneticka-plan.gen "Hrnetička plan v27 (yyyy-mm-dd)"`. The copy `Home.gen.xml` is rebuilt by the commit hook.
+4. The plan, with today's date in the title: `<venv>/bin/python 04-model/scripts/plan_svg.py 04-model/Hrneticka.sh3d 04-model/Hrneticka-plan.gen "Hrnetička plan (yyyy-mm-dd)"`. The copy `Home.gen.xml` is rebuilt by the commit hook.
 5. Follow the "change a light" checklist in `AGENTS.md`.
 
 **Never leave** `widthInPlan`/`depthInPlan`/`heightInPlan` on a resized door or window: SH3D cuts the wall hole from them.

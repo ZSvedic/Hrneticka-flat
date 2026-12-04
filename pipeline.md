@@ -1,7 +1,5 @@
 # How the files fit together
 
-**Version:** v5 (2026-12-04)
-
 What is made by hand, what a script makes from what, and what is never committed. Click a box to open the file on GitHub. Update this diagram when a script or a generated file is added, removed or renamed (`AGENTS.md`).
 
 ```mermaid
@@ -14,10 +12,10 @@ flowchart LR
   subgraph S1["1 · Evidence"]
     bld["01-building<br/>architect documents"]:::hand
     photos["02-as-built/photos<br/>site photos"]:::hand
-    asb["as-built.md<br/>measured distances"]:::hand
+    asb["02-as-built/README.md<br/>measured facts"]:::hand
   end
   subgraph S2["2 · Wishes"]
-    design["03-design/design.md<br/>wishes + decisions"]:::hand
+    design["03-design/README.md<br/>wishes + decisions"]:::hand
   end
   subgraph S3["3 · Model = all positions"]
     sh3d[("Hrneticka.sh3d<br/>edited in Sweet Home 3D")]:::hand
@@ -98,8 +96,8 @@ flowchart LR
 
   click bld href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/01-building/README.md" _blank
   click photos href "https://github.com/ZSvedic/Hrneticka-flat/tree/main/02-as-built/photos" _blank
-  click asb href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/02-as-built/as-built.md" _blank
-  click design href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/03-design/design.md" _blank
+  click asb href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/02-as-built/README.md" _blank
+  click design href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/03-design/README.md" _blank
   click sh3d href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/README.md" _blank
   click sync href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/scripts/sync_model.sh" _blank
   click unz href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/Home.gen.xml" _blank
