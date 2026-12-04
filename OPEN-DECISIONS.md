@@ -12,7 +12,6 @@ What waits for Zel. A number never changes. A settled item is removed: the decis
 | <a id="d20"></a>20 | **Terrace shade.** Fixing to the building likely needs the co-owners' approval | A pergola · B sails | [Design](03-design/README.md#terrace) |
 | <a id="d23"></a>23 | **Spot and circuit of the hub.** Proposed: above the shelf over the machines, on the washing machine's circuit (if that trips, the hub is off) | A as proposed · B another circuit | [Technical room](05-works/rooms/tech.gen.md#tech-hub-1) |
 | <a id="d24"></a>24 | **Where each wall-light dimmer sits** (about 40×40×20 mm) | A behind the feeding socket · B a new flush box at the lamp · C inside the lamp's base | [lights.md](05-works/lights.md) |
-| <a id="d27"></a>27 | **Two walls where the old electrician list and the architect's plan differ.** The room pages follow the plan. 1: Master bathroom mirror wall: plan concrete, old list drywall. 2: the outlet of living-picture-light-3 sits on the concrete part of the wall; the old list wanted it 65 cm west, in drywall | 1: knock on the wall · 2: A move the outlet to the drywall · B cut into concrete | [Master bathroom](05-works/rooms/masbath.gen.md) · [Living room](05-works/rooms/living.gen.md#living-picture-light-3) |
 
 ## For the consultants and the electrician
 | # | Question | Where |
@@ -40,7 +39,6 @@ What waits for Zel. A number never changes. A settled item is removed: the decis
 - **Balcony lantern:** fed through masbed-switch-1? What does the rocker in masbed-socket-1 switch?
 - **Guest bathroom:** does a vanity 90 wide fit between the basin centre and the bath?
 - **Sofa:** the side table's foot needs 3 cm of free height under it.
-- **Walls:** knock on the two walls of item 27.
 
 ## Buy and try a sample first
 | # | What |

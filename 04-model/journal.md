@@ -91,3 +91,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-04: no version in the plan title (simpler repo, stage 5)
 - `README.md`: the plan PNG is drawn with a date in its title, not a version (Zel's decision 1 of the simplification: no version numbers). The current PNG still says v39: it changes at the next model change.
+
+## 2026-12-04: outlet of living-picture-light-3 moved into the drywall (Zel)
+- What: the invisible marker `living-picture-light-3: outlet` moved 66 cm west along the Living room south wall, from x 871 (between the two bars, on concrete) to x 805 (in the drywall, 17 cm before the concrete starts at x 822). Height unchanged (213). The bars and their light sources did not move, so no render is needed.
+- Why: Zel, 2026-12-04: "Move Canadair outlet west to the start of drywall." The cable now runs inside the hollow wall; a cable channel on the wall goes from the outlet to both bars (about 85 cm to the far arm).
+- Checked: the model loads (`S15Tool check`: 23 walls, 787 pieces). Plan PNG redrawn; its title now carries the date, not a version.

@@ -50,14 +50,14 @@
 
 | Product | Qty | € each | € | Used in | Open | Note |
 |---|---|---|---|---|---|---|
-| [Paulmann Xana 95575](https://www.lumories.hr/p/paulmann-assistance-xana-led-svjetlo-za-slike-dodatak-10002116.html) | 6 | 46.73 | 280 | [Living room](../05-works/rooms/living.gen.md) 5 · [Hall](../05-works/rooms/hall.gen.md) 1 | [3](../OPEN-DECISIONS.md#d3), [27](../OPEN-DECISIONS.md#d27) | picture light, 35 cm, 24 V, 420 lm, 2700 K; delivery 9–13 days |
+| [Paulmann Xana 95575](https://www.lumories.hr/p/paulmann-assistance-xana-led-svjetlo-za-slike-dodatak-10002116.html) | 6 | 46.73 | 280 | [Living room](../05-works/rooms/living.gen.md) 5 · [Hall](../05-works/rooms/hall.gen.md) 1 | [3](../OPEN-DECISIONS.md#d3) | picture light, 35 cm, 24 V, 420 lm, 2700 K; delivery 9–13 days |
 | **Total** | | | **280** | | | |
 
 ## mall.hr
 
 | Product | Qty | € each | € | Used in | Open | Note |
 |---|---|---|---|---|---|---|
-| [REA LED mirror 70×70 TOP](https://www.mall.hr/ogledala/rea-ogledalo-led-70x70cm-top-100169672243) | 3 | 109.00 | 327 | [Master bathroom](../05-works/rooms/masbath.gen.md) 2 · [Guest bathroom](../05-works/rooms/guesbath.gen.md) 1 | [14](../OPEN-DECISIONS.md#d14), [15](../OPEN-DECISIONS.md#d15), [17](../OPEN-DECISIONS.md#d17), [27](../OPEN-DECISIONS.md#d27) | check before buying ([open decision 17](../OPEN-DECISIONS.md#d17)) |
+| [REA LED mirror 70×70 TOP](https://www.mall.hr/ogledala/rea-ogledalo-led-70x70cm-top-100169672243) | 3 | 109.00 | 327 | [Master bathroom](../05-works/rooms/masbath.gen.md) 2 · [Guest bathroom](../05-works/rooms/guesbath.gen.md) 1 | [14](../OPEN-DECISIONS.md#d14), [15](../OPEN-DECISIONS.md#d15), [17](../OPEN-DECISIONS.md#d17) | check before buying ([open decision 17](../OPEN-DECISIONS.md#d17)) |
 | **Total** | | | **327** | | | |
 
 ## Shelly EU store
