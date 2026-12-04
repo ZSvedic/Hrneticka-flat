@@ -1,11 +1,11 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v39 (2026-12-03)
+**Version:** v40 (2026-12-04)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
 - **Shop** links to the product at a shop in Zagreb or Croatia, or one that ships to Croatia.
-- Prices are from the shop pages on 2026-11-29. "est." = not seen on the shop's own page.
+- Prices are from the shop pages on 2026-11-29; **Shelly prices from the Shelly EU store on 2026-12-03, VAT included** (Zel). "est." = not seen on the shop's own page.
 - **[n]** = waits for open point n (`OPEN-DECISIONS.md`, same numbers in `05-works/smart-home.md`).
 - Quantities come from `05-works/smart-home.md` (section 6) and `05-works/light-points.md`.
 - Codes (`kid-wall-light-2` …) are the light and point codes of the model; see `05-works/light-points.md`.
@@ -22,7 +22,7 @@
 
 ## 0 Before buying in bulk
 1. **One sample each first:**
-   - SOLHETTA GU10 + Shelly Dimmer Gen4 on one wall light: does it dim smoothly down to low levels with only 2 × 2.5 W? Beam angle is not published (the renders assume LEDARE, 36°).
+   - SOLHETTA GU10 + Shelly Dimmer Gen3 on one wall light: does it dim smoothly down to low levels with only 2 × 2.5 W? Beam angle is not published (the renders assume LEDARE, 36°).
    - NYMÅNE up/down light: is anthracite black enough? Where does the cable enter?
    - Explore Long (guest-wall-light-1, kid-wall-light-1).
    - Philips Wyatt (masbed-wall-light-2, -3): buy in person at Art Rasvjeta after checking the heads on a display piece (section 5).
@@ -31,7 +31,9 @@
    - ~~box depth~~: done, about 50–80 mm in the Living room (Zel, 2026-11-30): the modules fit behind the switches;
    - which switch boxes already have a neutral (point 8 decided: the rest get one from the socket below, `05-works/smart-home.md`);
    - number of shutter motors (open point 9 decided: one Shelly 2PM per motor);
-   - ~~the brand~~: **VIMAR Neve Up** (IMG_2541) boxes. The switch fronts are now Shelly Wall Switch 1 / 2 (Zel, 2026-12-01): one sample first, to check the fit in these boxes.
+   - ~~the brand~~: **VIMAR Neve Up** (IMG_2541) boxes. The switch fronts are now Shelly Wall Switch 1 / 2 / 4 with Shelly frames (Zel, 2026-12-01, 2026-12-03); box sizes and shapes still to measure (list in `OPEN-DECISIONS.md` item 15; drawings in the electrician PDF): one front and frame first, to check the fit;
+   - free module in the bathroom hair-dryer socket boxes (masbath-socket-1, guesbath-socket-1): if there is one, the USB-C outlet for the presence sensor goes there (2 fewer box sets in section 10).
+4. **Plates:** the builder fits plates on all boxes after the second painting (end of December). Only the Shelly frames (section 2) and the two double-socket plates are bought here; the USB-C boxes take a VIMAR plate only if the builder has none (Zel, 2026-12-03).
 3. **Radios** (open point 10 decided, Zel 2026-12-02): **Matter and Wi-Fi first; the ZBT-2 Zigbee stick is only a backup.** The DIRIGERA keeps the owned IKEA Zigbee lamps and the IKEA Matter-over-Thread bulbs (KAJPLATS; to confirm on it) and passes them to Home Assistant over Matter.
 
 ## 1 Hub and network
@@ -45,20 +47,22 @@
 ## 2 Switches and modules
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| <a href="https://www.shelly.com/products/shelly-i4-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466" width="90" alt="Shelly i4 Gen4"></a> | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4): 4 inputs, 37×42×15, **needs a neutral** | 8: living-switch-1, living-switch-2 (Terrace pair), hall-switch-2, masbed-switch-1 (Balcony pair), masbed-switch-2, kid-switch-1, kid-switch-2 (Terrace pair), guest-switch-2 (hall-switch-1 and tech-switch-1 get a Dimmer Gen4) | 16.90 | 135 | [Shelly EU store](https://www.shelly.com/products/shelly-i4-gen4) | [8] |
-| <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4): 2 channels, 37×42×16, needs a neutral | 2: masbed-switch-3 (Master bathroom), hall-switch-3 (Guest bathroom) | 26.74 | 53 | [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) | bathroom ceiling light + mirror; shipping €15 per order |
+| <a href="https://www.shelly.com/products/shelly-i4-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466" width="90" alt="Shelly i4 Gen4"></a> | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4): 4 inputs, 37×42×15, **needs a neutral** | 8: living-switch-1, living-switch-2 (Terrace pair), hall-switch-2, masbed-switch-1 (Balcony pair), masbed-switch-2, kid-switch-1, kid-switch-2 (Terrace pair), guest-switch-2 (hall-switch-1 and tech-switch-1 get a Dimmer Gen3) | 16.90 | 135 | [Shelly EU store](https://www.shelly.com/products/shelly-i4-gen4) | [8]; Gen4, not Gen3 |
+| <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4): 2 channels, 37×42×16, needs a neutral | 2: masbed-switch-3 (Master bathroom), hall-switch-3 (Guest bathroom) | 29.90 | 60 | [Shelly EU store](https://www.shelly.com/products/shelly-2pm-gen4) | bathroom ceiling light + mirror; 26.74 at [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) (shipping €15 per order) |
 | | Blue 1.5 mm² wire, for the neutral in the switch boxes | 30 m | – | 15 est. | local | [8] |
-| | [Shelly Wall Switch 2](https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white): wired 2-button wall switch (up, down) for Shelly modules, white or black | 15: 9 scene pairs + 6 shutter pairs (list in `05-works/smart-home.md` section 6, row 7) | 8.95 | 134 | [Shelly EU store](https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white) | Zel, 2026-12-01: Shelly's own switches instead of VIMAR push-buttons. **Check on one sample that it fits the Italian VIMAR boxes** (adapter or frame) |
-| | [Shelly Wall Switch 4](https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white): the 4-button version | 4: living-switch-2 (2 shutters), kid-switch-2 (shutter + Terrace), hall-switch-3 and masbed-switch-3 (up/down + fan) | 10 est. | 40 est. | Shelly EU store | Zel, 2026-12-02 |
-| | Shelly Wall Switch 1: the 1-button version | 1: hall-switch-2 "all off" | 8 est. | 8 | Shelly EU store | Zel, 2026-12-01 |
+| | [Shelly Wall Switch 2](https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white): wired 2-button wall switch (up, down) for Shelly modules, white or black | 15: 9 scene pairs + 6 shutter pairs (list in `05-works/smart-home.md` section 6, row 7) | 8.90 | 134 | [Shelly EU store](https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white) | Zel, 2026-12-01: Shelly's own switches instead of VIMAR push-buttons. 70×70 mm; **frame not included** (below); fit per box: electrician PDF, box pages |
+| | [Shelly Wall Switch 4](https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white): the 4-button version | 4: living-switch-2 (2 shutters), kid-switch-2 (shutter + Terrace), hall-switch-3 and masbed-switch-3 (up/down + fan) | 8.90 | 36 | [Shelly EU store](https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white) | Zel, 2026-12-02 |
+| | Shelly Wall Switch 1: the 1-button version | 1: hall-switch-2 "all off" | 8.90 | 9 | Shelly EU store | Zel, 2026-12-01 |
+| | [Shelly frame for the Wall Switch, 1-gang, white](https://www.shelly.com/products/shelly-frame-for-wall-switch-white) | 14 (every Shelly box with one front) | 4.90 | 69 | Shelly EU store | out of stock on 2026-12-03; per box: `05-works/smart-home.md` section 4 |
+| | Shelly frame for the Wall Switch, 2-gang, white (with plate) | 3: living-switch-2, hall-switch-2, masbed-switch-1 (two fronts each) | 8.90 | 27 | Shelly EU store | Zel, 2026-12-03 |
 | | VIMAR Neve Up [09066](https://www.vimar.com/en/int/catalog/product/index/code/09066): two push-buttons in 1 module, white | 2: masbed-button-1, -2 | 12 est. | 24 est. | local (VIMAR dealer) | Zel, 2026-12-02; same switch on both sides |
 | | VIMAR Neve Up [09203](https://www.vimar.com/en/int/catalog/product/index/code/09203): narrow socket P17/11 with earth, 1 module, white | 1: south side of the bed, instead of the Schuko | 6 est. | 6 est. | local (VIMAR dealer) | takes a Euro plug, not a Schuko plug |
 | | Bigger box for living-switch-1 (drywall, room for the module) | 1 | – | 10 est. | electrician | Zel: the box is too small (IMG_2540) |
 | | Double socket: VIMAR Neve Up, 2 universal sockets, 4-module box, carrier, plate | 2: living-socket-1 (replaces the single one), hall-socket-1 (new, fed from masbed-socket-3) | 20 est. | 40 est. | local (VIMAR dealer) | for the night lights (section 9) |
-| | [Shelly Dimmer Gen4](https://www.shelly.com/products/shelly-dimmer-gen4): dimmer for plain lamps, 2 inputs, works without a neutral (bypass under 20 W) | 12: 9 wall lights + 2 spot circuits (hall-switch-1 box: Hall + Corridor; tech-switch-1 box) + 1 terrace (terrace-wall-light-1, -2) | 39.90 | 479 | [Shelly EU store](https://www.shelly.com/products/shelly-dimmer-gen4) | open point 12 B (Zel, 2026-11-30). In the two spot boxes it replaces the i4 (its inputs take the up/down buttons). Price on shelly.com 2026-11-30; no Croatian shop found yet |
-| | | | | **944** | | |
+| | [Shelly Dimmer Gen3](https://www.shelly.com/products/shelly-dimmer-gen3): dimmer for plain lamps, 2 inputs; with the neutral every box gets, no bypass | 12: 9 wall lights + 2 spot circuits (hall-switch-1 box: Hall + Corridor; tech-switch-1 box) + 1 terrace (terrace-wall-light-1, -2) | 29.90 | 359 | [Shelly EU store](https://www.shelly.com/products/shelly-dimmer-gen3) | open point 12 B (Zel, 2026-11-30). The Dimmer Gen4 (39.90) is sold out, so Gen3 (Zel, 2026-12-03). In the two spot boxes it replaces the i4 (its inputs take the up/down buttons) |
+| | | | | **924** | | |
 
-**If there is no neutral and none can be pulled:** the i4 can't be used. The only Gen4 modules without a neutral are the 1L, 2L and Dimmer Gen4; they work only with a plain lamp behind them, not a smart bulb.
+**If there is no neutral and none can be pulled:** the i4 can't be used. The only Shelly modules without a neutral are the 1L, 2L and the dimmers (Gen3, Gen4); they work only with a plain lamp behind them, not a smart bulb.
 
 | Picture | Fallback | € | Shop | Note |
 |---|---|---|---|---|
@@ -68,7 +72,7 @@
 ## 3 Shutters (open point 9 decided: a module per motor, no new motors)
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4) in cover mode, one per motor | 13 (plan, with 2 at the Living-room terrace door; count on site) | 26.74 | 348 | [iPoncomp.hr](https://iponcomp.hr/shop/proizvod/shelly-2pm-gen4-wifi-bt-relej-s-mjerenjem-potrosnje-za-dva-strujna-kruga/2450506) | no Gen4 "Shutter" model exists; the 2PM does it |
+| <a href="https://www.shelly.com/products/shelly-2pm-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-2PM-Gen4-main-image.png?v=1747723952" width="90" alt="Shelly 2PM Gen4"></a> | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4) in cover mode, one per motor | 13 (plan, with 2 at the Living-room terrace door; count on site) | 29.90 | 389 | [Shelly EU store](https://www.shelly.com/products/shelly-2pm-gen4) | no Gen4 "Shutter" model exists; the 2PM does it. 26.74 at iPoncomp.hr |
 
 ## 4 Bulbs
 | Picture | Item | Qty | € each | € | Shop | Note |
@@ -198,36 +202,42 @@ Lampenwelt.at prices include a Black Friday discount.
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
 | <a href="https://www.philips-hue.com/de-at/p/hue-outdoor-sensor/8719514342262"><img src="https://www.assets.signify.com/is/image/Signify/8718699625474%20EU-Carousel-MainProduct-RTP_01" width="90" alt="Philips Hue outdoor sensor"></a> | [Philips Hue outdoor sensor](https://www.philips-hue.com/de-at/p/hue-outdoor-sensor/8719514342262): lux + motion, 2× AA, IP54, Zigbee | 1 | 65.00 | 65 | [Art Rasvjeta](https://art-rasvjeta.hr/outdoor-philips-hue-vanjski-senzor-pokreta/5771/product/) | terrace or balcony; scenes follow the outdoor light |
-| <a href="https://www.shelly.com/products/shelly-1pm-mini-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-1PM-Mini-Gen4-main-image.png?v=1739957664" width="90" alt="Shelly 1PM Mini Gen4"></a> | [Shelly 1PM Mini Gen4](https://www.shelly.com/products/shelly-1pm-mini-gen4): 29×34×16, needs a neutral | 2: Master bedroom wardrobe interior, Technical room closet (tech-cable-end-1) | 23.99 | 48 | [Conrad.hr](https://www.conrad.hr/hr/p/shelly-1pm-mini-gen4-bezicni-prekidac-wi-fi-3450579.html) | "coming soon" at Conrad |
+| <a href="https://www.shelly.com/products/shelly-1pm-mini-gen4"><img src="https://cdn.shopify.com/s/files/1/0871/9967/8813/files/Shelly-1PM-Mini-Gen4-main-image.png?v=1739957664" width="90" alt="Shelly 1PM Mini Gen4"></a> | [Shelly 1PM Mini Gen4](https://www.shelly.com/products/shelly-1pm-mini-gen4): 29×34×16, needs a neutral | 2: Master bedroom wardrobe interior, Technical room closet (tech-cable-end-1) | 21.90 | 44 | [Shelly EU store](https://www.shelly.com/products/shelly-1pm-mini-gen4) | 23.99 at Conrad.hr ("coming soon") |
 | <a href="https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/"><img src="https://www.ikea.com/hr/hr/images/products/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela__0546092_pe655892_s5.jpg?f=u" width="90" alt="IKEA MÖRKRÄDD"></a> | [IKEA MÖRKRÄDD LED night light with sensor, white](https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/): plug-in, 0.45 W, 5 lm, 2700 K, light sensor (on when dark, off at dawn), no motion sensor | 1 pack of 2: living-socket-1, hall-socket-1 | 4.99 | 5 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/) | Zel, 2026-11-30; replaces the Xiaomi battery night lights |
-| | | | | **118** | | |
+| | | | | **114** | | |
 
 Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for the 7 room ceiling lights of section 4, closet light fittings, 2 wall-mounted black nightstands 45×35 for the Master bedroom (drawer + top shelf, like `images/Zidni nocni ormaric.jpeg`; Zel, 2026-12-01).
 
-## 10 Display, sensors, fans (Zel, 2026-12-01)
+## 10 Display, sensors, fans (Zel, 2026-12-01; presence 2026-12-03)
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| | [Shelly Wall Display X2i](https://www.shelly.com/blogs/documentation/Shelly-Wall-Display-X2i): touch display, fits a standard wall box, 87 mm high × 178 mm wide × 36 mm deep with its power base, 230 V, Wi-Fi + Bluetooth | 1: living-display-1 (new box east of living-switch-1) | 199.53 | 200 | Shelly EU store | price from [Notebookcheck](https://www.notebookcheck.com/Shelly-Wall-Display-X2i-Neuer-Smart-Home-Hub-jetzt-bestellbar.1190979.0.html) (Feb 2026); other EU shops 184–212 |
+| | [Shelly Wall Display X2i](https://www.shelly.com/blogs/documentation/Shelly-Wall-Display-X2i): touch display, fits a standard wall box, 87 mm high × 178 mm wide × 36 mm deep with its power base, 230 V, Wi-Fi + Bluetooth | 1: living-display-1 (new box east of living-switch-1) | 226.90 | 227 | Shelly EU store | |
 | | Flush wall box for the display (drywall) | 1 | – | 5 est. | electrician | |
-| | Presence sensor per room (model to choose; the consultants propose) | about 8: Living room, Hall/Corridor, Master bedroom, Master bathroom, Guest bathroom, Technical room, Kid room, Guest room | 40 est. | 320 est. | – | with the phones: presence for shutters, scenes and the bathroom fans |
-| | [Shelly 1PM Mini Gen4](https://www.shelly.com/products/shelly-1pm-mini-gen4) | 3: 2 bathroom fans, balcony-wall-light-1 | 23.99 | 72 | [Conrad.hr](https://www.conrad.hr/hr/p/shelly-1pm-mini-gen4-bezicni-prekidac-wi-fi-3450579.html) | as in section 9 |
-| | Water leak sensor, Wi-Fi or Matter (model to choose) | 1: Technical room | 30 est. | 30 est. | – | Zel, 2026-12-02 |
-| | | | | **627** | | |
+| | [Shelly Presence Gen4, white](https://www.shelly.com/products/shelly-presence-gen4-white): radar presence sensor, 64×41×26 mm, USB-C 5 V 1 A ([manual](https://kb.shelly.cloud/knowledge-base/shelly-presence-gen4)) | 8: living-, hall-, masbed-, masbath-, guesbath-, tech-, kid-, guest-presence-1 | 69.90 | 559 | Shelly EU store | Zel, 2026-12-03; with the phones: presence for shutters, scenes and the bathroom fans. Comes with a USB-A → C cable |
+| | [VIMAR Neve Up 09292.C](https://www.vimar.com/en/int/catalog/product/index/code/09292.C): USB-C outlet 5 V 1.5 A, 1 module, white | 8 (one under each sensor) | 16.16 | 129 | local (VIMAR dealer) | Zel, 2026-12-03 |
+| | Box set for each USB-C outlet: round Ø60 flush box, VIMAR 2M frame 09603.1, blank 09041, plate 09662.01 | 8 (6 if the bathroom socket boxes have a free module) | 9 est. | 72 est. | local (VIMAR dealer) | the plate only if the builder has none (section 0) |
+| | Short USB-C to USB-C cable, white, about 0.3 m | 8 | 5 est. | 40 est. | local | from the USB-C outlet to the sensor |
+| | [Shellyparts.de corner adapter for the Shelly Presence](https://shellyparts.de/en/products/eckadapter-fur-shelly-presence-sensor): 45° wedge, printed PLA, white | 1: living-presence-1 (turned to the sofa) | 3.98 | 14 est. | Shellyparts.de (DE) | + about 10 € shipping est.; fallback: Shelly's printed [angle stand](https://www.thingiverse.com/thing:7159207) |
+| | [Shelly 1PM Mini Gen4](https://www.shelly.com/products/shelly-1pm-mini-gen4) | 3: 2 bathroom fans, balcony-wall-light-1 | 21.90 | 66 | Shelly EU store | as in section 9 |
+| | [Shelly Flood Gen4](https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4): water leak sensor, 4 × AA, Wi-Fi, Zigbee or Matter | 1: Technical room | 34.90 | 35 | Shelly EU store | Zel, 2026-12-02; model 2026-12-03 |
+| | | | | **1,147** | | |
 
-## Total (estimate, v38)
+## Total (estimate, v40)
 | Section | € |
 |---|---|
 | 1 Hub and network | 260 |
-| 2 Switches and modules | 944 |
-| 3 Shutters | 348 |
+| 2 Switches and modules | 924 |
+| 3 Shutters | 389 |
 | 4 Bulbs | 140 |
 | 5 Wall lights | 243 |
 | 6 LED strips | 554 |
 | 7 Bathrooms | 339 |
 | 8 Picture lights (Paulmann Xana) | 495 |
-| 9 Sensor and other | 118 |
-| 10 Display, sensors, fans | 627 |
-| **Total** | **about 4,070** |
+| 9 Sensor and other | 114 |
+| 10 Display, sensors, fans | 1,147 |
+| **Total** | **about 4,600** |
+
+Not in this list (Zel, 2026-12-03): the Daikin AC, TV and DIRIGERA integrations, done later.
 
 Totals of earlier drafts and what changed: `journal.md`.
 

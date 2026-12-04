@@ -61,3 +61,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-03: room rename (Zel)
 - Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`). Item codes keep type and number (e.g. bedroom-wall-light-2 → masbed-wall-light-2); full old → new table in `05-works/old-codes.md`. Earlier entries in this journal keep the old names.
 - Model: the 4 room names, every coded piece, light source and `: outlet` marker, and the room word in plain furniture names ("Laundry basket" and "Fitted bath" stay). Positions unchanged; SH3D loads it (717 pieces). Plan v36. `nano_banana.py`: view ids and prompt text (header line added).
+
+## 2026-12-04: 8 presence markers (Zel, 2026-12-03)
+- Added invisible markers `<code>: outlet` (7×7×7, after the hall-socket-1 marker) for living-, hall-, masbed-, kid-, guest-, tech-presence-1 (box centre 200) and masbath-, guesbath-presence-1 (126, north of the hair-dryer socket). Checked against the model: living-presence-1 on the drywall west of the joint above the living-switch-1 column (the first place, above living-switch-2, was concrete and touched the Canadair picture); hall-presence-1 east of the artwork; the Guest bathroom one 10 cm clear of the mirror; the Master bathroom one north of the socket (a thermostat is south). Thermostats sit straight above masbed-switch-2, kid-switch-1 and guest-switch-2: the cable runs beside them. SH3D check: 725 pieces.
+- Plan **v37**.

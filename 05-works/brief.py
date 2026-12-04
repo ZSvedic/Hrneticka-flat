@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-03 20:50
+# One-time file, converts the model (.sh3d) and smart-home-brief.md into the switch plan PNG and the brief PDF for the smart-home consultants, last modified by Opus 5.5 on 2026-12-04 12:30
 """Smart-home brief for the consultants (English).
 Reads switch, button and display positions from the model by code (never from markdown), draws a plan with one numbered marker per
 switch place, rewrites the numbered switch list between the markers <!-- switch-list --> and <!-- /switch-list --> in
-05-works/smart-home-brief.md, and prints the brief with the plan to 05-works/smart-home-brief.pdf (headless Chrome).
+05-works/smart-home-brief.md, and prints the brief with the plan to 05-works/smart-home-brief.pdf (headless Chrome), followed by the
+front view of every box (05-works/boxes.py, English).
 Usage (repo root): <venv>/bin/python 05-works/brief.py 04-model/Hrneticka.sh3d"""
 import sys, os, re, math, html, subprocess, zipfile, xml.etree.ElementTree as ET
 import matplotlib
@@ -40,10 +41,18 @@ SW = [
     ('guest-switch-1', 'Guest room', 'shutter', 'Window shutter up/down (west of the window)'),
     ('tech-switch-2', 'Technical room', 'shutter', 'Terrace-door shutter up/down (south wall, by the door)'),
     ('tech-hub-1', 'Technical room', 'hub', 'Home Assistant Green with power and network socket (exact spot to be confirmed)'),
+    ('living-presence-1', 'Living room', 'presence', 'NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it, on a 45° wedge turned to the sofa; at 200, above the living-switch-1 column'),
+    ('hall-presence-1', 'Hall', 'presence', 'NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it, looking down the Corridor (Hall and Corridor share it); at 200, east of hall-socket-1'),
+    ('masbed-presence-1', 'Master bedroom', 'presence', 'NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it; at 200, above masbed-switch-2'),
+    ('masbath-presence-1', 'Master bathroom', 'presence', 'NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it; beside the hair-dryer socket masbath-socket-1, at its height (or in its box)'),
+    ('guesbath-presence-1', 'Guest bathroom', 'presence', 'NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it; beside the hair-dryer socket guesbath-socket-1, at its height (or in its box)'),
+    ('tech-presence-1', 'Technical room', 'presence', 'NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it; at 200, above tech-switch-1'),
+    ('kid-presence-1', 'Kid room', 'presence', 'NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it; at 200, above kid-switch-1'),
+    ('guest-presence-1', 'Guest room', 'presence', 'NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it; at 200, above guest-switch-2'),
 ]
 STYLE = {'master': ('s', '#c62828', 'master "all off" + scenes'), 'scene': ('s', '#1565c0', 'room-group up/down'),
          'display': ('*', '#6a1b9a', 'wall display'), 'bed': ('o', '#2e7d32', 'bed switch'),
-         'hub': ('P', '#00838f', 'hub (Home Assistant Green)'),
+         'hub': ('P', '#00838f', 'hub (Home Assistant Green)'), 'presence': ('D', '#558b2f', 'presence sensor (USB-C box)'),
          'shutter': ('^', '#ef6c00', 'shutter (+ Terrace / Balcony pair where noted)')}
 
 POS = {}
@@ -78,11 +87,13 @@ for d in root.iter('doorOrWindow'):
     hw, hd = w / 2, dp / 2 + 1
     ax.add_patch(Polygon([(x + u * c - v * s, y + u * s + v * c) for u, v in ((-hw, -hd), (hw, -hd), (hw, hd), (-hw, hd))],
                          closed=True, fc='white', ec='#999', lw=0.5, zorder=4))
-MOVE = {'hall-switch-1': (-4, 14), 'masbed-switch-2': (4, -10), 'living-display-1': (10, 0)}  # drawing only (cm): pulls apart markers that touch
-OFF = {'hall-switch-1': (-18, -5), 'masbed-switch-2': (4, 9), 'living-switch-1': (-4, 9), 'tech-hub-1': (-18, -14), 'living-display-1': (9, -12)}  # label offsets (points) where two places touch
+MOVE = {'hall-switch-1': (-4, 14), 'masbed-switch-2': (4, -10), 'living-display-1': (10, 0), 'living-presence-1': (-18, 0), 'masbed-presence-1': (-16, -6),
+        'kid-presence-1': (0, 18), 'guest-presence-1': (-18, 0), 'tech-presence-1': (0, -18)}  # drawing only (cm): pulls apart markers that touch
+OFF = {'hall-switch-1': (-18, -5), 'masbed-switch-2': (4, 9), 'living-switch-1': (-4, 9), 'tech-hub-1': (-18, -14), 'living-display-1': (9, -12),
+       'guest-presence-1': (-24, -9), 'tech-presence-1': (9, 3)}  # label offsets (points) where two places touch
 for i, (code, room, kind, text) in enumerate(SW, 1):
     x, y = POS[code]; dx, dy = MOVE.get(code, (0, 0)); x, y = x + dx, y + dy; mk, col, _ = STYLE[kind]
-    ax.plot(x, y, mk, ms=15 if mk == '*' else 11, color=col, mec='white', mew=1.2, zorder=6)
+    ax.plot(x, y, mk, ms=15 if mk == '*' else 8 if mk == 'D' else 11, color=col, mec='white', mew=1.2, zorder=6)
     ax.annotate(str(i), (x, y), xytext=OFF.get(code, (9, -9)), textcoords='offset points', fontsize=9, weight='bold', color=col, zorder=7,
                 path_effects=[patheffects.withStroke(linewidth=3, foreground='white')])
 for kind, (mk, col, lab) in STYLE.items():
@@ -92,7 +103,7 @@ x0, x1 = ax.get_xlim(); y0, y1 = ax.get_ylim()
 ax.annotate('N', xy=(x1 - 20, y1 + 40), xytext=(x1 - 20, y1 + 110), ha='center', fontsize=11, weight='bold',
             arrowprops=dict(arrowstyle='->', lw=1.5))
 ax.plot([x0 + 10, x0 + 110], [y1 + 40, y1 + 40], color='#333', lw=2); ax.text(x0 + 60, y1 + 30, '1 m', ha='center', fontsize=8)
-ax.set_title('Hrnetička flat: switch places (numbers = list in the brief)', fontsize=12)
+ax.set_title('Hrnetička flat: switch and sensor places (numbers = list in the brief)', fontsize=12)
 fig.savefig(f'{DOC}-plan.png', dpi=130, bbox_inches='tight'); plt.close(fig)
 
 # ---- the numbered list inside the markdown
@@ -144,5 +155,8 @@ th{{background:#eee}} tr{{break-inside:avoid}} tr:first-child,tr:nth-child(2){{b
 </style></head><body>{''.join(out)}</body></html>'''
 open(f'{WK}/brief.html', 'w').write(page)
 subprocess.run(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '--headless=new', '--no-pdf-header-footer',
-                f'--print-to-pdf={os.path.abspath(DOC + ".pdf")}', f'file://{WK}/brief.html'], check=True, capture_output=True)
+                f'--print-to-pdf={WK}/brief-text.pdf', f'file://{WK}/brief.html'], check=True, capture_output=True)
+VTXT = re.search(r'\*\*Version:\*\* (v\d+ \([\d-]+\))', md).group(1)
+subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'boxes.py'), SRC, 'en', f'{WK}/boxes-en.pdf', VTXT], check=True, stdout=subprocess.DEVNULL)
+subprocess.run(['pdfunite', f'{WK}/brief-text.pdf', f'{WK}/boxes-en.pdf', f'{DOC}.pdf'], check=True)
 print(f'written: {DOC}.md (switch list), {DOC}-plan.png, {DOC}.pdf; {len(SW)} switch places')
