@@ -1,6 +1,6 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v41 (2026-12-04)
+**Version:** v42 (2026-12-04)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
@@ -24,7 +24,6 @@
 1. **One sample each first:**
    - SOLHETTA GU10 + Shelly Dimmer Gen3 on one wall light: does it dim smoothly down to low levels with only 2 × 2.5 W? Beam angle is not published (the renders assume LEDARE, 36°).
    - NYMÅNE up/down light: is anthracite black enough? Where does the cable enter?
-   - Explore Long (guest-wall-light-1, kid-wall-light-1).
    - Philips Wyatt (masbed-wall-light-2, -3): buy in person at Art Rasvjeta after checking the heads on a display piece (section 5).
    - Paulmann Xana + Shelly Plus RGBW PM + Mean Well LPV-20-24 (section 8): smooth dimming, cable from the wall behind the bracket, does the head tilt?
 2. **Site checks**, about 15 minutes with the power off:
@@ -87,35 +86,31 @@
 |---|---|---|
 | IKEA BARLAST ceiling light | 2 | masbath-ceiling-light-1, guesbath-ceiling-light-1 |
 | IKEA MITTLED LED spot | 2 | living-shelf-light-1, -2 |
-| IKEA NYMÅNE up/down, hardwired, anthracite | 3 | masbed-wall-light-1, tech-wall-light-1, guest-wall-light-2 |
-| IKEA NYMÅNE up/down, hardwired, white | 2 | kid-wall-light-2, -3 |
-| Nordlux Explore Long, black | 1 | guest-wall-light-1 |
-| Nordlux Explore Long, white | 1 | kid-wall-light-1 |
+| IKEA NYMÅNE up/down, hardwired, anthracite | 4 | masbed-wall-light-1, tech-wall-light-1, guest-wall-light-1, -2 |
+| IKEA NYMÅNE up/down, hardwired, white | 3 | kid-wall-light-1, -2, -3 |
 | One Light COB strip 7843E/EW | 1 strip (bought by the roll) | living-led-strip-2 |
 | One Light COB strip 7844/EW | 5 strips (bought by the roll) | living-led-strip-1, hall-led-strip-1, corridor-led-strip-1, masbed-led-strip-1, kid-led-strip-1 |
 | Paulmann Xana 95575 | 6 | living-picture-light-1, -2, -3, hall-picture-light-1 |
 | Philips Wyatt | 2 | masbed-wall-light-2, -3 |
 | REA LED mirror 70×70 TOP | 3 | masbath-mirror-light-1, -2, guesbath-mirror-light-1 |
 | IKEA KAJPLATS E27 | 7 bulbs | living-ceiling-light-1, -2, -3, masbed-ceiling-light-1, kid-ceiling-light-1, -2, guest-ceiling-light-1 |
-| IKEA SOLHETTA GU10 | 29 bulbs | hall-spot-1, -2, -3, -4, -5, corridor-spot-1, -2, masbed-wall-light-1, -2, -3, tech-spot-1, -2, -3, -4, -5, -6, tech-wall-light-1, kid-wall-light-1, -2, -3, guest-wall-light-1, -2 |
-| **GU10 bulbs in all** | **29** | |
+| IKEA SOLHETTA GU10 | 31 bulbs | hall-spot-1, -2, -3, -4, -5, corridor-spot-1, -2, masbed-wall-light-1, -2, -3, tech-spot-1, -2, -3, -4, -5, -6, tech-wall-light-1, kid-wall-light-1, -2, -3, guest-wall-light-1, -2 |
+| **GU10 bulbs in all** | **31** | |
 
 Bulbs not known yet: terrace-wall-light-1, -2, balcony-wall-light-1.
 
 Not bought here: (not chosen) ceiling fitting: living-ceiling-light-1, -2, -3, masbed-ceiling-light-1, kid-ceiling-light-1, -2, guest-ceiling-light-1; (owned) IKEA PILSKOTT LED pendant 97: living-pendant-1; (owned) IKEA PILSKOTT LED floor lamp 112: living-floor-lamp-2; (model only): living-table-lamp-2, guest-table-lamp-1; (as built): hall-spot-1, -2, -3, -4, -5, corridor-spot-1, -2, tech-spot-1, -2, -3, -4, -5, -6; (installed) facade lamp, type unknown: terrace-wall-light-1, -2; (installed) outdoor wall lantern: balcony-wall-light-1.
 <!-- /lamp-counts -->
 
-GU10: the table counts the Explore Long at guest-wall-light-1 and kid-wall-light-1 with 1 bulb each (`OPEN-DECISIONS.md` item 4 A, as listed); NYMÅNE up/down there (item 4 B) takes 2 each, 2 more.
+GU10: the reading lights guest-wall-light-1 and kid-wall-light-1 are NYMÅNE up/down with 2 bulbs each (Zel, 2026-12-04).
 
 ## 5 Wall lights
 | Picture | Item | Qty | € each | € | Shop | For |
 |---|---|---|---|---|---|---|
-| <a href="https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/"><img src="https://www.ikea.com/hr/hr/images/products/nymane-zidna-lampa-gore-dolje-umrezena-antracit__0611154_pe685363_s5.jpg" width="90" alt="IKEA NYMÅNE up/down, anthracite"></a> | [IKEA NYMÅNE up/down, hardwired, anthracite](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/): 2× GU10, 15×Ø7 | 3 | 12.99 | 39 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/) | masbed-wall-light-1, tech-wall-light-1, guest-wall-light-2 |
-| <a href="https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-bijela-60397861/"><img src="https://www.ikea.com/hr/hr/images/products/nymane-zidna-lampa-gore-dolje-umrezena-bijela__0556059_pe660485_s5.jpg" width="90" alt="IKEA NYMÅNE up/down, white"></a> | [IKEA NYMÅNE up/down, hardwired, white](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-bijela-60397861/) | 2 | 12.99 | 26 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-bijela-60397861/) | kid-wall-light-2, kid-wall-light-3 |
+| <a href="https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/"><img src="https://www.ikea.com/hr/hr/images/products/nymane-zidna-lampa-gore-dolje-umrezena-antracit__0611154_pe685363_s5.jpg" width="90" alt="IKEA NYMÅNE up/down, anthracite"></a> | [IKEA NYMÅNE up/down, hardwired, anthracite](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/): 2× GU10, 15×Ø7 | 4 | 12.99 | 52 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/) | masbed-wall-light-1, tech-wall-light-1, guest-wall-light-1 (reading, sofa bed), guest-wall-light-2 |
+| <a href="https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-bijela-60397861/"><img src="https://www.ikea.com/hr/hr/images/products/nymane-zidna-lampa-gore-dolje-umrezena-bijela__0556059_pe660485_s5.jpg" width="90" alt="IKEA NYMÅNE up/down, white"></a> | [IKEA NYMÅNE up/down, hardwired, white](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-bijela-60397861/) | 3 | 12.99 | 39 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-bijela-60397861/) | kid-wall-light-1 (reading, bed head), kid-wall-light-2, kid-wall-light-3 |
 | <a href="https://art-rasvjeta.hr/wyatt-philips-led-reflektor-spot-2xgu10-crni/41232/product/"><img src="https://art-rasvjeta.hr/slike/velike/wyatt-philips-led-reflektor-spot-2xgu10-crni-93880-02079111.webp" width="90" alt="Philips Wyatt 2× GU10, black"></a> | [Philips Wyatt ceiling/wall spot 2× GU10, black](https://www.assets.signify.com/is/content/Signify/DE.de_DE.8721103143419): bar 24 × 12 × 9.4 cm, two heads that turn and tilt, hardwired, no switch or USB, bulbs not included. Mounted with one head up and one down | 2 | 49.00 | 98 | [Art Rasvjeta](https://art-rasvjeta.hr/wyatt-philips-led-reflektor-spot-2xgu10-crni/41232/product/) | masbed-wall-light-2, masbed-wall-light-3 (Zel, 2026-12-01). **Buy in person**, see the note below |
-| <a href="https://www.nordlux.com/en-GB/product/261248/2612481003"><img src="https://nordluxpimdata.blob.core.windows.net/nordlux-product-images/Explore%202612481003_1.jpg" width="90" alt="Nordlux Explore Long, black"></a> | [Nordlux Explore Long, black](https://www.nordlux.com/en-GB/product/261248/2612481003): 1× GU10, swing arm, aimable head | 1 | 40.00 | 40 | [Art Rasvjeta](https://art-rasvjeta.hr/explore-long-zidna-lampa-crna-gu10ip205w220-240v/38399/product/) | guest-wall-light-1 |
-| <a href="https://www.nordlux.com/en-GB/product/261248/2612481001"><img src="https://nordluxpimdata.blob.core.windows.net/nordlux-product-images/Explore%202612481001_1.jpg" width="90" alt="Nordlux Explore Long, white"></a> | [Nordlux Explore Long, white](https://www.nordlux.com/en-GB/product/261248/2612481001) | 1 | 40.00 | 40 | [Art Rasvjeta](https://art-rasvjeta.hr/explore-long-zidna-lampa-bijela-gu10ip205w220-240v/38400/product/) | kid-wall-light-1 |
-| | | | | **243** | | |
+| | | | | **189** | | |
 
 **Alternatives:**
 
@@ -131,9 +126,7 @@ GU10: the table counts the Explore Long at guest-wall-light-1 and kid-wall-light
 
 If it fails: [Nowodvorski Eye Spot 7022006](https://www.lumories.hr/p/zidni-reflektor-eye-spot-dvije-zarulje-crni-7022006.html) (Lumories, 51.90 €, 6–7 weeks; tilt 85°, turn 315° from its manual; mount the bar vertically if the stop is in the way).
 
-**Difference from the model:** Explore Long shines down only, but the renders assume a wide shielded **up/down** light at guest-wall-light-1 and kid-wall-light-1. No such fixture was found in Croatian shops. Choose (`OPEN-DECISIONS.md` item 4):
-- A: down only (Explore Long, as listed);
-- B: NYMÅNE up/down there as well; the shielding is lost.
+**Reading lights** guest-wall-light-1 and kid-wall-light-1 (Zel, 2026-12-04): NYMÅNE up/down, like the other wall lights; no shielding (no shielded up/down light was found in Croatian shops; the Nordlux Explore Long shone down only).
 
 ## 6 LED strips, profiles, pucks (24 V, 2700 K)
 Lengths:
@@ -243,20 +236,20 @@ Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for
 | | [Shelly Flood Gen4](https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4): water leak sensor, 4 × AA, Wi-Fi, Zigbee or Matter | 1: Technical room | 34.90 | 35 | Shelly EU store | Zel, 2026-12-02; model 2026-12-03 |
 | | | | | **1,147** | | |
 
-## Total (estimate, v40)
+## Total (estimate, v42)
 | Section | € |
 |---|---|
 | 1 Hub and network | 260 |
 | 2 Switches and modules | 924 |
 | 3 Shutters | 389 |
 | 4 Bulbs | 140 |
-| 5 Wall lights | 243 |
+| 5 Wall lights | 189 |
 | 6 LED strips | 554 |
 | 7 Bathrooms | 339 |
 | 8 Picture lights (Paulmann Xana) | 495 |
 | 9 Sensor and other | 114 |
 | 10 Display, sensors, fans | 1,147 |
-| **Total** | **about 4,600** |
+| **Total** | **about 4,550** |
 
 Not in this list (Zel, 2026-12-03): the Daikin AC, TV and DIRIGERA integrations, done later.
 

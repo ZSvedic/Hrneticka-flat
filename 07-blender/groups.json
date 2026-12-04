@@ -16,13 +16,6 @@
    ],
    "source": "IKEA LEDARE LED1931R5, GU10, 4.1 W, 345 lm, 2700 K, 36 deg, 600 cd, dimmable (Zel's photo of the pack, 2026-11-19). Narrow core plus wide spill: sums to 345 lm, 600 cd peak, half intensity at 18 deg off axis."
   },
-  "shield": {
-   "lumens": 300,
-   "kelvin": 2700,
-   "beam": 110,
-   "radius": 3,
-   "source": "assumed: wide shielded bedside / reading light"
-  },
   "puck": {
    "lumens": 180,
    "kelvin": 2700,
@@ -31,18 +24,11 @@
    "source": "assumed; 2700 K like all ambient lights (Zel, 2026-11-27, row 8)"
   },
   "bar": {
-   "lumens": 45,
+   "lumens": 39.5,
    "kelvin": 2700,
    "beam": 120,
    "radius": 1,
-   "source": "assumed 900 lm per metre, 2700 K (Zel, 2026-11-27, rows 4 and 8; one source per 5 cm): kitchen light bar under the wall cabinets"
-  },
-  "spot": {
-   "lumens": 400,
-   "kelvin": 3000,
-   "beam": 60,
-   "radius": 3,
-   "source": "assumed: as-built recessed spots"
+   "source": "One Light COB strip 7843E/EW as bought, 790 lm per metre, 2700 K (shopping list; Zel, 2026-12-04; one source per 5 cm): kitchen light bar under the wall cabinets"
   },
   "ceiling": {
    "lumens": 1600,

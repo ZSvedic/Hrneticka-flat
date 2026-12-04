@@ -1,6 +1,6 @@
 # Hrnetička light points
 
-**Version:** v37 (2026-12-04)
+**Version:** v38 (2026-12-04)
 
 **Positions are in the model** (`04-model/Hrneticka.sh3d`); `electrician.py` reads them from there for the electrician files. This file says what each light is and whether it is decided.
 
@@ -57,13 +57,13 @@
 | tech-cable-end-1 | feed for the closet interior light, on when the door opens | – | own door switch; master "all off" | **waits: carpenter** | inside the planned closets |
 | **Kid room (Sara, 17)** | | | | | |
 | kid-ceiling-light-1, -2 | ceiling lamps (as built) | smart ceiling lamp | Kid-room group (kid-switch-1), step 2 / ceiling | decided | |
-| kid-wall-light-1 | reading light above the pillow at the bed's south end | shielded | Kid-room group, from step 1 / ambient | decided | reads for the bed and the corner chair |
+| kid-wall-light-1 | reading light above the pillow at the bed's south end | up/down (NYMÅNE; Zel, 2026-12-04) | Kid-room group, from step 1 / ambient | decided | reads for the bed and the corner chair |
 | kid-wall-light-2, -3 | desk lights left (north) and right (south) of the desk | up/down (white) | Kid-room group, from step 1 / ambient | decided | pinboard between them |
 | kid-led-strip-1 | up-light on the wardrobe top behind a raised 5 cm lip on the front edge, lights the north wall | LED bar 150, 300 lm/m | Kid-room group, from step 1 / ambient | decided | |
 | **Guest room** | | | | | |
 | guest-ceiling-light-1 | ceiling lamp (as built) | smart ceiling lamp | Guest-room group (guest-switch-2), step 2 / ceiling | decided | |
 | guest-wall-light-2 | east wall, halfway between the open door leaf and the desk | up/down | Guest-room group, from step 1 / ambient | decided | no light south of the desk (old 14 removed) |
-| guest-wall-light-1 | reading light over the sofa bed, straight across from guest-wall-light-2 | shielded | Guest-room group, from step 1 / ambient | decided | |
+| guest-wall-light-1 | reading light over the sofa bed, straight across from guest-wall-light-2 | up/down (NYMÅNE; Zel, 2026-12-04) | Guest-room group, from step 1 / ambient | decided | |
 | guest-table-lamp-1 | lamp in the model | – | render: ambient | model only | not in any plan; check what it is |
 | **Terrace, Balcony** | | | | | |
 | terrace-wall-light-1, -2 | facade lamps (installed) | smart bulbs or one module | Terrace group (up/down at living-switch-2 and kid-switch-2) | decided | |

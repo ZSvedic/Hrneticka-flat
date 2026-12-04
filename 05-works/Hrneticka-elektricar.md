@@ -1,4 +1,4 @@
-# Popis izvoda – rasvjeta i pametna kuća, v43 (2026-12-04)
+# Popis izvoda – rasvjeta i pametna kuća, v44 (2026-12-04)
 
 **Oznake:** svaka točka ima oznaku prostorija-što-broj, npr. `kid-wall-light-2` = dječja soba (kid), zidna svjetiljka (wall light), druga. Prostorije: living = dnevni boravak, hall = hodnik, corridor = hodnik prema sobama, masbed = glavna spavaća soba, masbath = glavna kupaonica, guesbath = kupaonica za goste, tech = tehnička prostorija, kid = dječja soba, guest = gostinjska soba. Strana zida je uvijek napisana riječima (sjeverni, južni, istočni, zapadni zid).
 
@@ -83,7 +83,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 
 | status | oznaka | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|
-| **BUŠITI** | **kid-wall-light-1** | zapadni zid | 98 od JZ kuta | 129 | izvod za zidnu svjetiljku (za čitanje, zasjenjena) | provjeriti | F16 – utičnica uz vrata, zapadni zid dječje sobe (kid-socket-1) | modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu | iznad uzglavlja; kabel vodoravno u zoni 15–45 cm iznad poda od utičnice uz vrata |
+| **BUŠITI** | **kid-wall-light-1** | zapadni zid | 98 od JZ kuta | 129 | izvod za zidnu svjetiljku (za čitanje, gore/dolje, 2× GU10) | provjeriti | F16 – utičnica uz vrata, zapadni zid dječje sobe (kid-socket-1) | modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu | iznad uzglavlja; kabel vodoravno u zoni 15–45 cm iznad poda od utičnice uz vrata |
 | **BUŠITI** | **kid-wall-light-2** | istočni zid | 24 od ruba vrata | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | beton | F16 – dvostruka utičnica ispod stola, istočni zid dječje sobe (kid-socket-3) | modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu | lijevo (sjeverno) od stola, iznad prekidača rolete |
 | **BUŠITI** | **kid-wall-light-3** | istočni zid | 114 od ruba vrata | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | beton | F16 – dvostruka utičnica ispod stola, istočni zid dječje sobe (kid-socket-3) | modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu | desno (južno) od stola; ravno iznad dvostruke utičnice |
 | **BUŠITI** | **kid-led-strip-1** | sjeverni zid | 75 od SI kuta | 255 | napajanje LED trake i mjesto za driver (traka 150 cm na vrhu ormara, iza ruba) | gips-karton | F16 – utičnica, sjeverni zid dječje sobe (kid-socket-2) | pametni LED driver | iznad ormara (vrh ormara 236) |
@@ -96,7 +96,7 @@ Shema s trasama i pogledima zidova: u istom PDF-u (`Hrneticka-elektricar.pdf`), 
 
 | status | oznaka | zid | udaljenost | visina | vrsta izvoda | zid: materijal | napajanje (krug) | upravljanje | napomena |
 |---|---|---|---|---|---|---|---|---|---|
-| **BUŠITI** | **guest-wall-light-1** | zapadni zid | 155 od SZ kuta | 175 | izvod za zidnu svjetiljku (za čitanje, zasjenjena) | beton | F16 – utičnica, zapadni zid gostinjske sobe (sjeverni kraj) (guest-socket-3) | modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu | iznad kauča, točno nasuprot svjetiljke guest-wall-light-2 |
+| **BUŠITI** | **guest-wall-light-1** | zapadni zid | 155 od SZ kuta | 175 | izvod za zidnu svjetiljku (za čitanje, gore/dolje, 2× GU10) | beton | F16 – utičnica, zapadni zid gostinjske sobe (sjeverni kraj) (guest-socket-3) | modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu | iznad kauča, točno nasuprot svjetiljke guest-wall-light-2 |
 | **BUŠITI** | **guest-wall-light-2** | istočni zid | 95 od SI kuta | 175 | izvod za zidnu svjetiljku (gore/dolje, 2× GU10) | provjeriti | F16 – dvostruka utičnica ispod stola, istočni zid gostinjske sobe (guest-socket-1) | modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu | na sredini između otvorenog krila vrata i stola |
 | POSTOJEĆE (bez bušenja) | **guest-switch-2** | sjeverni zid | 3 od ruba vrata | 110 | tipke gore/dolje (Shelly Wall Switch 2) + modul Shelly i4 Gen4 (gostinjska soba); Shelly okvir za 1 tipku | provjeriti | F2 rasvjeta | stropno svjetlo gostinjske sobe (otvorena točka 6) | postojeća kutija uz vrata |
 | POSTOJEĆE (bez bušenja) | **guest-switch-1** | južni zid | 27 od ruba prozora | 105 | tipke rolete (Shelly Wall Switch 2) + Shelly 2PM Gen4 po motoru (bez novih motora); Shelly okvir za 1 tipku | provjeriti | F2 rasvjeta | roleta (gore/dolje/stop) | postojeći prekidač zapadno od prozora (IMG_2460, Zel 2026-12-02) |

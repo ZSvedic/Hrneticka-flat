@@ -940,19 +940,14 @@
     <material name="plata_lampara" color="FF679F84" shininess="0.4609375" />
   </light>
   <pieceOfFurniture id="pieceOfFurniture-e423aba6-63a5-4130-be9f-0b92ca1e99cf" catalogId="eTeks#frame" name="Picture 70×100 above sofa bed" creator="eTeks" model="104/frame.obj" icon="54" x="226.03" y="1250.21" elevation="115.0" angle="4.712389" width="70.0" depth="2.2" height="100.0" modelSize="3155" description="~" license="GNU GPL / CC-BY" dropOnTopElevation="-0.028571429" />
-  <furnitureGroup id="furnitureGroup-911d22d8-4d4d-45e3-97c7-a1358b1f024d" name="guest-wall-light-1" x="230.75" y="1175.34" elevation="140.0" angle="1.57" width="8" depth="11.5" height="17.199997" description="~">
-    <light id="light-eccb624e-2937-4dc0-866e-ff28c8430593" catalogId="eTeks#lightSource" name="guest-wall-light-1: down" creator="eTeks" model="96" icon="95" planIcon="97" x="232.5" y="1166" elevation="168.4" angle="1.57" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.14">
-      <lightSource x="0.5" y="0.5" z="0.5" color="00BBBBBB" diameter="1.0" />
-    </light>
-    <pieceOfFurniture id="pieceOfFurniture-632a39f8-5b03-47ee-ba71-34e05409d611" name="guest-wall-light-1 – shielded wall light up/down (reading)" creator="3dwarehouse" model="99/model.dae.obj" icon="98" x="230.75" y="1166" elevation="166.4" angle="1.57" width="8.0" depth="11.5" height="17.2" modelMirrored="true" modelRotation="1 0 0 0 0 1 0 -1 0" modelSize="111797">
-      <material name="Grey_dark_metal" color="FFF0EFE6" />
-      <material name="edge_color157157157255" color="00000000" />
-      <material name="edge_color595959255" color="00000000" />
-    </pieceOfFurniture>
-    <light id="light-7c955adf-76d8-4d58-bb60-0f31eb224b07" catalogId="eTeks#lightSource" name="guest-wall-light-1: up" creator="eTeks" model="96" icon="95" planIcon="97" x="232.5" y="1166" elevation="179.4" angle="1.57" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.14">
-      <lightSource x="0.5" y="0.5" z="0.5" color="00BBBBBB" diameter="1.0" />
-    </light>
-  </furnitureGroup>
+  <pieceOfFurniture id="pieceOfFurniture-1b0ed4f7-a653-4210-8485-8ad83dd6b3da" catalogId="eTeks#texturableBox" name="guest-wall-light-1 – wall light up/down, 2× GU10 (IKEA NYMÅNE, reading, over the sofa bed)" creator="eTeks" model="20/texturableBox.obj" icon="19" x="231.53" y="1166" width="7" depth="7" height="16" color="FF2B2B2B" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" elevation="167" />
+  <pieceOfFurniture id="pieceOfFurniture-2074ce8c-c839-470e-b18a-fbbbaa33a88d" catalogId="eTeks#texturableBox" name="guest-wall-light-1 – bracket" creator="eTeks" model="20/texturableBox.obj" icon="19" x="226.53" y="1166" width="3" depth="4" height="6" color="FF2B2B2B" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" elevation="172" />
+  <light id="light-c584f9b2-1454-4164-911f-160c73bbb484" catalogId="eTeks#lightSource" name="guest-wall-light-1: up" creator="eTeks" model="96" icon="95" planIcon="97" x="231.53" y="1166" elevation="185" angle="0" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.1">
+    <lightSource x="0.5" y="0.5" z="0.5" color="00FFE9C8" diameter="1.0" />
+  </light>
+  <light id="light-368c0e98-990d-4fe1-b7b2-5d5fcf388ebd" catalogId="eTeks#lightSource" name="guest-wall-light-1: down" creator="eTeks" model="96" icon="95" planIcon="97" x="231.53" y="1166" elevation="162" angle="0" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.1">
+    <lightSource x="0.5" y="0.5" z="0.5" color="00FFE9C8" diameter="1.0" />
+  </light>
   <pieceOfFurniture id="pieceOfFurniture-ca419aff-6b43-45bf-9c25-614af454c747" catalogId="eTeks#texturableBox" name="Cushion" creator="eTeks" model="20/texturableBox.obj" icon="19" x="247.86" y="1207.78" elevation="44.0" width="12.0" depth="45.0" height="40.0" color="FFC9B79C" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" />
   <pieceOfFurniture id="pieceOfFurniture-4b52d672-986f-43c5-9bd0-84130b6d9c0a" catalogId="eTeks#texturableBox" name="Cushion" creator="eTeks" model="20/texturableBox.obj" icon="19" x="247.86" y="1292.64" elevation="44.0" width="12.0" depth="45.0" height="40.0" color="FF8C9A86" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" />
   <pieceOfFurniture id="pieceOfFurniture-e6f8d4c2-ab75-4094-9a5f-d828b8c7786b" catalogId="eTeks#texturableBox" name="Rug 140×200 guest room" creator="eTeks" model="20/texturableBox.obj" icon="19" x="394.44" y="1245.22" width="140.0" depth="200.0" height="1.0" color="FFCFC6B8" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" />
@@ -1104,19 +1099,14 @@
   <pieceOfFurniture id="pieceOfFurniture-8276e2d1-31b0-4de6-a503-da75301b9e09" name="Wall shelf 150" model="86/mensolaAcero.obj" icon="85" x="555.08" y="1168.85" elevation="200.0" angle="4.712389" width="150.0" depth="15.0" height="5.0" modelRotation="0 0 -1 0 -1 0 -1 0 0" modelSize="24698" description="~">
     <material name="Box46_1" color="FFCA9E01" />
   </pieceOfFurniture>
-  <furnitureGroup id="furnitureGroup-911d22d8-4d4d-45e3-97c7-a1358b1f024d" name="kid-wall-light-1" x="552.75" y="1250" elevation="120.0" angle="1.57" width="8" depth="11.5" height="17.199997" description="~">
-    <light id="light-eccb624e-2937-4dc0-866e-ff28c8430593" catalogId="eTeks#lightSource" name="kid-wall-light-1: down" creator="eTeks" model="96" icon="95" planIcon="97" x="554.5" y="1250" elevation="122.0" angle="1.57" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.14">
-      <lightSource x="0.5" y="0.5" z="0.5" color="00BBBBBB" diameter="1.0" />
-    </light>
-    <pieceOfFurniture id="pieceOfFurniture-632a39f8-5b03-47ee-ba71-34e05409d611" name="kid-wall-light-1 – shielded wall light up/down (reading)" creator="3dwarehouse" model="99/model.dae.obj" icon="98" x="552.75" y="1250" elevation="120.0" angle="1.57" width="8.0" depth="11.5" height="17.2" modelMirrored="true" modelRotation="1 0 0 0 0 1 0 -1 0" modelSize="111797">
-      <material name="Grey_dark_metal" color="FFF0EFE6" />
-      <material name="edge_color157157157255" color="00000000" />
-      <material name="edge_color595959255" color="00000000" />
-    </pieceOfFurniture>
-    <light id="light-7c955adf-76d8-4d58-bb60-0f31eb224b07" catalogId="eTeks#lightSource" name="kid-wall-light-1: up" creator="eTeks" model="96" icon="95" planIcon="97" x="554.5" y="1250" elevation="133.0" angle="1.57" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.14">
-      <lightSource x="0.5" y="0.5" z="0.5" color="00BBBBBB" diameter="1.0" />
-    </light>
-  </furnitureGroup>
+  <pieceOfFurniture id="pieceOfFurniture-9984f7ef-329b-4d69-9598-b256e51a8bac" catalogId="eTeks#texturableBox" name="kid-wall-light-1 – wall light up/down, 2× GU10 (IKEA NYMÅNE, reading, bed head)" creator="eTeks" model="20/texturableBox.obj" icon="19" x="553.53" y="1250" width="7" depth="7" height="16" color="FFF2F2EE" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" elevation="121" />
+  <pieceOfFurniture id="pieceOfFurniture-ef778947-ae32-4217-83a4-fb5fb32a04be" catalogId="eTeks#texturableBox" name="kid-wall-light-1 – bracket" creator="eTeks" model="20/texturableBox.obj" icon="19" x="548.53" y="1250" width="3" depth="4" height="6" color="FFF2F2EE" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" elevation="126" />
+  <light id="light-f3e9cb09-17e0-4bd9-a82f-5ada773a2323" catalogId="eTeks#lightSource" name="kid-wall-light-1: up" creator="eTeks" model="96" icon="95" planIcon="97" x="553.53" y="1250" elevation="139" angle="0" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.1">
+    <lightSource x="0.5" y="0.5" z="0.5" color="00FFE9C8" diameter="1.0" />
+  </light>
+  <light id="light-8a24695f-f891-452e-bca6-79680f1058c9" catalogId="eTeks#lightSource" name="kid-wall-light-1: down" creator="eTeks" model="96" icon="95" planIcon="97" x="553.53" y="1250" elevation="116" angle="0" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.1">
+    <lightSource x="0.5" y="0.5" z="0.5" color="00FFE9C8" diameter="1.0" />
+  </light>
   <pieceOfFurniture id="pieceOfFurniture-8f25b477-d30d-46f0-a4dd-17042851cf47" catalogId="eTeks#texturableBox" name="Cushion" creator="eTeks" model="20/texturableBox.obj" icon="19" x="555.48" y="1117.44" elevation="45.0" width="12.0" depth="45.0" height="40.0" color="FFC9A9A6" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" />
   <pieceOfFurniture id="pieceOfFurniture-cc0bb092-1cfb-48f5-9bcf-2c0c71611f9b" catalogId="eTeks#texturableBox" name="Cushion" creator="eTeks" model="20/texturableBox.obj" icon="19" x="555.48" y="1171.3" elevation="45.0" width="12.0" depth="45.0" height="40.0" color="FFC9A9A6" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" />
   <pieceOfFurniture id="pieceOfFurniture-a540859e-b227-47ce-af22-0cf6bb7e03e5" catalogId="eTeks#texturableBox" name="Cushion" creator="eTeks" model="20/texturableBox.obj" icon="19" x="555.48" y="1225.15" elevation="45.0" width="12.0" depth="45.0" height="40.0" color="FFC9A9A6" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" />

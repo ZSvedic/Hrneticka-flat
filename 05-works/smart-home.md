@@ -1,6 +1,6 @@
 # Hrnetička smart home: decisions, open points, rooms, devices
 
-**Version:** v41 (2026-12-04)
+**Version:** v42 (2026-12-04)
 
 Zel's decisions of 2026-11-29 and 2026-12-01 (control scheme). For the smart-home consultants: `smart-home-brief.md`. Codes (`room-what-number`): `light-points.md`; old labels (DA, MS, R1, 16 …): `old-codes.md`. Positions are in the model (`04-model/Hrneticka.sh3d`) and the electrician files (`Hrneticka-elektricar.md/.pdf`). "Plan" = electrical project `Mapa III_Elektrotehnički projekt.pdf` (Drive, Building-docs; see `01-building`), p. 56 (flat plan, circuit number at every point) and p. 62 (board +RS2).
 
@@ -254,7 +254,7 @@ Products, prices and shops: `06-shopping/shopping-list.md`. Quantities from the 
 | 10 | ~~new smart shutter motors~~ | 0 | – | 9 decided: modules, no new motors |
 | 11 | Smart ceiling lamps or smart E27 bulbs, 2700–3000 K | 7 (Living room 3, Master bedroom 1, Kid room 2, Guest room 1) | room ceiling lights | – |
 | 12 | Plain dimmable GU10 bulbs (LEDARE / SOLHETTA) + 2 Shelly Dimmer Gen3 (Hall + Corridor; Technical room) | 13 bulbs, 2 dimmers | ceiling spots | 12 B |
-| 13 | Plain dimmable GU10 bulbs (LEDARE / SOLHETTA, 2700 K) | 18 (up/down: masbed-wall-light-1, tech-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3 × 2; bedside Philips Wyatt: masbed-wall-light-2, -3 × 2; reading: guest-wall-light-1, kid-wall-light-1 × 2); 16 if those two are Explore Long (1 bulb, `OPEN-DECISIONS.md` item 4 A) | wall lights | 12 B, [4] |
+| 13 | Plain dimmable GU10 bulbs (LEDARE / SOLHETTA, 2700 K) | 18 (up/down: masbed-wall-light-1, tech-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3 × 2; bedside Philips Wyatt: masbed-wall-light-2, -3 × 2; reading, NYMÅNE up/down: guest-wall-light-1, kid-wall-light-1 × 2; Zel, 2026-12-04) | wall lights | 12 B |
 | 14 | Shelly Dimmer Gen3, one per wall light | 9 | wall lights | 12 B |
 | 7b | VIMAR Neve Up 09066 (two push-buttons, 1 module) + 1 socket 09203 (south) | 2 + 1 | bed pairs | Zel, 2026-12-02 |
 | 15 | ~~boxes at the beds~~ | 0 | the bed pairs go in the existing socket boxes; no Kid and Guest bed buttons | Zel, 2026-12-02 |
