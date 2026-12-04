@@ -69,3 +69,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-04: finished fronts for the renders (Zel asked)
 - New top-level group "FINISHED FRONTS" with 60 visible pieces `<code> – front: …`, each centred on its coded item (as-built or marker), twice as thick as it stands out so it covers the black as-built carrier: 17 Shelly fronts with frames (white 8.6×8.6, 2-gang 15.7×8.6 at living-switch-2, hall-switch-2, masbed-switch-1), 22 VIMAR socket plates (white; the two bathroom hair-dryer sockets were already white with a flap), hall-socket-1 double plate, living-display-1 (black 17.8×8.7), 3 white covers of the 24 V boxes, 8 USB-C plates and 8 Shelly Presence Gen4 (4.1×6.4×2.6, 1 cm above the plate; living-presence-1 turned 45° towards the sofa). Why: the renders showed bare black carriers and no sensors or display. The coded items and markers are unchanged, so the electrician list, box pages and brief don't change. SH3D check: 785 pieces.
 - Plan **v38**.
+
+## 2026-12-04: clean-up (Zel)
+- Deleted the one-time `migrate_codes.py` (codes migration of 2026-11-30; git history keeps it) and its README row.
+- The preview tools stay (`run_render_mac.sh`, `nano_banana.py`, `S15Tool.java` plan/render; Zel). Repo-wide on the same day: README rewritten for the whole flat and now the site's home page (`index.html`, `.nojekyll` and `09-mixer/make_site.py` deleted), new root `pipeline.md` (diagram of what is generated from what).

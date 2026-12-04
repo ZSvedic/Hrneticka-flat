@@ -1,11 +1,12 @@
-# One-time file, converts the Sweet Home 3D export (OBJ + lights.json) to linear Blender renders per light group, last modified by Opus 5.5 on 2026-12-02 13:36
+# One-time file, converts the Sweet Home 3D export (OBJ + lights.json) to linear Blender renders per light group, last modified by Opus 5.5 on 2026-12-04 14:50
 # S15 lighting scene for Blender (Cycles). Rebuilt from the Sweet Home 3D export every time; never edit the .blend by hand.
 # One render per light group and view (linear, denoised). Light is additive, so mix.py and the HTML mixer build any on/off
 # combination by summing these renders. From v20 there are three groups (groups.json): ambient, ceiling and day. The lamp
 # "sets" from make_lights.py are mapped to a group by its 'members'; the day group has no lamps but a sun and a sky.
 # Usage: Blender -b -P s15_blender.py -- <src dir> <obj subdir> <outdir> W H samples [views, comma] [groups, comma]
 #   src dir holds lights.json (make_lights.py), groups.json (lamp data, groups, views) and cams.txt
-#   env S15_TAG=v17 puts the model version into the raw names: <view>-v17.npy, lumens-v17.json (from v17 on)
+#   raw names are fixed (Zel, 2026-12-04): <view>.npy, lumens.json, s15.blend; render_version.sh sets no S15_TAG
+#   (env S15_TAG=x would add '-x' to the names, only for a one-off test)
 #   output: <outdir>/<group>/<view>.npy (float16 RGB, scene-linear) and for the top view also <view>_lux.npy. Existing files are skipped.
 import bpy, sys, json, math, os, time, functools
 from mathutils import Vector
@@ -210,7 +211,7 @@ for view, grp in todo:
     t0 = time.time(); bpy.ops.render.render(write_still=True); dt = time.time() - t0
     parts = read_exr(exr)
     if view.startswith('TOP'):
-        np.save(os.path.join(out, safe + '_lux.npy'), lux_of(parts).astype('float32'))
+        lx = os.path.join(out, safe + '_lux.npy'); np.save(lx + '.tmp.npy', lux_of(parts).astype('float32')); os.replace(lx + '.tmp.npy', lx)   # replace, never write into an older hard-linked file
     np.save(npy + '.tmp.npy', np.clip(parts['Combined'], 0, 60000).astype('float16')); os.replace(npy + '.tmp.npy', npy); os.remove(exr)
     print('S15 rendered %d/%d' % (done, len(todo)), grp, view, 'in', round(dt), 's')
 bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, 's15' + TAG + '.blend'))

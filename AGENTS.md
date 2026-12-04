@@ -39,8 +39,8 @@ Decisions are written once, in their current state, in the file that owns them. 
 2. **Design:** `03-design/design.md`, if Zel's wish or the decision for the room changes.
 3. **Light point:** `05-works/light-points.md` (what, product, why).
 4. **Smart home:** `05-works/smart-home.md` (feed, control, scenes; device counts in section 6).
-5. **Shopping:** `06-shopping/shopping-list.md` (quantities, GU10 count).
-6. **Electrician:** a new point or new text needs a row in `SRC_POINTS` in `05-works/electrician.py` (and its feeding socket in `CIRC` if new); then regenerate the `.md/.pdf` with the next version.
+5. **Shopping:** its row in `06-shopping/lamps.md` (product, lamps, bulbs per lamp, render role); run `python3 06-shopping/lamps.py` (writes the lamp counts into `shopping-list.md`) and fix every WARNING (Qty cells and totals in `shopping-list.md`).
+6. **Electrician:** a new point or new text needs a row in the table "Points" in `05-works/electrician-points.md` (and its feeding socket in the table "Feeding sockets" if new); then regenerate the `.md/.pdf` with the next version.
 7. **Renders (only if Zel asks):** a new code or product needs a line in `RULES` in `07-blender/make_lights.py` and, for a new lamp, its data in `07-blender/groups.json`.
 8. **Commit:** the pre-commit hook rebuilds `04-model/Hrneticka/`; bump the version line of every document you changed.
 
@@ -55,16 +55,18 @@ Decisions are written once, in their current state, in the file that owns them. 
 | `06-shopping/` | Shopping list |
 | `07-blender/` | Lighting pipeline (renders on request only) |
 | `08-renders/` | Render results (written by 07) |
-| `09-mixer/` | Web app: light mixer and site index |
-| root | `AGENTS.md`, `OPEN-DECISIONS.md`, `README.md` (public landing), `index.html`, `.nojekyll`, `Renders/blender-lighting/light-mixer.html` (forwarding page for the old mixer link; keep), `render/` and `private/` (ignored) |
+| `09-mixer/` | Web app: light mixer |
+| root | `AGENTS.md`, `OPEN-DECISIONS.md`, `README.md` (public landing: GitHub Pages shows it as the home page), `pipeline.md` (diagram: what is made by hand, what is generated from what), `Renders/blender-lighting/light-mixer.html` (forwarding page for the old mixer link; keep), `render/` and `private/` (ignored) |
 
 **Working in parallel:** one agent per module; it edits only its own folder. A change that crosses modules runs in the checklist order. Commit per module; `git pull --rebase` before `git push`.
+
+**`pipeline.md`:** when you add, remove or rename a script or a generated file, update the diagram in `pipeline.md` in the same commit.
 
 **Renders only on request.** A model, works, shopping or mixer change never starts Blender (a full render takes about 32 min).
 
 ## Current state (2026-12-04)
 - **Model** `04-model/Hrneticka.sh3d` (one file; git keeps history). Codes and canonical names since 2026-11-30; four rooms renamed on 2026-12-03 (Zel): Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`); old → new codes in `05-works/old-codes.md`. Render views and files renamed with them.
-- **Render set v28** (2026-12-04, full, Zel asked): the whole current model, now with the finished fronts (Shelly fronts and frames, VIMAR plates, USB-C plates and the 8 presence sensors, the black wall display; group FINISHED FRONTS); 63 renders, 64 samples, 13:36–14:06. Mixer `09-mixer/light-mixer.html` → `mixer-data-v28.js`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map. The v26 and v27 files are deleted (Zel, 2026-12-04; git history keeps them).
+- **Render set v28** (2026-12-04, full, Zel asked): the whole current model, now with the finished fronts (Shelly fronts and frames, VIMAR plates, USB-C plates and the 8 presence sensors, the black wall display; group FINISHED FRONTS); 63 renders, 64 samples, 13:36–14:06. Mixer `09-mixer/light-mixer.html` → `08-renders/mixer-data.js`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map. **Fixed names since 2026-12-04 (Zel):** `08-renders/luxmaps.png`, `lux-table.md`, `mixer-data.js`; every view shows a stamp "v28 (2026-12-04 13:37)" = when it was last rendered (`08-renders/render-state.json`); comparison sheets and `index.html` dropped. Next render: `07-blender/render_version.sh [samples] [--full|--keep-day]` (becomes v29), then `<venv>/bin/python 07-blender/mix.py`.
 - **Control scheme (Zel, 2026-12-01):** room groups with one up/down pair per door (up = next brighter scene); living group = Living room + Hall + Corridor, 4 steps; other rooms 2; Terrace and Balcony groups; master "all off" + living up/down at hall-switch-2 (by the front door, handle side); hall-switch-3 = Guest bathroom (light + fan); no switches inside the bathrooms; Terrace pairs at living-switch-2 and kid-switch-2 (Zel, 2026-12-02); no bed buttons in the Kid and Guest rooms; Shelly Wall Display X2i (living-display-1); Shelly Wall Switch fronts (beds: VIMAR 09066 push-buttons in the existing boxes); shutters = Shelly 2PM per motor (point 9 decided). `05-works/smart-home.md` v41.
 - **Consultant offer (2026-12-02) and Zel's decisions of 2026-12-03:** corrections requested (draft reply in `private/`, never published). 8 × Shelly Presence Gen4 (`<room>-presence-1`), each above a VIMAR 09292.C USB-C box fed from the box below; Rule A: in the Master bedroom, Kid room and Guest room presence never turns a light on. Shelly frames per box (14 × 1-gang, 3 × 2-gang); the builder fits all other plates after the second painting (end of Dec). Dimmer Gen3 (Gen4 sold out). Leak sensor Shelly Flood Gen4. "All off" = lights + shutters; Daikin, TV and DIRIGERA integration later. `05-works/boxes.py` draws the front view of every box (pages at the end of the electrician PDF and the brief).
 - **Hub and radios (Zel, 2026-12-02):** Home Assistant Green in the Technical room (tech-hub-1); Matter and Wi-Fi first, Zigbee stick only a backup. Consultants: devices, Home Assistant setup, the layout for the electrician, and a check of the shopping list; Zel's electrician: implements it (all wiring and boxes); Zel: lamps and bulbs.
@@ -84,7 +86,7 @@ Decisions are written once, in their current state, in the file that owns them. 
   3. old files, the marketing catalogue and screenshots.
 - If a conflict can't be settled by evidence, list it and ask. Never pick silently.
 - Short answers, metric units, options labelled A/B/C, steps 1/2/3.
-- **No version numbers in file names** for the model, plan and electrician files: one file each, git keeps history. Render sets keep their tag (`08-renders/*-v26*`).
+- **No version numbers in file names** for the model, plan and electrician files: one file each, git keeps history. Render outputs too (`08-renders/luxmaps.png`, `lux-table.md`, `mixer-data.js`): the set number is only a stamp per view.
 - **Versions inside the files** (Zel, 2026-11-30): the documents (plan PNG title, electrician .md/.pdf, `design.md`, `light-points.md`, `smart-home.md`, `shopping-list.md`, `as-built.md`, `OPEN-DECISIONS.md`) carry a line `**Version:** v26 (2026-11-30)` at the top. Each file counts on its own: +1 and today's date when its content changes. All started at v26 on 2026-11-30 (after the v25 render and electrician set).
 - **Naming (2026-11-28):** no "S15" in file names, page titles or the repo name. Internal code names (`S15Tool.java`, `s15_blender.py`) stay.
 - **Commit and push by default** when a task is finished (Zel, 2026-11-28).

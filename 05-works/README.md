@@ -11,12 +11,15 @@ What gets drilled, chased, wired and made smart: new wall-light points, feeds fr
 | `old-codes.md` | Old labels (1–21, A16, D, M1b, DA, TB1 …) → codes, for printouts v22–v25 |
 | `Hrneticka-elektricar.md` | Outlet list for the electrician, Croatian (readable on GitHub); version and date inside, e.g. "v26 (2026-11-30)" |
 | `Hrneticka-elektricar.pdf` | **The one file for the electrician**: the list, the plan with cable routes from the feeding socket, the wall elevations, the box front views (`boxes.py`) |
-| `electrician.py` | Writes both: positions from the model, the text per code from its table `SRC_POINTS` (Croatian description, wall material, feeding socket, control, status, note) |
+| `electrician-points.md` | **The electrician data**, one row per code: Croatian description, wall material, feeding socket, control, status, frame, note; plus the feeding sockets (circuit) and the 24 V sources. Edit it by hand; how to add a point is at its top |
+| `electrician.py` | Writes both: positions from the model, the text per code from `electrician-points.md` |
 | `boxes.py` | Front view of every switch, socket, USB-C and display box (width in modules, Shelly fronts 70×70, modules behind, plate or frame, height, distance to the nearest corner or door; red = doesn't fit, orange "?" = box not measured). Positions from the model, box contents from its table `BOX`. Called by `electrician.py` (Croatian pages) and `brief.py` (English pages); alone: `<venv>/bin/python 05-works/boxes.py 04-model/Hrneticka.sh3d hr\|en <out.pdf> "v43 (date)"` |
 | `journal.md` | Work log of this module |
 
 ## Electrician files
 From the repo root: `<venv>/bin/python 05-works/electrician.py 04-model/Hrneticka.sh3d <version>` (reads the .sh3d itself, so an unsaved-to-git change is included). Needs headless Chrome and `pdfunite`. In-between files go to `render/electrician/` (ignored). Raise the version by one each time the list changes (v26 → v27); file names stay the same.
+
+**Add or change a point:** 1. put it in the model (`<code>: outlet` marker or the as-built item); 2. add or edit its row in `electrician-points.md` (and its feeding socket in the table "Feeding sockets" if new); 3. regenerate with the next version.
 
 - Points that wait print as "NE BUŠITI" (don't drill) until their open point is settled: living-display-1 (box type), the picture lights (living-picture-light-1, -2, -3, hall-picture-light-1), tech-cable-end-1 (carpenter), tech-hub-1 (exact spot), masbath-mirror-light-2 (open point 14).
 - Walls marked "provjeriti" stay so until Zel confirms the material.

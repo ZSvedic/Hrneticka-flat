@@ -1,3 +1,5 @@
+Top view (lux map) rendered: v28 (2026-12-04 14:06)
+
 - **1**: Ambient (100 %)
 - **1b**: Ambient dimmed to 30 %
 - **2**: Ambient + ceiling lights

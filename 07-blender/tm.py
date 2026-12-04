@@ -1,4 +1,5 @@
-"""Shared tone mapping for the sheets and the HTML mixer (the page uses the same numbers)."""
+# One-time file, converts linear renders to display values (tone mapping), last modified by Opus 5.5 on 2026-12-04 14:52
+"""Shared tone mapping numbers for mix.py and the HTML mixer (the page uses the same numbers)."""
 import numpy as np
 WB = np.array([0.62, 1.0, 1.75], 'float32')     # white balance: the eye half-adapts to warm lamps
 EV = 5.0                                        # one fixed camera exposure for every picture

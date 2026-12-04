@@ -5,3 +5,8 @@
 
 ## 2026-12-04: v26 and v27 files deleted (Zel)
 - 46 files (2 × 20 comparison sheets, lux maps, lux tables, mixer data) removed; git history keeps them. Root `README.md` picture and module README now point at v28.
+
+## 2026-12-04: fixed names, no comparison sheets (Zel: KISS)
+- What: `luxmaps.png`, `lux-table.md`, `mixer-data.js` replace the `-v28` files (same v28 renders, re-mixed); the 20 `compare-v28_*.jpg` sheets are deleted and no longer made. New `render-state.json`: the last set's number and per view the set and time it was last rendered; the stamp shows in the mixer, on the lux maps and in the lux table.
+- Why: Zel, 2026-12-04: KISS; one name per file, git keeps the history.
+- Next: the next set overwrites these files; nothing to delete by hand any more.
