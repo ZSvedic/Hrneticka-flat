@@ -131,13 +131,13 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 - **Open:** [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
 
 <a id="living-picture-light-3"></a>
-### 15 · living-picture-light-3 · light over the Canadair picture, two bars
+### 15 · living-picture-light-3 · light over the Canadair picture (two bars; cable channel on the wall from the outlet)
 
-- **DO NOT DRILL YET · New outlet ("novi izvod"):** 213 cm high · 125 cm from the terrace door
+- **DO NOT DRILL YET · New outlet ("novi izvod"):** 213 cm high · 191 cm from the terrace door
 - **Lamp:** Paulmann Xana 95575 × 2
 - **Dimmed by:** the device of [living-picture-light-3: 24 V box](#living-picture-light-3-24-v-box)
-- **Cable:** from [living-picture-light-3: 24 V box](#living-picture-light-3-24-v-box) · wall chasing ("štemanje kanala") in concrete ("beton")
-- **Open:** [3](../../OPEN-DECISIONS.md#d3), [27](../../OPEN-DECISIONS.md#d27)
+- **Cable:** from [living-picture-light-3: 24 V box](#living-picture-light-3-24-v-box) · inside the hollow drywall ("knauf")
+- **Open:** [3](../../OPEN-DECISIONS.md#d3)
 
 <a id="living-display-1"></a>
 ### 16 · living-display-1 · wall display

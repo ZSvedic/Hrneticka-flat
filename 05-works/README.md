@@ -9,7 +9,7 @@ What gets drilled, wired and made smart. Start with a room: its page shows how t
 | File | What |
 |---|---|
 | [`rooms/`](rooms/) | **A page per room**, with drawings. Generated: never edit |
-| [`print.gen.pdf`](print.gen.pdf) | **The print file**, A4: a sheet per wall, then every new or changed switch, socket, sensor, box and lamp at real size, to cut out and stick on the wall. Generated |
+| [`print.gen.pdf`](print.gen.pdf) | **The print file**, A4: a sheet per wall, then cut-outs to stick on the wall: every new or changed switch, socket, sensor and box at real size, and a small card for each lamp outlet. Generated |
 | [`lights.md`](lights.md) | **One row per light:** product, bulbs, brightness per step, dimmer, feed, work |
 | [`boxes.md`](boxes.md) | **One row per box** (switch, socket, sensor, display): front, what it does, what is behind it, feed, work |
 | [`smart-home.md`](smart-home.md) | How the control works: groups, steps, rules, circuits, open points |
@@ -45,4 +45,4 @@ Trade terms on the room pages, with the word a worker in Zagreb uses. `scripts/r
 - Print [`print.gen.pdf`](print.gen.pdf) on A4 at **100 %** (not "fit to page"). Every page has a 100 mm bar: measure it.
 - **Wall sheets** (landscape): the wall seen from inside the room, the scale is written on the sheet, and a table with heights and distances.
 - **Cut-outs** (portrait): cut along the dashed line. The number is the dot on the wall sheet. The red cross is the point the height and the distance refer to.
-- A lamp too big for a sheet (LED strip, mirror, picture light) gets a card that marks its outlet.
+- Only boxes are at real size: switches, sockets, bed buttons, presence sensors, the display, the 24 V box covers. A lamp gets a small card that marks its outlet.

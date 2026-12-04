@@ -62,3 +62,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-04: one file (simpler repo, stage 5)
 - `as-built.md` and `README.md` are now one `README.md`: opening the folder shows the facts. No fact changed. The version line is gone (git keeps the dates).
+
+## 2026-12-04: Master bathroom north wall is concrete (Zel)
+- Row added to "Walls". The old electrician list said drywall; the architect's plan and Zel say concrete. Open decision 27 is closed.

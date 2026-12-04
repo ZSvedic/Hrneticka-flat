@@ -1,11 +1,12 @@
-# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 wall sheets and real-size cut-outs), last modified by Fable 5.2 on 2026-12-04 22:20
+# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 wall sheets and real-size cut-outs), last modified by Fable 5.2 on 2026-12-04 17:55
 """The print file for the walk-through: 05-works/print.gen.pdf, all A4.
 1. Wall sheets (landscape): one per wall that has something on it. The same drawing as on the room page, at a scale written on the sheet,
    and a table: number, what, height, distance along the wall, what to do.
-2. Cut-out sheets (portrait): every new or changed switch, socket, sensor, box and lamp at real size, with a dashed cut border.
+2. Cut-out sheets (portrait), with a dashed cut border. Only boxes are at real size (Zel, 2026-12-04): switches, sockets, bed buttons,
+   presence sensors, the display, 24 V box covers. A lamp gets a small card that marks its outlet.
    The number on a cut-out is the number of the dot on the wall sheet. The cross is the point the height and distance refer to.
 Every page has a 100 mm bar: measure it after printing (print at 100 %, not "fit to page").
-Sizes come from the model (the pieces "<code> – front: …" and the lamp bodies). Something too big for a sheet gets a card that marks its outlet.
+Sizes come from the model (the pieces "<code> – front: …").
 Usage (repo root): <venv>/bin/python 05-works/scripts/sheets.py [room code …]     (needs matplotlib; no room = all rooms; run rooms.py first)"""
 import sys, os, re, math, glob, datetime, textwrap
 import matplotlib; matplotlib.use('Agg')
@@ -67,6 +68,7 @@ def wall_sheet(pdf, code, w, its, n):
 def shape(it):
     """Real-size outline of an item, in mm around its reference point: the pieces from the model, (width, height, pieces, note). None = too big or not in the model."""
     c = it['code']; ps = D.SHAPES.get(c, []); ps = [p for p in ps if p['front']] or ps
+    if c in LIGHTS: return None                                                                # a lamp: only its outlet is marked
     w = it.get('wall'); out = []
     for p in ps:
         ex = abs(p['w'] * math.cos(p['ang'])) + abs(p['d'] * math.sin(p['ang'])); ey = abs(p['w'] * math.sin(p['ang'])) + abs(p['d'] * math.cos(p['ang']))
@@ -83,14 +85,13 @@ def card(it, code):
     """(width, height, draw(ax, x, y)) of one cut-out in mm; x, y = its bottom left corner on the sheet."""
     sh = shape(it); c = it['code']; fc, ec, tc = R.COL[it['st']]
     if sh: x0, y0, x1, y1, pieces = sh
-    else: x0, y0, x1, y1, pieces = -42, -42, 42, 42, []                                         # an outlet card: the cross marks where the cable comes out
+    else: x0, y0, x1, y1, pieces = -40, -30, 40, 30, []                                         # an outlet card: the cross marks where the cable comes out
     x0, x1 = min(x0, -27), max(x1, 27)                                                          # room for the text
     W, H = x1 - x0, y1 - y0
     where = f"{it['h']} cm high" + (f" · {R.reference(it['wall'], R.along(it['wall'], it))}" if it.get('wall') else '')
     place = it['place'].split(',')[0].lower() if it.get('wall') else it['place']
-    big = D.SHAPES.get(c) and not sh
     lines = [(f"{ROOMS[code]} · {place}", 6.5, 'bold'), (c, 6.5, 'bold'), (f"{KIND.get(it['kind'], it['kind'])}: {what(it)}", 6, 'normal'),
-             ('cross = ' + ('the outlet (the lamp is bigger than this card)' if big else 'outlet' if not sh else 'centre') + f': {where}', 6, 'normal'), (todo(it), 6.5, 'bold')]
+             ('cross = ' + ('centre' if sh else 'the outlet') + f': {where}', 6, 'normal'), (todo(it), 6.5, 'bold')]
     def draw(ax, X, Y):
         ox, oy = X - x0, Y - y0                                                                  # the reference point on the sheet
         for px, py, pw, ph in pieces: ax.add_patch(Rectangle((ox + px, oy + py), pw, ph, fc='none', ec='#bbb', lw=0.6))

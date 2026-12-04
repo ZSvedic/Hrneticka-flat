@@ -23,7 +23,7 @@ A line of text under a room's title is shown at the top of that room's page.
 | living-pendant-1 | dining pendant | (owned) IKEA PILSKOTT LED pendant 97 | 1 | – | off | 80 % | 80 % | 100 % | smart lamp | existing ceiling outlet | none | 1 | pendant pbar |
 | living-picture-light-1 | light over the bicycle picture | Paulmann Xana 95575 | 1 | – | sensor | sensor | sensor | 100 % | → living-led-strip-1 | living-led-strip-1 | wait: new outlet | 3 | artD piclight |
 | living-picture-light-2 | light over the painting (not chosen), two bars | Paulmann Xana 95575 | 2 | – | sensor | sensor | sensor | 100 % | → living-picture-light-2: 24 V box | living-picture-light-2: 24 V box | wait: new outlet | 3 | artE piclight |
-| living-picture-light-3 | light over the Canadair picture, two bars | Paulmann Xana 95575 | 2 | – | sensor | sensor | sensor | 100 % | → living-picture-light-3: 24 V box | living-picture-light-3: 24 V box | wait: new outlet | 3, 27 | artS piclight |
+| living-picture-light-3 | light over the Canadair picture (two bars; cable channel on the wall from the outlet) | Paulmann Xana 95575 | 2 | – | sensor | sensor | sensor | 100 % | → living-picture-light-3: 24 V box | living-picture-light-3: 24 V box | wait: new outlet | 3 | artS piclight |
 | living-shelf-light-1 | LED puck under the TV shelf | IKEA MITTLED LED spot | 1 | – | sensor | sensor | sensor | 100 % | → living-led-strip-1 | living-led-strip-1 | none | – | tv puck |
 | living-shelf-light-2 | LED puck under the TV shelf | IKEA MITTLED LED spot | 1 | – | sensor | sensor | sensor | 100 % | → living-led-strip-1 | living-led-strip-1 | none | – | tv puck |
 | living-led-strip-1 | up-light on the TV shelf, behind a raised lip. Its power supply and dimmer also feed the two pucks and living-picture-light-1 | One Light COB strip 7844/EW | 1 | – | sensor | sensor | sensor | 100 % | Shelly Plus RGBW PM; Mean Well LPV-60-24 | living-socket-4 | new outlet | – | tvshelf shelfup |
@@ -65,7 +65,7 @@ Part of the Living group, with the same four steps. Its switches are in the Hall
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | masbath-ceiling-light-1 | ceiling lamp, splash-proof (IP44) | IKEA BARLAST ceiling light | 1 | – | off | on | → masbed-switch-3 | existing ceiling outlet | none | – | ceiling bath |
 | masbath-mirror-light-1 | west mirror with light | REA LED mirror 70×70 TOP | 1 | – | on | on | → masbed-switch-3 | existing mirror outlet | existing outlet | 15, 17 | mirrorbar mirrorbar |
-| masbath-mirror-light-2 | east mirror with light | REA LED mirror 70×70 TOP | 1 | – | on | on | → masbed-switch-3 | not decided | wait: new outlet | 14, 17, 27 | mirrorbar mirrorbar |
+| masbath-mirror-light-2 | east mirror with light | REA LED mirror 70×70 TOP | 1 | – | on | on | → masbed-switch-3 | not decided | wait: new outlet | 14, 17 | mirrorbar mirrorbar |
 
 ## Guest bathroom
 | Code | What | Product | Lamps | Bulbs | Step 1 mirror | Step 2 full | Dimmed by | Feed | Work | Waits | Render |

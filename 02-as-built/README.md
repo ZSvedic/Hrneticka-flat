@@ -21,10 +21,10 @@ What a wall is made of decides the work: a cable goes through the hollow of a dr
 - **The rule (architect's plan, [`Architect-plan.png`](../01-building/Architect-plan.png)):** a thick hatched wall is concrete, a thin plain wall is drywall. In this flat that means: a wall with another room of the flat behind it is drywall; an outside wall (also to the Terrace, the Balcony and the neighbours) is concrete.
 - **The room pages** ([`05-works/rooms/`](../05-works/rooms/)) work this out from the model for every stretch of every wall.
 - **A wall checked on site** goes in the table below and wins over the rule. "Wall" is the heading on the room page, for example `North wall`.
-- Two places where an older list said something else: [open decision 27](../OPEN-DECISIONS.md#d27).
 
 | Room | Wall | Material | Other side | How we know |
 |---|---|---|---|---|
+| Master bathroom | North wall | concrete | Balcony | Zel, 2026-12-04 (an older list said drywall) |
 
 ## Electrics as built
 - **Ceiling points** from the photos, not the plan count: Hall 5 spots (hall-spot-1…5), Corridor 2 (corridor-spot-1, 2), Technical room 6 (tech-spot-1…6), Kid room 2 (kid-ceiling-light-1, 2), Living room 3 (living-ceiling-light-1…3) + dining. Positions confirmed by Zel.

@@ -317,3 +317,8 @@ Numbered as in `OPEN-DECISIONS.md` (5–14; 5, 8, 9, 10, 11 and 12 are decided).
 - `OPEN-DECISIONS.md`: 1,200 → 1,000 words, four short tables (to decide · for the consultants and the electrician · check on site · samples) and the site visit list as bullets. Same items, same numbers. Details that left the text are in `boxes.md` (which boxes take two fronts, the bigger box of living-switch-1) and in the entries above.
 - All `**Version:**` lines removed from hand-written files.
 - Next: stage 6: Zel reads the branch `simplify` file by file; then it is merged into `main` (the public site changes then, old links end at `404.html`).
+
+## 2026-12-04: Zel's answers after stages 3–5
+- **Open decision 27 settled and removed.** 1: the Master bathroom north wall (mirrors) is concrete (Zel); row added to the Walls table in `02-as-built/README.md`. 2: the outlet of living-picture-light-3 moved into the drywall (`04-model/journal.md`); its cable is now drawn in the hollow wall.
+- **Cut-outs (Zel): only switches and sockets at real size; for big things only mark the outlet.** `sheets.py`: boxes keep their real size (switches, sockets, bed buttons, presence sensors, the display, 24 V box covers); every lamp gets a small outlet card (80 × 60 mm). 57 cut-outs on 16 sheets (before: 19).
+- My reading, to confirm with Zel: sensors, the display and the 24 V covers count as boxes and stay at real size.

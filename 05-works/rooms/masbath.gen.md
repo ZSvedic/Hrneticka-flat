@@ -40,7 +40,7 @@ To the Balcony: concrete ("beton") · 182 cm long
 - **Lamp:** REA LED mirror 70×70 TOP
 - **Dimmed by:** the device of [masbed-switch-3](masbed.gen.md#masbed-switch-3)
 - **Cable:** not decided
-- **Open:** [14](../../OPEN-DECISIONS.md#d14), [17](../../OPEN-DECISIONS.md#d17), [27](../../OPEN-DECISIONS.md#d27)
+- **Open:** [14](../../OPEN-DECISIONS.md#d14), [17](../../OPEN-DECISIONS.md#d17)
 
 ## East wall
 

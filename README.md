@@ -6,7 +6,7 @@ Everything about fitting out a flat in Hrnetička street, Zagreb: the 3D model, 
 - **Plan:** [04-model/Hrneticka-plan.gen.png](04-model/Hrneticka-plan.gen.png)
 - **Light mixer** (the lighting study in the browser, also on a phone): [open the mixer](https://zsvedic.github.io/Hrneticka-flat/09-mixer/light-mixer.html)
 - **Room by room** (for the electrician and the painter: every wall with its boxes, lights and cables): [Living room](05-works/rooms/living.gen.md) · [Hall](05-works/rooms/hall.gen.md) · [Corridor](05-works/rooms/corridor.gen.md) · [Master bedroom](05-works/rooms/masbed.gen.md) · [Master bathroom](05-works/rooms/masbath.gen.md) · [Guest bathroom](05-works/rooms/guesbath.gen.md) · [Technical room](05-works/rooms/tech.gen.md) · [Kid room](05-works/rooms/kid.gen.md) · [Guest room](05-works/rooms/guest.gen.md) · [Terrace](05-works/rooms/terrace.gen.md) · [Balcony](05-works/rooms/balcony.gen.md)
-- **Print file** (A4: a sheet per wall, and every switch, socket and lamp at real size to cut out and stick on the wall): [05-works/print.gen.pdf](05-works/print.gen.pdf)
+- **Print file** (A4: a sheet per wall, then every switch and socket at real size, and a mark for each lamp outlet, to cut out and stick on the wall): [05-works/print.gen.pdf](05-works/print.gen.pdf)
 - **Smart home** (how the switches and lights work; also for the consultants): [05-works/smart-home.md](05-works/smart-home.md)
 - **Shopping list:** [06-shopping/shopping-list.gen.md](06-shopping/shopping-list.gen.md)
 - **Open decisions:** [OPEN-DECISIONS.md](OPEN-DECISIONS.md)
