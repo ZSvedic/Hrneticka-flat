@@ -28,4 +28,4 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-04: check after the simplification
 - README: the kitchen strip is 790 lm/m as bought; the niche has five light profiles; the Technical room wall light has no switch of its own (step 1 of the room switch); two paths became links.
-- Six pictures in `images/` are linked from nowhere (the door, four parquet photos, the Kid room side table): Zel decides whether they go.
+- Six pictures in `images/` that nothing linked to are removed (the door, four parquet photos, the Kid room side table; Zel, 2026-12-04). They stay in the git history.
