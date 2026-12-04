@@ -73,3 +73,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-04: clean-up (Zel)
 - Deleted the one-time `migrate_codes.py` (codes migration of 2026-11-30; git history keeps it) and its README row.
 - The preview tools stay (`run_render_mac.sh`, `nano_banana.py`, `S15Tool.java` plan/render; Zel). Repo-wide on the same day: README rewritten for the whole flat and now the site's home page (`index.html`, `.nojekyll` and `09-mixer/make_site.py` deleted), new root `pipeline.md` (diagram of what is generated from what).
+
+## 2026-12-04: reading lights = NYMÅNE (Zel)
+- guest-wall-light-1 (anthracite) and kid-wall-light-1 (white): the shielded 3D model groups replaced by the NYMÅNE pieces used elsewhere (box 7×7×16, bracket, sources `: up` / `: down`); bracket centred on the unchanged `: outlet` markers. Model checked with `S15Tool check`. Plan **v39**.

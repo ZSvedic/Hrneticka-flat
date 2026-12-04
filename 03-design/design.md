@@ -1,6 +1,6 @@
 # Hrnetička: design
 
-**Version:** v36 (2026-12-03)
+**Version:** v37 (2026-12-04)
 
 What Zel wants and what is decided, room by room. Positions and sizes of planned items live only in the model (`04-model/Hrneticka.sh3d`). Light and electrical points, with their codes: `05-works/light-points.md`. Smart home: `05-works/smart-home.md`. What still waits for Zel: `../OPEN-DECISIONS.md` (numbers below as "OD 1" etc.). History: `journal.md`, and the version log v8–v25 in `../journal-archive.md`.
 
@@ -128,7 +128,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 - **Option B:** a normal bed 90×200 plus seating by the south door: one tub chair 56×56, a beanbag Ø75 and an oak C side table 50×32×62.
 - **Wardrobe** 150×60 with a raised lip on top hiding an LED up-light 150, 300 lm/m (`kid-led-strip-1`).
 - **Desk** 120×50 with a pinboard 100×60 above it, between two up/down desk lights (`kid-wall-light-2`, `-3`).
-- Shielded up/down reading light at the bed head (`kid-wall-light-1`). Her old poster and memo board, a wall shelf, IKEA VINDERÖD rug. Accent wall behind the bed: dusty rose #D9B8B2.
+- Up/down reading light at the bed head (`kid-wall-light-1`, IKEA NYMÅNE like the desk lights; no shielding, Zel 2026-12-04). Her old poster and memo board, a wall shelf, IKEA VINDERÖD rug. Accent wall behind the bed: dusty rose #D9B8B2.
 - Two as-built ceiling lamps (`kid-ceiling-light-1`, `-2`); no bed button (Zel, 2026-12-02).
 - **South double door** to the terrace (160×250): only the west leaf opens.
 
@@ -142,7 +142,7 @@ What Zel wants and what is decided, room by room. Positions and sizes of planned
 **Decided**
 - **Sofa bed** 195×95 (opens to 140×200) with a 70×100 picture above it; accent wall blue #6D91B0.
 - **Desk** 160×75 without a drawer; wardrobe 200×60.
-- **Lights:** shielded up/down reading light over the sofa bed (`guest-wall-light-1`); up/down light by the desk (`guest-wall-light-2`); as-built ceiling lamp (`guest-ceiling-light-1`); no bed button (Zel, 2026-12-02).
+- **Lights:** up/down reading light over the sofa bed (`guest-wall-light-1`, IKEA NYMÅNE; no shielding, Zel 2026-12-04); up/down light by the desk (`guest-wall-light-2`); as-built ceiling lamp (`guest-ceiling-light-1`); no bed button (Zel, 2026-12-02).
 - On guest nights the desk chair has to move when the bed is open.
 
 **Open:** OD 4 (reading light).

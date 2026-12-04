@@ -153,3 +153,6 @@ History moved from `smart-home.md` (2026-11-29):
 - Why: Zel: data out of the code, simpler to read and edit by hand, clean diffs in git.
 - Check: regenerated v43; `Hrneticka-elektricar.md` byte-identical, the PDF the same 22 pages, same text and pixel-identical page images. So no new version; the PDF was restored from git (only its timestamp differed). `brief.py` and `boxes.py` don't import `electrician.py`, so they are unchanged.
 - Next: the lead changes step 6 of the light checklist in `AGENTS.md` to point at `electrician-points.md`.
+
+## 2026-12-04: reading lights = NYMÅNE, 31 GU10 (Zel)
+- guest-wall-light-1, kid-wall-light-1: up/down NYMÅNE (item 4 B). `light-points.md` v38, `smart-home.md` v42 (row 13: 18 wall-light bulbs), `electrician-points.md` text "gore/dolje, 2× GU10" instead of "zasjenjena"; electrician **v44** (outlet positions unchanged).

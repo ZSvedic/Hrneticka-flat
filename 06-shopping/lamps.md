@@ -25,15 +25,15 @@
 | living-led-strip-2 | One Light COB strip 7843E/EW | 1 | – | bar |
 | living-floor-lamp-2 | (owned) IKEA PILSKOTT LED floor lamp 112 | 1 | – | lowbar |
 | living-table-lamp-2 | (model only) | 1 | – | desk |
-| hall-spot-1 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | spot |
-| hall-spot-2 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | spot |
-| hall-spot-3 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | spot |
-| hall-spot-4 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | spot |
-| hall-spot-5 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | spot |
+| hall-spot-1 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | gu10 |
+| hall-spot-2 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | gu10 |
+| hall-spot-3 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | gu10 |
+| hall-spot-4 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | gu10 |
+| hall-spot-5 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | gu10 |
 | hall-picture-light-1 | Paulmann Xana 95575 | 1 | – | piclight |
 | hall-led-strip-1 | One Light COB strip 7844/EW | 1 | – | hbar |
-| corridor-spot-1 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | spot |
-| corridor-spot-2 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | spot |
+| corridor-spot-1 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | gu10 |
+| corridor-spot-2 | (as built) | 1 | 1 × IKEA SOLHETTA GU10 | gu10 |
 | corridor-led-strip-1 | One Light COB strip 7844/EW | 1 | – | profile |
 | masbed-ceiling-light-1 | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | ceiling |
 | masbed-wall-light-1 | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | gu10 |
@@ -54,12 +54,12 @@
 | tech-wall-light-1 | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | gu10 |
 | kid-ceiling-light-1 | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | ceiling |
 | kid-ceiling-light-2 | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | ceiling |
-| kid-wall-light-1 | Nordlux Explore Long, white | 1 | 1 × IKEA SOLHETTA GU10 | shield |
+| kid-wall-light-1 | IKEA NYMÅNE up/down, hardwired, white | 1 | 2 × IKEA SOLHETTA GU10 | gu10 |
 | kid-wall-light-2 | IKEA NYMÅNE up/down, hardwired, white | 1 | 2 × IKEA SOLHETTA GU10 | gu10 |
 | kid-wall-light-3 | IKEA NYMÅNE up/down, hardwired, white | 1 | 2 × IKEA SOLHETTA GU10 | gu10 |
 | kid-led-strip-1 | One Light COB strip 7844/EW | 1 | – | topup |
 | guest-ceiling-light-1 | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | ceiling |
-| guest-wall-light-1 | Nordlux Explore Long, black | 1 | 1 × IKEA SOLHETTA GU10 | shield |
+| guest-wall-light-1 | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | gu10 |
 | guest-wall-light-2 | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | gu10 |
 | guest-table-lamp-1 | (model only) | 1 | – | desk |
 | terrace-wall-light-1 | (installed) facade lamp, type unknown | 1 | ? | terrace |

@@ -10,3 +10,6 @@
 - Migration: the v28 raw renders were hard-linked to the fixed names (66 files), `lumens-v28.json` → `lumens.json`, `state-v28.json` → `state.json` (+ `"version": 28`), `Hrneticka-v28.sh3d` → `last-rendered.sh3d`. The old tagged raw files (`*-v25…v28*`, `vtest`, `obj25…obj28`, `s15-v*.blend`) are left in `render/`; they are no longer used and can be deleted by Zel to free space. Dry run of `rerender.py` against the current model: 0 stale views.
 - Why: Zel, 2026-12-04: KISS; fixed names (git keeps history), no comparison sheets; the version shows as a stamp per view instead.
 - Next: the next render is `07-blender/render_version.sh` (becomes v29), then `mix.py`.
+
+## 2026-12-04: lamp data as bought (Zel: keep the renders for now)
+- `make_lights.py`: hall and corridor spots render as `gu10` (SOLHETTA/LEDARE, 345 lm, 2700 K) instead of the assumed `spot` (400 lm, 3000 K); the shielded reading-light rule and its offset removed (guest-wall-light-1, kid-wall-light-1 are NYMÅNE up/down → `gu10`). `groups.json`: `spot` and `shield` removed; `bar` 45 → 39.5 lm per 5 cm (790 lm/m, the strip bought). No render: the next render (v29) picks this up for the hall, corridor, kitchen, Kid room and Guest room views.

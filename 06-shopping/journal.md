@@ -104,3 +104,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - **Why:** the same lamp facts were kept by hand in `05-works/light-points.md`, `05-works/smart-home.md` section 6, `shopping-list.md` and `07-blender/groups.json`, and drifted apart.
 - **First run:** all 53 model codes are in the table, all roles match RULES. One warning: SOLHETTA GU10 Qty 31, table 29 (the table counts Explore Long at guest-wall-light-1 and kid-wall-light-1 with 1 bulb, `OPEN-DECISIONS.md` item 4 A; 31 = item 4 B). Left at 31 for Zel to decide.
 - **Next:** Zel decides GU10 31 or 29 (item 4). Later: `05-works/light-points.md` (Product column) and `smart-home.md` section 6 rows 11–13, 25 could point to `lamps.md` instead of repeating the products and counts (05-works agent).
+
+## 2026-12-04: item 4 decided, 31 GU10 (Zel)
+- Reading lights = NYMÅNE up/down: anthracite 4 (52 €), white 3 (39 €); both Explore Long rows and the sample line removed; section 5 = 189 €, total about 4,550 €. `lamps.md`: the two lights and the hall/corridor spots now role gu10. `lamps.py`: 31 GU10, 0 warnings. Shopping list **v42**.

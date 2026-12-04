@@ -46,3 +46,6 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-03: room rename (Zel)
 - Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`). Item codes keep type and number (e.g. bedroom-wall-light-2 → masbed-wall-light-2); full old → new table in `05-works/old-codes.md`. Earlier entries in this journal keep the old names.
 - `design.md` v36: section titles and text.
+
+## 2026-12-04: reading lights (Zel)
+- kid-wall-light-1 and guest-wall-light-1 are IKEA NYMÅNE up/down like the other wall lights; no shielding (no shielded up/down light in Croatian shops). `design.md` v37. Closes OPEN-DECISIONS item 4 (option B).
