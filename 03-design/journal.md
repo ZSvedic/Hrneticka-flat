@@ -25,3 +25,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-04: the repo was simplified
 - The main document and the README are now one [`README.md`](README.md), with a link to each room page.
 - The pictures of furniture and floors moved here: `images/`.
+
+### 2026-12-04: check after the simplification
+- README: the kitchen strip is 790 lm/m as bought; the niche has five light profiles; the Technical room wall light has no switch of its own (step 1 of the room switch); two paths became links.
+- Six pictures in `images/` are linked from nowhere (the door, four parquet photos, the Kid room side table): Zel decides whether they go.

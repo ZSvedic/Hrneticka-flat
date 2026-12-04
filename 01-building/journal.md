@@ -19,3 +19,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-04: the repo was simplified
 - The pictures got plain names: `Areas-flat.png`, `Electrical-installation-plan.png`, `Architect-plan.pdf` and `.png`.
+
+### 2026-12-04: check after the simplification
+- Six reviewers read the repo again as an electrician, a shopper and so on. Here: one stale pointer in the README corrected.
+- The circuit numbers printed on [`Electrical-installation-plan.png`](Electrical-installation-plan.png) are now used: 18 and 19 are the two machines, each with one bathroom socket.
