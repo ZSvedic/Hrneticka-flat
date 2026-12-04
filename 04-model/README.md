@@ -24,6 +24,7 @@
 - **Lights and electrical items** start with their code: a piece is `<code> – <what>` (e.g. `kid-wall-light-2 – wall light up/down, 2× GU10 (desk, north)`), a light source is `<code>: <part>`, where part is `up`/`down`, `bar x|y|z <n>` (a strip), `IP44`, lamp data `{lm= beam= k= r=}` and an aim `-> x,y,z`. `07-blender/make_lights.py` reads set and role from the code.
 - **As-built items:** `<code> – as built: switch (IMG_…)`.
 - **Electrician's new outlets and boxes:** invisible markers `<code>: outlet` in the group "ELECTRICIAN – new outlets and boxes". Move the marker to move the outlet; `05-works/electrician.py` reads it.
+- **Finished fronts (for the renders only):** visible pieces `<code> – front: …` in the group "FINISHED FRONTS" (Shelly fronts and frames, VIMAR plates, USB-C plates, presence sensors, the display, 24 V box covers; Zel, 2026-12-04). Each sits centred on its coded as-built item or marker; no script reads them. **When a box moves, move its front too.** Sizes are approximate except the Shelly front (7×7) and the sensor (4.1×6.4×2.6).
 - A new item gets the next free number for its room and type; numbers are never reused.
 
 ## A model change by an agent (about 2 minutes, no render)
