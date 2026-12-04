@@ -37,7 +37,7 @@ Every light, switch and socket of this room, with drawings: [Living room page](.
 - **Desk:** 150×75 with an ergonomic chair, monitor and laptop. Above it the bicycle picture (72×91) with a Paulmann Xana picture light, 35 cm (`living-picture-light-1`).
 - **East wall:** painting about 150×70 (not chosen yet) with two Paulmann Xana picture lights side by side, 70 cm in all (`living-picture-light-2`).
 - **South wall:** the Canadair picture 210×60 with two Paulmann Xana picture lights side by side, 70 cm in all (`living-picture-light-3`); a short cable channel on the wall joins the outlet to both arms. It sits under the AC unit, so the AC throws no shadow on the picture.
-- **Kitchen:** L-shape. Hob on the north run; sink and dishwasher on the west run; two tall units 240 high (oven + microwave, fridge) at the hall end. Grey base units, cream wall and tall units, oak worktop and backsplash. LED bars under the wall cabinets, 900 lm/m (`living-led-strip-2`).
+- **Kitchen:** L-shape. Hob on the north run; sink and dishwasher on the west run; two tall units 240 high (oven + microwave, fridge) at the hall end. Grey base units, cream wall and tall units, oak worktop and backsplash. LED strip under the wall cabinets, 790 lm/m (`living-led-strip-2`).
 - **Dining:** table 200×100, 7 chairs in bleached wood, no island. One IKEA PILSKOTT LED pendant 97 (1,100 lm), higher end towards the kitchen (`living-pendant-1`).
 - **Ceiling:** three as-built ceiling lamps (`living-ceiling-light-1` to `-3`).
 - **Night light:** IKEA MÖRKRÄDD (light sensor) in the socket below the intercom, which becomes a double socket (`living-socket-1`).
@@ -72,7 +72,7 @@ Every light, switch and socket of this room, with drawings: [Corridor page](../0
 **Wishes:** use the open niche in the west wall.
 
 **Decided**
-- **Niche:** 5 oak shelves 60×27 with art pieces (books, vases). LED profile with opal cover under the front edge of each shelf and the niche ceiling, 200 lm/m (`corridor-led-strip-1`).
+- **Niche:** 5 oak shelves 60×27 with art pieces (books, vases). LED profiles with opal cover under the front edge of the shelves and under the niche ceiling, five in all, 200 lm/m (`corridor-led-strip-1`).
 - A runner and two photo frames 40×50.
 - Ceiling: two as-built recessed spots (`corridor-spot-1`, `-2`).
 - The smart-home hub is not here any more: it goes in the Technical room (Zel, 2026-12-02).
@@ -86,13 +86,13 @@ Every light, switch and socket of this room, with drawings: [Master bedroom page
 - No BESTA cabinet (no space). Standard-size nightstands.
 
 **Decided**
-- **Bed** 160×200, centred between the two bedside sockets; two wall-mounted black nightstands 45×35: a drawer box and, above an open gap, a top shelf at 55 cm, just below the bedside sockets (like `03-design/images/Zidni-nocni-ormaric.jpeg`; Zel, 2026-12-01). Accent wall behind the bed: Zel's teal-grey feather wallpaper "373733" with his two Desenio prints; a 60×80 print on the south wall. Rug 200×280.
+- **Bed** 160×200, centred between the two bedside sockets; two wall-mounted black nightstands 45×35: a drawer box and, above an open gap, a top shelf at 55 cm, just below the bedside sockets (like [this one](images/Zidni-nocni-ormaric.jpeg); Zel, 2026-12-01). Accent wall behind the bed: Zel's teal-grey feather wallpaper "373733" with his two Desenio prints; a 60×80 print on the south wall. Rug 200×280.
 - **Wardrobe** 160×65 with sliding doors (it leaves the master bathroom light switch free). Interior light that switches on with the door, fed from the double socket behind the wardrobe. On top: a raised lip hiding an LED up-light 160 aimed at the wall, 300 lm/m (`masbed-led-strip-1`).
 - **Corner seat** (quarter-round, r 50) and a clothes rail with 3 black hooks.
 - **Lights:** up/down wall light on the drywall to the Master bathroom (`masbed-wall-light-1`); at each side of the bed a Philips Wyatt, black, two GU10 heads on a 24 cm bar mounted upright (Zel, 2026-12-02), one lighting up and one down onto the nightstand; on a rare reading night the lower head turns towards the pillow (`masbed-wall-light-2`, `-3`; Zel, 2026-12-01); no floor lamp (`masbed-floor-lamp-1` and its socket `masbed-socket-5` removed, Zel, 2026-12-01); as-built ceiling lamp (`masbed-ceiling-light-1`); bed buttons (`masbed-button-1`, `-2`).
 - **Balcony window:** three panels; only the west panel opens.
 
-**Open:** the Wyatt heads must be checked in the Art Rasvjeta showroom before buying (`06-shopping/journal.md`).
+**Open:** the Wyatt heads must be checked in the Art Rasvjeta showroom before buying: what to check is in the [shopping journal](../06-shopping/journal.md#facts-checked-once).
 
 ## Master bathroom
 
@@ -127,7 +127,7 @@ Every light, switch and socket of this room, with drawings: [Technical room page
 **Decided**
 - In a row: heat pump, washer, dryer, tall oak cabinet. Oak shelf over the machines, ceiling drying rack (clear of the terrace door's swing), laundry basket.
 - Closets on the north wall with an interior light that switches on with the door; the feed is agreed with the carpenter (`tech-cable-end-1`).
-- **Lights:** up/down wall light with its own switch (`tech-wall-light-1`); six as-built recessed spots (`tech-spot-1` to `-6`).
+- **Lights:** up/down wall light, step 1 of the room switch (`tech-wall-light-1`); six as-built recessed spots (`tech-spot-1` to `-6`).
 
 - **Smart-home hub** (`tech-hub-1`) and a water leak sensor (Zel, 2026-12-02).
 

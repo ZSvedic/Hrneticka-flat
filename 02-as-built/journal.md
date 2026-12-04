@@ -25,3 +25,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - The main document and the README are now one [`README.md`](README.md).
 - New section "Walls": the rule, plus a table for walls checked on site.
 - The garage photos moved here: `photos/Garage/`.
+
+### 2026-12-04: check after the simplification
+- README: the circuits link, the bulb to buy (SOLHETTA) next to the bulb Zel owns (LEDARE), and one stale sentence removed.
