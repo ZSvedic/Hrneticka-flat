@@ -13,3 +13,8 @@
 
 ## 2026-12-04: lamp data as bought (Zel: keep the renders for now)
 - `make_lights.py`: hall and corridor spots render as `gu10` (SOLHETTA/LEDARE, 345 lm, 2700 K) instead of the assumed `spot` (400 lm, 3000 K); the shielded reading-light rule and its offset removed (guest-wall-light-1, kid-wall-light-1 are NYMÅNE up/down → `gu10`). `groups.json`: `spot` and `shield` removed; `bar` 45 → 39.5 lm per 5 cm (790 lm/m, the strip bought). No render: the next render (v29) picks this up for the hall, corridor, kitchen, Kid room and Guest room views.
+
+## 2026-12-04: simpler repo, stage 1: moves and renames only (Zel)
+- What: the seven scripts moved to `scripts/`; `groups.json` and `cams.txt` stay on top. Next render: `07-blender/scripts/render_version.sh`. No render run.
+- Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
+- Next: nothing.

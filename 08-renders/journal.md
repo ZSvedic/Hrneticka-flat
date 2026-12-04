@@ -10,3 +10,8 @@
 - What: `luxmaps.png`, `lux-table.md`, `mixer-data.js` replace the `-v28` files (same v28 renders, re-mixed); the 20 `compare-v28_*.jpg` sheets are deleted and no longer made. New `render-state.json`: the last set's number and per view the set and time it was last rendered; the stamp shows in the mixer, on the lux maps and in the lux table.
 - Why: Zel, 2026-12-04: KISS; one name per file, git keeps the history.
 - Next: the next set overwrites these files; nothing to delete by hand any more.
+
+## 2026-12-04: simpler repo, stage 1: moves and renames only (Zel)
+- What: generated files carry `.gen.`: `luxmaps.gen.png`, `lux-table.gen.md`, `mixer-data.gen.js`, `render-state.gen.json` (same v28 content).
+- Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
+- Next: nothing.

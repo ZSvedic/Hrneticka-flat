@@ -156,3 +156,14 @@ History moved from `smart-home.md` (2026-11-29):
 
 ## 2026-12-04: reading lights = NYMÅNE, 31 GU10 (Zel)
 - guest-wall-light-1, kid-wall-light-1: up/down NYMÅNE (item 4 B). `light-points.md` v38, `smart-home.md` v42 (row 13: 18 wall-light bulbs), `electrician-points.md` text "gore/dolje, 2× GU10" instead of "zasjenjena"; electrician **v44** (outlet positions unchanged).
+
+## 2026-12-04: simpler repo, stage 1: moves and renames only (Zel)
+- What: `electrician.py`, `boxes.py`, `brief.py` moved to `scripts/`.
+- Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
+- Next: stage 2 below.
+
+## 2026-12-04: simpler repo, stage 2: the Kid room as a sample (Zel)
+- What: two new hand tables, `lights.md` (one row per light) and `boxes.md` (one row per box), Kid room rows only. New `scripts/rooms.py` reads them, the model and the walls table in `02-as-built/as-built.md`, and writes `rooms/kid.gen.md`: how it works, a plan with numbers, the four walls (north, east, south, west) seen from inside with doors, furniture, boxes, lights and cable lines, a short block per box and light with a front drawing, and the parts added up. Croatian trade terms come from the table "Terms" in `README.md`.
+- Why: one path flat → room → wall → box or light → parts, from one row per item, instead of the same facts in `light-points.md`, `smart-home.md`, `electrician-points.md`, `boxes.py` and the brief.
+- Found: where each wall-light dimmer sits is written nowhere → `OPEN-DECISIONS.md` item 24. Shutters are not in the model, so the wall drawings do not show them yet.
+- Next: Zel looks at the Kid room page. Then all rooms, the shopping list from the same rows, the old documents go (stage 3); the print file (stage 4).

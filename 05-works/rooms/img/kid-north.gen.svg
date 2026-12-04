@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="409.65804pt" height="425.304pt" viewBox="0 0 409.65804 425.304" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 425.304 
+L 409.65804 425.304 
+L 409.65804 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.58 365.904 
+L 368.07804 365.904 
+L 368.07804 33.264 
+L 41.58 33.264 
+z
+" clip-path="url(#p0a2e7399ad)" style="fill: #f7f5f0; stroke: #444444; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 190.00872 365.904 
+L 368.07804 365.904 
+L 368.07804 85.536 
+L 190.00872 85.536 
+L 190.00872 365.904 
+z
+" clip-path="url(#p0a2e7399ad)" style="fill: none; stroke-dasharray: 3.2,2.4; stroke-dashoffset: 0; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 41.58 365.904 
+L 41.58 371.844 
+" clip-path="url(#p0a2e7399ad)" style="fill: none; stroke: #888888; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 160.38 365.904 
+L 160.38 371.844 
+" clip-path="url(#p0a2e7399ad)" style="fill: none; stroke: #888888; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 279.18 365.904 
+L 279.18 371.844 
+" clip-path="url(#p0a2e7399ad)" style="fill: none; stroke: #888888; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #999999" x="279.04338" y="101.103" transform="rotate(-0 279.04338 101.103)">wardrobe</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #777777" x="41.58" y="380.283" transform="rotate(-0 41.58 380.283)">0 m</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #777777" x="160.38" y="380.283" transform="rotate(-0 160.38 380.283)">1 m</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #777777" x="279.18" y="380.283" transform="rotate(-0 279.18 380.283)">2 m</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="41.58" y="26.136" transform="rotate(-0 41.58 26.136)">NW corner</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #555555" x="368.07804" y="26.136" transform="rotate(-0 368.07804 26.136)">NE corner</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #555555" x="204.82902" y="26.136" transform="rotate(-0 204.82902 26.136)">275 cm long · ceiling 280 · heights in cm, to the centre</text>
+   </g>
+   <g id="line2d_4">
+    <path d="M 172.23624 330.264 
+L 172.23624 330.264 
+L 279.15624 330.264 
+L 279.15624 62.964 
+" clip-path="url(#p0a2e7399ad)" style="fill: none; stroke-dasharray: 10,6; stroke-dashoffset: 0; stroke: #1f6fd1; stroke-width: 2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 172.23624 340.362 
+C 174.914261 340.362 177.482958 339.298011 179.376604 337.404364 
+C 181.270251 335.510718 182.33424 332.942021 182.33424 330.264 
+C 182.33424 327.585979 181.270251 325.017282 179.376604 323.123636 
+C 177.482958 321.229989 174.914261 320.166 172.23624 320.166 
+C 169.558219 320.166 166.989522 321.229989 165.095876 323.123636 
+C 163.202229 325.017282 162.13824 327.585979 162.13824 330.264 
+C 162.13824 332.942021 163.202229 335.510718 165.095876 337.404364 
+C 166.989522 339.298011 169.558219 340.362 172.23624 340.362 
+z
+" clip-path="url(#p0a2e7399ad)" style="fill: #e4e4e4; stroke: #999999; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 279.15624 73.062 
+C 281.834261 73.062 284.402958 71.998011 286.296604 70.104364 
+C 288.190251 68.210718 289.25424 65.642021 289.25424 62.964 
+C 289.25424 60.285979 288.190251 57.717282 286.296604 55.823636 
+C 284.402958 53.929989 281.834261 52.866 279.15624 52.866 
+C 276.478219 52.866 273.909522 53.929989 272.015876 55.823636 
+C 270.122229 57.717282 269.05824 60.285979 269.05824 62.964 
+C 269.05824 65.642021 270.122229 68.210718 272.015876 70.104364 
+C 273.909522 71.998011 276.478219 73.062 279.15624 73.062 
+z
+" clip-path="url(#p0a2e7399ad)" style="fill: #1f6fd1; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="172.23624" y="332.914493" transform="rotate(-0 172.23624 332.914493)">1</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="157.98024" y="332.624454" transform="rotate(-0 157.98024 332.624454)">socket · 30</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="279.15624" y="65.614493" transform="rotate(-0 279.15624 65.614493)">2</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="264.90024" y="65.199278" transform="rotate(-0 264.90024 65.199278)">LED strip · 255</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0a2e7399ad">
+   <rect x="0" y="0" width="409.65804" height="425.304"/>
+  </clipPath>
+ </defs>
+</svg>

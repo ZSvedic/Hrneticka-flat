@@ -49,3 +49,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-04: reading lights (Zel)
 - kid-wall-light-1 and guest-wall-light-1 are IKEA NYMÅNE up/down like the other wall lights; no shielding (no shielded up/down light in Croatian shops). `design.md` v37. Closes OPEN-DECISIONS item 4 (option B).
+
+## 2026-12-04: simpler repo, stage 1: moves and renames only (Zel)
+- What: the product and floor pictures moved here from `06-shopping/images/` (`images/`).
+- Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
+- Next: `README.md` and `design.md` become one file (stage 5).

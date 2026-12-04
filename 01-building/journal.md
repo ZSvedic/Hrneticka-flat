@@ -31,3 +31,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-03: room rename (Zel)
 - Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`). Item codes keep type and number (e.g. bedroom-wall-light-2 → masbed-wall-light-2); full old → new table in `05-works/old-codes.md`. Earlier entries in this journal keep the old names.
 - README: room-name table updated.
+
+## 2026-12-04: simpler repo, stage 1: moves and renames only (Zel)
+- What: images renamed to plain names: `Areas-flat.png`, `Electrical-installation-plan.png`, `Architect-plan.pdf/.png`.
+- Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
+- Next: nothing.

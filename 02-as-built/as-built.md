@@ -1,6 +1,6 @@
 # Hrnetička as built: the flat today
 
-**Version:** v31 (2026-12-03)
+**Version:** v32 (2026-12-04)
 
 From Zel's site photos (`photos/<room>/`) and his word. Outranks `01-building`. Change a fact only with a new photo or Zel's word.
 
@@ -15,6 +15,16 @@ From Zel's site photos (`photos/<room>/`) and his word. Outranks `01-building`. 
 - **Technical room terrace door** 80×240 on a 20 threshold. **Living → terrace door** 300×240, two panels (plan: three).
 - **Terrace and balcony floor** +16 above inside. **Balcony parapet** 100. **Terrace railing** 60 upstand + glass = 117.
 - **Balcony furniture:** normal-height table and chairs, no bar furniture.
+
+## Walls
+What each wall is made of, and what is behind it. The room pages (`05-works/rooms/`) read this table. `?` = not known: check on site (knock test) before drilling.
+
+| Room | Wall | Material | Other side | How we know |
+|---|---|---|---|---|
+| Kid room | north | drywall | Technical room | architect's plan |
+| Kid room | east | concrete | Terrace | architect's plan |
+| Kid room | south | ? | Terrace, outside wall | not checked |
+| Kid room | west | ? | Corridor and Guest room | not checked |
 
 ## Electrics as built
 - **Ceiling points** from the photos, not the plan count: Hall 5 spots (hall-spot-1…5), Corridor 2 (corridor-spot-1, 2), Technical room 6 (tech-spot-1…6), Kid room 2 (kid-ceiling-light-1, 2), Living room 3 (living-ceiling-light-1…3) + dining. Positions confirmed by Zel.
