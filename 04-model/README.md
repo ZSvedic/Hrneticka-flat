@@ -14,7 +14,6 @@
 | `scripts/S15Tool.java` | `check` (loads a .sh3d with SH3D's own reader), `plan`, `render` (SunFlow previews) |
 | `scripts/ExportObj.java` | Headless OBJ export (used by `07-blender`) |
 | `scripts/models/` | Own 3D models: quarter-round seat, beanbag, vessel basin (`make_basin.py`) |
-| `scripts/run_render_mac.sh`, `scripts/nano_banana.py` | SH3D previews and mood images; never for lighting decisions |
 | `scripts/jars/` | Sweet Home 3D jars (git-ignored; copy from a Sweet Home 3D 7 installation) |
 | [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, facts checked once |
 
