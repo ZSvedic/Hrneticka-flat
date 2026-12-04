@@ -24,7 +24,7 @@ What waits for Zel. A number never changes. A settled item is removed: the decis
 | <a id="d13"></a>13 | Remotes where no module fits a box: A IKEA remote (AAA) · B battery-free switch · C keep looking | [journal](05-works/journal.md) |
 | <a id="d21"></a>21 | Does a Shelly front (70×70 mm) with its frame fit the Italian boxes? Shelly gives no screw spacing. Try one on a real box first | [boxes.md](05-works/boxes.md) |
 | <a id="d22"></a>22 | Later, not in the first offer: the 2 Daikin AC units and the TV join Home Assistant; then whether the heat pump joins "all off". **The DIRIGERA:** Zel said later, but the owned IKEA lamps and the KAJPLATS bulbs reach Home Assistant only through it: A join it from the start · B those lamps stay in the IKEA app until then | [Smart home](05-works/smart-home.md) |
-| <a id="d30"></a>30 | Settings nobody chose yet: do the sensors outside the three bedrooms also turn lights **on**? · minutes until a bathroom fan stops · the Philips Hue outdoor sensor is Zigbee: through the ZBT-2 stick? · the Shelly Presence upright or lying | [Smart home](05-works/smart-home.md) |
+| <a id="d30"></a>30 | Settings nobody chose yet: do the sensors outside the three bedrooms also turn lights **on**? · minutes until a bathroom fan stops · the Philips Hue outdoor sensor is Zigbee: through the ZBT-2 stick? · the Shelly Presence upright or lying · which button goes to which input of each module · the cable size for the new light feeds from the socket circuits | [Smart home](05-works/smart-home.md) |
 | <a id="d26"></a>26 | Box type and depth for the wall display, from its manual | [Living room](05-works/rooms/living.gen.md#living-display-1) |
 
 ## Check on site
