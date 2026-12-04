@@ -9,10 +9,11 @@ What gets drilled, wired and made smart. Start with a room: its page shows how t
 | File | What |
 |---|---|
 | [`rooms/`](rooms/) | **A page per room**, with drawings. Generated: never edit |
+| [`print.gen.pdf`](print.gen.pdf) | **The print file**, A4: a sheet per wall, then every new or changed switch, socket, sensor, box and lamp at real size, to cut out and stick on the wall. Generated |
 | [`lights.md`](lights.md) | **One row per light:** product, bulbs, brightness per step, dimmer, feed, work |
 | [`boxes.md`](boxes.md) | **One row per box** (switch, socket, sensor, display): front, what it does, what is behind it, feed, work |
 | [`smart-home.md`](smart-home.md) | How the control works: groups, steps, rules, circuits, open points |
-| `scripts/` | The agent's tools: `data.py` reads the tables and the model, `rooms.py` writes the room pages |
+| `scripts/` | The agent's tools: `data.py` reads the tables and the model, `rooms.py` writes the room pages, `sheets.py` the print file |
 | [`journal.md`](journal.md) | Work log: what changed and why |
 
 Positions are only in the model ([`04-model`](../04-model/README.md)). Products, links and prices are only in [`06-shopping/products.md`](../06-shopping/products.md). What waits for Zel: [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md).
@@ -27,7 +28,7 @@ Positions are only in the model ([`04-model`](../04-model/README.md)). Products,
 ## Change something
 1. **Where it is:** move or add it in the model ([`04-model`](../04-model/README.md)).
 2. **What it is:** edit its row in [`lights.md`](lights.md) or [`boxes.md`](boxes.md) (a new product also needs a row in [`products.md`](../06-shopping/products.md)).
-3. **Run** `<venv>/bin/python 05-works/scripts/rooms.py` and `python3 06-shopping/scripts/shopping.py`. Fix every WARNING. The first one needs a venv with matplotlib.
+3. **Run** `<venv>/bin/python 05-works/scripts/rooms.py`, then `<venv>/bin/python 05-works/scripts/sheets.py` and `python3 06-shopping/scripts/shopping.py`. Fix every WARNING. The first two need a venv with matplotlib.
 
 ## Terms
 Trade terms on the room pages, with the word a worker in Zagreb uses. `scripts/rooms.py` adds it in quotes. Only trade terms: no everyday English words.
@@ -39,3 +40,9 @@ Trade terms on the room pages, with the word a worker in Zagreb uses. `scripts/r
 | concrete | beton |
 | new flush box | nova podžbukna kutija |
 | new outlet | novi izvod |
+
+## Print file
+- Print [`print.gen.pdf`](print.gen.pdf) on A4 at **100 %** (not "fit to page"). Every page has a 100 mm bar: measure it.
+- **Wall sheets** (landscape): the wall seen from inside the room, the scale is written on the sheet, and a table with heights and distances.
+- **Cut-outs** (portrait): cut along the dashed line. The number is the dot on the wall sheet. The red cross is the point the height and the distance refer to.
+- A lamp too big for a sheet (LED strip, mirror, picture light) gets a card that marks its outlet.

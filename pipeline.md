@@ -1,6 +1,6 @@
 # How the files fit together
 
-**Version:** v4 (2026-12-04)
+**Version:** v5 (2026-12-04)
 
 What is made by hand, what a script makes from what, and what is never committed. Click a box to open the file on GitHub. Update this diagram when a script or a generated file is added, removed or renamed (`AGENTS.md`).
 
@@ -32,6 +32,8 @@ flowchart LR
     datapy[["data.py<br/>reads the tables + the model, checks"]]:::script
     roomspy[["rooms.py"]]:::script
     rooms("rooms/<room>.gen.md<br/>page per room + wall drawings"):::gen
+    sheetspy[["sheets.py"]]:::script
+    printpdf("print.gen.pdf<br/>A4 wall sheets + real-size cut-outs"):::gen
     sh["smart-home.md"]:::hand
   end
   subgraph S5["5 · Shopping (06-shopping)"]
@@ -75,6 +77,8 @@ flowchart LR
   sh -- circuits --> datapy
   prod -- links, prices --> datapy
   roomspy --> rooms
+  datapy --> sheetspy
+  roomspy -- wall drawing --> sheetspy --> printpdf
   lights --> datapy
   boxt --> datapy
   sh3d --> datapy
@@ -105,6 +109,8 @@ flowchart LR
   click boxt href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/boxes.md" _blank
   click datapy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/data.py" _blank
   click roomspy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/rooms.py" _blank
+  click sheetspy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/sheets.py" _blank
+  click printpdf href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/print.gen.pdf" _blank
   click rooms href "https://github.com/ZSvedic/Hrneticka-flat/tree/main/05-works/rooms" _blank
   click sh href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home.md" _blank
   click prod href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/products.md" _blank
@@ -127,7 +133,7 @@ flowchart LR
 |---|---|
 | `01-building`, `02-as-built`, `03-design` | All hand-made |
 | `04-model` | `Hrneticka.sh3d` by hand; `Home.gen.xml` and `Hrneticka-plan.gen.png` generated |
-| `05-works` | Generated: `rooms/` (pages and drawings). The rest by hand |
+| `05-works` | Generated: `rooms/` (pages and drawings), `print.gen.pdf`. The rest by hand |
 | `06-shopping` | `products.md` by hand; `shopping-list.gen.md` generated |
 | `07-blender` | All hand-made (scripts, `groups.json`, `cams.txt`) |
 | `08-renders` | All generated (except README and journal) |

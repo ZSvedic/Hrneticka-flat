@@ -179,3 +179,13 @@ History moved from `smart-home.md` (2026-11-29):
 - New open decisions: 25 (closet-light cable, carpenter), 26 (box of the wall display), 27 (the two walls).
 - Not done: Croatian text for the electrician is now only the trade terms in quotes (Zel's rule); the print file is stage 4.
 - Next: stage 4, `print.gen.pdf`: A4 wall sheets and cut-outs at real size, Kid room on paper first.
+
+## 2026-12-04: simpler repo, stage 4: the print file
+- What: new `scripts/sheets.py` writes `print.gen.pdf`, all A4: 30 wall sheets (landscape; the drawing of the room page at a scale written on the sheet, 1:25 to 1:35, and a table: number, what, code, height, distance along the wall, what to do) and 19 sheets with 57 cut-outs at real size (the 57 points of the electrician). Dashed line = cut. Number = the dot on the wall sheet. Red cross = the point the height and distance refer to. A 100 mm bar on every page checks the print scale.
+- Sizes come from the model, not from the script: the pieces `<code> – front: …` (frames, plates, the display, the sensor), the lamp bodies (NYMÅNE 7 × 16 cm, Wyatt), the 24 V box covers. `data.py` collects them as `SHAPES`. Not in the model: the plate of the two bed-button boxes (drawn as 120 × 80 mm).
+- Too big for a sheet (LED strips, mirrors 70 × 70, picture lights 35 cm) or no body in the model (hub, closet cable): a card of 84 × 84 mm that marks the outlet.
+- `rooms.py`: the wall drawing is now `draw_wall()`, used by the room pages and the print sheets.
+- The date on the sheets is the date of the newest room page, so two runs give the same file (checked byte for byte).
+- Why: Zel wants to stick every switch, socket and lamp on the walls before ordering (walk-through with Inge, his brother, the electrician).
+- Not checked on paper: I looked at the pages on screen only. Zel prints one sheet first and measures the 100 mm bar.
+- Next: Zel's notes from the walk-through; stage 5 (shorter texts).

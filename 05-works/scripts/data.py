@@ -102,11 +102,17 @@ _h = POLY['Hall']; _y = max(y for x, y in _h if x == max(p[0] for p in _h))
 POLY['Corridor'] = _clip(_h, _y + 0.01, False); POLY['Hall'] = _clip(_h, _y, True)
 
 ITEMS = {}   # code -> x, y, h (centre height), what (as-built text), photos
+SHAPES = {}  # code -> the pieces seen on the wall (plate, front, lamp body), each with x, y, width, depth, angle, height, elevation (cm)
 _RANK = {'outlet': 0, 'as built': 1, 'fixture': 2, 'source': 3}
 for e in root.iter():
     if e.tag not in ('pieceOfFurniture', 'light') or not e.get('x'): continue
     m = re.match(r'([a-z]+(?:-[a-z]+)+-\d+)(: outlet|: 24 V box| – as built: | – front| – bracket|: | – )?(.*)', e.get('name', ''))
-    if not m or m.group(2) in (' – front', ' – bracket'): continue
+    if not m: continue
+    if e.tag == 'pieceOfFurniture' and m.group(2) in (' – front', ' – ', ': 24 V box') and not m.group(3).startswith('arm'):   # what shows on the wall, for the cut-outs
+        SHAPES.setdefault(m.group(1) + (': 24 V box' if '24 V box' in e.get('name') else ''), []).append(dict(
+            front=m.group(2) == ' – front', x=float(e.get('x')), y=float(e.get('y')), w=float(e.get('width')), d=float(e.get('depth')), ang=float(e.get('angle') or 0),
+            h=float(e.get('height')), el=float(e.get('elevation') or 0)))
+    if m.group(2) in (' – front', ' – bracket'): continue
     code, kind = m.group(1), {': outlet': 'outlet', ' – as built: ': 'as built', ' – ': 'fixture', ': 24 V box': 'outlet'}.get(m.group(2), 'source')
     if m.group(2) == ': 24 V box': code += ': 24 V box'
     it = ITEMS.setdefault(code, {'rank': 9, 'what': '', 'photos': []})

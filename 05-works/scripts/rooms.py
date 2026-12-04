@@ -127,10 +127,16 @@ def save(fig, name):
     p = os.path.join(IMG, name + '.gen.svg'); fig.savefig(p, format='svg', metadata={'Date': None, 'Creator': None}); plt.close(fig)
     return 'img/' + name + '.gen.svg'
 
+def wall_size(w, items):
+    """Width and height of a wall drawing in cm of wall, and its ceiling line (an outside wall is higher than a room: the lamps there sit above 280)."""
+    top = max([CEIL] + [it['h'] + 30 for it in items]); return w['L'] + 70, top + 78, top
 def wall_svg(code, w, items):
-    L, sc = w['L'], 0.0165
-    CEIL = max([globals()['CEIL']] + [it['h'] + 30 for it in items])        # an outside wall is higher than a room: the lamps there sit above 280
-    fig = plt.figure(figsize=((L + 70) * sc, (CEIL + 78) * sc), facecolor='white'); ax = fig.add_axes([0, 0, 1, 1])
+    W, H, top = wall_size(w, items); sc = 0.0165
+    fig = plt.figure(figsize=(W * sc, H * sc), facecolor='white'); draw_wall(fig.add_axes([0, 0, 1, 1]), code, w, items)
+    return save(fig, f"{code}-{w['key']}")
+def draw_wall(ax, code, w, items, k=1.0):
+    """One wall seen from inside the room, in cm. k = text size factor (1 on the room pages; the print sheets use another scale)."""
+    L = w['L']; CEIL = wall_size(w, items)[2]
     ax.set_xlim(-35, L + 35); ax.set_ylim(-50, CEIL + 28); ax.set_aspect('equal'); ax.axis('off')
     ax.add_patch(Rectangle((0, 0), L, CEIL, fc='#f7f5f0', ec='#444', lw=1.2))
     for f in D.FURN:                                       # furniture of this room that stands against this wall
@@ -139,20 +145,20 @@ def wall_svg(code, w, items):
         if min(abs(q - w['c']) for q in qs) < 12 and max(ps) > w['a'] and min(ps) < w['b']:
             u0, u1 = sorted((u(w, max(min(ps), w['a'])), u(w, min(max(ps), w['b']))))
             ax.add_patch(Rectangle((u0, 0), u1 - u0, min(f['h'], CEIL), fc='none', ec='#bbb', lw=0.8, ls=(0, (4, 3))))
-            ax.text((u0 + u1) / 2, min(f['h'], CEIL) - 9, f['label'].lower(), ha='center', va='top', fontsize=6.5, color='#999')
+            ax.text((u0 + u1) / 2, min(f['h'], CEIL) - 9, f['label'].lower(), ha='center', va='top', fontsize=6.5 * k, color='#999')
     busy = []                                              # rectangles a name must not cover: openings, cables, markers
     for o in w['ops']:
         u0, u1 = sorted((u(w, max(o['a'], w['a'])), u(w, min(o['b'], w['b'])))); oh = min(o['h'], CEIL - o['el'])
         ax.add_patch(Rectangle((u0, o['el']), u1 - u0, oh, fc='#dbe9f5', ec='#7a9cc0', lw=0.9)); busy.append((u0, o['el'], u1, o['el'] + oh))
         if o['shutter']:
             top = o['el'] + oh; ax.add_patch(Rectangle((u0, top), u1 - u0, min(22, CEIL - top), fc='#e9e9e9', ec='#999', lw=0.7, hatch='////')); busy.append((u0, top, u1, top + 22))
-            ax.text((u0 + u1) / 2, top + 11, 'shutter', ha='center', va='center', fontsize=6, color='#555', bbox=dict(boxstyle='round,pad=0.1', fc='#f7f5f0', ec='none'))
-        ax.text((u0 + u1) / 2, o['el'] + oh / 2, f"{o['kind']}\n{o['w']}×{round(o['h'])}", ha='center', va='center', fontsize=7, color='#557', rotation=90 if u1 - u0 < 95 else 0)
+            ax.text((u0 + u1) / 2, top + 11, 'shutter', ha='center', va='center', fontsize=6 * k, color='#555', bbox=dict(boxstyle='round,pad=0.1', fc='#f7f5f0', ec='none'))
+        ax.text((u0 + u1) / 2, o['el'] + oh / 2, f"{o['kind']}\n{o['w']}×{round(o['h'])}", ha='center', va='center', fontsize=7 * k, color='#557', rotation=90 if u1 - u0 < 95 else 0)
     for m in range(0, int(L) + 1, 100):                    # floor ruler, metres from the left corner
-        ax.plot([m, m], [0, -5], color='#888', lw=0.7); ax.text(m, -8, f'{m // 100} m', ha='center', va='top', fontsize=6.5, color='#777')
+        ax.plot([m, m], [0, -5], color='#888', lw=0.7); ax.text(m, -8, f'{m // 100} m', ha='center', va='top', fontsize=6.5 * k, color='#777')
     left, right = ENDS[w['side']]
-    ax.text(0, CEIL + 6, f'{left} corner', fontsize=7, color='#555'); ax.text(L, CEIL + 6, f'{right} corner', fontsize=7, color='#555', ha='right')
-    if L > 230: ax.text(L / 2, CEIL + 6, f'{round(L)} cm long · ' + ('ceiling 280 · ' if CEIL == 280 else '') + 'heights in cm, to the centre', fontsize=7, color='#555', ha='center')
+    ax.text(0, CEIL + 6, f'{left} corner', fontsize=7 * k, color='#555'); ax.text(L, CEIL + 6, f'{right} corner', fontsize=7 * k, color='#555', ha='right')
+    if L > 230: ax.text(L / 2, CEIL + 6, f'{round(L)} cm long · ' + ('ceiling 280 · ' if CEIL == 280 else '') + 'heights in cm, to the centre', fontsize=7 * k, color='#555', ha='center')
     here = {it['code']: it for it in items}
     for it in items:                                       # the new cable from the feeding socket or box (a proposal)
         if it['st'] not in ('new', 'wait'): continue
@@ -165,7 +171,7 @@ def wall_svg(code, w, items):
             busy += [(min(us, uu), yy - 3, max(us, uu), yy + 3), (uu - 3, min(yy, it['h']), uu + 3, max(yy, it['h']))]
         elif fc and it['code'] in LIGHTS and it['h'] > 60:
             ax.plot([uu, uu], [30, it['h']], color=col, lw=2, ls=(0, (5, 3)), zorder=3); busy.append((uu - 3, 30, uu + 3, it['h']))
-            ax.text(uu, 24, f'from {fc}', fontsize=6.5, ha='center', va='top', color=col)
+            ax.text(uu, 24, f'from {fc}', fontsize=6.5 * k, ha='center', va='top', color=col)
     pos = []
     for it in items:                                       # markers at one spot are moved apart; a thin line shows the real place
         x0, y = u(w, along(w, it)), it['h']; x = x0; step = 0
@@ -174,14 +180,13 @@ def wall_svg(code, w, items):
         pos.append((x, y))
     busy += [(x - 9, y - 9, x + 9, y + 9) for x, y in pos]
     for it, (x, y) in zip(items, pos):                     # the name goes where it covers least: right, left, below or above the marker
-        marker(ax, x, y, it['num'], it['st'])
+        marker(ax, x, y, it['num'], it['st'], fs=7.5 * k)
         t = f"{KIND.get(it['kind'], it['kind'])} · {it['h']}"; wd = 4.2 * len(t) + 6
         spots = [((x + 11, y - 6, x + 11 + wd, y + 6), x + 12, y - 0.4, 'left'), ((x - 11 - wd, y - 6, x - 11, y + 6), x - 12, y - 0.4, 'right'),
                  ((x - wd / 2, y - 22, x + wd / 2, y - 10), x, y - 16, 'center'), ((x - wd / 2, y + 10, x + wd / 2, y + 22), x, y + 16, 'center')]
         def cost(r, n): return n + (1000 if r[0] < -30 or r[2] > L + 30 or r[1] < 2 or r[3] > CEIL else 0) + sum(max(0, min(r[2], b[2]) - max(r[0], b[0])) * max(0, min(r[3], b[3]) - max(r[1], b[1])) for b in busy)
         r, tx, ty, ha = min(spots, key=lambda sp: cost(sp[0], spots.index(sp)))
-        ax.text(tx, ty, t, fontsize=6.5, va='center', ha=ha, color='#333', zorder=6); busy.append(r)
-    return save(fig, f"{code}-{w['key']}")
+        ax.text(tx, ty, t, fontsize=6.5 * k, va='center', ha=ha, color='#333', zorder=6); busy.append(r)
 
 def plan_svg(code, name, walls, items):
     poly = D.POLY[name]; xs, ys = [p[0] for p in poly], [p[1] for p in poly]; x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
