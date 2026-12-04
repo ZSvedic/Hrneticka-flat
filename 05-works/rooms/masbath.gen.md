@@ -14,9 +14,9 @@ No switch inside. Its switch is [masbed-switch-3](masbed.gen.md#masbed-switch-3)
 
 ![Plan of the Master bathroom](img/masbath-plan.gen.svg)
 
-**6 items:** 2 new outlets and boxes (1 wait: do not drill yet) · 1 existing ones change · 3 stay as they are.
+**6 items:** 2 new outlets and boxes (1 wait: do not drill yet) · 1 existing ones change · 3 need no work in the wall.
 
-Numbers run clockwise from the north wall. Blue = new · blue ring = existing, changes · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
+Numbers run clockwise from the north wall. Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall ("knauf"), brown wall chasing ("štemanje kanala") in concrete ("beton").
 
 ## North wall
 
@@ -54,15 +54,17 @@ To the Master bedroom: drywall ("knauf") · 289 cm long
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of masbath-presence-1">
 
 - **New flush box ("nova podžbukna kutija"), round Ø60; none if the socket box beside it has a free module:** 126 cm high · 29 cm from the NE corner
+- **What it does:** room empty → lights off, then the fan. The sensor sits beside the socket, clear of the mirrors
+- **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m
 - **Frame and box:** VIMAR box set for the USB-C outlet
 - **Power:** from [masbath-socket-1](#masbath-socket-1)
 - **Open:** [15](../../OPEN-DECISIONS.md#d15)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="masbath-socket-1"></a>**4 · masbath-socket-1:** hair-dryer socket with flap, 130 cm high · 36 cm from the door · circuit circuit not known (check) · feeds [masbath-presence-1](#masbath-presence-1) · photo [IMG_2472](../../02-as-built/photos/Master-bedroom/IMG_2472.jpeg)
-- <a id="masbath-thermostat-1"></a>**5 · masbath-thermostat-1:** thermostat, 120 cm high · 20 cm from the door · photo [IMG_2472](../../02-as-built/photos/Master-bedroom/IMG_2472.jpeg)
+- <a id="masbath-socket-1"></a>**4 · masbath-socket-1:** hair-dryer socket with flap, 130 cm high · 36 cm north of the door · F18 = washing machine and Master bathroom socket (16 A) on the plan (check) · open: [15](../../OPEN-DECISIONS.md#d15) · feeds [masbath-presence-1](#masbath-presence-1) · photo [IMG_2472](../../02-as-built/photos/Master-bedroom/IMG_2472.jpeg)
+- <a id="masbath-thermostat-1"></a>**5 · masbath-thermostat-1:** thermostat, 120 cm high · 20 cm north of the door · photo [IMG_2472](../../02-as-built/photos/Master-bedroom/IMG_2472.jpeg)
 
 **Nothing on:** the south wall; the west wall.
 

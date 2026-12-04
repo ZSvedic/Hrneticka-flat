@@ -8,15 +8,15 @@
 
 - **[1 · guest-presence-1](#guest-presence-1)** (north wall): room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box
 - **[3 · guest-switch-2](#guest-switch-2)** (north wall): ▲ brighter · ▼ darker, then off: the Guest room lights
-- **[7 · guest-switch-1](#guest-switch-1)** (south wall): ▲ ▼: shutter of the window
+- **[7 · guest-switch-1](#guest-switch-1)** (south wall): ▲ ▼: shutter ("roleta") of the window
 - **Step 1 ambient** (▲ once): [guest-wall-light-1](#guest-wall-light-1), [-2](#guest-wall-light-2): on, brightness follows the daylight
 - **Step 2 full** (▲ 2 times): [guest-ceiling-light-1](#guest-ceiling-light-1), [guest-wall-light-1](#guest-wall-light-1), [-2](#guest-wall-light-2): 100 %
 
 ![Plan of the Guest room](img/guest-plan.gen.svg)
 
-**11 items:** 3 new outlets and boxes · 2 existing ones change · 6 stay as they are.
+**11 items:** 3 new outlets and boxes · 2 existing ones change · 6 need no work in the wall.
 
-Numbers run clockwise from the north wall. Blue = new · blue ring = existing, changes · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
+Numbers run clockwise from the north wall. Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall ("knauf"), brown wall chasing ("štemanje kanala") in concrete ("beton").
 
 ## North wall, to the Corridor
 
@@ -29,17 +29,20 @@ To the Corridor: drywall ("knauf") · 112 cm long
 
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of guest-presence-1">
 
-- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 3 cm from the door
+- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 10 cm west of the door
+- **What it does:** room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box
+- **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m
 - **Frame and box:** VIMAR box set for the USB-C outlet
-- **Power:** phase and neutral from the box [guest-switch-2](#guest-switch-2) below; the cable passes beside the thermostat
+- **Power:** phase ("faza") and neutral ("nula") from the box [guest-switch-2](#guest-switch-2) below; the cable passes beside the thermostat
 
 <a id="guest-switch-2"></a>
 ### 3 · guest-switch-2 · switch
 
 <img src="img/front-ws2.gen.svg" width="110" align="right" alt="front of guest-switch-2">
 
-- **Existing box (not measured):** 110 cm high · 3 cm from the door · photo [IMG_2461](../../02-as-built/photos/Guest-room/IMG_2461.jpeg), [IMG_2462](../../02-as-built/photos/Guest-room/IMG_2462.jpeg)
+- **Existing box (not measured):** 110 cm high · 10 cm west of the door · photo [IMG_2461](../../02-as-built/photos/Guest-room/IMG_2461.jpeg), [IMG_2462](../../02-as-built/photos/Guest-room/IMG_2462.jpeg)
+- **What it does:** ▲ brighter · ▼ darker, then off: the Guest room lights
 - **Front:** Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly i4 Gen4
@@ -47,10 +50,10 @@ To the Corridor: drywall ("knauf") · 112 cm long
 - **Feeds:** [guest-presence-1](#guest-presence-1)
 - **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="guest-thermostat-1"></a>**2 · guest-thermostat-1:** thermostat, 140 cm high · 3 cm from the door · photo [IMG_2461](../../02-as-built/photos/Guest-room/IMG_2461.jpeg), [IMG_2462](../../02-as-built/photos/Guest-room/IMG_2462.jpeg)
-- <a id="guest-socket-2"></a>**4 · guest-socket-2:** socket, 30 cm high · 3 cm from the door · circuit F16 = sockets of the Kid room and Guest room (16 A) · feeds [corridor-led-strip-1](corridor.gen.md#corridor-led-strip-1), [guest-switch-2](#guest-switch-2) · photo [IMG_2461](../../02-as-built/photos/Guest-room/IMG_2461.jpeg), [IMG_2462](../../02-as-built/photos/Guest-room/IMG_2462.jpeg)
+- <a id="guest-thermostat-1"></a>**2 · guest-thermostat-1:** thermostat, 140 cm high · 10 cm west of the door · photo [IMG_2461](../../02-as-built/photos/Guest-room/IMG_2461.jpeg), [IMG_2462](../../02-as-built/photos/Guest-room/IMG_2462.jpeg)
+- <a id="guest-socket-2"></a>**4 · guest-socket-2:** socket, 30 cm high · 10 cm west of the door · circuit F16 = sockets of the Kid room and Guest room (16 A) · feeds [corridor-led-strip-1](corridor.gen.md#corridor-led-strip-1), [guest-switch-2](#guest-switch-2) · photo [IMG_2461](../../02-as-built/photos/Guest-room/IMG_2461.jpeg), [IMG_2462](../../02-as-built/photos/Guest-room/IMG_2462.jpeg)
 
 ## East wall, to the Kid room
 
@@ -65,9 +68,9 @@ To the Kid room: drywall ("knauf") · 277 cm long
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, anthracite · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3
 - **Cable:** from [guest-socket-1](#guest-socket-1) · inside the hollow drywall ("knauf")
-- **Open:** [24](../../OPEN-DECISIONS.md#d24)
+- **Open:** [16](../../OPEN-DECISIONS.md#d16), [24](../../OPEN-DECISIONS.md#d24)
 
-**Stays as it is:**
+**No work in the wall:**
 
 - <a id="guest-socket-1"></a>**6 · guest-socket-1:** double socket, 40 cm high · 62 cm from the SE corner · circuit F16 = sockets of the Kid room and Guest room (16 A) · feeds [guest-wall-light-2](#guest-wall-light-2) · photo [IMG_2462](../../02-as-built/photos/Guest-room/IMG_2462.jpeg)
 
@@ -82,7 +85,8 @@ Outside wall: concrete ("beton") · 312 cm long
 
 <img src="img/front-ws2.gen.svg" width="110" align="right" alt="front of guest-switch-1">
 
-- **Existing box (not measured):** 105 cm high · 27 cm from the window · photo [IMG_2460](../../02-as-built/photos/Guest-room/IMG_2460.jpeg), [IMG_1963](../../02-as-built/photos/Guest-room/IMG_1963.jpeg)
+- **Existing box (not measured):** 105 cm high · 27 cm west of the window · photo [IMG_2460](../../02-as-built/photos/Guest-room/IMG_2460.jpeg), [IMG_1963](../../02-as-built/photos/Guest-room/IMG_1963.jpeg)
+- **What it does:** ▲ ▼: shutter of the window
 - **Front:** Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly 2PM Gen4
@@ -102,9 +106,9 @@ Outside wall: concrete ("beton") · 337 cm long
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, anthracite · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3
 - **Cable:** from [guest-socket-3](#guest-socket-3) · wall chasing ("štemanje kanala") in concrete ("beton")
-- **Open:** [24](../../OPEN-DECISIONS.md#d24)
+- **Open:** [16](../../OPEN-DECISIONS.md#d16), [24](../../OPEN-DECISIONS.md#d24)
 
-**Stays as it is:**
+**No work in the wall:**
 
 - <a id="guest-socket-3"></a>**9 · guest-socket-3:** socket, 30 cm high · 69 cm from the NW corner · circuit F16 = sockets of the Kid room and Guest room (16 A) · feeds [guest-wall-light-1](#guest-wall-light-1) · photo [IMG_2461](../../02-as-built/photos/Guest-room/IMG_2461.jpeg)
 
@@ -112,7 +116,7 @@ Outside wall: concrete ("beton") · 337 cm long
 
 ## Ceiling
 
-- <a id="guest-ceiling-light-1"></a>**10 · guest-ceiling-light-1:** ceiling lamp, on the ceiling · (not chosen) ceiling fitting · 1 × IKEA KAJPLATS E27 · smart bulb · existing ceiling outlet
+- <a id="guest-ceiling-light-1"></a>**10 · guest-ceiling-light-1:** ceiling lamp, 157 cm from the west wall, 200 cm from the north wall · (not chosen) ceiling fitting · 1 × IKEA KAJPLATS E27 · smart bulb · existing ceiling outlet
 
 ## In the room
 

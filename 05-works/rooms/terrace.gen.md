@@ -12,9 +12,9 @@ One step: on. The up/down pairs are at [living-switch-2](living.gen.md#living-sw
 
 ![Plan of the Terrace](img/terrace-plan.gen.svg)
 
-**2 items:** 0 new outlets and boxes · 0 existing ones change · 2 stay as they are.
+**2 items:** 0 new outlets and boxes · 0 existing ones change · 2 need no work in the wall.
 
-Numbers run clockwise from the north wall. Blue = new · blue ring = existing, changes · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
+Numbers run clockwise from the north wall. Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall ("knauf"), brown wall chasing ("štemanje kanala") in concrete ("beton").
 
 ## North wall, to the Living room
 
@@ -22,9 +22,9 @@ The outside wall of the Living room: concrete ("beton") · 550 cm long
 
 ![North wall, to the Living room of the Terrace, seen from inside](img/terrace-north-wall-to-the-living-room.gen.svg)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="terrace-wall-light-1"></a>**1 · terrace-wall-light-1:** lamp on the outside wall, already there, 283 cm high · 273 cm from the NW corner · (installed) outside wall lamp, type not known · Shelly Dimmer Gen3 · circuit F1 = Living room lights and shutters (10 A) (check); in which box the dimmer goes: check on site · open: [15](../../OPEN-DECISIONS.md#d15)
+- <a id="terrace-wall-light-1"></a>**1 · terrace-wall-light-1:** lamp on the outside wall, already there, 283 cm high · 273 cm from the NW corner · (installed) outside wall lamp, type not known · Shelly Dimmer Gen3 · circuit F1 = Living room lights and shutters (10 A) (check); in which box the dimmer ("dimer") goes: check on site. If the lamps cannot be dimmed: a plain relay instead · open: [15](../../OPEN-DECISIONS.md#d15)
 
 ## West wall
 
@@ -32,9 +32,9 @@ The outside wall of the Kid room and the Technical room: concrete ("beton") · 5
 
 ![West wall of the Terrace, seen from inside](img/terrace-west-wall.gen.svg)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="terrace-wall-light-2"></a>**2 · terrace-wall-light-2:** lamp on the outside wall, already there, 283 cm high · 30 cm from the terrace door · (installed) outside wall lamp, type not known · dimmed at [terrace-wall-light-1](#terrace-wall-light-1) · circuit F1 = Living room lights and shutters (10 A) (check) · open: [15](../../OPEN-DECISIONS.md#d15)
+- <a id="terrace-wall-light-2"></a>**2 · terrace-wall-light-2:** lamp on the outside wall, already there, 283 cm high · 30 cm south of the terrace door · (installed) outside wall lamp, type not known · dimmed at [terrace-wall-light-1](#terrace-wall-light-1) · circuit F1 = Living room lights and shutters (10 A) (check) · open: [15](../../OPEN-DECISIONS.md#d15)
 
 **Nothing on:** the north wall, to the Kid room.
 

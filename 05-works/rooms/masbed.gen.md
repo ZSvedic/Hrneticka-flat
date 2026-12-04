@@ -19,9 +19,9 @@ Bed buttons: ▲ once = own bedside light, twice = step 1 · ▼ once = own beds
 
 ![Plan of the Master bedroom](img/masbed-plan.gen.svg)
 
-**16 items:** 5 new outlets and boxes · 5 existing ones change · 6 stay as they are.
+**16 items:** 5 new outlets and boxes · 5 existing ones change · 6 need no work in the wall.
 
-Numbers run clockwise from the north wall. Blue = new · blue ring = existing, changes · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
+Numbers run clockwise from the north wall. Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall ("knauf"), brown wall chasing ("štemanje kanala") in concrete ("beton").
 
 ## East wall
 
@@ -34,7 +34,8 @@ To the Living room: drywall ("knauf") · 344 cm long
 
 <img src="img/front-ws2+ws2.gen.svg" width="188" align="right" alt="front of masbed-switch-1">
 
-- **Existing box (not measured; must take two fronts):** 109 cm high · 14 cm from the NE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
+- **Existing box (not measured; must take two fronts and four modules (five if the Balcony module goes here)):** 109 cm high · 14 cm from the NE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
+- **What it does:** left ▲ ▼: window shutters · right ▲ ▼: Balcony lantern
 - **Front:** 2 × Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 2-gang, white
 - **Behind it:** 3 × Shelly 2PM Gen4 + Shelly i4 Gen4
@@ -47,8 +48,9 @@ To the Living room: drywall ("knauf") · 344 cm long
 <img src="img/front-buttons.gen.svg" width="158" align="right" alt="front of masbed-button-1">
 
 - **Existing box (the 3-module box of masbed-socket-1):** 62 cm high · 46 cm from the NE corner
-- **Front:** VIMAR 09066 two push-buttons
-- **Power:** wired to the dimmer of [masbed-wall-light-2](#masbed-wall-light-2)
+- **What it does:** ▲ ▼ at the north side of the bed. Replaces the rocker in this box
+- **Front:** VIMAR 09066 two push-buttons ("tipkala")
+- **Power:** wired to the dimmer ("dimer") of [masbed-wall-light-2](#masbed-wall-light-2)
 - **Open:** [16](../../OPEN-DECISIONS.md#d16)
 
 <a id="masbed-wall-light-2"></a>
@@ -66,6 +68,7 @@ To the Living room: drywall ("knauf") · 344 cm long
 <img src="img/front-buttons.gen.svg" width="158" align="right" alt="front of masbed-button-2">
 
 - **Existing box (the box of masbed-socket-2, about 2 modules):** 60 cm high · 81 cm from the SE corner
+- **What it does:** ▲ ▼ at the south side of the bed. The narrow socket replaces the round one, so both fit
 - **Front:** VIMAR 09066 two push-buttons + VIMAR 09203 narrow socket
 - **Power:** wired to the dimmer of [masbed-wall-light-3](#masbed-wall-light-3)
 - **Open:** [15](../../OPEN-DECISIONS.md#d15), [16](../../OPEN-DECISIONS.md#d16)
@@ -79,14 +82,14 @@ To the Living room: drywall ("knauf") · 344 cm long
 - **Cable:** from [masbed-socket-2](#masbed-socket-2) · inside the hollow drywall ("knauf")
 - **Open:** [16](../../OPEN-DECISIONS.md#d16), [24](../../OPEN-DECISIONS.md#d24)
 
-**Stays as it is:**
+**No work in the wall:**
 
 - <a id="masbed-socket-1"></a>**4 · masbed-socket-1:** socket, 62 cm high · 50 cm from the NE corner · circuit F17 = Master bedroom sockets (16 A) · feeds [masbed-wall-light-2](#masbed-wall-light-2) · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
 - <a id="masbed-socket-2"></a>**5 · masbed-socket-2:** socket, 60 cm high · 81 cm from the SE corner · circuit F17 = Master bedroom sockets (16 A) · feeds [masbed-wall-light-3](#masbed-wall-light-3) · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
 
 ## South wall
 
-To the Hall: drywall ("knauf") · 370 cm long
+To the Living room and the Hall: drywall ("knauf") · 370 cm long
 
 ![South wall of the Master bedroom, seen from inside](img/masbed-south-wall.gen.svg)
 
@@ -95,17 +98,20 @@ To the Hall: drywall ("knauf") · 370 cm long
 
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of masbed-presence-1">
 
-- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 18 cm from the door
+- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 18 cm east of the door
+- **What it does:** room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box
+- **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m
 - **Frame and box:** VIMAR box set for the USB-C outlet
-- **Power:** phase and neutral from the box [masbed-switch-2](#masbed-switch-2) below; the cable passes beside the thermostat
+- **Power:** phase ("faza") and neutral ("nula") from the box [masbed-switch-2](#masbed-switch-2) below; the cable passes beside the thermostat
 
 <a id="masbed-switch-2"></a>
 ### 10 · masbed-switch-2 · switch
 
 <img src="img/front-ws2.gen.svg" width="110" align="right" alt="front of masbed-switch-2">
 
-- **Existing box (not measured):** 110 cm high · 18 cm from the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
+- **Existing box (not measured):** 110 cm high · 18 cm east of the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
+- **What it does:** ▲ brighter · ▼ darker, then off: the Master bedroom lights
 - **Front:** Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly i4 Gen4
@@ -113,10 +119,10 @@ To the Hall: drywall ("knauf") · 370 cm long
 - **Feeds:** [masbed-presence-1](#masbed-presence-1)
 - **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="masbed-thermostat-1"></a>**9 · masbed-thermostat-1:** thermostat, 140 cm high · 18 cm from the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
-- <a id="masbed-socket-3"></a>**11 · masbed-socket-3:** socket, 30 cm high · 18 cm from the door · circuit F17 = Master bedroom sockets (16 A) · feeds [hall-socket-1](hall.gen.md#hall-socket-1), [masbed-switch-2](#masbed-switch-2) · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
+- <a id="masbed-thermostat-1"></a>**9 · masbed-thermostat-1:** thermostat, 140 cm high · 18 cm east of the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
+- <a id="masbed-socket-3"></a>**11 · masbed-socket-3:** socket, 30 cm high · 18 cm east of the door · circuit F17 = Master bedroom sockets (16 A) · feeds [hall-socket-1](hall.gen.md#hall-socket-1), [masbed-switch-2](#masbed-switch-2) · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
 
 ## West wall
 
@@ -137,25 +143,26 @@ To the Hall and the Master bathroom: drywall ("knauf") · 344 cm long
 
 <img src="img/front-ws4.gen.svg" width="110" align="right" alt="front of masbed-switch-3">
 
-- **Existing box (not measured):** 110 cm high · 13 cm from the door · photo [IMG_2469](../../02-as-built/photos/Master-bedroom/IMG_2469.jpeg)
+- **Existing box (not measured):** 110 cm high · 13 cm south of the door · photo [IMG_2469](../../02-as-built/photos/Master-bedroom/IMG_2469.jpeg)
+- **What it does:** left ▲ ▼: Master bathroom lights · right ▲: fan · right ▼: spare
 - **Front:** Shelly Wall Switch 4, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly 2PM Gen4 + Shelly 1PM Mini Gen4
-- **Power:** circuit F3 = bathroom lights and fans (10 A)
+- **Power:** circuit F3 = bathroom lights and fans (10 A). The 2PM switches the lamps (channel 1 ceiling lamp, channel 2 mirror lights) and reads ▲ ▼; the 1PM Mini switches the fan, here or at the fan
 - **Open:** [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
 
 <a id="masbed-wall-light-1"></a>
 ### 15 · masbed-wall-light-1 · up/down light north of the Master bathroom door
 
-- **New outlet ("novi izvod"):** 205 cm high · 37 cm from the door
+- **New outlet ("novi izvod"):** 205 cm high · 37 cm north of the door
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, anthracite · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3
 - **Cable:** from [masbed-socket-4](#masbed-socket-4) · inside the hollow drywall ("knauf")
-- **Open:** [24](../../OPEN-DECISIONS.md#d24)
+- **Open:** [16](../../OPEN-DECISIONS.md#d16), [24](../../OPEN-DECISIONS.md#d24)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="masbed-socket-4"></a>**13 · masbed-socket-4:** double socket, 39 cm high · 57 cm from the door · circuit F17 = Master bedroom sockets (16 A) · feeds [hall-led-strip-1](hall.gen.md#hall-led-strip-1), [masbed-wall-light-1](#masbed-wall-light-1), [masbed-led-strip-1](#masbed-led-strip-1) · photo [IMG_2469](../../02-as-built/photos/Master-bedroom/IMG_2469.jpeg)
+- <a id="masbed-socket-4"></a>**13 · masbed-socket-4:** double socket, 39 cm high · 57 cm south of the door · circuit F17 = Master bedroom sockets (16 A) · feeds [hall-led-strip-1](hall.gen.md#hall-led-strip-1), [masbed-wall-light-1](#masbed-wall-light-1), [masbed-led-strip-1](#masbed-led-strip-1) · photo [IMG_2469](../../02-as-built/photos/Master-bedroom/IMG_2469.jpeg)
 
 **Nothing on:** the north wall.
 

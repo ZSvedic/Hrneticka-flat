@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and the tables lights.md and boxes.md into one page per room with drawings, last modified by Fable 5.2 on 2026-12-04 21:10
+# One-time file, converts the model (.sh3d) and the tables lights.md and boxes.md into one page per room with drawings, last modified by Fable 5.2 on 2026-12-04 18:50
 """Room pages: flat -> room -> wall (north, east, south, west) -> box or light -> parts.
 Reads  through data.py: 04-model/Hrneticka.sh3d (every position and size), 05-works/lights.md, 05-works/boxes.md (what each light and box is),
        05-works/smart-home.md (circuits), 05-works/README.md (table "Terms"), 06-shopping/products.md (product links), 02-as-built/README.md (table "Walls").
@@ -17,7 +17,7 @@ from data import ROOMS, KIND, LIGHTS, BOXES, ITEMS, nothing, parts, hr, circ, ai
 
 plt.rcParams.update({'svg.fonttype': 'none', 'svg.hashsalt': 'hrneticka', 'font.family': 'sans-serif', 'font.sans-serif': ['Helvetica', 'Arial', 'DejaVu Sans']})
 OUT = os.path.join(D.W5, 'rooms'); IMG = os.path.join(OUT, 'img'); os.makedirs(IMG, exist_ok=True)
-CEIL = 280
+CEIL = 280; STEP = 2
 SIDE = {'N': 'north', 'E': 'east', 'S': 'south', 'W': 'west'}
 ENDS = {'N': ('NW', 'NE'), 'E': ('NE', 'SE'), 'S': ('SE', 'SW'), 'W': ('SW', 'NW')}   # left and right end, seen from inside the room
 OUTWARD = {'N': (0, -1), 'E': (1, 0), 'S': (0, 1), 'W': (-1, 0)}
@@ -55,7 +55,7 @@ def room_walls(name):
         w['L'] = w['b'] - w['a']; w['flip'] = w['side'] in 'SW'
         if w['L'] < 25: continue
         ox, oy = OUTWARD[w['side']]; nb, near, w['seg'] = [], [], []
-        for t in ([w['a'] + 10 + 20 * i for i in range(int((w['L'] - 20) // 20) + 1)] or [(w['a'] + w['b']) / 2]):
+        for t in ([w['a'] + 5 + STEP * i for i in range(int((w['L'] - 10) // STEP) + 1)] or [(w['a'] + w['b']) / 2]):
             for d in (3, 20, 45):
                 px, py = (t + ox * d, w['c'] + oy * d) if w['ax'] == 'h' else (w['c'] + ox * d, t + oy * d)
                 hit = next((n for n in ROOMS.values() if n != name and D.inside(D.POLY[n], px, py)), None)
@@ -63,14 +63,16 @@ def room_walls(name):
                     if hit not in nb: nb.append(hit)
                     near.append(d == 3); w['seg'].append((t, hit)); break
             else: near.append(False); w['seg'].append((t, None))
-        sg = w['seg']                                                                  # a gap of up to 40 cm with no room behind is where another wall meets this one
-        for i in range(len(sg)):
-            if sg[i][1] is None:
-                j = i
-                while j < len(sg) and sg[j][1] is None: j += 1
-                side = sg[i - 1][1] if i > 0 else (sg[j][1] if j < len(sg) else None)
-                if j - i <= 2 and side and (i > 0 or j < len(sg)):
-                    for k in range(i, j): sg[k] = (sg[k][0], side)
+        sg = w['seg']; i = 0                                                           # a stretch of up to 40 cm with no room behind is where another wall meets this one
+        while i < len(sg):
+            j = i
+            while j < len(sg) and sg[j][1] is None: j += 1
+            two = [n for n in ((sg[i - 1][1] if i > 0 else None), (sg[j][1] if j < len(sg) else None)) if n]
+            side = next((n for n in two if n not in INDOOR), two[0] if two else None)          # it meets an outside wall there: that one counts
+            if 0 < j - i <= 40 // STEP and side:
+                for k in range(i, j): sg[k] = (sg[k][0], side)
+            i = max(j, i + 1)
+        nb = [n for n in nb if sum(x[1] == n for x in sg) * STEP >= 30] or nb                   # a room that only touches a corner is not named
         w['nb'] = nb[::-1] if w['flip'] else nb
         w['gap'] = bool(near) and all(near) and {name, *nb} <= {'Hall', 'Corridor'}
         if name in D.OUTDOOR and not nb: continue                                      # a railing, not a wall
@@ -95,6 +97,9 @@ def room_walls(name):
         for t, n, m in (w['seg'][::-1] if w['flip'] else w['seg']):
             if runs and runs[-1][0] == m: runs[-1][1].append(n) if n not in runs[-1][1] else None
             else: runs.append([m, [n]])
+        pts = sorted((u(w, t), m) for t, n, m in w['seg']); w['mats'] = [[0, w['L'], pts[0][1]]]   # (from, to, material) in cm from the left end, seen from inside
+        for (ua, ma), (ub, mb) in zip(pts, pts[1:]):
+            if ma != mb: w['mats'][-1][1] = (ua + ub) / 2; w['mats'].append([(ua + ub) / 2, w['L'], mb])
         def say(m, ns):
             ns = [n for n in ns if n]; where = ('the outside wall of ' if name in D.OUTDOOR else 'to ') + the(ns) if ns else 'outside wall'
             return f"{where}: {hr(m)}"
@@ -106,10 +111,11 @@ def along(w, it): return it['x'] if w['ax'] == 'h' else it['y']
 def reference(w, pos):
     """Nearest corner or opening edge along the wall: 'N cm from the …'."""
     left, right = ENDS[w['side']]
-    cands = [(abs(pos - w['a']), f'{right if w["flip"] else left} corner'), (abs(w['b'] - pos), f'{left if w["flip"] else right} corner')]
-    for o in w['ops']:
-        if not (o['a'] - 1 <= pos <= o['b'] + 1): cands.append((min(abs(pos - o['a']), abs(pos - o['b'])), o['kind']))
-    d, t = min(cands); return f'{round(d)} cm from the {t}'
+    cands = [(abs(pos - w['a']), f'from the {right if w["flip"] else left} corner'), (abs(w['b'] - pos), f'from the {left if w["flip"] else right} corner')]
+    for o in w['ops']:                                     # beside a door or window: on which side of it
+        low, high = ('west', 'east') if w['ax'] == 'h' else ('north', 'south')
+        if not (o['a'] - 1 <= pos <= o['b'] + 1): cands.append((min(abs(pos - o['a']), abs(pos - o['b'])), f"{low if pos < o['a'] else high} of the {o['kind']}"))
+    d, t = min(cands); return f'{round(d)} cm {t}'
 def feed_code(code):
     """The code a new light or box takes its power from, if the table names one."""
     L, B = LIGHTS.get(code), BOXES.get(code)
@@ -119,7 +125,8 @@ def feed_code(code):
 
 # ---- drawings ------------------------------------------------------------------------------------------------------------------
 COL = {'new': ('#1f6fd1', '#1f6fd1', 'white'), 'wait': ('#fde2e0', '#d12a1f', '#a01810'), 'change': ('white', '#1f6fd1', '#1f6fd1'), 'same': ('#e4e4e4', '#999', '#444')}
-MATCOL = {'drywall': '#1f6fd1', 'concrete': '#d12a1f', '?': '#8a3fd1'}
+MATCOL = {'drywall': '#1f6fd1', 'concrete': '#9a5a00', '?': '#8a3fd1'}; MATBAND = {'drywall': '#dbe7f7', 'concrete': '#ecdcc6'}
+LEGEND = 'Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall, brown cut into concrete'
 def marker(ax, x, y, num, st, r=8.5, fs=7.5):
     fc, ec, tc = COL[st]
     ax.add_patch(Circle((x, y), r, fc=fc, ec=ec, lw=1.4, zorder=5)); ax.text(x, y - 0.4, str(num), ha='center', va='center', fontsize=fs, color=tc, fontweight='bold', zorder=6)
@@ -129,7 +136,7 @@ def save(fig, name):
 
 def wall_size(w, items):
     """Width and height of a wall drawing in cm of wall, and its ceiling line (an outside wall is higher than a room: the lamps there sit above 280)."""
-    top = max([CEIL] + [it['h'] + 30 for it in items]); return w['L'] + 70, top + 78, top
+    top = max([CEIL] + [it['h'] + 30 for it in items if it['h'] > CEIL - 12]); return w['L'] + 70, top + 78, top
 def wall_svg(code, w, items):
     W, H, top = wall_size(w, items); sc = 0.0165
     fig = plt.figure(figsize=(W * sc, H * sc), facecolor='white'); draw_wall(fig.add_axes([0, 0, 1, 1]), code, w, items)
@@ -139,6 +146,15 @@ def draw_wall(ax, code, w, items, k=1.0):
     L = w['L']; CEIL = wall_size(w, items)[2]
     ax.set_xlim(-35, L + 35); ax.set_ylim(-50, CEIL + 28); ax.set_aspect('equal'); ax.axis('off')
     ax.add_patch(Rectangle((0, 0), L, CEIL, fc='#f7f5f0', ec='#444', lw=1.2))
+    for u0, u1, m in w['mats']:                           # a band under the ceiling: what the wall is made of, and where that changes
+        ax.add_patch(Rectangle((u0, CEIL - 7), u1 - u0, 7, fc=MATBAND.get(m, '#eee'), ec='#777', lw=0.5, zorder=1))
+        free, x = [], u0                                    # the word goes in the widest stretch that no door or window covers
+        for a, b in sorted(sorted((u(w, max(o['a'], w['a'])), u(w, min(o['b'], w['b'])))) for o in w['ops'] if o['el'] + o['h'] > CEIL - 40):
+            if a > x: free.append((x, min(a, u1)))
+            x = max(x, b)
+        if x < u1: free.append((x, u1))
+        f0, f1 = max(free, key=lambda f: f[1] - f[0], default=(u0, u0))
+        if f1 - f0 > 45: ax.text((f0 + f1) / 2, CEIL - 3.7, hr(m), ha='center', va='center', fontsize=5.5 * k, color='#333', zorder=4)
     for f in D.FURN:                                       # furniture of this room that stands against this wall
         if not D.inside(D.POLY[ROOMS[code]], f['x'], f['y']): continue
         ps = [p[0] if w['ax'] == 'h' else p[1] for p in f['pts']]; qs = [p[1] if w['ax'] == 'h' else p[0] for p in f['pts']]
@@ -159,32 +175,38 @@ def draw_wall(ax, code, w, items, k=1.0):
     left, right = ENDS[w['side']]
     ax.text(0, CEIL + 6, f'{left} corner', fontsize=7 * k, color='#555'); ax.text(L, CEIL + 6, f'{right} corner', fontsize=7 * k, color='#555', ha='right')
     if L > 230: ax.text(L / 2, CEIL + 6, f'{round(L)} cm long · ' + ('ceiling 280 · ' if CEIL == 280 else '') + 'heights in cm, to the centre', fontsize=7 * k, color='#555', ha='center')
-    here = {it['code']: it for it in items}
-    for it in items:                                       # the new cable from the feeding socket or box (a proposal)
-        if it['st'] not in ('new', 'wait'): continue
-        fc = feed_code(it['code']); uu = u(w, along(w, it)); col = MATCOL.get(mat_at(w, along(w, it)), MATCOL['?'])
-        if fc in here:
-            s = here[fc]; us, sh = u(w, along(w, s)), s['h']
-            block = [o for o in w['ops'] if o['el'] <= sh and min(us, uu) < u(w, (o['a'] + o['b']) / 2) < max(us, uu)]
-            yy = min(max(o['el'] + o['h'] for o in block) + 15, CEIL - 12) if block else sh
-            ax.plot([us, us, uu, uu], [sh, yy, yy, it['h']], color=col, lw=2, ls=(0, (5, 3)), zorder=3)
-            busy += [(min(us, uu), yy - 3, max(us, uu), yy + 3), (uu - 3, min(yy, it['h']), uu + 3, max(yy, it['h']))]
-        elif fc and it['code'] in LIGHTS and it['h'] > 60:
-            ax.plot([uu, uu], [30, it['h']], color=col, lw=2, ls=(0, (5, 3)), zorder=3); busy.append((uu - 3, 30, uu + 3, it['h']))
-            ax.text(uu, 24, f'from {fc}', fontsize=6.5 * k, ha='center', va='top', color=col)
     pos = []
     for it in items:                                       # markers at one spot are moved apart; a thin line shows the real place
         x0, y = u(w, along(w, it)), it['h']; x = x0; step = 0
         while any(math.hypot(x - px, y - py) < 16 for px, py in pos): step += 1; x = x0 + 18 * ((step + 1) // 2) * (1 if step % 2 else -1)
-        if x != x0: ax.plot([x0, x], [y, y], color='#666', lw=0.7, zorder=4); ax.add_patch(Circle((x0, y), 1.6, fc='#666', ec='none', zorder=4))
+        if x != x0: ax.plot([x0, x], [y, y], color='#333', lw=0.9, zorder=4); ax.add_patch(Circle((x0, y), 1.8, fc='#333', ec='none', zorder=4))
         pos.append((x, y))
+    here = {it['code']: p for it, p in zip(items, pos)}
+    for it, (uu, hh) in zip(items, pos):                   # the new cable from the feeding socket or box (a proposal), between the dots as drawn
+        if it['st'] not in ('new', 'wait'): continue
+        fc = feed_code(it['code']); col = MATCOL.get(mat_at(w, along(w, it)), MATCOL['?'])
+        if fc in here:
+            us, sh = here[fc]
+            block = [o for o in w['ops'] if o['el'] <= sh and min(us, uu) < u(w, (o['a'] + o['b']) / 2) < max(us, uu)]
+            yy = min(max(o['el'] + o['h'] for o in block) + 15, CEIL - 12) if block else sh
+            if abs(us - uu) < 3 and any(abs(px - uu) < 9 and min(sh, hh) + 5 < py < max(sh, hh) - 5 for px, py in pos):   # a dot in between: the cable passes beside it
+                d = min((11, -11), key=lambda d: (not 0 < uu + d < L, sum(abs(px - uu - d) < 10 and min(sh, hh) < py < max(sh, hh) for px, py in pos)))
+                xs, ys = [us, us + d, uu + d, uu], [sh, sh + (12 if hh > sh else -12), hh - (12 if hh > sh else -12), hh]
+            else: xs, ys = [us, us, uu, uu], [sh, yy, yy, hh]
+            ax.plot(xs, ys, color=col, lw=2, ls=(0, (5, 3)), zorder=3)
+            busy += [(min(a, b) - 3, min(c, d2) - 3, max(a, b) + 3, max(c, d2) + 3) for a, b, c, d2 in zip(xs, xs[1:], ys, ys[1:])]
+        elif fc and it['code'] in LIGHTS and hh > 60:
+            ax.plot([uu, uu], [30, hh], color=col, lw=2, ls=(0, (5, 3)), zorder=3); busy.append((uu - 3, 30, uu + 3, hh))
+            ax.text(uu, 24, f'from {fc}', fontsize=6.5 * k, ha='center', va='top', color=col)
     busy += [(x - 9, y - 9, x + 9, y + 9) for x, y in pos]
     for it, (x, y) in zip(items, pos):                     # the name goes where it covers least: right, left, below or above the marker
         marker(ax, x, y, it['num'], it['st'], fs=7.5 * k)
         t = f"{KIND.get(it['kind'], it['kind'])} · {it['h']}"; wd = 4.2 * len(t) + 6
         spots = [((x + 11, y - 6, x + 11 + wd, y + 6), x + 12, y - 0.4, 'left'), ((x - 11 - wd, y - 6, x - 11, y + 6), x - 12, y - 0.4, 'right'),
                  ((x - wd / 2, y - 22, x + wd / 2, y - 10), x, y - 16, 'center'), ((x - wd / 2, y + 10, x + wd / 2, y + 22), x, y + 16, 'center')]
-        def cost(r, n): return n + (1000 if r[0] < -30 or r[2] > L + 30 or r[1] < 2 or r[3] > CEIL else 0) + sum(max(0, min(r[2], b[2]) - max(r[0], b[0])) * max(0, min(r[3], b[3]) - max(r[1], b[1])) for b in busy)
+        for dy in (16, -16, 28, -28):                      # in a crowd: also the four corners, and one line further up or down
+            spots += [((x + 7, y + dy - 6, x + 7 + wd, y + dy + 6), x + 8, y + dy, 'left'), ((x - 7 - wd, y + dy - 6, x - 7, y + dy + 6), x - 8, y + dy, 'right')]
+        def cost(r, n): return n + (1000 if r[0] < -33 or r[2] > L + 33 or r[1] < 2 or r[3] > CEIL - 7 else 0) + sum(max(0, min(r[2], b[2]) - max(r[0], b[0])) * max(0, min(r[3], b[3]) - max(r[1], b[1])) for b in busy)
         r, tx, ty, ha = min(spots, key=lambda sp: cost(sp[0], spots.index(sp)))
         ax.text(tx, ty, t, fontsize=6.5 * k, va='center', ha=ha, color='#333', zorder=6); busy.append(r)
 
@@ -217,7 +239,7 @@ def plan_svg(code, name, walls, items):
         if it.get('wall'):                                 # pull wall items a little into the room
             w = it['wall']; ox, oy = OUTWARD[w['side']]
             px, py = (px, w['c'] - oy * 17) if w['ax'] == 'h' else (w['c'] - ox * 17, py)
-        g = next((g for g in groups if math.hypot(g['x'] - px, g['y'] - py) < 30), None)
+        g = next((g for g in groups if math.hypot(g['x'] - px, g['y'] - py) < 30 and bool(g['its'][0].get('wall')) == bool(it.get('wall'))), None)
         if g: g['its'].append(it)
         else: groups.append(dict(x=px, y=py, its=[it]))
     for g in groups:
@@ -243,17 +265,17 @@ def front_kind(code):
         if m: ws += [f'ws{m.group(1)}'] * n
     return '+'.join(ws) if ws else 'presence' if 'Presence' in f else 'display' if 'Display' in f else 'buttons' if '09066' in f else 'cover' if code.endswith('box') else None
 def front_svg(kind):
-    """Schematic front view (sizes in mm): Shelly front 70×70 in its frame, presence sensor 64×41 above its USB-C outlet, display 178×87, blank cover 160×100."""
+    """Schematic front view (sizes in mm): Shelly front 70×70 in its frame, presence sensor 41×64 above its USB-C outlet, display 178×87, blank cover 160×100."""
     ws = kind.split('+') if kind.startswith('ws') else []
-    W, H0, H1 = {'presence': (86, -50, 100), 'display': (190, -55, 55), 'cover': (170, -60, 60), 'buttons': (130, -50, 50)}.get(kind, (157 if len(ws) > 1 else 86, -50, 50))
+    W, H0, H1 = {'presence': (86, -50, 122), 'display': (190, -55, 55), 'cover': (170, -60, 60), 'buttons': (130, -50, 50)}.get(kind, (157 if len(ws) > 1 else 86, -50, 50))
     fig = plt.figure(figsize=((W + 14) * 0.02, (H1 - H0) * 0.02), facecolor='white'); ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(-W / 2 - 7, W / 2 + 7); ax.set_ylim(H0, H1); ax.set_aspect('equal'); ax.axis('off')
     def tri(x, y, s): ax.add_patch(Polygon([(x - 5, y), (x + 5, y), (x, y + 8 * s)], closed=True, fc='#333', ec='none'))
     if kind == 'presence':
-        ax.add_patch(Rectangle((-39.5, -41), 79, 82, fc='white', ec='#888', lw=1))
+        ax.add_patch(Rectangle((-41, -41), 82, 82, fc='white', ec='#888', lw=1))
         for i, t in enumerate(('USB-C', '')):
             ax.add_patch(Rectangle((-22.5 + i * 22.5 + 1, -22), 20.5, 44, fc='#fafafa', ec='#666', lw=0.7)); ax.text(-11.25 + i * 22.5, 0, t, fontsize=5.5, ha='center', va='center', rotation=90)
-        ax.add_patch(Rectangle((-32, 50), 64, 41, fc='white', ec='#333', lw=1)); ax.text(0, 70.5, 'presence\nsensor', fontsize=6, ha='center', va='center')
+        ax.add_patch(Rectangle((-20.5, 50), 41, 64, fc='white', ec='#333', lw=1)); ax.text(0, 82, 'presence\nsensor', fontsize=5.5, ha='center', va='center')
         ax.plot([-11.25, -11.25, 0, 0], [8, 45, 45, 50], color='#555', lw=0.8)
     elif kind == 'display':
         ax.add_patch(Rectangle((-89, -43.5), 178, 87, fc='#222', ec='#111', lw=1)); ax.add_patch(Rectangle((-80, -36), 160, 72, fc='#3a3f47', ec='none'))
@@ -303,7 +325,10 @@ def page(code):
 
     def where(it):
         if it.get('wall'): return f"{it['h']} cm high · {reference(it['wall'], along(it['wall'], it))}"
-        if it['place'] == 'ceiling': return f"{round(it['x'] - min(xs))} cm from the west wall, {round(it['y'] - min(ys))} cm from the north wall" if len(real) == 4 else 'on the ceiling'
+        if it['place'] == 'ceiling':
+            wst = max((w['c'] for w in real if w['side'] == 'W' and w['a'] <= it['y'] <= w['b'] and w['c'] < it['x']), default=None)
+            nth = max((w['c'] for w in real if w['side'] == 'N' and w['a'] <= it['x'] <= w['b'] and w['c'] < it['y']), default=None)
+            return f"{round(it['x'] - wst)} cm from the west wall, {round(it['y'] - nth)} cm from the north wall" if wst is not None and nth is not None else 'on the ceiling'
         return 'stands in the room'
     def photos(it): return ' · photo ' + ', '.join(f'[{p}]({PHOTOS[p]})' for p in it['photos'] if p in PHOTOS) if any(p in PHOTOS for p in it['photos']) else ''
     def block(it):
@@ -327,7 +352,8 @@ def page(code):
             head, _, more = B['Box'].partition(', ') if not B['Box'].startswith(('new:', 'existing:')) else B['Box'].partition(': ')
             box = f"{stop}{hr('new flush box').capitalize()}" + (f', {more}' if more else '') if 'new' in B['Work'] else 'Existing box' + (f' ({more})' if more else '')
             o += [f'<a id="{aid(c)}"></a>', f"### {it['num']} · {c} · {KIND.get(it['kind'], it['kind'])}", ''] + img + [f'- **{box}:** {where(it)}{photos(it)}']
-            if it['kind'] not in CONTROLS and not nothing(B['What it does']): o.append(f"- **What:** {linkify(B['What it does'], code)}")
+            if not nothing(B['What it does']): o.append(f"- **What it does:** {linkify(B['What it does'], code)}")
+            if 'new' in B['Work'] and mat != '?': o.append(f"- **Wall:** {hr(mat)}")
             for col, lab in (('Front', 'Front'), ('Frame and box', 'Frame and box'), ('Behind', 'Behind it')):
                 if parts(B[col]): o.append(f"- **{lab}:** {' + '.join(parts(B[col]))}")
             o.append(f"- **Power:** {linkify(circ(B['Feed'] if not re.fullmatch(r'F\d+', B['Feed']) else 'circuit ' + B['Feed']), code)}")
@@ -341,7 +367,8 @@ def page(code):
             d = L['Dimmed by']; d = f'dimmed at {link(d[1:].strip(), code)}' if d.startswith('→') else d
             s += ''.join(f' · {x}' for x in (L['Product'], L['Bulbs'], d, linkify(circ(L['Feed']), code)) if not nothing(x) and x != '(model only)')
             if waits(L['Waits']): s += f" · open: {waits(L['Waits'])}"
-        if B and not nothing(B['Feed']): s += f" · circuit {circ(B['Feed'])}"
+        if B and not nothing(B['Feed']): s += ' · ' + (f"circuit {circ(B['Feed'])}" if re.fullmatch(r'F\d+', B['Feed']) else linkify(circ(B['Feed']), code))
+        if B and waits(B['Waits']): s += f" · open: {waits(B['Waits'])}"
         if c in feeds: s += f' · feeds {short(feeds[c], code)}'
         return s + photos(it)
 
@@ -355,16 +382,22 @@ def page(code):
         if B and it['kind'] in CONTROLS and not nothing(B['What it does']):
             md.append(f"- **[{it['num']} · {it['code']}](#{aid(it['code'])})** ({it['place'].split(',')[0].lower()}): {linkify(B['What it does'], code)}")
     mine = {c: L for c, L in LIGHTS.items() if D.room_code(c) == code}
+    steps = []                                                             # (column, text); steps with the same lights become one line
     for k in sorted({k for L in mine.values() for k in L if k.startswith('Step ')}):
         by = {}
         for c, L in mine.items():
             if not nothing(L[k]) and L[k] != 'off': by.setdefault(level(L[k]), []).append(c)
-        n = k.split()[1]
-        if by: md.append(f"- **{k}** (▲ {'once' if n == '1' else n + ' times'}): " + ' · '.join(f'{short(cs, code)}: {v}' for v, cs in by.items()))
+        if by: steps.append((k, ' · '.join(f'{short(cs, code)}: {v}' for v, cs in by.items())))
+    times = lambda n: 'once' if n == '1' else n + ' times'
+    while steps:
+        same = [s for i, s in enumerate(steps) if all(t[1] == steps[0][1] for t in steps[:i + 1])]; steps = steps[len(same):]
+        n1, n2 = same[0][0].split()[1], same[-1][0].split()[1]
+        head = f"**{same[0][0]}** (▲ {times(n1)})" if len(same) == 1 else f"**Steps {n1} to {n2}** ({', '.join(' '.join(s[0].split()[2:]) for s in same)}; ▲ {times(n1)} to {times(n2)})"
+        md.append(f'- {head}: {same[0][1]}')
     n_new = sum(it['st'] in ('new', 'wait') for it in items); n_wait = sum(it['st'] == 'wait' for it in items); n_ch = sum(it['st'] == 'change' for it in items)
     md += ['', f'![Plan of the {name}]({plan_svg(code, name, walls, items)})', '',
-           f'**{len(items)} items:** {n_new} new outlets and boxes' + (f' ({n_wait} wait: do not drill yet)' if n_wait else '') + f' · {n_ch} existing ones change · {len(items) - n_new - n_ch} stay as they are.', '',
-           'Numbers run clockwise from the north wall. Blue = new · blue ring = existing, changes · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).', '']
+           f"**{len(items)} item{'s' if len(items) != 1 else ''}:** {n_new} new outlets and boxes" + (f' ({n_wait} wait: do not drill yet)' if n_wait else '') + f' · {n_ch} existing ones change · {len(items) - n_new - n_ch} need no work in the wall.', '',
+           f"Numbers run clockwise from the north wall. {LEGEND.replace('drywall', hr('drywall')).replace('cut into concrete', hr('wall chasing') + ' in ' + hr('concrete'))}.", '']
     empty = []
     for w in real:
         its = [it for it in items if it['place'] == w['title']]
@@ -375,7 +408,7 @@ def page(code):
             b = block(it)
             if b: md += b + ['']
         rest = [line(it) for it in its if not block(it)]
-        if rest: md += ['**Stays as it is:**', ''] + rest + ['']
+        if rest: md += ['**No work in the wall:**', ''] + rest + ['']
     if empty: md += [f"**Nothing on:** {'; '.join(empty)}.", '']
     for place, title in (('ceiling', 'Ceiling'), ('room', 'In the room')):
         its = [it for it in items if it['place'] == place]
@@ -386,7 +419,7 @@ def page(code):
         for p, uses in sorted(need.items()):
             P = D.PRODUCTS.get(p, {}); md.append(f"| {f'[{p}]({P['Link']})' if P.get('Link', '').startswith('http') else p} | {sum(n for c, n in uses)} | {short([c for c, n in uses], code)} |")
         md.append('')
-    path = os.path.join(OUT, f'{code}.gen.md'); new = '\n'.join(md)
+    path = os.path.join(OUT, f'{code}.gen.md'); new = D.terms_once('\n'.join(md))
     strip = lambda s: re.sub(r'\*Generated on \d{4}-\d\d-\d\d', '', s)
     if not os.path.exists(path) or strip(open(path, encoding='utf-8').read()) != strip(new): open(path, 'w', encoding='utf-8').write(new)   # the date changes only with the content
     print(f'{code}: {len(items)} items, {len(real)} walls -> 05-works/rooms/{code}.gen.md')

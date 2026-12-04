@@ -31,7 +31,7 @@ Positions are only in the model ([`04-model`](../04-model/README.md)). Products,
 3. **Run** `<venv>/bin/python 05-works/scripts/rooms.py`, then `<venv>/bin/python 05-works/scripts/sheets.py` and `python3 06-shopping/scripts/shopping.py`. Fix every WARNING. The first two need a venv with matplotlib.
 
 ## Terms
-Trade terms on the room pages, with the word a worker in Zagreb uses. `scripts/rooms.py` adds it in quotes. Only trade terms: no everyday English words.
+Trade terms on the room pages, with the word a worker in Zagreb uses. `scripts/rooms.py` adds it in quotes: the wall terms every time, the wiring terms the first time on a page. Only trade terms: no everyday English words.
 
 | English | Croatian |
 |---|---|
@@ -40,6 +40,13 @@ Trade terms on the room pages, with the word a worker in Zagreb uses. `scripts/r
 | concrete | beton |
 | new flush box | nova podžbukna kutija |
 | new outlet | novi izvod |
+| neutral | nula |
+| phase | faza |
+| fuse board | razvodni ormar |
+| power supply | napajanje |
+| push-buttons | tipkala |
+| shutter | roleta |
+| dimmer | dimer |
 
 ## Print file
 - Print [`print.gen.pdf`](print.gen.pdf) on A4 at **100 %** (not "fit to page"). Every page has a 100 mm bar: measure it.

@@ -8,16 +8,14 @@
 
 Part of the Living group, with the same four steps. Its switches are in the Hall: [hall-switch-1](hall.gen.md#hall-switch-1) and [hall-switch-2](hall.gen.md#hall-switch-2). The sensor [hall-presence-1](hall.gen.md#hall-presence-1) watches the Corridor too.
 
-- **Step 1 ambient** (▲ once): [corridor-led-strip-1](#corridor-led-strip-1): on, brightness follows the daylight
-- **Step 2 dining** (▲ 2 times): [corridor-led-strip-1](#corridor-led-strip-1): on, brightness follows the daylight
-- **Step 3 kitchen** (▲ 3 times): [corridor-led-strip-1](#corridor-led-strip-1): on, brightness follows the daylight
+- **Steps 1 to 3** (ambient, dining, kitchen; ▲ once to 3 times): [corridor-led-strip-1](#corridor-led-strip-1): on, brightness follows the daylight
 - **Step 4 full** (▲ 4 times): [corridor-spot-1](#corridor-spot-1), [-2](#corridor-spot-2), [corridor-led-strip-1](#corridor-led-strip-1): 100 %
 
 ![Plan of the Corridor](img/corridor-plan.gen.svg)
 
-**3 items:** 1 new outlets and boxes · 0 existing ones change · 2 stay as they are.
+**3 items:** 1 new outlets and boxes · 0 existing ones change · 2 need no work in the wall.
 
-Numbers run clockwise from the north wall. Blue = new · blue ring = existing, changes · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
+Numbers run clockwise from the north wall. Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall ("knauf"), brown wall chasing ("štemanje kanala") in concrete ("beton").
 
 ## West wall, to the Guest bathroom (1)
 

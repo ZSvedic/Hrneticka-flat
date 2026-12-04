@@ -32,6 +32,14 @@ z
 " clip-path="url(#pfe52e16ec7)" style="fill: #f7f5f0; stroke: #444444; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
+    <path d="M 41.58 41.58 
+L 946.4202 41.58 
+L 946.4202 33.264 
+L 41.58 33.264 
+z
+" clip-path="url(#pfe52e16ec7)" style="fill: #ecdcc6; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
     <path d="M 379.3878 348.084 
 L 498.1878 348.084 
 L 498.1878 57.024 
@@ -39,7 +47,7 @@ L 379.3878 57.024
 z
 " clip-path="url(#pfe52e16ec7)" style="fill: #dbe9f5; stroke: #7a9cc0; stroke-width: 0.9; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_4">
+   <g id="patch_5">
     <path d="M 379.3878 57.024 
 L 498.1878 57.024 
 L 498.1878 33.264 
@@ -47,7 +55,7 @@ L 379.3878 33.264
 z
 " clip-path="url(#pfe52e16ec7)" style="fill: url(#hcf98d38748); stroke: #999999; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_5">
+   <g id="patch_6">
     <path d="M 498.1878 348.084 
 L 616.9878 348.084 
 L 616.9878 57.024 
@@ -55,7 +63,7 @@ L 498.1878 57.024
 z
 " clip-path="url(#pfe52e16ec7)" style="fill: #dbe9f5; stroke: #7a9cc0; stroke-width: 0.9; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_6">
+   <g id="patch_7">
     <path d="M 498.1878 57.024 
 L 616.9878 57.024 
 L 616.9878 33.264 
@@ -63,7 +71,7 @@ L 498.1878 33.264
 z
 " clip-path="url(#pfe52e16ec7)" style="fill: url(#hcf98d38748); stroke: #999999; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_7">
+   <g id="patch_8">
     <path d="M 260.5878 348.084 
 L 379.3878 348.084 
 L 379.3878 57.024 
@@ -71,7 +79,7 @@ L 260.5878 57.024
 z
 " clip-path="url(#pfe52e16ec7)" style="fill: #dbe9f5; stroke: #7a9cc0; stroke-width: 0.9; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_8">
+   <g id="patch_9">
     <path d="M 260.5878 57.024 
 L 379.3878 57.024 
 L 379.3878 33.264 
@@ -120,7 +128,7 @@ L 873.18 371.844
 " clip-path="url(#pfe52e16ec7)" style="fill: none; stroke: #888888; stroke-width: 0.7; stroke-linecap: square"/>
    </g>
    <g id="text_1">
-    <g id="patch_9">
+    <g id="patch_10">
      <path d="M 429.617175 47.315766 
 L 447.958425 47.315766 
 Q 448.558425 47.315766 448.558425 46.715766 
@@ -140,7 +148,7 @@ z
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #555577" transform="translate(425.065613 207.908248)">100×245</text>
    </g>
    <g id="text_3">
-    <g id="patch_10">
+    <g id="patch_11">
      <path d="M 548.417175 47.315766 
 L 566.758425 47.315766 
 Q 567.358425 47.315766 567.358425 46.715766 
@@ -160,7 +168,7 @@ z
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #555577" transform="translate(543.865613 207.908248)">100×245</text>
    </g>
    <g id="text_5">
-    <g id="patch_11">
+    <g id="patch_12">
      <path d="M 310.817175 47.315766 
 L 329.158425 47.315766 
 Q 329.758425 47.315766 329.758425 46.715766 
@@ -212,7 +220,10 @@ z
    <g id="text_17">
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #555555" x="494.0001" y="26.136" transform="rotate(-0 494.0001 26.136)">762 cm long · ceiling 280 · heights in cm, to the centre</text>
    </g>
-   <g id="patch_12">
+   <g id="text_18">
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="781.704" y="39.160928" transform="rotate(-0 781.704 39.160928)">concrete ("beton")</text>
+   </g>
+   <g id="patch_13">
     <path d="M 792.8118 122.958 
 C 795.489821 122.958 798.058518 121.894011 799.952164 120.000364 
 C 801.845811 118.106718 802.9098 115.538021 802.9098 112.86 
@@ -225,10 +236,10 @@ C 787.565082 121.894011 790.133779 122.958 792.8118 122.958
 z
 " clip-path="url(#pfe52e16ec7)" style="fill: #e4e4e4; stroke: #999999; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
-   <g id="text_18">
+   <g id="text_19">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="792.8118" y="115.510493" transform="rotate(-0 792.8118 115.510493)">1</text>
    </g>
-   <g id="text_19">
+   <g id="text_20">
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="807.0678" y="115.053637" transform="rotate(-0 807.0678 115.053637)">wall light · 213</text>
    </g>
   </g>

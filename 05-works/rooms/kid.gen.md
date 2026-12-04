@@ -6,7 +6,7 @@
 
 ## How it works
 
-- **[3 · kid-switch-2](#kid-switch-2)** (east wall): left ▲ ▼: shutter of the east terrace door · right ▲ ▼: Terrace lights
+- **[3 · kid-switch-2](#kid-switch-2)** (east wall): left ▲ ▼: shutter ("roleta") of the east terrace door · right ▲ ▼: Terrace lights
 - **[7 · kid-switch-3](#kid-switch-3)** (south wall): ▲ ▼: shutter of the south terrace door
 - **[10 · kid-presence-1](#kid-presence-1)** (west wall): room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box
 - **[11 · kid-switch-1](#kid-switch-1)** (west wall): ▲ brighter · ▼ darker, then off: the Kid room lights
@@ -15,9 +15,9 @@
 
 ![Plan of the Kid room](img/kid-plan.gen.svg)
 
-**14 items:** 5 new outlets and boxes · 3 existing ones change · 6 stay as they are.
+**14 items:** 5 new outlets and boxes · 3 existing ones change · 6 need no work in the wall.
 
-Numbers run clockwise from the north wall. Blue = new · blue ring = existing, changes · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
+Numbers run clockwise from the north wall. Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall ("knauf"), brown wall chasing ("štemanje kanala") in concrete ("beton").
 
 ## North wall
 
@@ -33,7 +33,7 @@ To the Technical room: drywall ("knauf") · 275 cm long
 - **Dimmed by:** Shelly Plus RGBW PM + Mean Well LPV-60-24
 - **Cable:** from [kid-socket-2](#kid-socket-2) · inside the hollow drywall ("knauf")
 
-**Stays as it is:**
+**No work in the wall:**
 
 - <a id="kid-socket-2"></a>**1 · kid-socket-2:** socket, 30 cm high · 110 cm from the NW corner · circuit F16 = sockets of the Kid room and Guest room (16 A) · feeds [tech-wall-light-1](tech.gen.md#tech-wall-light-1), [kid-led-strip-1](#kid-led-strip-1) · photo [IMG_2465](../../02-as-built/photos/Kid-room/IMG_2465.jpeg)
 
@@ -48,7 +48,8 @@ To the Terrace: concrete ("beton") · 386 cm long
 
 <img src="img/front-ws4.gen.svg" width="110" align="right" alt="front of kid-switch-2">
 
-- **Existing box (not measured):** 100 cm high · 15 cm from the terrace door · photo [IMG_2466](../../02-as-built/photos/Kid-room/IMG_2466.jpeg), [IMG_2463](../../02-as-built/photos/Kid-room/IMG_2463.jpeg)
+- **Existing box (not measured):** 100 cm high · 15 cm south of the terrace door · photo [IMG_2466](../../02-as-built/photos/Kid-room/IMG_2466.jpeg), [IMG_2463](../../02-as-built/photos/Kid-room/IMG_2463.jpeg)
+- **What it does:** left ▲ ▼: shutter of the east terrace door · right ▲ ▼: Terrace lights
 - **Front:** Shelly Wall Switch 4, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly 2PM Gen4 + Shelly i4 Gen4
@@ -58,24 +59,24 @@ To the Terrace: concrete ("beton") · 386 cm long
 <a id="kid-wall-light-2"></a>
 ### 4 · kid-wall-light-2 · desk light, north of the desk
 
-- **New outlet ("novi izvod"):** 175 cm high · 24 cm from the terrace door
+- **New outlet ("novi izvod"):** 175 cm high · 24 cm south of the terrace door
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, white · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3
 - **Cable:** from [kid-socket-3](#kid-socket-3) · wall chasing ("štemanje kanala") in concrete ("beton")
-- **Open:** [24](../../OPEN-DECISIONS.md#d24)
+- **Open:** [16](../../OPEN-DECISIONS.md#d16), [24](../../OPEN-DECISIONS.md#d24)
 
 <a id="kid-wall-light-3"></a>
 ### 6 · kid-wall-light-3 · desk light, south of the desk
 
-- **New outlet ("novi izvod"):** 175 cm high · 114 cm from the terrace door
+- **New outlet ("novi izvod"):** 175 cm high · 114 cm south of the terrace door
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, white · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3
 - **Cable:** from [kid-socket-3](#kid-socket-3) · wall chasing ("štemanje kanala") in concrete ("beton")
-- **Open:** [24](../../OPEN-DECISIONS.md#d24)
+- **Open:** [16](../../OPEN-DECISIONS.md#d16), [24](../../OPEN-DECISIONS.md#d24)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="kid-socket-3"></a>**5 · kid-socket-3:** double socket, 40 cm high · 110 cm from the terrace door · circuit F16 = sockets of the Kid room and Guest room (16 A) · feeds [kid-wall-light-2](#kid-wall-light-2), [-3](#kid-wall-light-3) · photo [IMG_2466](../../02-as-built/photos/Kid-room/IMG_2466.jpeg)
+- <a id="kid-socket-3"></a>**5 · kid-socket-3:** double socket, 40 cm high · 110 cm south of the terrace door · circuit F16 = sockets of the Kid room and Guest room (16 A) · feeds [kid-wall-light-2](#kid-wall-light-2), [-3](#kid-wall-light-3) · photo [IMG_2466](../../02-as-built/photos/Kid-room/IMG_2466.jpeg)
 
 ## South wall
 
@@ -88,7 +89,8 @@ To the Terrace: concrete ("beton") · 275 cm long
 
 <img src="img/front-ws2.gen.svg" width="110" align="right" alt="front of kid-switch-3">
 
-- **Existing box (not measured):** 110 cm high · 24 cm from the terrace door · photo [IMG_2463](../../02-as-built/photos/Kid-room/IMG_2463.jpeg), [IMG_2464](../../02-as-built/photos/Kid-room/IMG_2464.jpeg)
+- **Existing box (not measured):** 110 cm high · 24 cm west of the terrace door · photo [IMG_2463](../../02-as-built/photos/Kid-room/IMG_2463.jpeg), [IMG_2464](../../02-as-built/photos/Kid-room/IMG_2464.jpeg)
+- **What it does:** ▲ ▼: shutter of the south terrace door
 - **Front:** Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly 2PM Gen4
@@ -108,24 +110,27 @@ To the Guest room and the Corridor: drywall ("knauf") · 386 cm long
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, white · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3
 - **Cable:** from [kid-socket-1](#kid-socket-1) · inside the hollow drywall ("knauf")
-- **Open:** [24](../../OPEN-DECISIONS.md#d24)
+- **Open:** [16](../../OPEN-DECISIONS.md#d16), [24](../../OPEN-DECISIONS.md#d24)
 
 <a id="kid-presence-1"></a>
 ### 10 · kid-presence-1 · presence sensor
 
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of kid-presence-1">
 
-- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 18 cm from the door
+- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 18 cm south of the door
+- **What it does:** room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box
+- **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m
 - **Frame and box:** VIMAR box set for the USB-C outlet
-- **Power:** phase and neutral from the box [kid-switch-1](#kid-switch-1) below; the cable passes beside the thermostat, not through its box
+- **Power:** phase ("faza") and neutral ("nula") from the box [kid-switch-1](#kid-switch-1) below; the cable passes beside the thermostat, not through its box
 
 <a id="kid-switch-1"></a>
 ### 11 · kid-switch-1 · switch
 
 <img src="img/front-ws2.gen.svg" width="110" align="right" alt="front of kid-switch-1">
 
-- **Existing box (not measured):** 110 cm high · 18 cm from the door · photo [IMG_2464](../../02-as-built/photos/Kid-room/IMG_2464.jpeg), [IMG_2465](../../02-as-built/photos/Kid-room/IMG_2465.jpeg)
+- **Existing box (not measured):** 110 cm high · 18 cm south of the door · photo [IMG_2464](../../02-as-built/photos/Kid-room/IMG_2464.jpeg), [IMG_2465](../../02-as-built/photos/Kid-room/IMG_2465.jpeg)
+- **What it does:** ▲ brighter · ▼ darker, then off: the Kid room lights
 - **Front:** Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly i4 Gen4
@@ -133,10 +138,10 @@ To the Guest room and the Corridor: drywall ("knauf") · 386 cm long
 - **Feeds:** [kid-presence-1](#kid-presence-1)
 - **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="kid-thermostat-1"></a>**9 · kid-thermostat-1:** thermostat, 139 cm high · 22 cm from the door · photo [IMG_2464](../../02-as-built/photos/Kid-room/IMG_2464.jpeg), [IMG_2465](../../02-as-built/photos/Kid-room/IMG_2465.jpeg)
-- <a id="kid-socket-1"></a>**12 · kid-socket-1:** socket, 39 cm high · 15 cm from the door · circuit F16 = sockets of the Kid room and Guest room (16 A) · feeds [kid-wall-light-1](#kid-wall-light-1), [kid-switch-1](#kid-switch-1) · photo [IMG_2464](../../02-as-built/photos/Kid-room/IMG_2464.jpeg), [IMG_2465](../../02-as-built/photos/Kid-room/IMG_2465.jpeg)
+- <a id="kid-thermostat-1"></a>**9 · kid-thermostat-1:** thermostat, 139 cm high · 22 cm south of the door · photo [IMG_2464](../../02-as-built/photos/Kid-room/IMG_2464.jpeg), [IMG_2465](../../02-as-built/photos/Kid-room/IMG_2465.jpeg)
+- <a id="kid-socket-1"></a>**12 · kid-socket-1:** socket, 39 cm high · 15 cm south of the door · circuit F16 = sockets of the Kid room and Guest room (16 A) · feeds [kid-wall-light-1](#kid-wall-light-1), [kid-switch-1](#kid-switch-1) · photo [IMG_2464](../../02-as-built/photos/Kid-room/IMG_2464.jpeg), [IMG_2465](../../02-as-built/photos/Kid-room/IMG_2465.jpeg)
 
 ## Ceiling
 
