@@ -2,26 +2,27 @@
 
 Blender (Cycles) is the tool for judging light. Zel found SH3D renders (old engine and YafaRay) and Nano Banana unusable for lighting decisions. The scene is rebuilt by script from the model `04-model/Hrneticka.sh3d` (one file, no version; git keeps the history); nothing in Blender is edited by hand.
 
-**Renders run only when Zel asks for them** (reorg, 2026-11-29). A model, works, shopping or mixer change never starts Blender. A render set has its own tag (`v26`, the last one); the model may be newer than the latest set.
+**Renders run only when Zel asks for them** (reorg, 2026-11-29). A model, works, shopping or mixer change never starts Blender. Render sets are numbered (`v28` is the last one), but no file name carries the number (Zel, 2026-12-04): every output has one fixed name and git keeps the history. Instead, every view shows a stamp such as `v28 (2026-12-04 14:05)`: the set and the time when **that** view was last rendered (with incremental renders, views differ). The model may be newer than the latest set.
 
 ## Files
 | File | What |
 |---|---|
-| `groups.json` | Lamp data per role; the **three light groups** (Zel, 2026-11-26): 1 ambient, 2 ceiling, 3 day; day settings (place, date, time, plan north, sun and sky lux); room boxes; views with their area and the rooms they see; sheet panels; mirror points |
+| `groups.json` | Lamp data per role; the **three light groups** (Zel, 2026-11-26): 1 ambient, 2 ceiling, 3 day; day settings (place, date, time, plan north, sun and sky lux); room boxes; views with their area and the rooms they see; presets of the lux maps; mirror points |
 | `cams.txt` | **The one camera list**: `name x y z(eye) yaw pitch fov`; yaw 0 = looking south, 90 = west, 180 = north, 270 = east. Kid room views: `11-kid-room`, `28-kid-room-from-south-door` (were `…-sara…`) |
 | `make_lights.py` | Home.xml → `lights.json`. A lamp is named `<code>: <part>` (e.g. `kid-wall-light-2: up`); the **code** decides lamp set and role (table `RULES`, first match wins). The part: `up` shines up, `bar x\|y\|z` = a strip (4 sources 5 cm apart), `IP44`, `{lm= beam= k= r=}` overrides the lamp data, `-> x,y,z` aims the lamp. `OFFSET` moves a source that sits inside its fixture (shielded lights, Wyatt heads) out of the body |
-| `s15_blender.py` | Builds the scene from the OBJ export and renders one linear picture per group and view (`<group>/<view>-<tag>.npy`); day = sun + calibrated sky; skips files that exist (argv[6] = comma-separated views to render only those) |
-| `rerender.py` | Incremental renders: finds the views a model change makes stale and hard-links the rest from the previous render set |
-| `render_version.sh` | One command: export, lights, inputs, `rerender.py`, Blender in the background |
-| `mix.py`, `tm.py` | Sums group renders into `08-renders`: comparison sheets, lux maps, lux table, `mixer-data-<tag>.js`; points `09-mixer/light-mixer.html` at the new data (6 s, no Blender) |
+| `s15_blender.py` | Builds the scene from the OBJ export and renders one linear picture per group and view (`render/blender/out/<group>/<view>.npy`, fixed names); day = sun + calibrated sky; skips files that exist, so it renders only the missing ones (argv[6] = comma-separated views to render only those) |
+| `rerender.py` | Incremental renders: compares the model with `render/blender/in/last-rendered.sh3d`, finds the views (and groups) the change makes stale and **deletes** their raw renders; writes `render/blender/out/state.json` (set number, cameras, lamp data) |
+| `render_version.sh` | One command: export, lights, inputs, `rerender.py`, Blender in the background. No tags: the new set's number = the last one in `08-renders/render-state.json` + 1 |
+| `mix.py`, `tm.py` | Sums group renders into `08-renders`: `luxmaps.png`, `lux-table.md`, `mixer-data.js` (fixed names), and the per-view stamps in `render-state.json` (3 s, no Blender) |
 | `calib.py` | Unit check of the lux values against a scene with a known answer |
 | `journal.md` | Work log of this module |
 
 ## A render (only on request)
-1. `07-blender/render_version.sh vPREV vNN 64 [--full|--keep-day]` from the repo root (`vNN` = the new render set's tag). `VIEWS=<view,view>` in front renders only those views and links all others from the previous set (the next set then needs `--full`). It copies the model to `render/blender/in/Hrneticka-vNN.sh3d`, so the next set can see what changed. It runs `caffeinate -i` with Blender in the background (`FG=1` waits). Wait for `S15 done` in `render/blender/out/run-vNN.log` (task notification, no polling).
-2. `<venv>/bin/python 07-blender/mix.py render/blender/out 08-renders "Hrnetička lighting – vNN" vNN`
-3. `python3 09-mixer/make_site.py vNN` (site index).
-4. Check the mixer (see `09-mixer/README.md`), then list the previous set's render files in `08-renders` for Zel to delete.
+1. `07-blender/render_version.sh [64] [--full|--keep-day]` from the repo root (64 samples is the default). `VIEWS=<view,view>` in front re-renders only those views and leaves every other raw render as it is, stale or not (the next set then needs `--full`). `FG=1` waits for Blender instead of running it in the background (`caffeinate -i`). Wait for `S15 done` in `render/blender/out/run.log` (task notification, no polling).
+2. `<venv>/bin/python 07-blender/mix.py` (writes `08-renders/luxmaps.png`, `lux-table.md`, `mixer-data.js`, `render-state.json`).
+3. Check the mixer (see `09-mixer/README.md`).
+
+Raw files on the Mac (git-ignored, fixed names): `render/blender/in/last-rendered.sh3d` (the model the last set rendered), `Home.xml`, `obj/`, `lights.json`; `render/blender/out/<group>/<view>.npy` (+ `_lux.npy` for the top view), `lumens.json`, `state.json`, `run.log`, `s15.blend`. Older tagged files (`*-v25…v28*`, `vtest`) are left from before 2026-12-04; they are not used.
 
 Groups: 1 ambient = all wall lights, picture lights, TV shelf lights, kitchen strip (living-led-strip-2), dining pendant (living-pendant-1), floor and table lamps, hall strip (hall-led-strip-1), corridor niche (corridor-led-strip-1), mirror lights in Guest bathroom and Master bathroom; 2 ceiling = all other lamps; 3 day = no lamps; sun and clear sky on 15 May at 13:00, sky calibrated to 15,000 lx on open ground, sun 95,000 lx. Only the GU10 (IKEA LEDARE, 345 lm, 36°, modelled as a narrow core plus a wide spill; also in the Philips Wyatt bedside lights), PILSKOTT and Paulmann Xana (picture lights, 420 lm per bar) data are real.
 

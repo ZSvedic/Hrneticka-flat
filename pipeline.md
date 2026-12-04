@@ -1,0 +1,140 @@
+# How the files fit together
+
+**Version:** v1 (2026-12-04)
+
+What is made by hand, what a script makes from what, and what is never committed. Click a box to open the file on GitHub. Update this diagram when a script or a generated file is added, removed or renamed (`AGENTS.md`).
+
+```mermaid
+flowchart LR
+  classDef hand fill:#dbeafe,stroke:#2563eb,color:#111
+  classDef gen fill:#dcfce7,stroke:#16a34a,color:#111
+  classDef script fill:#fef9c3,stroke:#ca8a04,color:#111
+  classDef ignored fill:#f3f4f6,stroke:#9ca3af,stroke-dasharray:4 3,color:#555
+
+  subgraph S1["1 · Evidence"]
+    bld["01-building<br/>architect documents"]:::hand
+    photos["02-as-built/photos<br/>site photos"]:::hand
+    asb["as-built.md<br/>measured distances"]:::hand
+  end
+  subgraph S2["2 · Wishes"]
+    design["03-design/design.md<br/>wishes + decisions"]:::hand
+  end
+  subgraph S3["3 · Model = all positions"]
+    sh3d[("Hrneticka.sh3d<br/>edited in Sweet Home 3D")]:::hand
+    sync[["sync_model.sh<br/>commit hook"]]:::script
+    unz("Hrneticka/<br/>unzipped copy"):::gen
+    plansvg[["plan_svg.py"]]:::script
+    plan("Hrneticka-plan.png"):::gen
+  end
+  subgraph S4["4 · Works (05-works)"]
+    lp["light-points.md"]:::hand
+    sh["smart-home.md"]:::hand
+    epts["electrician-points.md<br/>Croatian text per point"]:::hand
+    elpy[["electrician.py"]]:::script
+    boxes[["boxes.py<br/>box front views"]]:::script
+    el("Hrneticka-elektricar<br/>.md + .pdf"):::gen
+    briefmd["smart-home-brief.md<br/>switch list part generated"]:::hand
+    brpy[["brief.py"]]:::script
+    brief("smart-home-brief<br/>.pdf + plan .png"):::gen
+  end
+  subgraph S5["5 · Shopping (06-shopping)"]
+    lamps["lamps.md<br/>one row per light code"]:::hand
+    lpy[["lamps.py<br/>counts + checks"]]:::script
+    shop["shopping-list.md<br/>lamp counts part generated"]:::hand
+  end
+  subgraph LEG["Legend"]
+    direction TB
+    k1["hand-made"]:::hand
+    k2[["script"]]:::script
+    k3("generated: never edit"):::gen
+    k4("git-ignored, Mac only"):::ignored
+  end
+  subgraph S6["6 · Renders (only on request)"]
+    rv[["render_version.sh<br/>runs the chain"]]:::script
+    exp[["ExportObj.java"]]:::script
+    obj("OBJ export"):::ignored
+    ml[["make_lights.py"]]:::script
+    lj("lights.json"):::ignored
+    gj["groups.json<br/>lamp lumens, views"]:::hand
+    cams["cams.txt<br/>cameras"]:::hand
+    rr[["rerender.py<br/>deletes changed views"]]:::script
+    bl[["s15_blender.py<br/>Blender, ~32 min"]]:::script
+    raw("render/ raw renders"):::ignored
+    mix[["mix.py"]]:::script
+    out("08-renders<br/>lux map · lux table · mixer data<br/>render-state.json = stamp per view"):::gen
+    mixer["09-mixer/light-mixer.html<br/>the light mixer"]:::hand
+  end
+
+  photos --> asb
+  bld -. by hand .-> sh3d
+  asb -. by hand .-> sh3d
+  design -. by hand .-> sh3d
+  design -. by hand .-> lp
+  sh3d --> sync --> unz
+  sh3d --> plansvg --> plan
+  lp -. by hand .-> sh
+  sh3d --> elpy
+  epts --> elpy --> el
+  sh3d --> boxes --> el
+  sh3d --> brpy
+  briefmd --> brpy --> brief
+  brpy -. rewrites switch list .-> briefmd
+  boxes --> brief
+  lp -. by hand .-> lamps
+  sh -. by hand .-> shop
+  lamps --> lpy --> shop
+  unz --> lpy
+  gj -. checked by .-> lpy
+  shop ~~~ LEG
+  sh3d --> rv --> exp --> obj --> bl
+  rv --> ml --> lj --> bl
+  gj --> bl
+  cams --> bl
+  rv --> rr --> bl
+  bl --> raw --> mix --> out
+  out --> mixer
+
+  click bld href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/01-building/README.md" _blank
+  click photos href "https://github.com/ZSvedic/Hrneticka-flat/tree/main/02-as-built/photos" _blank
+  click asb href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/02-as-built/as-built.md" _blank
+  click design href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/03-design/design.md" _blank
+  click sh3d href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/README.md" _blank
+  click sync href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/sync_model.sh" _blank
+  click unz href "https://github.com/ZSvedic/Hrneticka-flat/tree/main/04-model/Hrneticka" _blank
+  click plansvg href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/plan_svg.py" _blank
+  click plan href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/Hrneticka-plan.png" _blank
+  click lp href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/light-points.md" _blank
+  click sh href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home.md" _blank
+  click epts href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/electrician-points.md" _blank
+  click elpy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/electrician.py" _blank
+  click boxes href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/boxes.py" _blank
+  click el href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/Hrneticka-elektricar.pdf" _blank
+  click briefmd href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home-brief.md" _blank
+  click brpy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/brief.py" _blank
+  click brief href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home-brief.pdf" _blank
+  click lamps href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/lamps.md" _blank
+  click lpy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/lamps.py" _blank
+  click shop href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/shopping-list.md" _blank
+  click rv href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/07-blender/render_version.sh" _blank
+  click exp href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/ExportObj.java" _blank
+  click ml href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/07-blender/make_lights.py" _blank
+  click gj href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/07-blender/groups.json" _blank
+  click cams href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/07-blender/cams.txt" _blank
+  click rr href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/07-blender/rerender.py" _blank
+  click bl href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/07-blender/s15_blender.py" _blank
+  click mix href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/07-blender/mix.py" _blank
+  click out href "https://github.com/ZSvedic/Hrneticka-flat/tree/main/08-renders" _blank
+  click mixer href "https://zsvedic.github.io/Hrneticka-flat/09-mixer/light-mixer.html" _blank
+```
+
+## Folders: made by hand or generated
+| Folder | Status |
+|---|---|
+| `01-building`, `02-as-built`, `03-design` | All hand-made |
+| `04-model` | `Hrneticka.sh3d` and the scripts by hand; `Hrneticka/` and `Hrneticka-plan.png` generated |
+| `05-works` | Generated: `Hrneticka-elektricar.md/.pdf`, `smart-home-brief.pdf/-plan.png`, the switch list inside `smart-home-brief.md`. The rest by hand |
+| `06-shopping` | By hand, except the lamp counts inside `shopping-list.md` |
+| `07-blender` | All hand-made (scripts, `groups.json`, `cams.txt`) |
+| `08-renders` | All generated (except README and journal) |
+| `09-mixer` | Hand-made web page |
+| `render/` | Git-ignored working files on the Mac |

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-12-04 12:00
+# One-time file, converts the model (.sh3d) and 05-works/electrician-points.md into the Croatian electrician files: outlet list and schematic PDF, last modified by Opus 5.5 on 2026-12-04 14:40
 """Files for the electrician, in Croatian: the outlet list (Markdown + printable HTML for a PDF) and a schematic (plan with every
 new outlet and a proposed cable route, plus one elevation per wall with new points).
 Every point is an item CODE (AGENTS.md). Its position comes from the model, never from here: a new outlet or box is an invisible
-marker "<code>: outlet" (group "ELECTRICIAN"), an existing box is the as-built item "<code> – as built: …". This file only says
-what to do at each code: Croatian text, wall material, feeding socket, control, status, note.
+marker "<code>: outlet" (group "ELECTRICIAN"), an existing box is the as-built item "<code> – as built: …". What to do at each code
+(Croatian text, wall material, feeding socket, control, status, note) is in 05-works/electrician-points.md.
 Distances along the wall are measured to the nearest room corner or opening edge, computed from the model.
 Usage (repo root): <venv>/bin/python 05-works/electrician.py 04-model/Hrneticka.sh3d <version number, e.g. 27>
 The version and date go inside the files ("v27 (2026-12-02)"), never in the file names.
@@ -79,96 +79,28 @@ def reference(room, side, pos):
         cands += [(abs(pos - o[3]), 'od ruba ' + o[4]) if pos > o[3] else (abs(o[2] - pos), 'od ruba ' + o[4])]
     d, t = min(cands); return round(d), t
 
-# ---- existing sockets that feed the new lights (Zel 2026-11-29: no new cables from the board, no cutting of the concrete
-# ceiling; every new wall light is fed from the nearest socket circuit). Circuits from the electrical project (Mapa III p. 56
-# numbers at each point, board +RS2 on p. 62). Check each with a tester. Positions: the as-built items in the model.
-CIRC = {  # socket code: (circuit, Croatian description)
-    'masbed-socket-1': ('F17', 'utičnica uz krevet (sjever), istočni zid'), 'masbed-socket-2': ('F17', 'utičnica uz krevet (jug), istočni zid'),
-    'masbed-socket-4': ('F17', 'dvostruka utičnica iza ormara, zapadni zid'), 'masbed-socket-3': ('F17', 'utičnica uz vrata, južni zid glavne spavaće sobe'),
-    'living-socket-1': ('F15', 'utičnica uz vrata hodnika, južni zid'), 'living-socket-4': ('F15', 'utičnica iza TV elementa, sjeverni zid'),
-    'living-socket-6': ('F15', 'utičnica ispod prekidača, istočni zid'), 'living-socket-7': ('F14', 'utičnica iznad radne ploče, zapadni zid kuhinje'),
-    'kid-socket-2': ('F16', 'utičnica, sjeverni zid dječje sobe'), 'kid-socket-1': ('F16', 'utičnica uz vrata, zapadni zid dječje sobe'),
-    'kid-socket-3': ('F16', 'dvostruka utičnica ispod stola, istočni zid dječje sobe'),
-    'guest-socket-3': ('F16', 'utičnica, zapadni zid gostinjske sobe (sjeverni kraj)'), 'guest-socket-1': ('F16', 'dvostruka utičnica ispod stola, istočni zid gostinjske sobe'),
-    'guest-socket-2': ('F16', 'utičnica uz vrata gostinjske sobe (zapadno od vrata)'), 'tech-socket-1': ('F18', 'utičnica perilice/sušilice, sjeverni zid tehničke prostorije (zapadna)'), 'tech-socket-2': ('F18', 'utičnica perilice/sušilice, sjeverni zid tehničke prostorije'),
-    'hall-socket-1': ('F17', 'nova dvostruka utičnica hodnika (iz masbed-socket-3)'),
-    'masbath-socket-1': ('krug provjeriti', 'utičnica za sušilo za kosu, istočni zid glavne kupaonice'), 'guesbath-socket-1': ('krug provjeriti', 'utičnica za sušilo za kosu, istočni zid kupaonice za goste')}
+# ---- the data: 05-works/electrician-points.md (Zel 2026-12-04: data out of the code). Three Markdown tables, in order:
+# Points, Feeding sockets, 24 V sources. Every row in the file's own order.
+def tables(path):
+    """{section heading: [row cells, ...]} for every '## ' section with a table; stops on a row with the wrong number of cells."""
+    out, sec, n = {}, None, None
+    for i, l in enumerate(open(path, encoding='utf-8').read().splitlines(), 1):
+        if l.startswith('## '): sec, n = l[3:].strip(), None; continue
+        if not l.startswith('|') or sec is None: continue
+        cells = [c.strip() for c in l.strip().strip('|').split('|')]
+        if n is None: n = len(cells); out[sec] = []; continue       # header row
+        if set(''.join(cells)) <= set('-: '): continue               # separator row
+        if len(cells) != n: sys.exit(f'{path} line {i}: {len(cells)} cells, the table has {n} (a "|" in the text?)')
+        out[sec].append(cells)
+    return out
+DATA = tables(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'electrician-points.md'))
+CIRC = {k: (c, d) for k, c, d in DATA['Feeding sockets']}   # socket code: (circuit, Croatian description)
 SOCK = {k: POS[k] + v for k, v in CIRC.items()}   # code: (x, y, height, circuit, description)
-# 24 V sources for the picture lights (Zel 2026-12-01): a flush box with the power supply and a Shelly Plus RGBW PM, or the TV shelf
-V24 = {'living-picture-light-2 (kutija 24 V)': 'kutija uz living-socket-6', 'living-picture-light-3 (kutija 24 V)': 'kutija uz living-socket-1',
-       'hall-picture-light-1 (kutija 24 V)': 'kutija uz hall-socket-1', 'living-led-strip-1': 'napajanje i Shelly iza TV police'}
+V24 = dict(DATA['24 V sources'])
 FEED = dict(SOCK, **{k: POS[k] + ('24 V', v) for k, v in V24.items()})
-
-# ---- the points ---------------------------------------------------------------------------------------------------------------
-# code, old label (v25 and earlier), room part (for the wall references), type, wall (GK/AB/?), feed (socket code or circuit text),
-# control, status (ok/wait/exist), note. Control: "otvorena točka N" = item N in OPEN-DECISIONS.md (same numbers in 05-works/smart-home.md).
-U = 'NOVA mala podžbukna kutija (okrugla Ø60, okvir 2M) s USB-C utičnicom VIMAR Neve Up 09292.C (5 V 1,5 A, 1 modul) + slijepi modul 09041; odmah iznad kutije senzor prisutnosti Shelly Presence Gen4 na kratkom kabelu USB-C'  # presence point (Zel 2026-12-03)
-C = 'senzor prisutnosti (Wi-Fi/Matter), bez tipki'
-ABOVE = 'ravno iznad kutije {s}, napajanje iz nje (faza i nula iz istog kruga kao modul u njoj); kabel {k}'
-SRC_POINTS = [
-    ('masbed-wall-light-1', '1', 'masbed', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'masbed-socket-4', 'modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu', 'ok', 'sjeverno od vrata glavne kupaonice; kabel u šupljini GK zida, iznad vrata glavne kupaonice, od utičnice iza ormara'),
-    ('masbed-wall-light-2', '2', 'masbed', 'izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: okomita šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje)', 'GK', 'masbed-socket-1', 'modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku; tipkalo masbed-button-1', 'ok', 'sjeverna strana kreveta, ravno iznad utičnice'),
-    ('masbed-wall-light-3', '3', 'masbed', 'izvod za zidnu svjetiljku (uz krevet, Philips Wyatt: okomita šipka 24 cm, 2 × GU10, jedna glava gore, jedna dolje)', 'GK', 'masbed-socket-2', 'modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku; tipkalo masbed-button-2', 'ok', 'južna strana kreveta, ravno iznad utičnice'),
-    ('masbed-led-strip-1', '20', 'masbed', 'napajanje LED trake i mjesto za driver (traka 160 cm na vrhu ormara, iza ruba)', '?', 'masbed-socket-4', 'pametni LED driver (Wi-Fi/Matter)', 'ok', 'iznad ormara (vrh ormara 236); izvod skriven iza ruba'),
-    ('living-picture-light-1', '5', 'living', 'izvod 24 V za svjetiljku za sliku Paulmann Xana 35 (nosač oko 25 cm), iznad slike bicikla', 'AB', 'living-led-strip-1', 'Shelly Plus RGBW PM iza TV police (izlaz 3)', 'wait', 'kabel 24 V od mjesta za napajanje iza TV police (living-led-strip-1); trasa na licu mjesta (smije kroz kutiju rolete, kabel pričvrstiti dalje od rolete); visina ovisi o stvarnoj veličini slike'),
-    ('living-led-strip-1', '7a', 'living', 'mjesto za napajanje 24 V 60 W i Shelly Plus RGBW PM iza ruba TV police: LED traka, LED točke living-shelf-light-1 i -2 ispod police, kabel 24 V do living-picture-light-1', 'AB', 'living-socket-4', 'Shelly Plus RGBW PM (izlaz 1 traka, 2 LED točke, 3 living-picture-light-1)', 'ok', 'točna visina prema polici (vrh police 189); izvod skriven iza ruba police'),
-    ('living-picture-light-2', '8', 'living', 'izvod 24 V za 2 svjetiljke za sliku Paulmann Xana jedna do druge (70 cm, nosači oko 25 cm)', 'AB', 'living-picture-light-2 (kutija 24 V)', 'Shelly Plus RGBW PM u kutiji 24 V', 'wait', 'slika još nije odabrana; od izvoda tanki kanal na zidu do oba nosača (±18 cm)'),
-    ('living-picture-light-2 (kutija 24 V)', '–', 'living', 'podžbukna kutija s bijelim poklopcem oko 16×10×7 cm: napajanje 24 V 20 W (Mean Well LPV-20-24) + Shelly Plus RGBW PM', 'AB', 'living-socket-6', 'Shelly Plus RGBW PM (Wi-Fi)', 'wait', 'desno (južno) od utičnice, ista visina; iz kutije kabel 24 V (2 × 1,5 mm²) do living-picture-light-2'),
-    ('living-picture-light-3', '9', 'living', 'izvod 24 V za 2 svjetiljke za sliku Paulmann Xana jedna do druge (70 cm); kratki kanal na zidu od izvoda do oba nosača', 'GK', 'living-picture-light-3 (kutija 24 V)', 'Shelly Plus RGBW PM u kutiji 24 V', 'wait', 'izvod u gips-kartonu, 17 cm zapadno od spoja s betonom (istočni nosač je na betonu, zato kanal); visina ovisi o stvarnoj veličini slike'),
-    ('living-picture-light-3 (kutija 24 V)', '–', 'living', 'podžbukna kutija s bijelim poklopcem oko 16×10×7 cm: napajanje 24 V 20 W (Mean Well LPV-20-24) + Shelly Plus RGBW PM', 'GK', 'living-socket-1', 'Shelly Plus RGBW PM (Wi-Fi)', 'wait', 'istočno od utičnice (prema slici), ista visina; kabel 24 V kroz šupljinu GK zida do living-picture-light-3'),
-    ('living-led-strip-2', 'K', 'living', 'napajanje LED letvi ispod gornjih kuhinjskih elemenata i mjesto za driver', 'GK', 'living-socket-7', 'pametni LED driver', 'ok', 'unutar gornjeg elementa (dno elementa 150), ravno iznad utičnice'),
-    ('living-switch-1', 'DA', 'living', 'tipke gore/dolje (Shelly Wall Switch 2): dnevni boravak + hodnik; modul Shelly i4 Gen4; kutiju povećati', 'GK', 'F1 rasvjeta', 'grupa dnevni boravak/hodnik (izlazi premošteni, stalni napon; otvorena točka 6)', 'ok', 'postojeća kutija uz vrata hodnika (VIMAR Neve Up, 4 modula) je premala za modul: zamijeniti većom kutijom za gips-karton; plava žica vidljiva (IMG_2540), nulvodič provjeriti ispitivačem'),
-    ('living-display-1', '–', 'living', 'NOVA kutija u zidu za zaslon Shelly Wall Display X2i (178 mm širok, 87 mm visok, dubina s napajanjem 36 mm)', 'GK', 'living-socket-1', 'Shelly Wall Display X2i (Wi-Fi), faza i nula', 'wait', 'istočno od stupca portafon / termostat / prekidač / utičnica; kutija za prekidač, vrstu provjeriti u uputama uređaja prije bušenja; 230 V iz utičnice living-socket-1 ispod, kroz šupljinu GK zida (mimo kutije 24 V)'),
-    ('living-socket-1', '–', 'living', 'zamjena: jednostruka utičnica → dvostruka (2 univerzalne utičnice, VIMAR Neve Up, kutija 4 modula)', 'GK', 'F15 utičnice dnevnog boravka', 'bez prekidača (noćno svjetlo IKEA MÖRKRÄDD sa senzorom svjetla)', 'ok', 'postojeća utičnica ispod portafona (IMG_2537); proširiti kutiju u gips-kartonu; ista utičnica napaja i kutiju 24 V za living-picture-light-3'),
-    ('hall-switch-2', 'MS', 'niche', 'DVA prekidača: "sve ugasi" (Shelly Wall Switch 1) + tipke gore/dolje grupe dnevni boravak/hodnik (Shelly Wall Switch 2); modul Shelly i4 Gen4', '?', 'F2 rasvjeta', 'tipka šalje "sve ugasi" u Home Assistant; krug premostiti (otvorena točka 7)', 'exist', 'postojeća kutija uz ulazna vrata, strana kvake (izmjenični prekidač hodnika; ispod nje je utičnica hall-socket-2); mora primiti dva prekidača'),
-    ('hall-switch-3', '–', 'hall', 'tipke gore/dolje kupaonice za goste + tipka ventilatora (Shelly Wall Switch 4, četvrta tipka slobodna); moduli Shelly 2PM Gen4 (strop + ogledalo) i Shelly 1PM Mini Gen4 (ventilator, ovdje ili uz ventilator)', '?', 'F3 rasvjeta kupaonica (provjeriti)', 'grupa kupaonice za goste; ventilator; modul uključuje obične svjetiljke', 'exist', 'postojeći prekidač izvan kupaonice za goste, ispod razdjelnika; 2 tipke: svjetlo i ventilator (Zel 2026-12-02); provjeriti dolazi li izvod ogledala kao zaseban vod'),
-    ('hall-switch-1', 'HB', 'hall', 'tipke gore/dolje grupe dnevni boravak/hodnik (Shelly Wall Switch 2) + Shelly Dimmer Gen3 za spotove (drugo mjesto izmjeničnog prekidača)', '?', 'F2 rasvjeta', 'stropni spotovi hodnika i hodnika prema sobama', 'exist', 'postojeća kutija istočno od vrata glavne spavaće sobe'),
-    ('hall-picture-light-1', '18', 'hall', 'izvod 24 V za svjetiljku za sliku Paulmann Xana 35 (nosač oko 25 cm)', 'GK', 'hall-picture-light-1 (kutija 24 V)', 'Shelly Plus RGBW PM u kutiji 24 V', 'wait', 'slika još nije odabrana; kabel 24 V kroz šupljinu GK zida; iza zida je instalacijsko okno'),
-    ('hall-picture-light-1 (kutija 24 V)', '–', 'hall', 'podžbukna kutija s bijelim poklopcem oko 16×10×7 cm: napajanje 24 V 20 W (Mean Well LPV-20-24) + Shelly Plus RGBW PM', 'GK', 'hall-socket-1', 'Shelly Plus RGBW PM (Wi-Fi)', 'wait', 'zapadno od nove utičnice hall-socket-1 (prema slici), ista visina'),
-    ('hall-socket-1', '–', 'hall', 'nova dvostruka utičnica (2 univerzalne utičnice, VIMAR Neve Up) za noćno svjetlo', 'GK', 'masbed-socket-3', 'bez prekidača (noćno svjetlo IKEA MÖRKRÄDD sa senzorom svjetla)', 'ok', 'jedina druga utičnica hodnika je uz ulazna vrata (hall-socket-2); sjeverni zid na T-spoju, nasuprot hodnika prema sobama, ispod slike; kabel kroz šupljinu GK zida (IMG_2538) od utičnice u glavnoj spavaćoj sobi; iza zida je instalacijsko okno; napaja i kutiju 24 V za hall-picture-light-1'),
-    ('hall-led-strip-1', '19', 'niche', 'napajanje LED trake (140 cm) i driver u gornjem ormariću', '?', 'masbed-socket-4', 'pametni LED driver', 'ok', 'unutar gornjeg ormarića (190 – strop); utičnica u glavnoj spavaćoj sobi iza ormara – trasu provjeriti na licu mjesta'),
-    ('corridor-led-strip-1', '11', 'cniche', 'napajanje LED profila (5 × 58 cm) i mjesto za driver 24 V', '?', 'guest-socket-2', 'pametni LED driver', 'ok', 'na vrhu niše, iznad gornje police; od utičnice u gostinjskoj sobi uz vrata, kroz zid na kraju hodnika (61 cm)'),
-    ('tech-wall-light-1', '10', 'tech', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'GK', 'kid-socket-2', 'modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu; vlastite tipke tech-switch-1', 'ok', 'utičnica dječje sobe je s druge strane GK zida'),
-    ('tech-switch-1', 'S10', 'tech', 'tipke gore/dolje tehničke prostorije (Shelly Wall Switch 2) + Shelly Dimmer Gen3 za spotove', '?', 'F1 rasvjeta', 'stropna svjetla tehničke prostorije', 'exist', 'umjesto postojećeg prekidača'),
-    ('tech-hub-1', 'HUB', 'tech', 'utičnica + mrežna utičnica RJ45 za Home Assistant Green (kabel CAT6 od HD ormara u hodniku)', 'GK', 'tech-socket-1', '–', 'wait', 'prijedlog: iznad police nad strojevima; Zel potvrđuje točno mjesto i krug (F18 je krug perilice)'),
-    ('tech-cable-end-1', 'T', 'tech', 'napajanje svjetla u ormaru (uključuje se otvaranjem vrata)', 'GK', 'tech-socket-2', 'senzor vrata u svjetiljci', 'wait', 'točno mjesto prema stolaru; krug F18 je krug perilice (malo opterećenje, dopušteno)'),
-    ('kid-wall-light-1', '15', 'kid', 'izvod za zidnu svjetiljku (za čitanje, zasjenjena)', '?', 'kid-socket-1', 'modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu', 'ok', 'iznad uzglavlja; kabel vodoravno u zoni 15–45 cm iznad poda od utičnice uz vrata'),
-    ('kid-wall-light-2', '16', 'kid', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'AB', 'kid-socket-3', 'modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu', 'ok', 'lijevo (sjeverno) od stola, iznad prekidača rolete'),
-    ('kid-wall-light-3', '17', 'kid', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', 'AB', 'kid-socket-3', 'modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu', 'ok', 'desno (južno) od stola; ravno iznad dvostruke utičnice'),
-    ('kid-led-strip-1', '21', 'kid', 'napajanje LED trake i mjesto za driver (traka 150 cm na vrhu ormara, iza ruba)', 'GK', 'kid-socket-2', 'pametni LED driver', 'ok', 'iznad ormara (vrh ormara 236)'),
-    ('kid-switch-1', 'DC', 'kid', 'tipke gore/dolje (Shelly Wall Switch 2) + modul Shelly i4 Gen4 (dječja soba)', '?', 'F2 rasvjeta', 'stropna svjetla dječje sobe (otvorena točka 6)', 'exist', 'postojeća kutija uz vrata'),
-    ('guest-wall-light-1', '12', 'guest', 'izvod za zidnu svjetiljku (za čitanje, zasjenjena)', 'AB', 'guest-socket-3', 'modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu', 'ok', 'iznad kauča, točno nasuprot svjetiljke guest-wall-light-2'),
-    ('guest-wall-light-2', '13', 'guestE', 'izvod za zidnu svjetiljku (gore/dolje, 2× GU10)', '?', 'guest-socket-1', 'modul za prigušivanje (Shelly Dimmer Gen3) uz svjetiljku ili utičnicu', 'ok', 'na sredini između otvorenog krila vrata i stola'),
-    ('guest-switch-2', 'DD', 'guestd', 'tipke gore/dolje (Shelly Wall Switch 2) + modul Shelly i4 Gen4 (gostinjska soba)', '?', 'F2 rasvjeta', 'stropno svjetlo gostinjske sobe (otvorena točka 6)', 'exist', 'postojeća kutija uz vrata'),
-    ('masbed-button-1', 'TB1', 'masbed', 'PAR tipki gore/dolje uz krevet (VIMAR 09066, 1 modul; žice do modula svjetiljke masbed-wall-light-2)', 'GK', '–', 'oba ulaza modula svoje svjetiljke (Shelly Dimmer Gen3): dolje 1× svoja svjetiljka, 2× cijela soba', 'exist', 'u postojećoj kutiji masbed-socket-1 (3 modula): umjesto postojeće tipke, Schuko ostaje'),
-    ('masbed-button-2', 'TB2', 'masbed', 'PAR tipki gore/dolje uz krevet (VIMAR 09066, 1 modul; žice do modula svjetiljke masbed-wall-light-3)', 'GK', '–', 'oba ulaza modula svoje svjetiljke (Shelly Dimmer Gen3): dolje 1× svoja svjetiljka, 2× cijela soba', 'exist', 'u postojećoj kutiji masbed-socket-2 (oko 2 modula): Schuko zamijeniti uskom utičnicom VIMAR 09203 (P17/11, 1 modul)'),
-    ('masbed-switch-2', 'DB', 'masbed', 'tipke gore/dolje (Shelly Wall Switch 2) + modul Shelly i4 Gen4 (glavna spavaća soba)', '?', 'F2 rasvjeta', 'stropno svjetlo glavne spavaće sobe (otvorena točka 6)', 'exist', 'postojeća kutija uz vrata'),
-    ('masbed-switch-3', 'KU1', 'masbed', 'tipke gore/dolje glavne kupaonice + tipka ventilatora (Shelly Wall Switch 4, četvrta tipka slobodna); moduli Shelly 2PM Gen4 (strop + ogledala) i Shelly 1PM Mini Gen4 (ventilator, ovdje ili uz ventilator)', 'GK', 'F3 rasvjeta kupaonica', 'grupa glavne kupaonice; ventilator; modul uključuje obične svjetiljke', 'exist', 'postojeći prekidač južno od vrata glavne kupaonice; 2 tipke: svjetlo i ventilator (Zel 2026-12-02); provjeriti dolazi li izvod ogledala kao zaseban vod'),
-    ('masbath-mirror-light-1', 'M1', 'masbath', 'postojeći izvod za ogledalo sa svjetlom – bez radova', 'GK', 'F3 rasvjeta kupaonica', 'preko masbed-switch-3', 'exist', 'zapadno ogledalo 70×70 ga pokriva; driver iza ogledala'),
-    ('masbath-mirror-light-2', 'M1b', 'masbath', 'izvod za istočno ogledalo 70×70 (svjetlosni rub)', 'GK', 'F3 rasvjeta kupaonica', 'preko masbed-switch-3', 'wait', 'kabel od masbath-mirror-light-1 – kroz pločice ili drukčije (otvorena točka 14)'),
-    ('guesbath-mirror-light-1', 'M2', 'guesbath', 'postojeći izvod za ogledalo sa svjetlosnim rubom (bijeli okrugli poklopac iznad umivaonika, IMG_2477) – provjeriti da je izvod za ogledalo', '?', 'F3 rasvjeta kupaonica', 'preko hall-switch-3', 'exist', 'ogledalo 70×70 ga pokriva; driver iza ogledala'),
-    ('living-switch-3', 'R1', 'living', 'tipke rolete (Shelly Wall Switch 2) + Shelly 2PM Gen4 po motoru (bez novih motora)', '?', 'F1 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
-    ('living-switch-4', 'R2', 'living', 'tipke rolete (Shelly Wall Switch 2) + Shelly 2PM Gen4 po motoru (bez novih motora)', '?', 'F1 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
-    ('living-switch-2', 'R3', 'living', '2 para tipki roleta, istočna i zapadna zasebno (Shelly Wall Switch 4) + par tipki terase (Shelly Wall Switch 2); 2 × Shelly 2PM Gen4 (jedan po motoru) + Shelly i4 Gen4', '?', 'F1 rasvjeta', '2 rolete terasnih vrata, svaka zasebno (gore/dolje/stop); grupa terasa', 'exist', 'postojeći prekidač: 2 rolete, 2 prekidača (Zel 2026-12-02); dvije tipke 70×70 i tri modula: ako ne stanu u kutiju, javiti'),
-    ('masbed-switch-1', 'R4', 'masbed', 'tipke rolete + 2. par tipki za balkon (2 × Shelly Wall Switch 2) + Shelly 2PM Gen4 po motoru + Shelly i4 Gen4; svjetiljka balkona: Shelly 1PM Mini Gen4 ovdje ako joj dovod prolazi kroz kutiju', '?', 'F2 rasvjeta', 'roleta (gore/dolje/stop); grupa balkon (balcony-wall-light-1)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
-    ('kid-switch-2', 'R5', 'kid', 'tipke rolete + tipke terase (Shelly Wall Switch 4) + Shelly 2PM Gen4 (motor) + Shelly i4 Gen4 (tipke terase)', '?', 'F2 rasvjeta (roleta); svjetlo terase F1 (el. projekt) – provjeriti', 'roleta (gore/dolje/stop); grupa terasa', 'exist', 'postojeće dvije uske tipke: roleta gore/dolje i svjetlo terase (Zel 2026-12-02); u kutiji mogu biti dva kruga: ne spajati nule, fazu i nulu modula uzeti iz istog kruga'),
-    ('kid-switch-3', 'R6', 'kid', 'tipke rolete (Shelly Wall Switch 2) + Shelly 2PM Gen4 po motoru (bez novih motora)', '?', 'F2 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač rolete prema el. projektu; provjeriti na licu mjesta'),
-    ('guest-switch-1', 'R7', 'guest', 'tipke rolete (Shelly Wall Switch 2) + Shelly 2PM Gen4 po motoru (bez novih motora)', '?', 'F2 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač zapadno od prozora (IMG_2460, Zel 2026-12-02)'),
-    ('tech-switch-2', '–', 'tech', 'tipke rolete (Shelly Wall Switch 2) + Shelly 2PM Gen4 (bez novih motora)', 'GK', 'F2 rasvjeta', 'roleta (gore/dolje/stop)', 'exist', 'postojeći prekidač uz vrata terase (IMG_2031, Zel 2026-12-02); položaj s fotografije ±15 cm'),
-    # presence sensors (Zel 2026-12-03): a USB-C box at 200 (bathrooms: at the socket's height), fed from the box straight below
-    ('living-presence-1', '–', 'living', U + ', na klinu 45° okrenut prema kauču', 'GK', 'kutija living-switch-1', C, 'ok', ABOVE.format(s='living-switch-1 (stupac portafon / termostat / prekidač)', k='kroz šupljinu GK zida, mimo termostata i kutije zaslona')),
-    ('hall-presence-1', '–', 'hall', U + ', gleda niz hodnik prema sobama', 'GK', 'hall-socket-1', C, 'ok', 'oko 30 cm istočno od nove utičnice hall-socket-1, istočno od slike; kabel kroz šupljinu GK zida od te utičnice'),
-    ('masbed-presence-1', '–', 'masbed', U, '?', 'kutija masbed-switch-2', C, 'ok', ABOVE.format(s='masbed-switch-2', k='pokraj termostata (termostat je ravno iznad prekidača), ne kroz njegovu kutiju')),
-    ('masbath-presence-1', '–', 'masbath', U + ' (na visini utičnice)', '?', 'masbath-socket-1', C, 'ok', 'sjeverno od utičnice za sušilo, ista visina (južno je termostat); ako kutija utičnice ima slobodan modul, USB-C ide u nju (bez nove kutije); što manje rezanja pločica'),
-    ('guesbath-presence-1', '–', 'guesbath', U + ' (na visini utičnice)', '?', 'guesbath-socket-1', C, 'ok', 'sjeverno od utičnice za sušilo, ista visina, oko 10 cm od ruba ogledala (ne iza ogledala); ako kutija utičnice ima slobodan modul, USB-C ide u nju'),
-    ('tech-presence-1', '–', 'tech', U, 'GK', 'kutija tech-switch-1', C, 'ok', ABOVE.format(s='tech-switch-1', k='kroz šupljinu GK zida')),
-    ('kid-presence-1', '–', 'kid', U, '?', 'kutija kid-switch-1', C, 'ok', ABOVE.format(s='kid-switch-1', k='pokraj termostata (termostat je ravno iznad prekidača), ne kroz njegovu kutiju')),
-    ('guest-presence-1', '–', 'guestd', U, '?', 'kutija guest-switch-2', C, 'ok', ABOVE.format(s='guest-switch-2', k='pokraj termostata (termostat je ravno iznad prekidača), ne kroz njegovu kutiju')),
-]
-# Shelly frame per box (Zel 2026-12-03: the builder fits plates after the 2nd painting; Shelly fronts need Shelly frames)
-FRAME2 = {'living-switch-2', 'hall-switch-2', 'masbed-switch-1'}
-SRC_POINTS = [(c, o, r, t + ('; Shelly okvir za 2 tipke' if c in FRAME2 else '; Shelly okvir za 1 tipku' if re.search(r'-switch-', c) else '; maska VIMAR od izvođača (isti broj modula)' if '-button-' in c else ''), *rest)
-              for c, o, r, t, *rest in SRC_POINTS]
+# code, old label, room part, type, wall (GK/AB/?), feed, control, status (ok/wait/exist), note; the frame column adds its words to the type
+FRAME = {'2': '; Shelly okvir za 2 tipke', '1': '; Shelly okvir za 1 tipku', 'VIMAR': '; maska VIMAR od izvođača (isti broj modula)', '–': ''}
+SRC_POINTS = [(c, o, r, t + FRAME[fr], mat, fd, ctl, st, note) for c, o, r, t, mat, fd, ctl, st, fr, note in DATA['Points']]
 def side_of(room, x, y):
     _, x0, y0, x1, y1 = ROOMS[room]
     return min((abs(y - y0), 'N'), (abs(y - y1), 'S'), (abs(x - x0), 'W'), (abs(x - x1), 'E'))[1]

@@ -443,33 +443,6 @@
    170
   ]
  ],
- "sheets": [
-  [
-   "1 Ambient, 100 %",
-   {
-    "ambient": 100
-   }
-  ],
-  [
-   "1 Ambient dimmed to 30 %",
-   {
-    "ambient": 30
-   }
-  ],
-  [
-   "2 Ambient + ceiling lights",
-   {
-    "ambient": 100,
-    "ceiling": 100
-   }
-  ],
-  [
-   "3 Day: 15 May, 13:00",
-   {
-    "day": 100
-   }
-  ]
- ],
  "presets": [
   {
    "id": "1",

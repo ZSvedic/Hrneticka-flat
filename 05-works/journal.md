@@ -147,3 +147,9 @@ History moved from `smart-home.md` (2026-11-29):
 - `electrician.py`: 8 presence rows (feeds: the switch box below, hall-socket-1, the two bathroom sockets, added to `CIRC` with "krug provjeriti"), frame text on every switch row, 2 new rules (plates, presence boxes), box pages; the plan's code list now says how many points it leaves out. Electrician **v43**: 57 points, 11 wait, 22 pages.
 - `brief.py`: 8 presence places on the plan and in the list (29 places), box pages. Brief **v41**; smart-home **v41** (sections 1, 2, 3, 4 with a Frame column and a presence table, 5, 6); light-points v37 (Gen3).
 - Next: Zel sends the corrections (draft reply in `private/`, never published) and brief v41; measure the boxes on site.
+
+## 2026-12-04: electrician data out of the code (Zel)
+- What: the per-point data moved from `electrician.py` into the new `electrician-points.md`: three Markdown tables (Points 57 rows, Feeding sockets 19, 24 V sources 4), UTF-8, one row per line. The shared texts (presence box `U`, `C`, `ABOVE`) are written out in full in each row; the frame rule (`FRAME2` and the switch/button test) became a column **frame** (1, 2, VIMAR, –). `electrician.py` lost about 90 lines of data and got a small table reader that stops with the line number if a row has the wrong number of cells.
+- Why: Zel: data out of the code, simpler to read and edit by hand, clean diffs in git.
+- Check: regenerated v43; `Hrneticka-elektricar.md` byte-identical, the PDF the same 22 pages, same text and pixel-identical page images. So no new version; the PDF was restored from git (only its timestamp differed). `brief.py` and `boxes.py` don't import `electrician.py`, so they are unchanged.
+- Next: the lead changes step 6 of the light checklist in `AGENTS.md` to point at `electrician-points.md`.

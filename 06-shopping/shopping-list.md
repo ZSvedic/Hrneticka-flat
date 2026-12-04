@@ -1,13 +1,13 @@
 # Hrnetička shopping list: lights, switches, smart home
 
-**Version:** v40 (2026-12-04)
+**Version:** v41 (2026-12-04)
 
 **How to read the tables:**
 - **Item** links to the maker's product page, and so does the picture.
 - **Shop** links to the product at a shop in Zagreb or Croatia, or one that ships to Croatia.
 - Prices are from the shop pages on 2026-11-29; **Shelly prices from the Shelly EU store on 2026-12-03, VAT included** (Zel). "est." = not seen on the shop's own page.
 - **[n]** = waits for open point n (`OPEN-DECISIONS.md`, same numbers in `05-works/smart-home.md`).
-- Quantities come from `05-works/smart-home.md` (section 6) and `05-works/light-points.md`.
+- Quantities come from `05-works/smart-home.md` (section 6); lamps and bulbs from `lamps.md` (one row per light code; `lamps.py` writes the counts in section 4 and checks the Qty cells).
 - Codes (`kid-wall-light-2` …) are the light and point codes of the model; see `05-works/light-points.md`.
 
 **Shops:**
@@ -77,14 +77,35 @@
 ## 4 Bulbs
 | Picture | Item | Qty | € each | € | Shop | Note |
 |---|---|---|---|---|---|---|
-| | [IKEA SOLHETTA GU10 345 lm, dimmable](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/): 2.5 W, 2700 K, plain (not smart). LEDARE (the renders' bulb) is not on IKEA Croatia | 31 = 18 wall lights + 13 ceiling spots (see "GU10 count" below) | 2.49 | 77 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/) | open point 12 B (Zel, 2026-11-30); 31 also covers item 4 B; the price was seen on the IKEA page 2026-11-30 |
+| | [IKEA SOLHETTA GU10 345 lm, dimmable](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/): 2.5 W, 2700 K, plain (not smart). LEDARE (the renders' bulb) is not on IKEA Croatia | 31 = 18 wall lights + 13 ceiling spots (see the lamp counts below) | 2.49 | 77 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/) | open point 12 B (Zel, 2026-11-30); 31 also covers item 4 B; the price was seen on the IKEA page 2026-11-30 |
 | <a href="https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/"><img src="https://www.ikea.com/hr/hr/images/products/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela__1452572_pe991091_s5.jpg" width="90" alt="IKEA KAJPLATS E27"></a> | [IKEA KAJPLATS E27, 1,055 lm, opal](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | 7: living-ceiling-light-1–3, masbed-ceiling-light-1, kid-ceiling-light-1–2, guest-ceiling-light-1 | 8.99 | 63 | [IKEA Zagreb](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | the ceiling fittings themselves are not chosen yet |
 | | | | | **140** | | |
 
-**GU10 count** (counted in the model, 2026-11-30):
-- Ambient wall lights, 9: five up/down (masbed-wall-light-1, tech-wall-light-1, guest-wall-light-2, kid-wall-light-2, -3) take 2 bulbs each = 10; the two bedside Philips Wyatt (masbed-wall-light-2, -3) take 2 each = 4; the other two reading lights (guest-wall-light-1, kid-wall-light-1) take 2 each as modelled (up/down) = 4, or 1 each with the Explore Long of section 5 = 2.
-- Ceiling spots, 13: hall-spot-1–5, corridor-spot-1–2, tech-spot-1–6.
-- Total: **29** with the Explore Long (`OPEN-DECISIONS.md` item 4 A, as listed), **31** with NYMÅNE up/down there (item 4 B).
+**Lamp and bulb counts** (written by `lamps.py` from `lamps.md`, one row per light code; don't edit between the markers, edit `lamps.md` and run the script):
+<!-- lamp-counts -->
+| Product | Qty | For |
+|---|---|---|
+| IKEA BARLAST ceiling light | 2 | masbath-ceiling-light-1, guesbath-ceiling-light-1 |
+| IKEA MITTLED LED spot | 2 | living-shelf-light-1, -2 |
+| IKEA NYMÅNE up/down, hardwired, anthracite | 3 | masbed-wall-light-1, tech-wall-light-1, guest-wall-light-2 |
+| IKEA NYMÅNE up/down, hardwired, white | 2 | kid-wall-light-2, -3 |
+| Nordlux Explore Long, black | 1 | guest-wall-light-1 |
+| Nordlux Explore Long, white | 1 | kid-wall-light-1 |
+| One Light COB strip 7843E/EW | 1 strip (bought by the roll) | living-led-strip-2 |
+| One Light COB strip 7844/EW | 5 strips (bought by the roll) | living-led-strip-1, hall-led-strip-1, corridor-led-strip-1, masbed-led-strip-1, kid-led-strip-1 |
+| Paulmann Xana 95575 | 6 | living-picture-light-1, -2, -3, hall-picture-light-1 |
+| Philips Wyatt | 2 | masbed-wall-light-2, -3 |
+| REA LED mirror 70×70 TOP | 3 | masbath-mirror-light-1, -2, guesbath-mirror-light-1 |
+| IKEA KAJPLATS E27 | 7 bulbs | living-ceiling-light-1, -2, -3, masbed-ceiling-light-1, kid-ceiling-light-1, -2, guest-ceiling-light-1 |
+| IKEA SOLHETTA GU10 | 29 bulbs | hall-spot-1, -2, -3, -4, -5, corridor-spot-1, -2, masbed-wall-light-1, -2, -3, tech-spot-1, -2, -3, -4, -5, -6, tech-wall-light-1, kid-wall-light-1, -2, -3, guest-wall-light-1, -2 |
+| **GU10 bulbs in all** | **29** | |
+
+Bulbs not known yet: terrace-wall-light-1, -2, balcony-wall-light-1.
+
+Not bought here: (not chosen) ceiling fitting: living-ceiling-light-1, -2, -3, masbed-ceiling-light-1, kid-ceiling-light-1, -2, guest-ceiling-light-1; (owned) IKEA PILSKOTT LED pendant 97: living-pendant-1; (owned) IKEA PILSKOTT LED floor lamp 112: living-floor-lamp-2; (model only): living-table-lamp-2, guest-table-lamp-1; (as built): hall-spot-1, -2, -3, -4, -5, corridor-spot-1, -2, tech-spot-1, -2, -3, -4, -5, -6; (installed) facade lamp, type unknown: terrace-wall-light-1, -2; (installed) outdoor wall lantern: balcony-wall-light-1.
+<!-- /lamp-counts -->
+
+GU10: the table counts the Explore Long at guest-wall-light-1 and kid-wall-light-1 with 1 bulb each (`OPEN-DECISIONS.md` item 4 A, as listed); NYMÅNE up/down there (item 4 B) takes 2 each, 2 more.
 
 ## 5 Wall lights
 | Picture | Item | Qty | € each | € | Shop | For |

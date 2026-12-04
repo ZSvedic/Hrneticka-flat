@@ -15,7 +15,6 @@
 | `ExportObj.java` | Headless OBJ export (used by `07-blender`) |
 | `models/` | Own 3D models: quarter-round seat, beanbag, vessel basin (`make_basin.py`) |
 | `run_render_mac.sh`, `nano_banana.py` | SH3D previews and mood images; never for lighting decisions |
-| `migrate_codes.py` | One-time script of 2026-11-30 (codes and room names); kept for the record |
 | `jars/` | Sweet Home 3D jars (git-ignored; copy from a Sweet Home 3D 7 installation) |
 | `journal.md` | Work log |
 

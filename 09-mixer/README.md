@@ -1,17 +1,15 @@
 # 09-mixer: the web app
 
-The light mixer and the site index (GitHub Pages: https://zsvedic.github.io/Hrneticka-flat/).
+The light mixer (GitHub Pages: https://zsvedic.github.io/Hrneticka-flat/09-mixer/light-mixer.html).
 
 | File | What |
 |---|---|
-| `light-mixer.html` | **The app**: plain HTML + JS. It loads its pictures from `../08-renders/mixer-data-<tag>.js` (the one `<script src>` line that `07-blender/mix.py` rewrites). Edit it directly: no build step, no re-mix |
-| `make_site.py` | Writes `../index.html` from `07-blender/groups.json`, `08-renders` and the model plan `04-model/Hrneticka-plan.png`: `python3 09-mixer/make_site.py v25` (the render set's tag) |
+| `light-mixer.html` | **The app**: plain HTML + JS. It loads its pictures from `../08-renders/mixer-data.js` (fixed name; `07-blender/mix.py` rewrites the data, never the page). Edit it directly: no build step, no re-mix |
 | `journal.md` | Work log of this module |
 
 ## Fixed URLs (Zel)
-- The mixer is always `09-mixer/light-mixer.html`; its title shows the render set's tag.
+- The mixer is always `09-mixer/light-mixer.html`; its title shows the last render set (e.g. v28), and each picture shows in its bottom-right corner the stamp of that view: the set and time it was last rendered.
 - The old address `Renders/blender-lighting/light-mixer.html` (sent to people before 2026-11-29) is a tiny page that forwards here and keeps `#view=`. Keep it.
-- Branch mixers (from `mix.py` with a tag like `v25-test`): `light-mixer-<tag>.html`.
 
 ## Layout (Zel, render set v25)
 - One sticky top bar: a view dropdown with ‹ ›, one dropdown per light group (100/75/50/25/off; ambient starts at 100, the others off), exposure.

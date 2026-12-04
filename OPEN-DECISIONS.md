@@ -2,14 +2,14 @@
 
 The one list of what waits for Zel. Each line points to the file with the details and options. Updated at the end of every session: add new items, and remove settled ones (the decision goes into that module's file and journal).
 
-**Version:** v43 (2026-12-04)
+**Version:** v44 (2026-12-04)
 
 ## Design
 | # | Decision | Options | Details |
 |---|---|---|---|
 | 1 | **living-pendant-1 vs the dining table.** The real ceiling outlet (measured, `02-as-built/as-built.md`) is not over the model's table centre but over its north edge | A1 move the outlet to the pendant in a painted surface channel · A2 chase the ceiling (breaks the no-ceiling-cut rule) · C move the table to the outlet (less room to the kitchen worktop) | `05-works/light-points.md` living-pendant-1; `02-as-built/as-built.md` |
 | 3 | **Paintings** for living-picture-light-2 and hall-picture-light-1 are not chosen yet (sizes assumed 150×70 and 90×140); also confirm the real size of the bicycle (72×91) and Canadair (210×60) pictures. Their light points and 24 V boxes wait | – | `05-works/light-points.md` |
-| 4 | **Shielded up/down reading lights** guest-wall-light-1, kid-wall-light-1: no such fixture in Croatian shops yet (the Master bedroom pair is decided: Philips Wyatt, 2026-12-01) | A Explore Long, down only · B NYMÅNE up/down (no shielding) | `06-shopping/shopping-list.md` section 5 |
+| 4 | **Shielded up/down reading lights** guest-wall-light-1, kid-wall-light-1: no such fixture in Croatian shops yet (the Master bedroom pair is decided: Philips Wyatt, 2026-12-01) | A Explore Long, down only · B NYMÅNE up/down (no shielding). GU10 count follows: A = 29 bulbs, the shopping list still buys 31 (spare for B); `06-shopping/lamps.py` warns until this is decided | `06-shopping/shopping-list.md` section 5; `06-shopping/lamps.md` |
 | 19 | **Terrace and Balcony floor** | A wood decking · B tiles 60×60 · C artificial grass | `03-design/design.md` Terrace |
 | 20 | **Terrace shade:** pergola or sails; mounting on the building likely needs co-owner approval | A pergola · B sails | `03-design/design.md` Terrace |
 

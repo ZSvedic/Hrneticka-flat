@@ -1,45 +1,33 @@
-# Hrnetička flat: lighting study
+# Hrnetička flat
 
-Where should the wall lights go before the electrician drills? This project renders each lighting plan for a flat in Hrnetička street, Zagreb, with real light units and compares them room by room.
+Everything about fitting out a flat in Hrnetička street, Zagreb: the 3D model, the lighting study, the files for the electrician, the smart home, the shopping list and photos of the flat today.
 
-**See it in the browser: https://zsvedic.github.io/Hrneticka-flat/**
+## Start here
+- **Plan:** [04-model/Hrneticka-plan.png](04-model/Hrneticka-plan.png)
+- **Light mixer** (the lighting study in the browser, also on a phone): [open the mixer](https://zsvedic.github.io/Hrneticka-flat/09-mixer/light-mixer.html)
+- **Electrician** (Croatian): [05-works/Hrneticka-elektricar.pdf](05-works/Hrneticka-elektricar.pdf)
+- **Smart-home brief** (for the consultants): [05-works/smart-home-brief.pdf](05-works/smart-home-brief.pdf)
+- **Shopping list:** [06-shopping/shopping-list.md](06-shopping/shopping-list.md)
+- **Open decisions:** [OPEN-DECISIONS.md](OPEN-DECISIONS.md)
+- **Photos of the flat today:** [02-as-built/photos](https://github.com/ZSvedic/Hrneticka-flat/tree/main/02-as-built/photos)
+- **How the files fit together** (diagram: what is made by hand, what is generated from what): [pipeline.md](https://github.com/ZSvedic/Hrneticka-flat/blob/main/pipeline.md)
 
-The page has the comparison sheets, the lux table and an interactive light mixer with three light groups (ambient, ceiling, day) in every view. It works on a phone too.
-
-![Living room from the sofa corner in the four scenes](08-renders/compare-v28_19-living-from-sofa-corner.jpg)
-
-## What is in here
-
-The repo is split into modules by project phase (2026-11-29). Each folder has its own README and journal.
+## Folders
+Each folder has its own README and journal.
 
 | Folder | What |
 |---|---|
-| `01-building/` | What the architect and engineer documents say, and where the flat as built differs (the documents themselves are private) |
-| `02-as-built/` | The flat today: confirmed facts and the existing switches, sockets and outlets |
-| `03-design/` | The owner's wishes and the design decisions |
-| `04-model/` | The Sweet Home 3D model `Hrneticka.sh3d` (open with Sweet Home 3D 7; read-only unzipped copy in `Hrneticka/`), its plan `Hrneticka-plan.png` and the scripts that build it |
-| `05-works/` | Planned installation work: light points, smart-home decisions, and the files for the electrician in Croatian (`Hrneticka-elektricar.md` and `.pdf`) |
-| `06-shopping/` | Shopping list for fixtures, switches and smart-home devices |
-| `07-blender/` | The Blender pipeline: lamp data, cameras, scene builder, incremental renders |
-| `08-renders/` | Current results (render set v28): 20 comparison sheets, lux maps, lux table, the light mixer's data |
-| `09-mixer/` | The light mixer (`light-mixer.html`) and the site index generator |
-| `AGENTS.md`, `journal-archive.md` | Working rules and the work journal up to 2026-11-29; the project was built with Claude |
+| [01-building](01-building/README.md) | What the architect and engineer documents say, and where the flat differs (the documents themselves are private) |
+| [02-as-built](02-as-built/README.md) | The flat today: measured facts, existing switches and sockets, site photos |
+| [03-design](03-design/README.md) | The owner's wishes and the decisions, room by room |
+| [04-model](04-model/README.md) | The Sweet Home 3D model `Hrneticka.sh3d`: the only place that holds positions and sizes; its plan |
+| [05-works](05-works/README.md) | Light points, smart home, the electrician's files |
+| [06-shopping](06-shopping/README.md) | Shopping list: lamps, switches, smart-home devices |
+| [07-blender](07-blender/README.md) | Lighting renders: the model in Blender with real light units |
+| [08-renders](08-renders/README.md) | Render results: lux map, lux table, the light mixer's pictures |
+| [09-mixer](09-mixer/README.md) | The light mixer web page |
 
-## How it works
+## Lighting study, in short
+The model is rendered in Blender with each lamp's real lumens, beam and colour. The light mixer adds the light groups (ambient, ceiling, day) together, so any mix can be seen in every view. Lux values are for comparing options; all pictures use one fixed camera exposure. Each view shows when it was last rendered.
 
-1. The flat is modelled in Sweet Home 3D. That model is the only source of truth: walls, furniture and every lamp position live there.
-2. `04-model/ExportObj.java` exports the model, and `07-blender/make_lights.py` reads the lamps from it. Every lamp and electrical point has a code such as `kid-wall-light-2` (room, what, number).
-3. `07-blender/s15_blender.py` rebuilds a Blender scene from scratch, gives each lamp its lumens, colour temperature and beam angle, adds sun and sky for the day scene, and renders each light group with Cycles. `07-blender/rerender.py` re-renders only the views a model change affects.
-4. `07-blender/mix.py` turns the renders into comparison sheets, lux maps and the light mixer's data; `09-mixer/make_site.py` writes the landing page.
-
-Nothing in Blender is edited by hand, so a change in the model is one rebuild away from new pictures.
-
-## Reading the results
-
-- Lux values are measured in the render on floors and furniture tops. The light units were checked against a test scene with a known answer.
-- Lamp strengths are assumptions except where a real product was chosen, so treat the numbers as a comparison between presets.
-- All pictures use one fixed camera exposure. Your eye adapts, so a real room looks somewhat brighter than a dim picture suggests.
-
-## Running it yourself
-
-The scripts expect Sweet Home 3D's own `.jar` files in `04-model/jars/`. They are not included here; copy them from a Sweet Home 3D 7 installation. Rendering needs Blender 5 and was run on an Apple M4, at about 30 seconds per view and light group (64 samples).
+Working rules for the AI agents that keep this repo: [AGENTS.md](AGENTS.md). The project is built with Claude.
