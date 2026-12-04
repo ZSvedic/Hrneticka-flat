@@ -10,7 +10,7 @@ The building as designed. Site photos (`02-as-built`) beat these; these beat old
 | `Areas-flat.png` | Room areas |
 | `Mapa-1-floors-section.png` | Section through the floors |
 | `Garages-basement.pdf` | Basement garages |
-| `journal.md` | Work log of this module |
+| [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, facts checked once |
 | `private-building-docs` → `../private/building-docs/` (git-ignored) | Top-floor plan, Mapa 1 extract (technical description, layers, site plan, sections, façades), Mapa III extract (p. 1 = orig. p. 22 technical text, p. 2 = p. 56 plan, pp. 3–4 = pp. 61–62 boards, p. 5 = p. 74 legend), layer screenshots, building permit p. 1. Untrimmed originals: Drive `Building-docs/` |
 
 ## Room names

@@ -15,7 +15,7 @@ Blender (Cycles) is the tool for judging light. Zel found SH3D renders (old engi
 | `scripts/render_version.sh` | One command: export, lights, inputs, `scripts/rerender.py`, Blender in the background. No tags: the new set's number = the last one in `08-renders/render-state.gen.json` + 1 |
 | `scripts/mix.py`, `scripts/tm.py` | Sums group renders into `08-renders`: `luxmaps.gen.png`, `lux-table.gen.md`, `mixer-data.gen.js` (fixed names), and the per-view stamps in `render-state.gen.json` (3 s, no Blender) |
 | `scripts/calib.py` | Unit check of the lux values against a scene with a known answer |
-| `journal.md` | Work log of this module |
+| [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, facts checked once |
 
 ## A render (only on request)
 1. `07-blender/scripts/render_version.sh [64] [--full|--keep-day]` from the repo root (64 samples is the default). `VIEWS=<view,view>` in front re-renders only those views and leaves every other raw render as it is, stale or not (the next set then needs `--full`). `FG=1` waits for Blender instead of running it in the background (`caffeinate -i`). Wait for `S15 done` in `render/blender/out/run.log` (task notification, no polling).

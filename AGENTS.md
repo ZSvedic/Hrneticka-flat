@@ -2,7 +2,9 @@
 
 **Start of a session:** read this file, then [`OPEN-DECISIONS.md`](OPEN-DECISIONS.md) (what waits for Zel), then the `README.md` and the end of `journal.md` of the module you will work in.
 
-**End of a session:** update `OPEN-DECISIONS.md` (add new items, remove settled ones) and add an entry to the `journal.md` of every module you changed (newest at the bottom: date, what, why, what's next). `journal-archive.md` is the history up to 2026-11-29: read it only for background.
+**End of a session:** update `OPEN-DECISIONS.md` (add new items, remove settled ones) and the `journal.md` of every module you changed.
+
+**A journal is short.** It keeps only what matters later, in four parts: *Decisions in force, and why* · *Looked at and not chosen* · *Facts checked once* · *Log* (newest at the bottom: date, what, why, what's next). A decision replaces its old line. No version bumps, no renamed files, no counts, no steps of work: git keeps those. The long journals up to 2026-12-04 and the old `journal-archive.md`: [this commit](https://github.com/ZSvedic/Hrneticka-flat/tree/0201de214093178b192e7265b8f4a7e5dc9faecf).
 
 ## Goals of this repo
 The readers are Zel, his brother, the electrician and the painter. Each has about 10 seconds: they follow links, they do not read.
@@ -18,7 +20,7 @@ The readers are Zel, his brother, the electrician and the painter. Each has abou
 ## The one rule: positions live only in the model
 `04-model/Hrneticka.sh3d` holds every position and size. Markdown says **what** and **why**, by room name and item code, never where in cm. Scripts read positions from the model by code. Exception: `02-as-built/README.md` keeps the distances measured from Zel's photos (evidence; the model copies them).
 
-A decision is written once, in its current state, in the file that owns it. Reasons and history go in the module's `journal.md`.
+A decision is written once, in its current state, in the file that owns it. The reason goes in the module's `journal.md`; git keeps the history.
 
 ## Rooms (canonical names, everywhere)
 | Name | Code | Architect's name |

@@ -1,26 +1,35 @@
+# 07-blender: journal
 
+Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/0201de214093178b192e7265b8f4a7e5dc9faecf/07-blender/journal.md).
 
-## 2026-12-04: render set v28 (full, Zel asked)
-- What: `render_version.sh v27 v28 64 --full`, 63 renders, 13:36–14:06 (30 min). First a 16-sample test of three views (tag `vtest`, files deleted) to check the new fronts render. Why: the model now has visible finished fronts (group FINISHED FRONTS: Shelly fronts and frames, VIMAR plates, USB-C plates, 8 presence sensors, the display, 24 V covers) instead of the bare black carriers; the set also catches up on everything v27 skipped (living-floor-lamp-1 and living-table-lamp-1 removed, Wyatt bars upright, mirror edges).
-- Flux: ambient 18,662 lm (v26: 19,762; the two removed lamps), ceiling 20,058 lm.
-- Next: Zel looks at v28; the v26 and v27 files in `08-renders` go after his OK.
+## Decisions in force, and why
+- **Light group and lamp type come from [`05-works/lights.md`](../05-works/lights.md)**, column "Render" (2026-12-04); `scripts/make_lights.py` has no rules table any more. Why: one home per fact; a new light gets its render group in the same row as its product. A new lamp type still needs its data in `groups.json`.
+- **Fixed file names, no set number in any name** (Zel, 2026-12-04: keep it simple). The set number is only a stamp per view. `scripts/rerender.py` deletes the stale raw renders; before, files were linked between numbered sets.
+- **Lamp data as bought** (Zel, 2026-12-04): the Hall and Corridor spots are `gu10` (345 lm, 2700 K), not an assumed spot (400 lm, 3000 K); the kitchen bar is 790 lm per metre. Set 28 was rendered before this: the next set shows it in the Hall, Corridor, kitchen, Kid room and Guest room views.
+- **Blender for light** (Zel, 2026-11-18). Why: Sweet Home 3D's two renderers have no light units and draw round glows; Blender gives lux. The model stays the only source.
+- **One render per light group and view, then sums** (2026-11-19). Why: light adds up, so any mix or dim level needs no new render.
+- **Three light groups, not 14** (Zel, 2026-11-26). Why: half the renders per set.
+- **One fixed day exposure** (2026-11-28). Why: computed per set, day pictures differed between sets. Tested factors: 1.5 burnt out, 0.7 natural, 0.4 grey.
 
-## 2026-12-04: simpler render chain (Zel: KISS)
-- What: no version tags in file names any more. Raw renders on the Mac have fixed names (`render/blender/out/<group>/<view>.npy`, `lumens.json`, `state.json`, `run.log`, `s15.blend`; inputs `render/blender/in/last-rendered.sh3d`, `Home.xml`, `obj/`). `render_version.sh [samples] [--full|--keep-day]` takes no tags: the new set's number = `08-renders/render-state.json` version + 1. `rerender.py` compares the model with `last-rendered.sh3d` and **deletes** the stale raw renders (no more hard links between tags); `s15_blender.py` renders the missing ones (it now also replaces the `_lux.npy` file instead of writing into it, so an old hard-linked copy is never overwritten). `VIEWS=…` still works (only those views are deleted and rendered). `mix.py` takes no arguments, writes fixed names (`luxmaps.png`, `lux-table.md`, `mixer-data.js`), no longer makes the comparison sheets, never rewrites the mixer page, and keeps per-view stamps (`v28 (2026-12-04 14:05)` = set and time of the view's newest raw file) in `08-renders/render-state.json`. `"sheets"` removed from `groups.json` (only the sheets used it).
-- Migration: the v28 raw renders were hard-linked to the fixed names (66 files), `lumens-v28.json` → `lumens.json`, `state-v28.json` → `state.json` (+ `"version": 28`), `Hrneticka-v28.sh3d` → `last-rendered.sh3d`. The old tagged raw files (`*-v25…v28*`, `vtest`, `obj25…obj28`, `s15-v*.blend`) are left in `render/`; they are no longer used and can be deleted by Zel to free space. Dry run of `rerender.py` against the current model: 0 stale views.
-- Why: Zel, 2026-12-04: KISS; fixed names (git keeps history), no comparison sheets; the version shows as a stamp per view instead.
-- Next: the next render is `07-blender/render_version.sh` (becomes v29), then `mix.py`.
+## Looked at and not chosen
+- **Comparison sheets** between two sets: dropped (Zel, 2026-12-04).
 
-## 2026-12-04: lamp data as bought (Zel: keep the renders for now)
-- `make_lights.py`: hall and corridor spots render as `gu10` (SOLHETTA/LEDARE, 345 lm, 2700 K) instead of the assumed `spot` (400 lm, 3000 K); the shielded reading-light rule and its offset removed (guest-wall-light-1, kid-wall-light-1 are NYMÅNE up/down → `gu10`). `groups.json`: `spot` and `shield` removed; `bar` 45 → 39.5 lm per 5 cm (790 lm/m, the strip bought). No render: the next render (v29) picks this up for the hall, corridor, kitchen, Kid room and Guest room views.
+## Facts checked once
+- **Switch-over to `lights.md`:** `lights.json` was byte for byte the same before and after (534 sources).
+- **Test first:** before a full set with new kinds of objects, render three views at 16 samples, look, then delete them.
+- **Trap:** raw files from before 2026-12-04 are linked copies of each other. So `scripts/s15_blender.py` replaces the `_lux.npy` file; writing into it would also change the old copy.
+- **Units** (`scripts/calib.py`, 2026-11-18): a known lamp at 1 m gives 542 lux in Blender, 544 by formula.
+- **GU10 shape:** core 456 cd over a 47° soft cone plus spill 144 cd over 120° = 345 lm, 600 cd, half strength 18° off axis. A plain 36° cone at 600 cd holds only 184 lm.
+- **Sun** on 15 May, 13:00: bearing 184°, 63° above the horizon. Blender sky: `sun_rotation` 0 = +Y, 90° = +X (tested with a shadow).
+- **Sky strength** is set in each run: a top render of the open Terrace floor must read 15,000 lux (first run: 6,183 lux at strength 1, so 2.43).
+- **Window glass** must let shadow rays through, or no sun gets into the rooms.
+- **Lampshades:** a shade drawn as a closed box swallows the light. Leave it open, or put the source outside the body (2026-11-26).
+- **Cycles "persistent data"** saves little: about 26 s against 28 s per render (2026-11-26).
+- **Room edge 8 cm in `scripts/rerender.py`:** at 20 cm a wall light also counted for the room behind its wall (2026-11-28).
 
-## 2026-12-04: simpler repo, stage 1: moves and renames only (Zel)
-- What: the seven scripts moved to `scripts/`; `groups.json` and `cams.txt` stay on top. Next render: `07-blender/scripts/render_version.sh`. No render run.
-- Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
-- Next: nothing.
+## Log
+New entries go here, newest at the bottom: date, what, why, what's next.
 
-## 2026-12-04: the render rules come from `lights.md` (simpler repo, stage 3)
-- What: `scripts/make_lights.py` no longer has the table `RULES`. It reads the column "Render" of `05-works/lights.md` ("light group, lamp type", for example `wall gu10`; `–` = not rendered). The bathroom ceiling lights say `ceiling bath` there, so the IP44 rule is gone.
-- Why: one home per fact. A new light gets its render group in the same row as its product.
-- Test: `lights.json` from the current model is byte for byte the same as before (534 sources). No render was started.
-- Next: nothing. A new lamp type still needs its data in `groups.json`.
+### 2026-12-04: the repo was simplified
+- The seven scripts moved to `scripts/`; `groups.json` and `cams.txt` stay on top.
+- `scripts/make_lights.py` reads the column "Render" of `05-works/lights.md`.

@@ -1,4 +1,4 @@
-# One-time file, converts the Sweet Home 3D export (OBJ + lights.json) to linear Blender renders per light group, last modified by Opus 5.5 on 2026-12-04 14:50
+# One-time file, converts the Sweet Home 3D export (OBJ + lights.json) to linear Blender renders per light group, last modified by Fable 5.2 on 2026-12-04 18:05
 # S15 lighting scene for Blender (Cycles). Rebuilt from the Sweet Home 3D export every time; never edit the .blend by hand.
 # One render per light group and view (linear, denoised). Light is additive, so mix.py and the HTML mixer build any on/off
 # combination by summing these renders. From v20 there are three groups (groups.json): ambient, ceiling and day. The lamp
@@ -135,7 +135,7 @@ try:
     for d in pr.devices: d.use = (d.type == 'METAL')
     sc.cycles.device = 'GPU'
 except Exception as e: print('S15 GPU setup failed, using CPU:', e)
-sc.render.use_persistent_data = True   # keep the scene and BVH between renders (v21 on: much faster series)
+sc.render.use_persistent_data = True   # keep the scene and BVH between renders (measured 2026-11-26: saves about 2 s of 28 s per render)
 sc.cycles.use_denoising = True; sc.cycles.max_bounces = 8; sc.cycles.diffuse_bounces = 6; sc.cycles.transmission_bounces = 8
 vl = sc.view_layers[0]; vl.use_pass_diffuse_direct = True; vl.use_pass_diffuse_indirect = True
 im = sc.render.image_settings

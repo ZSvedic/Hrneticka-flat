@@ -5,7 +5,7 @@ The light mixer (GitHub Pages: https://zsvedic.github.io/Hrneticka-flat/09-mixer
 | File | What |
 |---|---|
 | `light-mixer.html` | **The app**: plain HTML + JS. It loads its pictures from `../08-renders/mixer-data.gen.js` (fixed name; `07-blender/scripts/mix.py` rewrites the data, never the page). Edit it directly: no build step, no re-mix |
-| `journal.md` | Work log of this module |
+| [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, facts checked once |
 
 ## Fixed URLs (Zel)
 - The mixer is always `09-mixer/light-mixer.html`; its title shows the last render set (e.g. v28), and each picture shows in its bottom-right corner the stamp of that view: the set and time it was last rendered.

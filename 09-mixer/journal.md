@@ -1,14 +1,18 @@
+# 09-mixer: journal
 
+Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/0201de214093178b192e7265b8f4a7e5dc9faecf/09-mixer/journal.md).
 
-## 2026-12-04: mixer on v28
-- `mix.py` pointed `light-mixer.html` at `mixer-data-v28.js`; `make_site.py v28` rebuilt the index. Checked on localhost:8765: the mixer title says v28, it loads mixer-data-v28.js, no console errors.
+## Decisions in force, and why
+- **One page, one fixed data file** (Zel, 2026-12-04: keep it simple): `07-blender/scripts/mix.py` writes only the data, never the page. Why: a new render set needs no change here.
+- **A stamp on every picture:** the set and time that view was last rendered. Why: file names carry no set number.
+- **Must work on a phone** (Zel, 2026-11-28: iPhone 15 Plus, Chrome).
 
-## 2026-12-04: fixed data file, stamps, make_site.py removed (Zel: KISS)
-- What: `light-mixer.html` loads `../08-renders/mixer-data.js` (fixed; `mix.py` no longer rewrites the page, no branch copies `light-mixer-<tag>.html`). Each picture (views, top view, lux map) shows its stamp in the bottom-right corner, e.g. `v28 (2026-12-04 13:44)`: the set and time that view was last rendered. `make_site.py` deleted: the site's landing page is now the root `README.md` (the lead removes `index.html`). Checked with headless Chrome (file://): the bed-wall view and the lux map draw with their stamps, the lux table fills in.
-- Why: Zel, 2026-12-04: KISS, fixed names, no comparison sheets.
-- Next: nothing.
+## Looked at and not chosen
+- **Extra copies of the page** (one per tagged render set): dropped.
+- **A script that built the site's start page:** deleted (2026-12-04). The start page is the root [`README.md`](../README.md).
 
-## 2026-12-04: simpler repo, stage 1: moves and renames only (Zel)
-- What: `light-mixer.html` loads `../08-renders/mixer-data.gen.js`; checked in the browser (22 views, no errors).
-- Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
-- Next: nothing.
+## Log
+New entries go here, newest at the bottom: date, what, why, what's next.
+
+### 2026-12-04: the repo was simplified
+- `light-mixer.html` loads `../08-renders/mixer-data.gen.js`. Checked: 22 views, no errors.
