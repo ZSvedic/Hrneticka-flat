@@ -1,6 +1,6 @@
 # 08-renders: render results
 
-Output only. Everything here is written by `07-blender/scripts/mix.py`; don't edit it by hand. The last render set is **v28** (2026-12-04, full render of the whole model, with the finished fronts and the presence sensors). File names are fixed (Zel, 2026-12-04): a new set overwrites them and git keeps the history. The model `04-model/Hrneticka.sh3d` may be newer than the set; a new set is made only when Zel asks. Raw renders (`.npy`) live in the git-ignored `render/blender/out/`.
+Output only. Everything here is written by `07-blender/scripts/mix.py`; don't edit it by hand. The number and date of the last render set: [`render-state.gen.json`](render-state.gen.json). File names are fixed (Zel, 2026-12-04): a new set overwrites them and git keeps the history. The model `04-model/Hrneticka.sh3d` may be newer than the set; a new set is made only when Zel asks. Raw renders (`.npy`) live in the git-ignored `render/blender/out/`.
 
 | File | What |
 |---|---|

@@ -33,3 +33,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-04: the repo was simplified
 - The seven scripts moved to `scripts/`; `groups.json` and `cams.txt` stay on top.
 - `scripts/make_lights.py` reads the column "Render" of `05-works/lights.md`.
+
+### 2026-12-04: check after the simplification
+- The label of the ambient group in `groups.json` said the Technical room light has its own switch: corrected. `scripts/mix.py` rewrote the mixer data (text only, no render).
+- **The renders are older than the lamp data:** 11 light sources of today's model differ from the last set (the NYMÅNE reading lights, lamp data as bought). A new set only when Zel asks.
+- `scripts/calib.py` is not part of the chain: Zel decides whether it goes.
