@@ -94,3 +94,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-03: room rename (Zel)
 - Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`). Item codes keep type and number (e.g. bedroom-wall-light-2 → masbed-wall-light-2); full old → new table in `05-works/old-codes.md`. Earlier entries in this journal keep the old names.
 - `shopping-list.md` v39: codes and room names; no quantity or price change.
+
+## 2026-12-04: Shelly EU store prices of 2026-12-03, presence sensors, frames (Zel, 2026-12-03)
+- `shopping-list.md` **v40**: Shelly prices from the Shelly EU store (2PM Gen4 29.90, 1PM Mini Gen4 21.90, i4 Gen4 16.90, Plus RGBW PM 30.90, Wall Display X2i 226.90, Wall Switch 1/2/4 8.90). Dimmer Gen4 (39.90) sold out → Dimmer Gen3 29.90 × 12. New: Shelly frames 14 × 1-gang (4.90, out of stock) + 3 × 2-gang (8.90); 8 × Shelly Presence Gen4 69.90; 8 × VIMAR 09292.C 16.16; 8 box sets (est.); 8 C-to-C cables (est.); 1 × 45° adapter 3.98 + shipping; Shelly Flood Gen4 34.90. Plates: the builder fits them after the second painting, so only the Shelly frames and the two double-socket plates are bought.
+- Totals: section 2 944 → 924, 3 348 → 389, 9 118 → 114, 10 627 → 1,147; total about 4,070 → **about 4,600 €**.

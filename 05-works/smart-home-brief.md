@@ -1,13 +1,15 @@
 # Hrnetička flat: smart-home brief
 
-**Version:** v40 (2026-12-03)
+**Version:** v41 (2026-12-04)
 
 ## 1 What Zel wants
 
 - **Few buttons, the same everywhere.** Each room group has an up/down pair by its door. **Up** = the next, brighter scene; **down** = the next, darker scene, and after the first scene, off. Up at the last step does nothing. Hold up = brighter, hold down = darker.
-- **Master switch at the front door:** one button "**all off**" for every light in the flat (mirrors, closet lights, Terrace and Balcony included), the 2 Daikin AC units and the TV (probably Samsung or LG). Next to it: an up/down pair for the living group.
+- **Master switch at the front door:** one button "**all off**" for every light in the flat (mirrors, closet lights, Terrace and Balcony included) and the shutters. Next to it: an up/down pair for the living group.
+- **Later, not in this offer** (Zel, 2026-12-03): joining the 2 Daikin AC units, the TV and the IKEA DIRIGERA to Home Assistant (then "all off" turns them off too).
 - **One wall display** in the Living room (Shelly Wall Display X2i). Everything also works from a phone or its voice assistant.
-- **Shutters:** the switches stay in the same places and become smart, e.g. someone is home (phones + a presence sensor per room) and the sun rises → lower the east shutters. In the Master bedroom, one up/down pair moves all its shutters; the two at the Living-room terrace door (east, west) move separately.
+- **Presence sensors** (Zel, 2026-12-03): 8 × Shelly Presence Gen4, one per indoor room (Hall and Corridor share one). Each sits just above a new small box with a USB-C outlet (VIMAR Neve Up 09292.C, 5 V 1.5 A), fed from the box straight below; at 200 cm, in the bathrooms at the hair-dryer socket's height. **Rule A:** in the Master bedroom, Kid room and Guest room presence never turns a light on; it only turns lights off when the room is empty and moves the shutters (the bed is masked with blind-spot zones).
+- **Shutters:** the switches stay in the same places and become smart, e.g. someone is home (phones + the presence sensors) and the sun rises → lower the east shutters. In the Master bedroom, one up/down pair moves all its shutters; the two at the Living-room terrace door (east, west) move separately.
 - **Bathroom fans** become smart: they turn off X minutes after someone leaves the bathroom.
 
 ## 2 Room groups and their steps
@@ -36,7 +38,7 @@
 
 ![Switch places](smart-home-brief-plan.png)
 
-New boxes: living-display-1 and tech-hub-1 (exact spot to be confirmed). All other places exist; the bed switches go in the existing socket boxes.
+New boxes: living-display-1, tech-hub-1 (exact spot to be confirmed) and the 8 USB-C boxes of the presence sensors. All other places exist; the bed switches go in the existing socket boxes. A front view of every box (fronts, modules, height, distance to the nearest corner or door, and which boxes still need measuring) is at the end of this PDF.
 
 <!-- switch-list -->
 | # | Code | Room | Front and purpose |
@@ -62,11 +64,19 @@ New boxes: living-display-1 and tech-hub-1 (exact spot to be confirmed). All oth
 | 19 | guest-switch-1 | Guest room | Window shutter up/down (west of the window) |
 | 20 | tech-switch-2 | Technical room | Terrace-door shutter up/down (south wall, by the door) |
 | 21 | tech-hub-1 | Technical room | Home Assistant Green with power and network socket (exact spot to be confirmed) |
+| 22 | living-presence-1 | Living room | NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it, on a 45° wedge turned to the sofa; at 200, above the living-switch-1 column |
+| 23 | hall-presence-1 | Hall | NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it, looking down the Corridor (Hall and Corridor share it); at 200, east of hall-socket-1 |
+| 24 | masbed-presence-1 | Master bedroom | NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it; at 200, above masbed-switch-2 |
+| 25 | masbath-presence-1 | Master bathroom | NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it; beside the hair-dryer socket masbath-socket-1, at its height (or in its box) |
+| 26 | guesbath-presence-1 | Guest bathroom | NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it; beside the hair-dryer socket guesbath-socket-1, at its height (or in its box) |
+| 27 | tech-presence-1 | Technical room | NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it; at 200, above tech-switch-1 |
+| 28 | kid-presence-1 | Kid room | NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it; at 200, above kid-switch-1 |
+| 29 | guest-presence-1 | Guest room | NEW USB-C box (VIMAR 09292.C) with a Shelly Presence Gen4 just above it; at 200, above guest-switch-2 |
 <!-- /switch-list -->
 
 ## 4 Lights per room group
 
-**Control:** Dimmer = plain GU10 bulbs on a Shelly Dimmer Gen4 · 24 V = power supply + Shelly Plus RGBW PM · Matter = smart lamp or bulb (the ceiling lamps are not chosen yet) · IKEA = lamps Zel owns (PILSKOTT), on the owned DIRIGERA hub.
+**Control:** Dimmer = plain GU10 bulbs on a Shelly Dimmer Gen3 (the Gen4 is sold out) · 24 V = power supply + Shelly Plus RGBW PM · Matter = smart lamp or bulb (the ceiling lamps are not chosen yet) · IKEA = lamps Zel owns (PILSKOTT), on the owned DIRIGERA hub.
 
 ### Living group
 | Light | What | Control | Steps |
@@ -123,7 +133,7 @@ New boxes: living-display-1 and tech-hub-1 (exact spot to be confirmed). All oth
 
 ## 5 Switches, modules, hub
 
-- **Fronts (Zel's choice):** Shelly Wall Switch 2 (up/down), 4 (four buttons) and 1 (one button); at the bed VIMAR 09066 push-buttons. The boxes are Italian (VIMAR Neve Up, 2–4 modules), about 50–80 mm deep (measured in the Living room).
+- **Fronts (Zel's choice):** Shelly Wall Switch 2 (up/down), 4 (four buttons) and 1 (one button), each with a Shelly frame (1-gang, or 2-gang at living-switch-2, hall-switch-2 and masbed-switch-1); at the bed VIMAR 09066 push-buttons. The boxes are Italian (VIMAR Neve Up, 2–4 modules) or round, about 50–80 mm deep (measured in the Living room). The builder fits plates on all boxes after the second painting (end of December); only the Shelly frames and the two double-socket plates are bought.
 - **Our module per box:** [smart-home.md](smart-home.md) section 4. Every switch box gets a neutral wire.
 - **hall-switch-2** (by the front door) is now one end of a two-way pair with hall-switch-1; which lights it cuts must be checked on site.
 - **Hub:** Home Assistant Green in the Technical room, network cable from the weak-current (HD) box in the Hall.
@@ -139,18 +149,21 @@ New boxes: living-display-1 and tech-hub-1 (exact spot to be confirmed). All oth
 | Shelly Wall Switch 2 | 15 | 9 scene pairs + 6 shutter pairs |
 | Shelly Wall Switch 4 | 4 | living-switch-2 (2 shutters), kid-switch-2 (shutter + Terrace), hall-switch-3 and masbed-switch-3 (up/down + fan, one button spare) |
 | Shelly Wall Switch 1 | 1 | "all off" |
+| Shelly frame for the Wall Switch | 14 × 1-gang + 3 × 2-gang | every Shelly front |
 | VIMAR 09066 (two push-buttons, 1 module) | 2 | bed pairs |
 | Shelly i4 Gen4 | 8 | switches that only send signals |
 | Shelly 2PM Gen4 | 2 + about 13 | bathroom lights; one per shutter motor |
-| Shelly Dimmer Gen4 | 12 | 9 wall lights, 2 spot circuits, Terrace lamps |
+| Shelly Dimmer Gen3 | 12 | 9 wall lights, 2 spot circuits, Terrace lamps (Gen4 sold out) |
 | Shelly Plus RGBW PM (Wi-Fi) | 9 | 24 V lights: 4 for picture lights and the TV shelf, 5 for the other LED strips |
 | Shelly 1PM Mini Gen4 | 5 | 2 fans, Balcony lantern, 2 closet lights |
-| Presence sensors | about 8 | one per indoor room (Hall and Corridor share one); also for the fans |
-| Water leak sensor | 1 | Technical room |
+| Shelly Presence Gen4 + short USB-C cable | 8 | one per indoor room (Hall and Corridor share one); also for the fans |
+| VIMAR Neve Up 09292.C USB-C outlet + small round box, 2M frame, blank, plate | 8 (6 if the bathroom socket boxes have a free module) | power for the presence sensors |
+| 45° wedge for the Living-room sensor | 1 | living-presence-1 |
+| Shelly Flood Gen4 | 1 | water leak sensor, Technical room |
 | Outdoor light sensor | 1 | ambient level follows the daylight |
 
 ## 7 What we ask from you
 
-1. **Offer now:** devices (ours or yours) and the Home Assistant setup, with a price per part.
+1. **Offer now:** devices (ours or yours) and the Home Assistant setup, with a price per part. Not in this offer: the Daikin, TV and DIRIGERA integrations (later).
 2. **Check and update the [shopping list](../06-shopping/shopping-list.md):** you know best what we missed.
 3. **Layout for the electrician:** you make it, Zel's electrician implements it. Our draft, with exact distances and heights: [Hrneticka-elektricar.pdf](Hrneticka-elektricar.pdf) (Croatian).

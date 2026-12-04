@@ -10,8 +10,9 @@ What gets drilled, chased, wired and made smart: new wall-light points, feeds fr
 | `brief.py` | Writes the brief's switch list, plan PNG and PDF: `<venv>/bin/python 05-works/brief.py 04-model/Hrneticka.sh3d` (headless Chrome) |
 | `old-codes.md` | Old labels (1–21, A16, D, M1b, DA, TB1 …) → codes, for printouts v22–v25 |
 | `Hrneticka-elektricar.md` | Outlet list for the electrician, Croatian (readable on GitHub); version and date inside, e.g. "v26 (2026-11-30)" |
-| `Hrneticka-elektricar.pdf` | **The one file for the electrician**: the list, the plan with cable routes from the feeding socket, the wall elevations |
+| `Hrneticka-elektricar.pdf` | **The one file for the electrician**: the list, the plan with cable routes from the feeding socket, the wall elevations, the box front views (`boxes.py`) |
 | `electrician.py` | Writes both: positions from the model, the text per code from its table `SRC_POINTS` (Croatian description, wall material, feeding socket, control, status, note) |
+| `boxes.py` | Front view of every switch, socket, USB-C and display box (width in modules, Shelly fronts 70×70, modules behind, plate or frame, height, distance to the nearest corner or door; red = doesn't fit, orange "?" = box not measured). Positions from the model, box contents from its table `BOX`. Called by `electrician.py` (Croatian pages) and `brief.py` (English pages); alone: `<venv>/bin/python 05-works/boxes.py 04-model/Hrneticka.sh3d hr\|en <out.pdf> "v43 (date)"` |
 | `journal.md` | Work log of this module |
 
 ## Electrician files
