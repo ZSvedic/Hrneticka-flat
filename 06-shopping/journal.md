@@ -3,8 +3,8 @@
 Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/0201de214093178b192e7265b8f4a7e5dc9faecf/06-shopping/journal.md).
 
 ## Decisions in force, and why
-- **Quantities** (Zel, 2026-12-04): counted by `scripts/shopping.py`, never typed. Why: typed in four files, the numbers drifted apart.
-- **Shutter modules** (Zel, 2026-12-04): 11 Shelly 2PM, one per shutter, as counted from the switch boxes. Zel thinks 10 (Master bedroom: 2 shutters, not 3). Count in the flat ([open decision 15](../OPEN-DECISIONS.md#d15)), then correct masbed-switch-1 in [`boxes.md`](../05-works/boxes.md).
+- **Quantities** (Zel, 2026-12-04): counted by `scripts/shopping.py`, not typed (except the last table of [`products.md`](products.md)). Why: typed in four files, the numbers drifted apart.
+- **Shutter modules** (Zel, 2026-12-04): 11 Shelly 2PM, one per shutter, as counted from the switch boxes (the list shows 13: two more switch the bathroom lamps). Zel thinks 10 (Master bedroom: 2 shutters, not 3). Count in the flat ([open decision 15](../OPEN-DECISIONS.md#d15)), then correct masbed-switch-1 in [`boxes.md`](../05-works/boxes.md).
 - **Picture lights** (Zel, 2026-12-01): Paulmann Xana, 24 V, dimmed by a Shelly. Why: the picture lights that ship to Croatia cannot be dimmed; dimmable ones with good colour (CRI 90+) are UK-only or expensive.
 - **Reading lights** guest-wall-light-1, kid-wall-light-1 (Zel, 2026-12-04): IKEA NYMÅNE up/down. Why: no shielded up/down light was found in Croatian shops; the Nordlux Explore Long shines down only.
 - **LED strips** (Claude's proposal, 2026-12-02): Shelly Plus RGBW PM (30.90 €), not Gledopto Zigbee (12.99 €). Why: Zel wants Matter and Wi-Fi first.
@@ -51,3 +51,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Every product is once in [`products.md`](products.md): link, shop, price.
 - `scripts/shopping.py` writes [`shopping-list.gen.md`](shopping-list.gen.md) from the rows of [`lights.md`](../05-works/lights.md) and [`boxes.md`](../05-works/boxes.md).
 - The hand-written shopping list and the lamp table are gone. At the switch-over every quantity equalled the old list (31 GU10 bulbs).
+
+### 2026-12-04: check after the simplification
+- A reviewer counted all rows by hand: every quantity and the total match the tables.
+- "Used in" links now open the parts table of the room page.
+- LED strip 7844/EW: 9.9 m needed, 10 m bought ([open decision 27](../OPEN-DECISIONS.md#d27)).
