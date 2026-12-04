@@ -5,9 +5,9 @@ The building as designed. Site photos (`02-as-built`) beat these; these beat old
 ## Files
 | File | What |
 |---|---|
-| `S15-architect-plan.pdf` / `.png` | Architect plan of the flat, vector, 1:50 |
-| `Electrical Installation Plan S15.png` | Electrical plan of the flat (Mapa III p. 56): every light and socket |
-| `Areas-S15-flat.png` | Room areas |
+| `Architect-plan.pdf` / `.png` | Architect plan of the flat, vector, 1:50 |
+| `Electrical-installation-plan.png` | Electrical plan of the flat (Mapa III p. 56): every light and socket |
+| `Areas-flat.png` | Room areas |
 | `Mapa-1-floors-section.png` | Section through the floors |
 | `Garages-basement.pdf` | Basement garages |
 | `journal.md` | Work log of this module |

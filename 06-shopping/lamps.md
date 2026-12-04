@@ -1,14 +1,14 @@
 # Hrnetička lamp table: one row per light code
 
-**The only place** that says which product each light code is, how many lamps and bulbs it takes, and which render role it has. `lamps.py` reads it, writes the lamp and bulb counts into `shopping-list.md` (between `<!-- lamp-counts -->` markers) and checks it against the model, the render rules and the shopping list.
+**The only place** that says which product each light code is, how many lamps and bulbs it takes, and which render role it has. `scripts/lamps.py` reads it, writes the lamp and bulb counts into `shopping-list.md` (between `<!-- lamp-counts -->` markers) and checks it against the model, the render rules and the shopping list.
 
 **How to edit** (one row per code; positions stay in the model):
 - **Code:** the light code from the model (`kid-wall-light-2`). A new light in the model needs a row here.
 - **Product:** the short name exactly as it starts in the shopping list's Item cell (`IKEA NYMÅNE up/down, hardwired, white`). Write it in brackets when nothing is bought: `(as built)`, `(owned) …`, `(installed) …`, `(not chosen) …`, `(model only)`.
 - **Lamps:** how many of that product the code takes (2 for a picture light with two Xana bars). For LED strips 1 = one strip (bought by the roll; lengths are in the model).
 - **Bulbs per lamp:** `2 × IKEA SOLHETTA GU10`, `1 × IKEA KAJPLATS E27`, `–` (LED built in) or `?` (not known yet).
-- **Role:** the lamp data the renders use for it (`07-blender/groups.json`, chosen by the code in `RULES` of `07-blender/make_lights.py`); `–` if the model has no light source for it.
-- Then run `<venv>/bin/python 06-shopping/lamps.py` (or system `python3`: it needs no libraries) and fix every warning it prints.
+- **Role:** the lamp data the renders use for it (`07-blender/groups.json`, chosen by the code in `RULES` of `07-blender/scripts/make_lights.py`); `–` if the model has no light source for it.
+- Then run `<venv>/bin/python 06-shopping/scripts/lamps.py` (or system `python3`: it needs no libraries) and fix every warning it prints.
 
 | Code | Product | Lamps | Bulbs per lamp | Role |
 |---|---|---|---|---|

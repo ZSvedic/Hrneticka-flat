@@ -1,6 +1,6 @@
 .DS_Store
 __pycache__/
-04-model/jars/
+04-model/scripts/jars/
 *.exr
 *.blend
 *.blend1

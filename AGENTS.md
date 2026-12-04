@@ -7,6 +7,17 @@
 
 **End of a session:** update `OPEN-DECISIONS.md` (add new open items, remove settled ones), and add an entry to the `journal.md` of every module you changed (newest at the bottom: date, what, why, what's next). `journal-archive.md` is the full history up to the 2026-11-29 reorg; read it only when you need the background.
 
+## Goals of this repo
+The readers are Zel, his brother, the electrician and the painter. Each has about 10 seconds of attention: they follow links, they do not read.
+- **Overview → detail → link.** No walls of text. Short sentences, plain words.
+- **One home per fact.** Every other place links to it or is generated from it.
+- **One path to everything in the flat:** flat → room → wall (north, east, south, west) → box or light → parts → shopping list.
+- **Links everywhere:** the repo is read on GitHub.
+- **The name says the kind of file:** `scripts/` = tools only the agent touches; `.gen.` before the extension = generated, never edited by hand; everything else is hand-written.
+- **English only.** After a trade term that a worker reads or hears, add the Croatian term in quotes: `wall chasing ("štemanje")`. Never a second, Croatian version of a document.
+- **Two deliveries from the same data:** pages on GitHub, and one print file (a sheet per wall, cut-outs at real size).
+- **Modules stay numbered by phase.** One agent works in one module.
+
 ## The one rule: positions live only in the model
 `04-model/Hrneticka.sh3d` holds every position and size: walls, rooms, furniture, lamps, switches, sockets, the electrician's outlets. Markdown says **what** and **why**, by room name and item code, never where in cm. Scripts read positions from the model by code. If you need a position, go up: this file → `04-model/`. Exception: `02-as-built/as-built.md` keeps the distances measured from Zel's photos (evidence; the model copies them).
 
@@ -39,10 +50,10 @@ Decisions are written once, in their current state, in the file that owns them. 
 2. **Design:** `03-design/design.md`, if Zel's wish or the decision for the room changes.
 3. **Light point:** `05-works/light-points.md` (what, product, why).
 4. **Smart home:** `05-works/smart-home.md` (feed, control, scenes; device counts in section 6).
-5. **Shopping:** its row in `06-shopping/lamps.md` (product, lamps, bulbs per lamp, render role); run `python3 06-shopping/lamps.py` (writes the lamp counts into `shopping-list.md`) and fix every WARNING (Qty cells and totals in `shopping-list.md`).
+5. **Shopping:** its row in `06-shopping/lamps.md` (product, lamps, bulbs per lamp, render role); run `python3 06-shopping/scripts/lamps.py` (writes the lamp counts into `shopping-list.md`) and fix every WARNING (Qty cells and totals in `shopping-list.md`).
 6. **Electrician:** a new point or new text needs a row in the table "Points" in `05-works/electrician-points.md` (and its feeding socket in the table "Feeding sockets" if new); then regenerate the `.md/.pdf` with the next version.
-7. **Renders (only if Zel asks):** a new code or product needs a line in `RULES` in `07-blender/make_lights.py` and, for a new lamp, its data in `07-blender/groups.json`.
-8. **Commit:** the pre-commit hook rebuilds `04-model/Hrneticka/`; bump the version line of every document you changed.
+7. **Renders (only if Zel asks):** a new code or product needs a line in `RULES` in `07-blender/scripts/make_lights.py` and, for a new lamp, its data in `07-blender/groups.json`.
+8. **Commit:** the pre-commit hook rebuilds `04-model/Home.gen.xml`; bump the version line of every document you changed.
 
 ## Modules (numbered by phase)
 | Folder | What |
@@ -50,7 +61,7 @@ Decisions are written once, in their current state, in the file that owns them. 
 | `01-building/` | Architect and engineer documents: what they say, known errors (files in `private-building-docs`, never public) |
 | `02-as-built/` | The flat today: fixed facts, as-built wall points, site photos |
 | `03-design/` | `design.md`: Zel's wishes and the decisions, one section per room |
-| `04-model/` | The Sweet Home 3D model (source of truth for positions), its unzipped copy, plan |
+| `04-model/` | The Sweet Home 3D model (source of truth for positions), its readable copy `Home.gen.xml`, plan |
 | `05-works/` | Light points, smart home, electrician files (Croatian) |
 | `06-shopping/` | Shopping list |
 | `07-blender/` | Lighting pipeline (renders on request only) |
@@ -66,11 +77,11 @@ Decisions are written once, in their current state, in the file that owns them. 
 
 ## Current state (2026-12-04)
 - **Model** `04-model/Hrneticka.sh3d` (one file; git keeps history). Codes and canonical names since 2026-11-30; four rooms renamed on 2026-12-03 (Zel): Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`); old → new codes in `05-works/old-codes.md`. Render views and files renamed with them.
-- **Render set v28** (2026-12-04, full, Zel asked): the whole current model, now with the finished fronts (Shelly fronts and frames, VIMAR plates, USB-C plates and the 8 presence sensors, the black wall display; group FINISHED FRONTS); 63 renders, 64 samples, 13:36–14:06. Mixer `09-mixer/light-mixer.html` → `08-renders/mixer-data.js`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map. **Fixed names since 2026-12-04 (Zel):** `08-renders/luxmaps.png`, `lux-table.md`, `mixer-data.js`; every view shows a stamp "v28 (2026-12-04 13:37)" = when it was last rendered (`08-renders/render-state.json`); comparison sheets and `index.html` dropped. Next render: `07-blender/render_version.sh [samples] [--full|--keep-day]` (becomes v29), then `<venv>/bin/python 07-blender/mix.py`.
+- **Render set v28** (2026-12-04, full, Zel asked): the whole current model, now with the finished fronts (Shelly fronts and frames, VIMAR plates, USB-C plates and the 8 presence sensors, the black wall display; group FINISHED FRONTS); 63 renders, 64 samples, 13:36–14:06. Mixer `09-mixer/light-mixer.html` → `08-renders/mixer-data.gen.js`: 3 groups (ambient, ceiling, day), 20 views plus top view and lux map. **Fixed names since 2026-12-04 (Zel):** `08-renders/luxmaps.gen.png`, `lux-table.gen.md`, `mixer-data.gen.js`; every view shows a stamp "v28 (2026-12-04 13:37)" = when it was last rendered (`08-renders/render-state.gen.json`); comparison sheets and `index.html` dropped. Next render: `07-blender/scripts/render_version.sh [samples] [--full|--keep-day]` (becomes v29), then `<venv>/bin/python 07-blender/scripts/mix.py`.
 - **Control scheme (Zel, 2026-12-01):** room groups with one up/down pair per door (up = next brighter scene); living group = Living room + Hall + Corridor, 4 steps; other rooms 2; Terrace and Balcony groups; master "all off" + living up/down at hall-switch-2 (by the front door, handle side); hall-switch-3 = Guest bathroom (light + fan); no switches inside the bathrooms; Terrace pairs at living-switch-2 and kid-switch-2 (Zel, 2026-12-02); no bed buttons in the Kid and Guest rooms; Shelly Wall Display X2i (living-display-1); Shelly Wall Switch fronts (beds: VIMAR 09066 push-buttons in the existing boxes); shutters = Shelly 2PM per motor (point 9 decided). `05-works/smart-home.md` v41.
-- **Consultant offer (2026-12-02) and Zel's decisions of 2026-12-03:** corrections requested (draft reply in `private/`, never published). 8 × Shelly Presence Gen4 (`<room>-presence-1`), each above a VIMAR 09292.C USB-C box fed from the box below; Rule A: in the Master bedroom, Kid room and Guest room presence never turns a light on. Shelly frames per box (14 × 1-gang, 3 × 2-gang); the builder fits all other plates after the second painting (end of Dec). Dimmer Gen3 (Gen4 sold out). Leak sensor Shelly Flood Gen4. "All off" = lights + shutters; Daikin, TV and DIRIGERA integration later. `05-works/boxes.py` draws the front view of every box (pages at the end of the electrician PDF and the brief).
+- **Consultant offer (2026-12-02) and Zel's decisions of 2026-12-03:** corrections requested (draft reply in `private/`, never published). 8 × Shelly Presence Gen4 (`<room>-presence-1`), each above a VIMAR 09292.C USB-C box fed from the box below; Rule A: in the Master bedroom, Kid room and Guest room presence never turns a light on. Shelly frames per box (14 × 1-gang, 3 × 2-gang); the builder fits all other plates after the second painting (end of Dec). Dimmer Gen3 (Gen4 sold out). Leak sensor Shelly Flood Gen4. "All off" = lights + shutters; Daikin, TV and DIRIGERA integration later. `05-works/scripts/boxes.py` draws the front view of every box (pages at the end of the electrician PDF and the brief).
 - **Hub and radios (Zel, 2026-12-02):** Home Assistant Green in the Technical room (tech-hub-1); Matter and Wi-Fi first, Zigbee stick only a backup. Consultants: devices, Home Assistant setup, the layout for the electrician, and a check of the shopping list; Zel's electrician: implements it (all wiring and boxes); Zel: lamps and bulbs.
-- **Brief for the smart-home consultants:** `05-works/smart-home-brief.md/.pdf` (English, v41; switch list and plan written by `05-works/brief.py` from the model).
+- **Brief for the smart-home consultants:** `05-works/smart-home-brief.md/.pdf` (English, v41; switch list and plan written by `05-works/scripts/brief.py` from the model).
 - **Electrician:** `05-works/Hrneticka-elektricar.pdf`, v44 (57 points; v44: reading lights guest-wall-light-1, kid-wall-light-1 = NYMÅNE up/down; v43: presence sensors, frames, Gen3, box front views; v42: room rename; v41: site walk of 2026-12-02, switch corrections; v40: Wyatt bar upright; v39: bed switches VIMAR 09066; v38: rules cut to 30 %; v37: shorter intro; v36: switch corrections; v35: fan text; v34: display landscape, hub in the Technical room; v33: living-display-1 box and the new switch texts; v32: a neutral in every switch box; v31: neutral rule, masbed-socket-5 removed). 11 points wait (living-display-1 box type, picture lights and their boxes, tech-cable-end-1, tech-hub-1, masbath-mirror-light-2).
 - **Picture lights:** Paulmann Xana 24 V (Zel, 2026-12-01): power supply + Shelly Plus RGBW PM in a flush box next to the feeding socket; living-picture-light-1 shares the TV shelf's power supply and Shelly.
 - **Smart home:** `05-works/smart-home.md`, open points 6–14 (same numbers as `OPEN-DECISIONS.md`; 5 and 8–12 decided). Boxes are VIMAR Neve Up (Italian, about 50–80 mm deep); fronts become Shelly Wall Switch 1 / 2 / 4 with Shelly frames.
@@ -86,7 +97,7 @@ Decisions are written once, in their current state, in the file that owns them. 
   3. old files, the marketing catalogue and screenshots.
 - If a conflict can't be settled by evidence, list it and ask. Never pick silently.
 - Short answers, metric units, options labelled A/B/C, steps 1/2/3.
-- **No version numbers in file names** for the model, plan and electrician files: one file each, git keeps history. Render outputs too (`08-renders/luxmaps.png`, `lux-table.md`, `mixer-data.js`): the set number is only a stamp per view.
+- **No version numbers in file names** for the model, plan and electrician files: one file each, git keeps history. Render outputs too (`08-renders/luxmaps.gen.png`, `lux-table.gen.md`, `mixer-data.gen.js`): the set number is only a stamp per view.
 - **Versions inside the files** (Zel, 2026-11-30): the documents (plan PNG title, electrician .md/.pdf, `design.md`, `light-points.md`, `smart-home.md`, `shopping-list.md`, `as-built.md`, `OPEN-DECISIONS.md`) carry a line `**Version:** v26 (2026-11-30)` at the top. Each file counts on its own: +1 and today's date when its content changes. All started at v26 on 2026-11-30 (after the v25 render and electrician set).
 - **Naming (2026-11-28):** no "S15" in file names, page titles or the repo name. Internal code names (`S15Tool.java`, `s15_blender.py`) stay.
 - **Commit and push by default** when a task is finished (Zel, 2026-11-28).
@@ -94,7 +105,7 @@ Decisions are written once, in their current state, in the file that owns them. 
 ## Environment
 - Everything runs on the Mac in Claude Code's Bash: Java (`/opt/homebrew/opt/openjdk`), Blender 5.3 (Metal GPU, Apple M4), git, `gh` (logged in as ZSvedic), `pdftoppm`/`pdfunite`, ImageMagick, headless Chrome.
 - The repo is `~/LOCAL/CODE-2026/Hrneticka-flat/` and holds everything the design needs. The Drive root `My Drive/Zeljko/Real estate/Hrneticka/` keeps only private matters (contracts, land registry, prices, the untrimmed building PDFs, the shopping-links Google Doc); its `Interior-design` shortcut points to the repo.
-- **Git hook:** `04-model/sync_model.sh` must be the pre-commit hook (`ln -sf ../../04-model/sync_model.sh .git/hooks/pre-commit`). It rebuilds `04-model/Hrneticka/` from the .sh3d and refuses a commit that edits the folder by hand.
+- **Git hook:** `04-model/scripts/sync_model.sh` must be the pre-commit hook (`ln -sf ../../04-model/scripts/sync_model.sh .git/hooks/pre-commit`). It rebuilds `04-model/Home.gen.xml` from the .sh3d and refuses a commit that edits that file by hand.
 - Every `.py` file you create or edit starts with one comment line: `# One-time file, converts X to Y, last modified by <model> on yyyy-mm-dd hh:mm` (Zel, 2026-11-30).
 - System `python3` has no libraries. `plan_svg.py`, `electrician.py` and `mix.py` need a venv with matplotlib, pillow, numpy and opencv-python-headless (make one in the session scratchpad).
 - Long jobs: run Blender in the background with `caffeinate -i` and wait for the task notification.
@@ -103,7 +114,7 @@ Decisions are written once, in their current state, in the file that owns them. 
 ## Publishing (GitHub, public)
 - Repo `github.com/ZSvedic/Hrneticka-flat`, branch `main`; GitHub Pages at `https://zsvedic.github.io/Hrneticka-flat/`. Zel sends that link to people.
 - Everything that `.gitignore` doesn't list becomes public on push, journals included. Keep private matters out (no keys, e-mail addresses). Door and lock photos are fine (Zel, 2026-11-30).
-- **Never publish:** `render/`, `private/`, `04-model/jars/`, `07-blender/lights.json`, `*.exr`, `*.blend`, building documents (they go in `private/building-docs/`), anything from the Drive root (contracts, prices). Photos may keep their GPS (Zel, 2026-11-30); check that they show no people or readable papers.
+- **Never publish:** `render/`, `private/`, `04-model/scripts/jars/`, `07-blender/lights.json`, `*.exr`, `*.blend`, building documents (they go in `private/building-docs/`), anything from the Drive root (contracts, prices). Photos may keep their GPS (Zel, 2026-11-30); check that they show no people or readable papers.
 - **To update:**
   1. `git status`: check nothing private is listed.
   2. `git add -A && git commit && git push`.

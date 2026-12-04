@@ -1,11 +1,11 @@
 # Electrician points: the data
 
-What the electrician does at every point, in Croatian: one row per item code. `electrician.py` reads this file and writes `Hrneticka-elektricar.md` and `.pdf`. Positions are not here: they come from the model (`04-model/Hrneticka.sh3d`).
+What the electrician does at every point, in Croatian: one row per item code. `scripts/electrician.py` reads this file and writes `Hrneticka-elektricar.md` and `.pdf`. Positions are not here: they come from the model (`04-model/Hrneticka.sh3d`).
 
 ## How to edit
 1. Edit a cell; keep the columns. A cell may not contain `|`. Croatian letters (č, ć, ž, š, đ) are fine.
 2. **New point:** first put it in the model (an invisible marker `<code>: outlet`, or the as-built item `<code> – as built: …`). Then add a row to **Points**. If it is fed from a socket that is not yet in **Feeding sockets**, add that socket too (its as-built item must be in the model).
-3. Regenerate (repo root): `<venv>/bin/python 05-works/electrician.py 04-model/Hrneticka.sh3d <next version>`. The script stops with the row number if a row has the wrong number of cells.
+3. Regenerate (repo root): `<venv>/bin/python 05-works/scripts/electrician.py 04-model/Hrneticka.sh3d <next version>`. The script stops with the row number if a row has the wrong number of cells.
 
 ## Points
 Columns:
