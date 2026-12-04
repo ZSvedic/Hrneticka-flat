@@ -1,6 +1,6 @@
 # Hrnetička as built: the flat today
 
-**Version:** v32 (2026-12-04)
+**Version:** v33 (2026-12-04)
 
 From Zel's site photos (`photos/<room>/`) and his word. Outranks `01-building`. Change a fact only with a new photo or Zel's word.
 
@@ -17,14 +17,14 @@ From Zel's site photos (`photos/<room>/`) and his word. Outranks `01-building`. 
 - **Balcony furniture:** normal-height table and chairs, no bar furniture.
 
 ## Walls
-What each wall is made of, and what is behind it. The room pages (`05-works/rooms/`) read this table. `?` = not known: check on site (knock test) before drilling.
+What each wall is made of, and what is behind it. The room pages (`05-works/rooms/`) read this table. On the architect's plan (`01-building/Architect-plan.png`) a thick hatched wall is concrete and a thin plain wall is drywall. `?` = the plan does not show it: check on site before drilling.
 
 | Room | Wall | Material | Other side | How we know |
 |---|---|---|---|---|
 | Kid room | north | drywall | Technical room | architect's plan |
 | Kid room | east | concrete | Terrace | architect's plan |
-| Kid room | south | ? | Terrace, outside wall | not checked |
-| Kid room | west | ? | Corridor and Guest room | not checked |
+| Kid room | south | concrete | Terrace, outside wall | architect's plan |
+| Kid room | west | drywall | Corridor and Guest room | architect's plan |
 
 ## Electrics as built
 - **Ceiling points** from the photos, not the plan count: Hall 5 spots (hall-spot-1…5), Corridor 2 (corridor-spot-1, 2), Technical room 6 (tech-spot-1…6), Kid room 2 (kid-ceiling-light-1, 2), Living room 3 (living-ceiling-light-1…3) + dining. Positions confirmed by Zel.

@@ -112,3 +112,7 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - What: `lamps.py` moved to `scripts/` and reads the model file itself; `images/` moved to `03-design/images/` and `02-as-built/photos/Garage/`.
 - Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
 - Next: the shopping list is generated from the room tables (stage 3).
+
+## 2026-12-04: products.md (Zel: part names should link to the product page)
+- What: new `products.md`, one row per product (link, shop, price), Kid room parts so far; links and prices copied from `shopping-list.md`. `05-works/scripts/rooms.py` links the part names on the room pages to it.
+- Next: all products move here and `shopping-list.md` is generated from it and the room tables (stage 3).

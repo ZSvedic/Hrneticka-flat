@@ -53,3 +53,4 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
 - Next: the walls table for all rooms (stage 3).
 - Same day, stage 2: `as-built.md` v32 has a new table "Walls" (material and other side per wall), Kid room rows only; `05-works/scripts/rooms.py` reads it. South and west wall of the Kid room: material not known (knock test, item 15).
+- Same day (Zel): `as-built.md` v33: Kid room south wall = concrete, west wall = drywall. Read from the architect's plan: a thick hatched wall is concrete, a thin plain wall is drywall. `?` is only for walls the plan does not show.
