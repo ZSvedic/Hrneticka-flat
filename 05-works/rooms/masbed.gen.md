@@ -38,7 +38,7 @@ To the Living room: drywall ("knauf") · 344 cm long
 - **Front:** 2 × Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 2-gang, white
 - **Behind it:** 3 × Shelly 2PM Gen4 + Shelly i4 Gen4
-- **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A). Three shutters on the plan: count on site
+- **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A). Three shutters on the plan; Zel thinks there are two: count on site
 - **Open:** [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
 
 <a id="masbed-button-1"></a>

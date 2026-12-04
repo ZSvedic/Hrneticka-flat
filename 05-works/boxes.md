@@ -47,7 +47,7 @@ Bed buttons: ▲ once = own bedside light, twice = step 1 · ▼ once = own beds
 
 | Code | Box | Front | What it does | Behind | Frame and box | Feed | Work | Waits |
 |---|---|---|---|---|---|---|---|---|
-| masbed-switch-1 | existing, not measured; must take two fronts | 2 × Shelly Wall Switch 2, white | left ▲ ▼: window shutters · right ▲ ▼: Balcony lantern | 3 × Shelly 2PM Gen4; Shelly i4 Gen4 | Shelly frame 2-gang, white | circuit F2. Three shutters on the plan: count on site | existing box | 15, 21 |
+| masbed-switch-1 | existing, not measured; must take two fronts | 2 × Shelly Wall Switch 2, white | left ▲ ▼: window shutters · right ▲ ▼: Balcony lantern | 3 × Shelly 2PM Gen4; Shelly i4 Gen4 | Shelly frame 2-gang, white | circuit F2. Three shutters on the plan; Zel thinks there are two: count on site | existing box | 15, 21 |
 | masbed-switch-2 | existing, not measured | Shelly Wall Switch 2, white | ▲ brighter · ▼ darker, then off: the Master bedroom lights | Shelly i4 Gen4 | Shelly frame 1-gang, white | phase and neutral from masbed-socket-3 below; the old lamp wires are joined, so the ceiling lamp always has power | existing box | 6, 15, 21 |
 | masbed-switch-3 | existing, not measured | Shelly Wall Switch 4, white | left ▲ ▼: Master bathroom lights · right ▲: fan · right ▼: spare | Shelly 2PM Gen4; Shelly 1PM Mini Gen4 | Shelly frame 1-gang, white | circuit F3 | existing box | 15, 21 |
 | masbed-button-1 | existing: the 3-module box of masbed-socket-1 | VIMAR 09066 two push-buttons | ▲ ▼ at the north side of the bed. Replaces the rocker in this box | – | – | wired to the dimmer of masbed-wall-light-2 | existing box | 16 |
