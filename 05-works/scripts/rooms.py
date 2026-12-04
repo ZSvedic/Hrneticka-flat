@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and the tables lights.md, boxes.md and the walls table into one page per room with drawings, last modified by Fable 5.2 on 2026-12-04 16:50
+# One-time file, converts the model (.sh3d) and the tables lights.md, boxes.md and the walls table into one page per room with drawings, last modified by Fable 5.2 on 2026-12-04 18:10
 """Room pages: flat -> room -> wall (north, east, south, west) -> box or light -> parts.
 Reads  04-model/Hrneticka.sh3d (every position and size), 05-works/lights.md, 05-works/boxes.md (what each light and box is),
-       02-as-built/as-built.md section "Walls" (material, other side), 05-works/README.md section "Terms" (English -> Croatian).
+       02-as-built/as-built.md section "Walls" (material, other side), 05-works/README.md section "Terms" (English -> Croatian),
+       05-works/smart-home.md table of circuits (short name, breaker), 06-shopping/products.md (link per product).
 Writes 05-works/rooms/<room>.gen.md and the drawings 05-works/rooms/img/*.gen.svg. Nothing here is edited by hand.
 Usage (repo root): <venv>/bin/python 05-works/scripts/rooms.py [room code ...]      (no code = every room that has a table)
 A number on a drawing is the item's number on the page; it runs clockwise: north, east, south, west wall, then the ceiling."""
@@ -26,22 +27,32 @@ SIDE = {'N': 'north', 'E': 'east', 'S': 'south', 'W': 'west'}
 ENDS = {'N': ('NW', 'NE'), 'E': ('NE', 'SE'), 'S': ('SE', 'SW'), 'W': ('SW', 'NW')}   # left and right end, seen from inside the room
 
 # ---- the hand-written tables ---------------------------------------------------------------------------------------------------
-def tables(path):
+def tables(path, strict=True):
     """{'## heading': [row dict, ...]} for every section that holds a table."""
-    out, sec, head = {}, None, None
+    out, sec, head = {}, '', None
     for i, l in enumerate(open(path, encoding='utf-8').read().splitlines(), 1):
         if l.startswith('## '): sec, head = l[3:].strip(), None; continue
-        if not l.startswith('|') or sec is None: head = None if not l.startswith('|') else head; continue
+        if not l.startswith('|'): head = None; continue
         cells = [c.strip() for c in l.strip().strip('|').split('|')]
         if head is None: head = cells; out.setdefault(sec, []); continue
         if set(''.join(cells)) <= set('-: '): continue
-        if len(cells) != len(head): sys.exit(f'{path} line {i}: {len(cells)} cells, the table has {len(head)} (a "|" in the text?)')
+        if len(cells) != len(head):
+            if strict: sys.exit(f'{path} line {i}: {len(cells)} cells, the table has {len(head)} (a "|" in the text?)')
+            continue
         out[sec].append(dict(zip(head, cells)))
     return out
+CIRCUITS = {r['Circuit']: r for rows in tables(os.path.join(W5, 'smart-home.md'), strict=False).values() for r in rows if 'Circuit' in r and 'Short name' in r}
+LINK = {r['Product']: r['Link'] for rows in tables(os.path.join(ROOT, '06-shopping', 'products.md')).values() for r in rows if r['Link'].startswith('http')}
+def circ(text):
+    """F2 -> F2 = lights and shutters of the Hall and the bedrooms (10 A): a fuse number alone says nothing to a reader."""
+    def one(m):
+        c = CIRCUITS.get(m.group(0))
+        return f"{m.group(0)} = {c['Short name']} ({c['Breaker'].lstrip('BC')} A)" if c else m.group(0)
+    return re.sub(r'\bF\d+\b', one, text)
 LIGHTS = {r['Code']: dict(r, room=s) for s, rows in tables(os.path.join(W5, 'lights.md')).items() for r in rows}
 BOXES = {r['Code']: dict(r, room=s) for s, rows in tables(os.path.join(W5, 'boxes.md')).items() for r in rows}
 WALLS = {(r['Room'], r['Wall']): r for r in tables(os.path.join(ROOT, '02-as-built', 'as-built.md')).get('Walls', [])}
-TERMS = {r['English']: r['Croatian'] for r in tables(os.path.join(W5, 'README.md')).get('Terms', [])}
+TERMS = {r['English']: r['Croatian'] for r in tables(os.path.join(W5, 'README.md'), strict=False).get('Terms', [])}
 def hr(term):
     """English term with the Croatian one in quotes: wall chasing ("štemanje")."""
     return f'{term} ("{TERMS[term]}")' if term in TERMS else term
@@ -208,6 +219,12 @@ def plan_svg(code, poly, walls, items, name):
             fc, ec, tc = COL[st]; t = f'{nums[0]}–{nums[-1]}' if nums == list(range(nums[0], nums[-1] + 1)) else ' '.join(map(str, nums))
             ax.text(g['x'], g['y'], t, ha='center', va='center', fontsize=7.5, color=tc, fontweight='bold', zorder=6,
                     bbox=dict(boxstyle='round,pad=0.35', fc=fc, ec=ec, lw=1.4))
+        names = [i['code'].split('-', 1)[1] for i in g['its'] if i['type'] in ('switch', 'display', 'button')]
+        w = g['its'][0].get('wall')
+        if names and w:
+            dx, dy, ha, va = {'W': (22, 0, 'left', 'center'), 'E': (-22, 0, 'right', 'center'), 'N': (0, 20, 'center', 'top'), 'S': (0, -20, 'center', 'bottom')}[w['side']]
+            ax.text(g['x'] + dx, g['y'] + dy, ', '.join(names), ha=ha, va=va, fontsize=7.5, color='#1f6fd1', fontweight='bold', zorder=6,
+                    bbox=dict(boxstyle='round,pad=0.15', fc='white', ec='none', alpha=0.85))
     ax.plot([x0, x0 + 100], [y1 + 58] * 2, color='k', lw=2); ax.text(x0 + 50, y1 + 52, '1 m', ha='center', fontsize=7.5)
     ax.annotate('N', xy=(x1 + 70, y0 - 60), xytext=(x1 + 70, y0 - 8), ha='center', fontsize=10, fontweight='bold', arrowprops=dict(arrowstyle='-|>', color='k'))
     return save(fig, f'{code}-plan')
@@ -278,11 +295,11 @@ def page(code):
         c = it['code']; L, B = LIGHTS.get(c), BOXES.get(c); o = []; stop = 'DO NOT DRILL YET · ' if it['st'] == 'wait' else ''
         if L and 'new' in L['Work']:
             fd = L['Feed']
-            how = {'drywall': f"inside the hollow {hr('drywall')}", 'concrete': f"{hr('wall chasing')} in {hr('concrete')}"}.get(mat, f"wall material not known: {hr('check')} first")
+            how = {'drywall': f"inside the hollow {hr('drywall')}", 'concrete': f"{hr('wall chasing')} in {hr('concrete')}"}.get(mat, 'wall material not known: check first')
             o += [f'<a id="{c}"></a>', f"### {it['num']} · {c} · {L['What']}", '', f"- **{stop}{hr('new outlet').capitalize()}:** {where(it)}",
                   f"- **Lamp:** {L['Product']}" + ('' if nothing(L['Bulbs']) else f" · {L['Bulbs']}")]
             if not nothing(L['Dimmed by']): o.append(f"- **Dimmed by:** {' + '.join(parts(L['Dimmed by']))}")
-            o.append(f"- **Cable:** from [{fd}](#{fd}), circuit {BOXES[fd]['Feed']} · {how}" if fd in BOXES else f'- **Cable:** from {fd}')
+            o.append(f"- **Cable:** from [{fd}](#{fd}) · {how}" if fd in BOXES else f'- **Cable:** from {fd}')
             if waits(L['Waits']): o.append(f"- **Open:** {waits(L['Waits'])}")
         elif B and (not nothing(B['Front']) or 'new' in B['Work']):
             k = front_kind(B); img = [f'<img src="{front_svg(k)}" width="{150 if "+" in k else 96}" align="right" alt="front of {c}">', ''] if k else []
@@ -291,14 +308,14 @@ def page(code):
             o += [f'<a id="{c}"></a>', f"### {it['num']} · {c} · {KIND.get(it['type'], it['type'])}", ''] + img + [f'- **{box}:** {where(it)}{photos(it)}']
             for col, lab in (('Front', 'Front'), ('Plate or frame', 'Frame'), ('Behind', 'Behind it')):
                 if parts(B[col]): o.append(f"- **{lab}:** {' + '.join(parts(B[col]))}")
-            o.append(f"- **Power:** {re.sub(r'([a-z]+(?:-[a-z]+)+-[0-9]+)', lambda m: f'[{m.group(1)}](#{m.group(1)})' if m.group(1).startswith(code + '-') else m.group(1), B['Feed'])}")
+            o.append(f"- **Power:** {re.sub(r'([a-z]+(?:-[a-z]+)+-[0-9]+)', lambda m: f'[{m.group(1)}](#{m.group(1)})' if m.group(1).startswith(code + '-') else m.group(1), circ(B['Feed']))}")
             if waits(B['Waits']): o.append(f"- **Open:** {waits(B['Waits'])}")
         return o
     def line(it):
         c = it['code']; B, L = BOXES.get(c), LIGHTS.get(c); t = it['what'] or KIND.get(it['type'], it['type'])
         s = f"- <a id=\"{c}\"></a>**{it['num']} · {c}:** {L['What'] if L else t}, {where(it)}"
         if L: s += f" · {L['Product']}" + ('' if nothing(L['Bulbs']) else f" · {L['Bulbs']}") + f" · {L['Dimmed by']} · {L['Feed']}"
-        if B and not nothing(B['Feed']): s += f" · circuit {B['Feed']}"
+        if B and not nothing(B['Feed']): s += f" · circuit {circ(B['Feed'])}"
         if c in feeds: s += f' · feeds {short(feeds[c])}'
         return s + photos(it)
 
@@ -306,7 +323,7 @@ def page(code):
     md = [f'# {name}', '', f'[Flat](../../README.md) › {name} · [wishes and design](../../03-design/design.md{'#' + next((v for k, v in DESIGN.items() if k.startswith(name)), '')}) · [photos of the room today](../../02-as-built/photos/{name.replace(" ", "-")})', '',
           f'*Generated on {stamp} by `scripts/rooms.py` from [lights.md](../lights.md), [boxes.md](../boxes.md) and the model. Do not edit this file.*', '', '## How it works', '']
     for c, B in BOXES.items():
-        if c.startswith(code + '-') and not nothing(B['What it does']) and not nothing(B['Front']): md.append(f"- **[{c}](#{c}):** {B['What it does']}")
+        if c.startswith(code + '-') and not nothing(B['What it does']) and not nothing(B['Front']): it = next(i for i in items if i['code'] == c); md.append(f"- **[{it['num']} · {c}](#{c})** ({it['place']} wall): {B['What it does']}")
     mine = {c: L for c, L in LIGHTS.items() if c.startswith(code + '-')}
     for k in sorted({k for L in mine.values() for k in L if k.startswith('Step ')}):
         on = [c for c, L in mine.items() if not nothing(L[k]) and L[k] != 'off']
@@ -316,10 +333,10 @@ def page(code):
     n_new = sum(it['st'] in ('new', 'wait') for it in items); n_wait = sum(it['st'] == 'wait' for it in items); n_front = sum(it['st'] == 'front' for it in items)
     md += ['', f'![Plan of the {name}]({plan_svg(code, poly, walls, items, name)})', '',
            f'**{len(items)} items:** {n_new} new outlets and boxes' + (f' ({n_wait} wait: do not drill yet)' if n_wait else '') + f' · {n_front} existing boxes get a new front · {len(items) - n_new - n_front} stay as they are.', '',
-           'Blue = new · blue ring = existing box, new front · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).', '']
+           'Numbers run clockwise from the north wall. Blue = new · blue ring = existing box, new front · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).', '']
     for w in walls:
         its = [it for it in items if it['place'] == w['key']]; info = WALLS.get((name, w['key']), {}); mat = info.get('Material', '?')
-        mtxt = {'drywall': hr('drywall'), 'concrete': hr('concrete')}.get(mat, f"material not known: {hr('check')}")
+        mtxt = {'drywall': hr('drywall'), 'concrete': hr('concrete')}.get(mat, 'material not known: check on site')
         md += [f"## {w['key'].capitalize()} wall", '', ' · '.join(x for x in (f"To the {info['Other side']}" if info.get('Other side') else '', mtxt, f"{round(w['L'])} cm long") if x), '']
         if not its: md += ['Nothing on this wall.', '']; continue
         md += [f"![{w['key'].capitalize()} wall of the {name}, seen from inside the room]({wall_svg(code, w, its, mat)})", '']
@@ -345,7 +362,7 @@ def page(code):
         if c.startswith(code + '-'):
             for col in ('Front', 'Behind', 'Plate or frame'):
                 for p in parts(B[col]): add(p, c)
-    md += ['## Parts for this room', '', '| Part | Qty | Used in |', '|---|---|---|'] + [f'| {p} | {n} | {short(cs)} |' for p, (n, cs) in sorted(need.items())] + ['']
+    md += ['## Parts for this room', '', '| Part | Qty | Used in |', '|---|---|---|'] + [f"| {f'[{p}]({LINK[p]})' if p in LINK else p} | {n} | {short(cs)} |" for p, (n, cs) in sorted(need.items())] + ['']
     path = os.path.join(OUT, f'{code}.gen.md'); new = '\n'.join(md)
     strip = lambda s: re.sub(r'\*Generated on \d{4}-\d\d-\d\d', '', s)
     if not os.path.exists(path) or strip(open(path, encoding='utf-8').read()) != strip(new): open(path, 'w', encoding='utf-8').write(new)   # the date changes only with the content

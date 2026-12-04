@@ -1,6 +1,6 @@
 # How the files fit together
 
-**Version:** v2 (2026-12-04)
+**Version:** v3 (2026-12-04)
 
 What is made by hand, what a script makes from what, and what is never committed. Click a box to open the file on GitHub. Update this diagram when a script or a generated file is added, removed or renamed (`AGENTS.md`).
 
@@ -42,6 +42,7 @@ flowchart LR
     brief("smart-home-brief<br/>.pdf + plan .png"):::gen
   end
   subgraph S5["5 · Shopping (06-shopping)"]
+    prod["products.md<br/>link, shop, price"]:::hand
     lamps["lamps.md<br/>one row per light code"]:::hand
     lpy[["lamps.py<br/>counts + checks"]]:::script
     shop["shopping-list.md<br/>lamp counts part generated"]:::hand
@@ -80,6 +81,8 @@ flowchart LR
   sh3d --> roomspy
   asb -- walls --> roomspy
   lights --> roomspy
+  sh -- circuits --> roomspy
+  prod -- links --> roomspy
   boxt --> roomspy --> rooms
   sh3d --> elpy
   epts --> elpy --> el
@@ -124,6 +127,7 @@ flowchart LR
   click briefmd href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home-brief.md" _blank
   click brpy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/brief.py" _blank
   click brief href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home-brief.pdf" _blank
+  click prod href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/products.md" _blank
   click lamps href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/lamps.md" _blank
   click lpy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/scripts/lamps.py" _blank
   click shop href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/shopping-list.md" _blank

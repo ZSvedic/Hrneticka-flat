@@ -6,10 +6,10 @@
 
 ## How it works
 
-- **[kid-switch-1](#kid-switch-1):** ▲ brighter · ▼ darker, then off: the Kid room lights
-- **[kid-switch-2](#kid-switch-2):** left ▲ ▼: shutter of the east terrace door · right ▲ ▼: Terrace lights
-- **[kid-switch-3](#kid-switch-3):** ▲ ▼: shutter of the south terrace door
-- **[kid-presence-1](#kid-presence-1):** room empty → lights off; moves the shutters; never turns a light on. The sensor sits just above the box, on a short USB-C cable
+- **[11 · kid-switch-1](#kid-switch-1)** (west wall): ▲ brighter · ▼ darker, then off: the Kid room lights
+- **[3 · kid-switch-2](#kid-switch-2)** (east wall): left ▲ ▼: shutter of the east terrace door · right ▲ ▼: Terrace lights
+- **[7 · kid-switch-3](#kid-switch-3)** (south wall): ▲ ▼: shutter of the south terrace door
+- **[10 · kid-presence-1](#kid-presence-1)** (west wall): room empty → lights off; moves the shutters; never turns a light on. The sensor sits just above the box, on a short USB-C cable
 - **Step 1** (▲ once): [kid-wall-light-1](#kid-wall-light-1), [-2](#kid-wall-light-2), [-3](#kid-wall-light-3), [kid-led-strip-1](#kid-led-strip-1): on, brightness follows the daylight
 - **Step 2** (▲ 2 times): [kid-wall-light-1](#kid-wall-light-1), [-2](#kid-wall-light-2), [-3](#kid-wall-light-3), [kid-led-strip-1](#kid-led-strip-1), [kid-ceiling-light-1](#kid-ceiling-light-1), [-2](#kid-ceiling-light-2): 100 %
 
@@ -17,11 +17,11 @@
 
 **14 items:** 5 new outlets and boxes · 3 existing boxes get a new front · 6 stay as they are.
 
-Blue = new · blue ring = existing box, new front · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
+Numbers run clockwise from the north wall. Blue = new · blue ring = existing box, new front · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
 
 ## North wall
 
-To the Technical room · drywall ("gips-karton") · 275 cm long
+To the Technical room · drywall ("knauf") · 275 cm long
 
 ![North wall of the Kid room, seen from inside the room](img/kid-north.gen.svg)
 
@@ -31,11 +31,11 @@ To the Technical room · drywall ("gips-karton") · 275 cm long
 - **New outlet ("novi izvod"):** 255 cm high · 75 cm from the NE corner
 - **Lamp:** One Light COB strip 7844/EW
 - **Dimmed by:** Shelly Plus RGBW PM + Mean Well LPV-60-24
-- **Cable:** from [kid-socket-2](#kid-socket-2), circuit F16 · inside the hollow drywall ("gips-karton")
+- **Cable:** from [kid-socket-2](#kid-socket-2) · inside the hollow drywall ("knauf")
 
 **Stays as it is:**
 
-- <a id="kid-socket-2"></a>**1 · kid-socket-2:** socket, 30 cm high · 110 cm from the NW corner · circuit F16 · feeds [kid-led-strip-1](#kid-led-strip-1) · photo [IMG_2465](../../02-as-built/photos/Kid-room/IMG_2465.jpeg)
+- <a id="kid-socket-2"></a>**1 · kid-socket-2:** socket, 30 cm high · 110 cm from the NW corner · circuit F16 = sockets of the Kid room and Guest room (16 A) · feeds [kid-led-strip-1](#kid-led-strip-1) · photo [IMG_2465](../../02-as-built/photos/Kid-room/IMG_2465.jpeg)
 
 ## East wall
 
@@ -52,7 +52,7 @@ To the Terrace · concrete ("beton") · 386 cm long
 - **Front:** Shelly Wall Switch 4, white
 - **Frame:** Shelly frame 1-gang, white
 - **Behind it:** Shelly 2PM Gen4 + Shelly i4 Gen4
-- **Power:** shutter: circuit F2; Terrace light: circuit F1 (check). Two circuits may meet in this box: keep their neutrals apart
+- **Power:** shutter: circuit F2 = lights and shutters of the Hall and the rooms (10 A); Terrace light: circuit F1 = Living room lights and shutters (10 A) (check). Two circuits may meet in this box: keep their neutrals apart
 - **Open:** [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
 
 <a id="kid-wall-light-2"></a>
@@ -61,7 +61,7 @@ To the Terrace · concrete ("beton") · 386 cm long
 - **New outlet ("novi izvod"):** 175 cm high · 24 cm from the terrace door
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, white · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3
-- **Cable:** from [kid-socket-3](#kid-socket-3), circuit F16 · wall chasing ("štemanje kanala") in concrete ("beton")
+- **Cable:** from [kid-socket-3](#kid-socket-3) · wall chasing ("štemanje kanala") in concrete ("beton")
 - **Open:** [24](../../OPEN-DECISIONS.md#d24)
 
 <a id="kid-wall-light-3"></a>
@@ -70,16 +70,16 @@ To the Terrace · concrete ("beton") · 386 cm long
 - **New outlet ("novi izvod"):** 175 cm high · 114 cm from the terrace door
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, white · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3
-- **Cable:** from [kid-socket-3](#kid-socket-3), circuit F16 · wall chasing ("štemanje kanala") in concrete ("beton")
+- **Cable:** from [kid-socket-3](#kid-socket-3) · wall chasing ("štemanje kanala") in concrete ("beton")
 - **Open:** [24](../../OPEN-DECISIONS.md#d24)
 
 **Stays as it is:**
 
-- <a id="kid-socket-3"></a>**5 · kid-socket-3:** double socket, 40 cm high · 110 cm from the terrace door · circuit F16 · feeds [kid-wall-light-2](#kid-wall-light-2), [-3](#kid-wall-light-3) · photo [IMG_2466](../../02-as-built/photos/Kid-room/IMG_2466.jpeg)
+- <a id="kid-socket-3"></a>**5 · kid-socket-3:** double socket, 40 cm high · 110 cm from the terrace door · circuit F16 = sockets of the Kid room and Guest room (16 A) · feeds [kid-wall-light-2](#kid-wall-light-2), [-3](#kid-wall-light-3) · photo [IMG_2466](../../02-as-built/photos/Kid-room/IMG_2466.jpeg)
 
 ## South wall
 
-To the Terrace, outside wall · material not known: check ("provjeriti") · 275 cm long
+To the Terrace, outside wall · concrete ("beton") · 275 cm long
 
 ![South wall of the Kid room, seen from inside the room](img/kid-south.gen.svg)
 
@@ -92,12 +92,12 @@ To the Terrace, outside wall · material not known: check ("provjeriti") · 275 
 - **Front:** Shelly Wall Switch 2, white
 - **Frame:** Shelly frame 1-gang, white
 - **Behind it:** Shelly 2PM Gen4
-- **Power:** circuit F2
+- **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A)
 - **Open:** [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
 
 ## West wall
 
-To the Corridor and Guest room · material not known: check ("provjeriti") · 386 cm long
+To the Corridor and Guest room · drywall ("knauf") · 386 cm long
 
 ![West wall of the Kid room, seen from inside the room](img/kid-west.gen.svg)
 
@@ -107,7 +107,7 @@ To the Corridor and Guest room · material not known: check ("provjeriti") · 38
 - **New outlet ("novi izvod"):** 129 cm high · 98 cm from the SW corner
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, white · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3
-- **Cable:** from [kid-socket-1](#kid-socket-1), circuit F16 · wall material not known: check ("provjeriti") first
+- **Cable:** from [kid-socket-1](#kid-socket-1) · inside the hollow drywall ("knauf")
 - **Open:** [24](../../OPEN-DECISIONS.md#d24)
 
 <a id="kid-presence-1"></a>
@@ -135,7 +135,7 @@ To the Corridor and Guest room · material not known: check ("provjeriti") · 38
 **Stays as it is:**
 
 - <a id="kid-thermostat-1"></a>**9 · kid-thermostat-1:** thermostat, 139 cm high · 22 cm from the door · photo [IMG_2464](../../02-as-built/photos/Kid-room/IMG_2464.jpeg), [IMG_2465](../../02-as-built/photos/Kid-room/IMG_2465.jpeg)
-- <a id="kid-socket-1"></a>**12 · kid-socket-1:** socket, 39 cm high · 15 cm from the door · circuit F16 · feeds [kid-wall-light-1](#kid-wall-light-1), [kid-switch-1](#kid-switch-1) · photo [IMG_2464](../../02-as-built/photos/Kid-room/IMG_2464.jpeg), [IMG_2465](../../02-as-built/photos/Kid-room/IMG_2465.jpeg)
+- <a id="kid-socket-1"></a>**12 · kid-socket-1:** socket, 39 cm high · 15 cm from the door · circuit F16 = sockets of the Kid room and Guest room (16 A) · feeds [kid-wall-light-1](#kid-wall-light-1), [kid-switch-1](#kid-switch-1) · photo [IMG_2464](../../02-as-built/photos/Kid-room/IMG_2464.jpeg), [IMG_2465](../../02-as-built/photos/Kid-room/IMG_2465.jpeg)
 
 ## Ceiling
 
@@ -146,20 +146,20 @@ To the Corridor and Guest room · material not known: check ("provjeriti") · 38
 
 | Part | Qty | Used in |
 |---|---|---|
-| IKEA KAJPLATS E27 | 2 | [kid-ceiling-light-1](#kid-ceiling-light-1), [-2](#kid-ceiling-light-2) |
-| IKEA NYMÅNE up/down, hardwired, white | 3 | [kid-wall-light-1](#kid-wall-light-1), [-2](#kid-wall-light-2), [-3](#kid-wall-light-3) |
-| IKEA SOLHETTA GU10 | 6 | [kid-wall-light-1](#kid-wall-light-1), [-2](#kid-wall-light-2), [-3](#kid-wall-light-3) |
-| Mean Well LPV-60-24 | 1 | [kid-led-strip-1](#kid-led-strip-1) |
-| One Light COB strip 7844/EW | 1 | [kid-led-strip-1](#kid-led-strip-1) |
-| Shelly 2PM Gen4 | 2 | [kid-switch-2](#kid-switch-2), [-3](#kid-switch-3) |
-| Shelly Dimmer Gen3 | 3 | [kid-wall-light-1](#kid-wall-light-1), [-2](#kid-wall-light-2), [-3](#kid-wall-light-3) |
-| Shelly Plus RGBW PM | 1 | [kid-led-strip-1](#kid-led-strip-1) |
-| Shelly Presence Gen4 | 1 | [kid-presence-1](#kid-presence-1) |
-| Shelly Wall Switch 2, white | 2 | [kid-switch-1](#kid-switch-1), [-3](#kid-switch-3) |
-| Shelly Wall Switch 4, white | 1 | [kid-switch-2](#kid-switch-2) |
-| Shelly frame 1-gang, white | 3 | [kid-switch-1](#kid-switch-1), [-2](#kid-switch-2), [-3](#kid-switch-3) |
-| Shelly i4 Gen4 | 2 | [kid-switch-1](#kid-switch-1), [-2](#kid-switch-2) |
-| VIMAR 09041 blank module | 1 | [kid-presence-1](#kid-presence-1) |
-| VIMAR 09292.C USB-C outlet | 1 | [kid-presence-1](#kid-presence-1) |
-| VIMAR 2M frame 09603.1 | 1 | [kid-presence-1](#kid-presence-1) |
-| VIMAR 2M plate 09662.01 | 1 | [kid-presence-1](#kid-presence-1) |
+| [IKEA KAJPLATS E27](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | 2 | [kid-ceiling-light-1](#kid-ceiling-light-1), [-2](#kid-ceiling-light-2) |
+| [IKEA NYMÅNE up/down, hardwired, white](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-bijela-60397861/) | 3 | [kid-wall-light-1](#kid-wall-light-1), [-2](#kid-wall-light-2), [-3](#kid-wall-light-3) |
+| [IKEA SOLHETTA GU10](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/) | 6 | [kid-wall-light-1](#kid-wall-light-1), [-2](#kid-wall-light-2), [-3](#kid-wall-light-3) |
+| [Mean Well LPV-60-24](https://www.reichelt.com/hr/en/shop/product/switching_power_supply_for_led_60_w_24_v_0_25_a-100627) | 1 | [kid-led-strip-1](#kid-led-strip-1) |
+| [One Light COB strip 7844/EW](https://art-rasvjeta.hr/led-traka-24vdc-8wm-cob-led-680lmm-2700k-ip20-8mm-5m-cri90/4907/product/) | 1 | [kid-led-strip-1](#kid-led-strip-1) |
+| [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4) | 2 | [kid-switch-2](#kid-switch-2), [-3](#kid-switch-3) |
+| [Shelly Dimmer Gen3](https://www.shelly.com/products/shelly-dimmer-gen3) | 3 | [kid-wall-light-1](#kid-wall-light-1), [-2](#kid-wall-light-2), [-3](#kid-wall-light-3) |
+| [Shelly Plus RGBW PM](https://www.shelly.com/products/shelly-plus-rgbw-pm) | 1 | [kid-led-strip-1](#kid-led-strip-1) |
+| [Shelly Presence Gen4](https://www.shelly.com/products/shelly-presence-gen4-white) | 1 | [kid-presence-1](#kid-presence-1) |
+| [Shelly Wall Switch 2, white](https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white) | 2 | [kid-switch-1](#kid-switch-1), [-3](#kid-switch-3) |
+| [Shelly Wall Switch 4, white](https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white) | 1 | [kid-switch-2](#kid-switch-2) |
+| [Shelly frame 1-gang, white](https://www.shelly.com/products/shelly-frame-for-wall-switch-white) | 3 | [kid-switch-1](#kid-switch-1), [-2](#kid-switch-2), [-3](#kid-switch-3) |
+| [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4) | 2 | [kid-switch-1](#kid-switch-1), [-2](#kid-switch-2) |
+| [VIMAR 09041 blank module](https://www.vimar.com/en/int/catalog/product/index/code/09041) | 1 | [kid-presence-1](#kid-presence-1) |
+| [VIMAR 09292.C USB-C outlet](https://www.vimar.com/en/int/catalog/product/index/code/09292.C) | 1 | [kid-presence-1](#kid-presence-1) |
+| [VIMAR 2M frame 09603.1](https://www.vimar.com/en/int/catalog/product/index/code/09603.1) | 1 | [kid-presence-1](#kid-presence-1) |
+| [VIMAR 2M plate 09662.01](https://www.vimar.com/en/int/catalog/product/index/code/09662.01) | 1 | [kid-presence-1](#kid-presence-1) |

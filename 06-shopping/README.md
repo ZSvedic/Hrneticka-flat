@@ -3,6 +3,7 @@
 | File | What |
 |---|---|
 | `shopping-list.md` | Fixtures, bulbs, LED strips, switches, Shelly modules, hub, sensor: product, quantity, price, shop, and the open point each item waits for |
+| `products.md` | **One row per product:** link, shop, price. The room pages link their parts to it. Kid room parts so far |
 | `lamps.md` | **The lamp table**: one row per light code (product, lamps, bulbs per lamp, render role). The only place for these facts |
 | `scripts/lamps.py` | Reads `lamps.md`, writes the lamp and bulb counts into `shopping-list.md` (section 4, between `<!-- lamp-counts -->` markers) and prints warnings: model codes missing from the table or the other way round, roles that differ from `07-blender/scripts/make_lights.py` RULES or have no lamp data in `07-blender/groups.json`, shopping-list Qty cells that differ from the table |
 | `journal.md` | Work log of this module |

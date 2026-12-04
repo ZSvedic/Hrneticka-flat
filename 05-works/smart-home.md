@@ -1,6 +1,6 @@
 # Hrnetička smart home: decisions, open points, rooms, devices
 
-**Version:** v42 (2026-12-04)
+**Version:** v43 (2026-12-04)
 
 Zel's decisions of 2026-11-29 and 2026-12-01 (control scheme). For the smart-home consultants: `smart-home-brief.md`. Codes (`room-what-number`): `light-points.md`; old labels (DA, MS, R1, 16 …): `old-codes.md`. Positions are in the model (`04-model/Hrneticka.sh3d`) and the electrician files (`Hrneticka-elektricar.md/.pdf`). "Plan" = electrical project `Mapa III_Elektrotehnički projekt.pdf` (Drive, Building-docs; see `01-building`), p. 56 (flat plan, circuit number at every point) and p. 62 (board +RS2).
 
@@ -69,16 +69,16 @@ Zel's decisions of 2026-11-29 and 2026-12-01 (control scheme). For the smart-hom
 - Zel owns an IKEA DIRIGERA hub and IKEA Zigbee lights, including the PILSKOTT lamps (living-pendant-1, living-floor-lamp-2; two more PILSKOTT floor lamps are spare: masbed-floor-lamp-1, removed 2026-12-01, and living-floor-lamp-1, removed 2026-12-02).
 - **Board +RS2** (Hall south wall, beside the HD weak-current box). Circuits from p. 62, rooms from p. 56:
 
-| Circuit | Breaker | Feeds (plan) | Used here for |
-|---|---|---|---|
-| F1 | B10 | lighting Living room; plan also shows the Technical room ceiling, the Terrace lamps and the living-room shutter outlets on it | ceiling lights, shutters (Living room) |
-| F2 | B10 | lighting Hall and rooms; shutter outlets in Master bedroom, Technical room, Kid room, Guest room | ceiling lights, shutters (rooms) |
-| F3 | B10 | bathroom lighting + fans | bathroom ceiling lights; masbath-mirror-light-1, -2; guesbath-mirror-light-1 |
-| F14 | B16 | kitchen worktop sockets | living-led-strip-2 |
-| F15 | B16 | living-room sockets | living-picture-light-1, -2, -3; living-led-strip-1 (+ living-shelf-light-1, -2); lamp sockets; living-socket-1 becomes a double socket (night light) |
-| F16 | B16 | room sockets: Kid room, Guest room | tech-wall-light-1, corridor-led-strip-1, guest-wall-light-1, -2, kid-wall-light-1, -2, -3, kid-led-strip-1 |
-| F17 | B16 | room sockets: Master bedroom | masbed-wall-light-1, -2, -3, hall-picture-light-1, hall-led-strip-1, masbed-led-strip-1, hall-socket-1 (new double socket from masbed-socket-3, night light) |
-| F18 | B16 | washing machine | tech-cable-end-1, tech-hub-1 (small loads) |
+| Circuit | Short name | Breaker | Feeds (plan) | Used here for |
+|---|---|---|---|---|
+| F1 | Living room lights and shutters | B10 | lighting Living room; plan also shows the Technical room ceiling, the Terrace lamps and the living-room shutter outlets on it | ceiling lights, shutters (Living room) |
+| F2 | lights and shutters of the Hall and the rooms | B10 | lighting Hall and rooms; shutter outlets in Master bedroom, Technical room, Kid room, Guest room | ceiling lights, shutters (rooms) |
+| F3 | bathroom lights and fans | B10 | bathroom lighting + fans | bathroom ceiling lights; masbath-mirror-light-1, -2; guesbath-mirror-light-1 |
+| F14 | kitchen worktop sockets | B16 | kitchen worktop sockets | living-led-strip-2 |
+| F15 | Living room sockets | B16 | living-room sockets | living-picture-light-1, -2, -3; living-led-strip-1 (+ living-shelf-light-1, -2); lamp sockets; living-socket-1 becomes a double socket (night light) |
+| F16 | sockets of the Kid room and Guest room | B16 | room sockets: Kid room, Guest room | tech-wall-light-1, corridor-led-strip-1, guest-wall-light-1, -2, kid-wall-light-1, -2, -3, kid-led-strip-1 |
+| F17 | Master bedroom sockets | B16 | room sockets: Master bedroom | masbed-wall-light-1, -2, -3, hall-picture-light-1, hall-led-strip-1, masbed-led-strip-1, hall-socket-1 (new double socket from masbed-socket-3, night light) |
+| F18 | washing machine | B16 | washing machine | tech-cable-end-1, tech-hub-1 (small loads) |
 
 Check each circuit with a tester before connecting.
 

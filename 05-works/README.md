@@ -19,14 +19,13 @@ What gets drilled, chased, wired and made smart: new wall-light points, feeds fr
 | `journal.md` | Work log of this module |
 
 ## Terms
-English words on the room pages, with the Croatian word a worker uses. `scripts/rooms.py` adds the Croatian word in quotes.
+Trade terms on the room pages, with the word a worker in Zagreb uses. `scripts/rooms.py` adds it in quotes. Only trade terms: no everyday English words.
 
 | English | Croatian |
 |---|---|
 | wall chasing | štemanje kanala |
-| drywall | gips-karton |
+| drywall | knauf |
 | concrete | beton |
-| check | provjeriti |
 | new flush box | nova podžbukna kutija |
 | new outlet | novi izvod |
 
