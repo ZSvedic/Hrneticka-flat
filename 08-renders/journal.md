@@ -1,17 +1,17 @@
+# 08-renders: journal
 
+Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/0201de214093178b192e7265b8f4a7e5dc9faecf/08-renders/journal.md).
 
-## 2026-12-04: render set v28 (full)
-- `mix.py`: compare-v28 sheets (20 views), luxmaps-v28.png, lux_table-v28.md, mixer-data-v28.js (4.8 MB, 22 views). The model now shows the finished fronts and the presence sensors (`04-model/journal.md`). v26 and v27 files kept until Zel says to delete them.
+## Decisions in force, and why
+- **Fixed file names** (Zel, 2026-12-04: keep it simple): a new set overwrites the old one. Why: git keeps the history; nothing to delete by hand.
+- **A stamp per view**, no set number in a name. Why: only changed views are rendered again, so views can differ in age.
+- **Sets 26 and 27 deleted** (Zel, 2026-12-04): git keeps them.
 
-## 2026-12-04: v26 and v27 files deleted (Zel)
-- 46 files (2 × 20 comparison sheets, lux maps, lux tables, mixer data) removed; git history keeps them. Root `README.md` picture and module README now point at v28.
+## Looked at and not chosen
+- **Comparison sheets** (one picture file per view): no longer made (Zel, 2026-12-04).
 
-## 2026-12-04: fixed names, no comparison sheets (Zel: KISS)
-- What: `luxmaps.png`, `lux-table.md`, `mixer-data.js` replace the `-v28` files (same v28 renders, re-mixed); the 20 `compare-v28_*.jpg` sheets are deleted and no longer made. New `render-state.json`: the last set's number and per view the set and time it was last rendered; the stamp shows in the mixer, on the lux maps and in the lux table.
-- Why: Zel, 2026-12-04: KISS; one name per file, git keeps the history.
-- Next: the next set overwrites these files; nothing to delete by hand any more.
+## Log
+New entries go here, newest at the bottom: date, what, why, what's next.
 
-## 2026-12-04: simpler repo, stage 1: moves and renames only (Zel)
-- What: generated files carry `.gen.`: `luxmaps.gen.png`, `lux-table.gen.md`, `mixer-data.gen.js`, `render-state.gen.json` (same v28 content).
-- Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
-- Next: nothing.
+### 2026-12-04: the repo was simplified
+- Every file here is generated and says so in its name: `luxmaps.gen.png`, `lux-table.gen.md`, `mixer-data.gen.js`, `render-state.gen.json`.

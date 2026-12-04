@@ -13,10 +13,10 @@
 | `scripts/plan_svg.py` | Home.xml → plan PNG (`--svg` also writes an SVG) |
 | `scripts/S15Tool.java` | `check` (loads a .sh3d with SH3D's own reader), `plan`, `render` (SunFlow previews) |
 | `scripts/ExportObj.java` | Headless OBJ export (used by `07-blender`) |
-| `models/` | Own 3D models: quarter-round seat, beanbag, vessel basin (`scripts/make_basin.py`) |
+| `scripts/models/` | Own 3D models: quarter-round seat, beanbag, vessel basin (`make_basin.py`) |
 | `scripts/run_render_mac.sh`, `scripts/nano_banana.py` | SH3D previews and mood images; never for lighting decisions |
-| `jars/` | Sweet Home 3D jars (git-ignored; copy from a Sweet Home 3D 7 installation) |
-| `journal.md` | Work log |
+| `scripts/jars/` | Sweet Home 3D jars (git-ignored; copy from a Sweet Home 3D 7 installation) |
+| [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, facts checked once |
 
 ## Names in the model
 - **Rooms:** the canonical names (`AGENTS.md`).
@@ -31,7 +31,7 @@
 2. `python3 04-model/scripts/make_sh3d.py 04-model/Hrneticka.sh3d <new Home.xml> 04-model/Hrneticka.sh3d`
 3. Check it loads (from `04-model/`):
    ```
-   J=(/opt/homebrew/opt/openjdk/bin/java --add-exports java.desktop/com.apple.eio=ALL-UNNAMED -Duser.home=$PWD/../render/.jhome -Djava.awt.headless=true -Dj3d.rend=noop -cp "$(ls $PWD/jars/*.jar | tr '\n' ':')")
+   J=(/opt/homebrew/opt/openjdk/bin/java --add-exports java.desktop/com.apple.eio=ALL-UNNAMED -Duser.home=$PWD/../render/.jhome -Djava.awt.headless=true -Dj3d.rend=noop -cp "$(ls $PWD/scripts/jars/*.jar | tr '\n' ':')")
    $J scripts/S15Tool.java check Hrneticka.sh3d
    ```
 4. The plan, with today's date in the title: `<venv>/bin/python 04-model/scripts/plan_svg.py 04-model/Hrneticka.sh3d 04-model/Hrneticka-plan.gen "Hrnetička plan (yyyy-mm-dd)"`. The copy `Home.gen.xml` is rebuilt by the commit hook.

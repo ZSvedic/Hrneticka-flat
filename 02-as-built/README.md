@@ -39,7 +39,7 @@ What a wall is made of decides the work: a cable goes through the hollow of a dr
 - **Bed sides (IMG_2467, IMG_2468):** masbed-socket-1 (north) is a 3-module box with one rocker and one Schuko socket; masbed-socket-2 (south) is a smaller box with one Schuko socket only (Zel, 2026-12-02; about 2 modules).
 
 ## Zel's lamps and preferences
-Other decisions (Blender as the light tool, PILSKOTT lamps, picture lights, closet-light feeds) are in `07-blender/README.md`, `05-works/lights.md` and `03-design/furnishing-notes.md`.
+Other decisions (Blender as the light tool, PILSKOTT lamps, picture lights, closet-light feeds) are in [`07-blender`](../07-blender/README.md), [`05-works/lights.md`](../05-works/lights.md) and [`03-design`](../03-design/README.md).
 - **GU10 lamp:** IKEA LEDARE LED1931R5, 4.1 W, 345 lm, 2700 K, 36°, 600 cd, dimmable; no narrow-beam variant. Modelled as a narrow core plus wide spill (half the light outside the 36° cone), matching Zel's "wide beam" (photo, 2026-11-19).
 - **Wall-light style in Zel's current flat:** up/down cylinders (black; white in Sara's room there), wider shielded up/down lights at the bed, LED pucks under the TV shelf, an LED bar under the kitchen wall cabinets.
 
@@ -63,4 +63,4 @@ From photos IMG_2455–2488, scaled from door and window openings: ±15 along th
 ## This folder
 - **Photos:** `photos/<room>/`, one folder per room. Many show a tape measure. New photos go in as they are (the GPS may stay; Zel, 2026-11-30). Check that a photo shows no people and no readable papers.
 - **To read a photo:** make a small copy in the session scratchpad (`magick in.jpeg -auto-orient -resize 1200x1200 out.jpg`).
-- [`journal.md`](journal.md): work log of this folder.
+- [`journal.md`](journal.md): why things are as they are (decisions, facts checked once).

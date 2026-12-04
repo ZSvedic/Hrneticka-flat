@@ -7,7 +7,7 @@
 | [`shopping-list.gen.md`](shopping-list.gen.md) | **The shopping list:** one table per shop, quantity, price, the rooms that use each product. Generated: never edit |
 | [`products.md`](products.md) | **One row per product:** link, shop, price. Plus the few things not tied to one box or light |
 | `scripts/shopping.py` | The agent's tool: counts the products from [`lights.md`](../05-works/lights.md) and [`boxes.md`](../05-works/boxes.md) and writes the list |
-| [`journal.md`](journal.md) | Work log: prices seen, alternatives, options not chosen |
+| [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, price dates, shop checks |
 
 - **A quantity is never typed.** A product is on the list because a light or a box needs it. To change a quantity, change the row of that light or box, then run `python3 06-shopping/scripts/shopping.py` (no libraries needed).
 - **A new product** needs a row in `products.md`: the script warns when one is missing or not used.
