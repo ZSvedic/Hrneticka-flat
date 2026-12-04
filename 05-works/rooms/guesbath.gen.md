@@ -14,9 +14,9 @@ No switch inside. Its switch is [hall-switch-3](hall.gen.md#hall-switch-3), outs
 
 ![Plan of the Guest bathroom](img/guesbath-plan.gen.svg)
 
-**5 items:** 1 new outlets and boxes · 1 existing ones change · 3 stay as they are.
+**5 items:** 1 new outlets and boxes · 1 existing ones change · 3 need no work in the wall.
 
-Numbers run clockwise from the north wall. Blue = new · blue ring = existing, changes · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
+Numbers run clockwise from the north wall. Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall ("knauf"), brown wall chasing ("štemanje kanala") in concrete ("beton").
 
 ## North wall
 
@@ -24,9 +24,9 @@ To the Hall: drywall ("knauf") · 200 cm long
 
 ![North wall of the Guest bathroom, seen from inside](img/guesbath-north-wall.gen.svg)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="guesbath-thermostat-1"></a>**1 · guesbath-thermostat-1:** thermostat, 140 cm high · 33 cm from the door · photo [IMG_2476](../../02-as-built/photos/Other/IMG_2476.jpeg)
+- <a id="guesbath-thermostat-1"></a>**1 · guesbath-thermostat-1:** thermostat, 140 cm high · 33 cm west of the door · photo [IMG_2476](../../02-as-built/photos/Other/IMG_2476.jpeg)
 
 ## East wall, to the Corridor (1)
 
@@ -40,6 +40,8 @@ To the Corridor: drywall ("knauf") · 158 cm long
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of guesbath-presence-1">
 
 - **New flush box ("nova podžbukna kutija"), round Ø60; none if the socket box beside it has a free module:** 126 cm high · 62 cm from the NE corner
+- **What it does:** room empty → lights off, then the fan. The sensor sits beside the socket, about 10 cm clear of the mirror
+- **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m
 - **Frame and box:** VIMAR box set for the USB-C outlet
 - **Power:** from [guesbath-socket-1](#guesbath-socket-1)
@@ -54,15 +56,15 @@ To the Corridor: drywall ("knauf") · 158 cm long
 - **Feed:** existing mirror outlet (round white cover over the basin)
 - **Open:** [15](../../OPEN-DECISIONS.md#d15), [17](../../OPEN-DECISIONS.md#d17)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="guesbath-socket-1"></a>**3 · guesbath-socket-1:** hair-dryer socket with flap, 130 cm high · 71 cm from the NE corner · circuit circuit not known (check) · feeds [guesbath-presence-1](#guesbath-presence-1) · photo [IMG_2477](../../02-as-built/photos/Other/IMG_2477.jpeg)
+- <a id="guesbath-socket-1"></a>**3 · guesbath-socket-1:** hair-dryer socket with flap, 130 cm high · 71 cm from the NE corner · F19 = dryer and Guest bathroom socket (16 A) on the plan (check) · open: [15](../../OPEN-DECISIONS.md#d15) · feeds [guesbath-presence-1](#guesbath-presence-1) · photo [IMG_2477](../../02-as-built/photos/Other/IMG_2477.jpeg)
 
 **Nothing on:** the east wall, to the Corridor (2); the south wall, to the Corridor; the south wall, to the Guest room; the west wall.
 
 ## Ceiling
 
-- <a id="guesbath-ceiling-light-1"></a>**5 · guesbath-ceiling-light-1:** ceiling lamp, splash-proof (IP44), on the ceiling · IKEA BARLAST ceiling light · dimmed at [hall-switch-3](hall.gen.md#hall-switch-3) · existing ceiling outlet
+- <a id="guesbath-ceiling-light-1"></a>**5 · guesbath-ceiling-light-1:** ceiling lamp, splash-proof (IP44), 101 cm from the west wall, 111 cm from the north wall · IKEA BARLAST ceiling light · dimmed at [hall-switch-3](hall.gen.md#hall-switch-3) · existing ceiling outlet
 
 ## Parts for this room
 

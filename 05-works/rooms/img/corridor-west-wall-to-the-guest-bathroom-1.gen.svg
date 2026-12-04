@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="154.44pt" height="443.124pt" viewBox="0 0 154.44 443.124" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="154.44pt" height="425.304pt" viewBox="0 0 154.44 425.304" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -15,8 +15,8 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 443.124 
-L 154.44 443.124 
+   <path d="M 0 425.304 
+L 154.44 425.304 
 L 154.44 0 
 L 0 0 
 z
@@ -24,20 +24,28 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 41.58 383.724 
-L 112.86 383.724 
+    <path d="M 41.58 365.904 
+L 112.86 365.904 
 L 112.86 33.264 
 L 41.58 33.264 
 z
-" clip-path="url(#p802947368a)" style="fill: #f7f5f0; stroke: #444444; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p8b3c49965b)" style="fill: #f7f5f0; stroke: #444444; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 41.58 41.58 
+L 112.86 41.58 
+L 112.86 33.264 
+L 41.58 33.264 
+z
+" clip-path="url(#p8b3c49965b)" style="fill: #dbe7f7; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
-    <path d="M 41.58 383.724 
-L 41.58 389.664 
-" clip-path="url(#p802947368a)" style="fill: none; stroke: #888888; stroke-width: 0.7; stroke-linecap: square"/>
+    <path d="M 41.58 365.904 
+L 41.58 371.844 
+" clip-path="url(#p8b3c49965b)" style="fill: none; stroke: #888888; stroke-width: 0.7; stroke-linecap: square"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #777777" x="41.58" y="398.103" transform="rotate(-0 41.58 398.103)">0 m</text>
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #777777" x="41.58" y="380.283" transform="rotate(-0 41.58 380.283)">0 m</text>
    </g>
    <g id="text_2">
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="41.58" y="26.136" transform="rotate(-0 41.58 26.136)">SW corner</text>
@@ -46,37 +54,40 @@ L 41.58 389.664
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #555555" x="112.86" y="26.136" transform="rotate(-0 112.86 26.136)">NW corner</text>
    </g>
    <g id="line2d_2">
-    <path d="M 75.9132 348.084 
-L 75.9132 68.904 
-" clip-path="url(#p802947368a)" style="fill: none; stroke-dasharray: 10,6; stroke-dashoffset: 0; stroke: #1f6fd1; stroke-width: 2"/>
+    <path d="M 75.9132 330.264 
+L 75.9132 51.084 
+" clip-path="url(#p8b3c49965b)" style="fill: none; stroke-dasharray: 10,6; stroke-dashoffset: 0; stroke: #1f6fd1; stroke-width: 2"/>
    </g>
    <g id="text_4">
-    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="75.9132" y="360.087" transform="rotate(-0 75.9132 360.087)">from guest-socket-2</text>
-   </g>
-   <g id="patch_3">
-    <path d="M 75.9132 79.002 
-C 78.591221 79.002 81.159918 77.938011 83.053564 76.044364 
-C 84.947211 74.150718 86.0112 71.582021 86.0112 68.904 
-C 86.0112 66.225979 84.947211 63.657282 83.053564 61.763636 
-C 81.159918 59.869989 78.591221 58.806 75.9132 58.806 
-C 73.235179 58.806 70.666482 59.869989 68.772836 61.763636 
-C 66.879189 63.657282 65.8152 66.225979 65.8152 68.904 
-C 65.8152 71.582021 66.879189 74.150718 68.772836 76.044364 
-C 70.666482 77.938011 73.235179 79.002 75.9132 79.002 
-z
-" clip-path="url(#p802947368a)" style="fill: #1f6fd1; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="75.9132" y="342.267" transform="rotate(-0 75.9132 342.267)">from guest-socket-2</text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="75.9132" y="71.554493" transform="rotate(-0 75.9132 71.554493)">1</text>
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="77.22" y="39.132569" transform="rotate(-0 77.22 39.132569)">drywall ("knauf")</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 75.9132 61.182 
+C 78.591221 61.182 81.159918 60.118011 83.053564 58.224364 
+C 84.947211 56.330718 86.0112 53.762021 86.0112 51.084 
+C 86.0112 48.405979 84.947211 45.837282 83.053564 43.943636 
+C 81.159918 42.049989 78.591221 40.986 75.9132 40.986 
+C 73.235179 40.986 70.666482 42.049989 68.772836 43.943636 
+C 66.879189 45.837282 65.8152 48.405979 65.8152 51.084 
+C 65.8152 53.762021 66.879189 56.330718 68.772836 58.224364 
+C 70.666482 60.118011 73.235179 61.182 75.9132 61.182 
+z
+" clip-path="url(#p8b3c49965b)" style="fill: #1f6fd1; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="text_6">
-    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="75.9132" y="51.656078" transform="rotate(-0 75.9132 51.656078)">LED strip · 265</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="75.9132" y="53.734493" transform="rotate(-0 75.9132 53.734493)">1</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="75.9132" y="71.852078" transform="rotate(-0 75.9132 71.852078)">LED strip · 265</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p802947368a">
-   <rect x="0" y="0" width="154.44" height="443.124"/>
+  <clipPath id="p8b3c49965b">
+   <rect x="0" y="0" width="154.44" height="425.304"/>
   </clipPath>
  </defs>
 </svg>

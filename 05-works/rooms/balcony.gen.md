@@ -12,9 +12,9 @@ One step: on. The up/down pair is at [masbed-switch-1](masbed.gen.md#masbed-swit
 
 ![Plan of the Balcony](img/balcony-plan.gen.svg)
 
-**1 items:** 0 new outlets and boxes · 0 existing ones change · 1 stay as they are.
+**1 item:** 0 new outlets and boxes · 0 existing ones change · 1 need no work in the wall.
 
-Numbers run clockwise from the north wall. Blue = new · blue ring = existing, changes · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
+Numbers run clockwise from the north wall. Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall ("knauf"), brown wall chasing ("štemanje kanala") in concrete ("beton").
 
 ## South wall
 
@@ -22,7 +22,7 @@ The outside wall of the Living room, the Master bedroom and the Master bathroom:
 
 ![South wall of the Balcony, seen from inside](img/balcony-south-wall.gen.svg)
 
-**Stays as it is:**
+**No work in the wall:**
 
 - <a id="balcony-wall-light-1"></a>**1 · balcony-wall-light-1:** lantern on the outside wall, already there, 213 cm high · 129 cm from the SW corner · (installed) outdoor wall lantern · Shelly 1PM Mini Gen4 · check on site: likely circuit F2 = lights and shutters of the Hall and the rooms (10 A) through the box [masbed-switch-1](masbed.gen.md#masbed-switch-1) · open: [15](../../OPEN-DECISIONS.md#d15)
 

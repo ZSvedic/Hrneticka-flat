@@ -32,6 +32,14 @@ z
 " clip-path="url(#p93b7acba00)" style="fill: #f7f5f0; stroke: #444444; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
+    <path d="M 41.58 41.58 
+L 279.14436 41.58 
+L 279.14436 33.264 
+L 41.58 33.264 
+z
+" clip-path="url(#p93b7acba00)" style="fill: #dbe7f7; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
     <path d="M 124.74 365.904 
 L 207.9 365.904 
 L 207.9 116.424 
@@ -65,7 +73,10 @@ L 160.38 371.844
    <g id="text_5">
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #555555" x="279.14436" y="26.136" transform="rotate(-0 279.14436 26.136)">NE corner</text>
    </g>
-   <g id="patch_4">
+   <g id="text_6">
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="160.36218" y="39.132569" transform="rotate(-0 160.36218 39.132569)">drywall ("knauf")</text>
+   </g>
+   <g id="patch_5">
     <path d="M 85.61916 209.682 
 C 88.297181 209.682 90.865878 208.618011 92.759524 206.724364 
 C 94.653171 204.830718 95.71716 202.262021 95.71716 199.584 
@@ -78,10 +89,10 @@ C 80.372442 208.618011 82.941139 209.682 85.61916 209.682
 z
 " clip-path="url(#p93b7acba00)" style="fill: #e4e4e4; stroke: #999999; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
-   <g id="text_6">
+   <g id="text_7">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="85.61916" y="202.234493" transform="rotate(-0 85.61916 202.234493)">1</text>
    </g>
-   <g id="text_7">
+   <g id="text_8">
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="85.61916" y="220.477254" transform="rotate(-0 85.61916 220.477254)">thermostat · 140</text>
    </g>
   </g>

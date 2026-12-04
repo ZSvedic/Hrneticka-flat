@@ -16,7 +16,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **No switches inside the bathrooms** (Zel, 2026-12-02). Why: the white flaps there are hair-dryer sockets. So the fan button moved outside the door.
 - **Fans follow presence, not humidity** (Zel, 2026-12-02): off some minutes after the person leaves. No humidity sensors.
 - **Living group = Living room + Hall + Corridor** (Zel, 2026-12-01, option A). The Hall and Corridor are one open space with no door; the Living room is behind a door.
-- **Plates** (Zel, 2026-12-03): we buy only the Shelly frames. The builder fits all other plates after the second painting (end of December).
+- **Plates** (Zel, 2026-12-03): we buy only the Shelly frames and the two double-socket plates. The builder fits all other plates after the second painting (end of December).
 
 **Devices**
 - **Hub in the Technical room** (Zel, 2026-12-02), not in the Corridor. Why: the drywalls around it let the radio signal through.
@@ -92,3 +92,13 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - The Hall and Corridor are one room in the model; `data.py` splits it.
 - Cut-outs are at real size only for boxes; a lamp gets an outlet mark (Zel, 2026-12-04). Sensors, the display and the 24 V box covers count as boxes (Zel agreed, 2026-12-04).
 - The 57 points for the electrician = 26 new + 11 waiting + 20 existing that change.
+
+### 2026-12-04: check after the simplification
+- Six reviewers answered the same questions as before the simplification. Their findings are fixed here or listed in [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md) (27 to 30, and the site visit list).
+- **Corners:** a distance now starts at a corner the worker sees. Before, the wall beside the Hall → Living room door was measured from a point behind the door.
+- **Drawings:** a band under the ceiling shows drywall or concrete; a new cable is blue inside drywall and brown where it is cut into concrete; a wall is sampled every 2 cm.
+- **Print file:** a first page (how to use, colours, rules, walls to repair before painting, list of sheets, small plan). Bed buttons are cut out with the plate of their socket.
+- **Circuits:** F19 added (dryer and Guest bathroom socket); F18 also feeds the Master bathroom socket. From the numbers on the electrical plan; check with a tester.
+- **Put back** after the shortening cut too much: what each module does at hall-switch-3 and masbed-switch-3, which neutral a switching module takes, the full "all off" list, the "detached" and "cover" settings, the relay for Terrace lamps that cannot be dimmed.
+- **Wiring terms** (neutral, phase, shutter …) get the worker's word the first time on a page: table "Terms" in the [README](README.md#terms).
+- Steps with the same lights are one line on a room page.

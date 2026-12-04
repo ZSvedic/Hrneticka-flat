@@ -8,20 +8,18 @@
 
 The Hall belongs to the Living group: the same four steps as the Living room. [hall-switch-3](#hall-switch-3) is the switch of the Guest bathroom.
 
-- **[2 · hall-switch-1](#hall-switch-1)** (north wall): ▲ ▼: the Living group. The dimmer behind it dims the 7 ceiling spots of the Hall and Corridor
+- **[2 · hall-switch-1](#hall-switch-1)** (north wall): ▲ ▼: the Living group. The dimmer ("dimer") behind it dims the 7 ceiling spots of the Hall and Corridor
 - **[6 · hall-presence-1](#hall-presence-1)** (north wall): Hall and Corridor empty → lights off. The sensor sits just above the box and looks down the Corridor
 - **[7 · hall-switch-3](#hall-switch-3)** (south wall): left ▲ ▼: Guest bathroom lights · right ▲: fan · right ▼: spare
 - **[8 · hall-switch-2](#hall-switch-2)** (west wall): 1 button: all off (every light off, shutters closed). 2 buttons: ▲ ▼ the Living group
-- **Step 1 ambient** (▲ once): [hall-picture-light-1](#hall-picture-light-1), [hall-led-strip-1](#hall-led-strip-1): on, brightness follows the daylight
-- **Step 2 dining** (▲ 2 times): [hall-picture-light-1](#hall-picture-light-1), [hall-led-strip-1](#hall-led-strip-1): on, brightness follows the daylight
-- **Step 3 kitchen** (▲ 3 times): [hall-picture-light-1](#hall-picture-light-1), [hall-led-strip-1](#hall-led-strip-1): on, brightness follows the daylight
+- **Steps 1 to 3** (ambient, dining, kitchen; ▲ once to 3 times): [hall-picture-light-1](#hall-picture-light-1), [hall-led-strip-1](#hall-led-strip-1): on, brightness follows the daylight
 - **Step 4 full** (▲ 4 times): [hall-spot-1](#hall-spot-1), [-2](#hall-spot-2), [-3](#hall-spot-3), [-4](#hall-spot-4), [-5](#hall-spot-5), [hall-picture-light-1](#hall-picture-light-1), [hall-led-strip-1](#hall-led-strip-1): 100 %
 
 ![Plan of the Hall](img/hall-plan.gen.svg)
 
-**14 items:** 5 new outlets and boxes (2 wait: do not drill yet) · 3 existing ones change · 6 stay as they are.
+**14 items:** 5 new outlets and boxes (2 wait: do not drill yet) · 3 existing ones change · 6 need no work in the wall.
 
-Numbers run clockwise from the north wall. Blue = new · blue ring = existing, changes · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
+Numbers run clockwise from the north wall. Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall ("knauf"), brown wall chasing ("štemanje kanala") in concrete ("beton").
 
 ## North wall, to the Master bathroom
 
@@ -39,7 +37,7 @@ To the Master bathroom: drywall ("knauf") · 182 cm long
 
 ## North wall, to the Master bedroom
 
-To the Master bedroom: drywall ("knauf") · 390 cm long
+To the Master bedroom: drywall ("knauf") · 314 cm long
 
 ![North wall, to the Master bedroom of the Hall, seen from inside](img/hall-north-wall-to-the-master-bedroom.gen.svg)
 
@@ -48,7 +46,8 @@ To the Master bedroom: drywall ("knauf") · 390 cm long
 
 <img src="img/front-ws2.gen.svg" width="110" align="right" alt="front of hall-switch-1">
 
-- **Existing box (not measured):** 110 cm high · 10 cm from the door · photo [IMG_2473](../../02-as-built/photos/Other/IMG_2473.jpeg), [IMG_2019](../../02-as-built/photos/Other/IMG_2019.jpeg)
+- **Existing box (not measured):** 110 cm high · 10 cm east of the door · photo [IMG_2473](../../02-as-built/photos/Other/IMG_2473.jpeg), [IMG_2019](../../02-as-built/photos/Other/IMG_2019.jpeg)
+- **What it does:** ▲ ▼: the Living group. The dimmer behind it dims the 7 ceiling spots of the Hall and Corridor
 - **Front:** Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly Dimmer Gen3
@@ -58,19 +57,20 @@ To the Master bedroom: drywall ("knauf") · 390 cm long
 <a id="hall-picture-light-1"></a>
 ### 3 · hall-picture-light-1 · light over the artwork (not chosen)
 
-- **DO NOT DRILL YET · New outlet ("novi izvod"):** 207 cm high · 77 cm from the door
+- **DO NOT DRILL YET · New outlet ("novi izvod"):** 207 cm high · 77 cm east of the door
 - **Lamp:** Paulmann Xana 95575
 - **Dimmed by:** the device of [hall-picture-light-1: 24 V box](#hall-picture-light-1-24-v-box)
 - **Cable:** from [hall-picture-light-1: 24 V box](#hall-picture-light-1-24-v-box) · inside the hollow drywall ("knauf")
-- **Open:** [3](../../OPEN-DECISIONS.md#d3)
+- **Open:** [3](../../OPEN-DECISIONS.md#d3), [16](../../OPEN-DECISIONS.md#d16)
 
 <a id="hall-picture-light-1-24-v-box"></a>
 ### 4 · hall-picture-light-1: 24 V box · 24 V box
 
 <img src="img/front-cover.gen.svg" width="202" align="right" alt="front of hall-picture-light-1: 24 V box">
 
-- **DO NOT DRILL YET · New flush box ("nova podžbukna kutija"), about 16×10×7 cm, next to the socket:** 30 cm high · 86 cm from the door
-- **What:** holds the 24 V power supply and the dimmer of [hall-picture-light-1](#hall-picture-light-1)
+- **DO NOT DRILL YET · New flush box ("nova podžbukna kutija"), about 16×10×7 cm, next to the socket:** 30 cm high · 69 cm from the NE corner
+- **What it does:** holds the 24 V power supply ("napajanje") and the dimmer of [hall-picture-light-1](#hall-picture-light-1)
+- **Wall:** drywall ("knauf")
 - **Frame and box:** Flush box with a blank white cover
 - **Behind it:** Mean Well LPV-20-24 + Shelly Plus RGBW PM
 - **Power:** from [hall-socket-1](#hall-socket-1)
@@ -80,8 +80,9 @@ To the Master bedroom: drywall ("knauf") · 390 cm long
 <a id="hall-socket-1"></a>
 ### 5 · hall-socket-1 · socket
 
-- **New flush box ("nova podžbukna kutija"), 4 modules:** 30 cm high · 104 cm from the door
-- **What:** new double socket, for the night light
+- **New flush box ("nova podžbukna kutija"), 4 modules:** 30 cm high · 51 cm from the NE corner
+- **What it does:** new double socket, for the night light
+- **Wall:** drywall ("knauf")
 - **Front:** VIMAR double socket set, 4 modules
 - **Power:** from [masbed-socket-3](masbed.gen.md#masbed-socket-3) behind the wall, circuit F17 = Master bedroom sockets (16 A)
 - **Feeds:** [hall-presence-1](#hall-presence-1), [hall-picture-light-1: 24 V box](#hall-picture-light-1-24-v-box)
@@ -91,27 +92,30 @@ To the Master bedroom: drywall ("knauf") · 390 cm long
 
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of hall-presence-1">
 
-- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 93 cm from the NE corner
+- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 17 cm from the NE corner
+- **What it does:** Hall and Corridor empty → lights off. The sensor sits just above the box and looks down the Corridor
+- **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m
 - **Frame and box:** VIMAR box set for the USB-C outlet
 - **Power:** from [hall-socket-1](#hall-socket-1)
 
-## South wall, to the Guest bathroom
+## South wall
 
 To the Guest bathroom: drywall ("knauf") · outside wall: concrete ("beton") · 394 cm long
 
-![South wall, to the Guest bathroom of the Hall, seen from inside](img/hall-south-wall-to-the-guest-bathroom.gen.svg)
+![South wall of the Hall, seen from inside](img/hall-south-wall.gen.svg)
 
 <a id="hall-switch-3"></a>
 ### 7 · hall-switch-3 · switch
 
 <img src="img/front-ws4.gen.svg" width="110" align="right" alt="front of hall-switch-3">
 
-- **Existing box (square, looks like 2 modules):** 100 cm high · 45 cm from the door · photo [IMG_1958](../../02-as-built/photos/Other/IMG_1958.jpeg), [IMG_2475](../../02-as-built/photos/Other/IMG_2475.jpeg)
+- **Existing box (square, looks like 2 modules):** 100 cm high · 45 cm west of the door · photo [IMG_1958](../../02-as-built/photos/Other/IMG_1958.jpeg), [IMG_2475](../../02-as-built/photos/Other/IMG_2475.jpeg)
+- **What it does:** left ▲ ▼: Guest bathroom lights · right ▲: fan · right ▼: spare
 - **Front:** Shelly Wall Switch 4, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly 2PM Gen4 + Shelly 1PM Mini Gen4
-- **Power:** circuit F3 = bathroom lights and fans (10 A) (check)
+- **Power:** circuit F3 = bathroom lights and fans (10 A) (check). The 2PM switches the lamps (channel 1 ceiling lamp, channel 2 mirror light) and reads ▲ ▼; the 1PM Mini switches the fan, here or at the fan
 - **Open:** [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
 
 ## West wall
@@ -125,26 +129,27 @@ Outside wall: concrete ("beton") · 161 cm long
 
 <img src="img/front-ws1+ws2.gen.svg" width="188" align="right" alt="front of hall-switch-2">
 
-- **Existing box (not measured; must take two fronts):** 110 cm high · 12 cm from the front door · photo [IMG_2474](../../02-as-built/photos/Other/IMG_2474.jpeg)
+- **Existing box (not measured; must take two fronts):** 110 cm high · 12 cm north of the front door · photo [IMG_2474](../../02-as-built/photos/Other/IMG_2474.jpeg)
+- **What it does:** 1 button: all off (every light off, shutters closed). 2 buttons: ▲ ▼ the Living group
 - **Front:** Shelly Wall Switch 1, white + Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 2-gang, white
 - **Behind it:** Shelly i4 Gen4
 - **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A)
 - **Open:** [7](../../OPEN-DECISIONS.md#d7), [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="hall-socket-2"></a>**9 · hall-socket-2:** socket, 37 cm high · 12 cm from the front door · photo [IMG_2474](../../02-as-built/photos/Other/IMG_2474.jpeg)
+- <a id="hall-socket-2"></a>**9 · hall-socket-2:** socket, 37 cm high · 12 cm north of the front door · photo [IMG_2474](../../02-as-built/photos/Other/IMG_2474.jpeg)
 
-**Nothing on:** the east wall, to the Master bedroom; the east wall, to the Living room; the south wall, to the Technical room.
+**Nothing on:** the east wall, to the Master bedroom; the east wall, to the Living room.
 
 ## Ceiling
 
-- <a id="hall-spot-5"></a>**10 · hall-spot-5:** ceiling spot, on the ceiling · (as built) recessed spot · 1 × IKEA SOLHETTA GU10 · dimmed at [hall-switch-1](#hall-switch-1) · existing ceiling outlet
-- <a id="hall-spot-4"></a>**11 · hall-spot-4:** ceiling spot, on the ceiling · (as built) recessed spot · 1 × IKEA SOLHETTA GU10 · dimmed at [hall-switch-1](#hall-switch-1) · existing ceiling outlet
-- <a id="hall-spot-3"></a>**12 · hall-spot-3:** ceiling spot, on the ceiling · (as built) recessed spot · 1 × IKEA SOLHETTA GU10 · dimmed at [hall-switch-1](#hall-switch-1) · existing ceiling outlet
-- <a id="hall-spot-2"></a>**13 · hall-spot-2:** ceiling spot, on the ceiling · (as built) recessed spot · 1 × IKEA SOLHETTA GU10 · dimmed at [hall-switch-1](#hall-switch-1) · existing ceiling outlet
-- <a id="hall-spot-1"></a>**14 · hall-spot-1:** ceiling spot, on the ceiling · (as built) recessed spot · 1 × IKEA SOLHETTA GU10 · dimmed at [hall-switch-1](#hall-switch-1) · existing ceiling outlet
+- <a id="hall-spot-5"></a>**10 · hall-spot-5:** ceiling spot, 49 cm from the west wall, 108 cm from the north wall · (as built) recessed spot · 1 × IKEA SOLHETTA GU10 · dimmed at [hall-switch-1](#hall-switch-1) · existing ceiling outlet
+- <a id="hall-spot-4"></a>**11 · hall-spot-4:** ceiling spot, 154 cm from the west wall, 108 cm from the north wall · (as built) recessed spot · 1 × IKEA SOLHETTA GU10 · dimmed at [hall-switch-1](#hall-switch-1) · existing ceiling outlet
+- <a id="hall-spot-3"></a>**12 · hall-spot-3:** ceiling spot, 259 cm from the west wall, 53 cm from the north wall · (as built) recessed spot · 1 × IKEA SOLHETTA GU10 · dimmed at [hall-switch-1](#hall-switch-1) · existing ceiling outlet
+- <a id="hall-spot-2"></a>**13 · hall-spot-2:** ceiling spot, 364 cm from the west wall, 53 cm from the north wall · (as built) recessed spot · 1 × IKEA SOLHETTA GU10 · dimmed at [hall-switch-1](#hall-switch-1) · existing ceiling outlet
+- <a id="hall-spot-1"></a>**14 · hall-spot-1:** ceiling spot, 469 cm from the west wall, 53 cm from the north wall · (as built) recessed spot · 1 × IKEA SOLHETTA GU10 · dimmed at [hall-switch-1](#hall-switch-1) · existing ceiling outlet
 
 ## Parts for this room
 

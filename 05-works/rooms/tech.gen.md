@@ -6,21 +6,21 @@
 
 ## How it works
 
-- **[5 · tech-switch-2](#tech-switch-2)** (south wall): ▲ ▼: shutter of the terrace door
+- **[5 · tech-switch-2](#tech-switch-2)** (south wall): ▲ ▼: shutter ("roleta") of the terrace door
 - **[7 · tech-presence-1](#tech-presence-1)** (west wall): room empty → lights off; the fan of the heat pump is masked. The sensor sits just above the box
-- **[8 · tech-switch-1](#tech-switch-1)** (west wall): ▲ brighter · ▼ darker, then off: the Technical room lights. The dimmer behind it dims the 6 ceiling spots
+- **[8 · tech-switch-1](#tech-switch-1)** (west wall): ▲ brighter · ▼ darker, then off: the Technical room lights. The dimmer ("dimer") behind it dims the 6 ceiling spots
 - **Step 1 wall light** (▲ once): [tech-wall-light-1](#tech-wall-light-1): on, brightness follows the daylight
 - **Step 2 full** (▲ 2 times): [tech-spot-1](#tech-spot-1), [-2](#tech-spot-2), [-3](#tech-spot-3), [-4](#tech-spot-4), [-5](#tech-spot-5), [-6](#tech-spot-6), [tech-wall-light-1](#tech-wall-light-1): 100 %
 
 ![Plan of the Technical room](img/tech-plan.gen.svg)
 
-**14 items:** 4 new outlets and boxes (2 wait: do not drill yet) · 2 existing ones change · 8 stay as they are.
+**14 items:** 4 new outlets and boxes (2 wait: do not drill yet) · 2 existing ones change · 8 need no work in the wall.
 
-Numbers run clockwise from the north wall. Blue = new · blue ring = existing, changes · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
+Numbers run clockwise from the north wall. Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall ("knauf"), brown wall chasing ("štemanje kanala") in concrete ("beton").
 
 ## North wall
 
-To the Hall and the Living room: drywall ("knauf") · 275 cm long
+To the Living room: drywall ("knauf") · 275 cm long
 
 ![North wall of the Technical room, seen from inside](img/tech-north-wall.gen.svg)
 
@@ -28,7 +28,8 @@ To the Hall and the Living room: drywall ("knauf") · 275 cm long
 ### 2 · tech-hub-1 · hub
 
 - **DO NOT DRILL YET · New flush box ("nova podžbukna kutija"), a socket and a network socket:** 165 cm high · 132 cm from the NE corner
-- **What:** the smart-home hub. Network cable from the cabinet in the Hall
+- **What it does:** the smart-home hub. Network cable from the cabinet in the Hall
+- **Wall:** drywall ("knauf")
 - **Front:** Home Assistant Green
 - **Frame and box:** CAT6 cable, RJ45 socket and box
 - **Power:** from [tech-socket-1](#tech-socket-1)
@@ -43,10 +44,10 @@ To the Hall and the Living room: drywall ("knauf") · 275 cm long
 - **Cable:** from [tech-socket-2](#tech-socket-2) · inside the hollow drywall ("knauf")
 - **Open:** [25](../../OPEN-DECISIONS.md#d25)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="tech-socket-1"></a>**1 · tech-socket-1:** socket, 100 cm high · 126 cm from the NW corner · circuit F18 = washing machine (16 A) · feeds [tech-hub-1](#tech-hub-1) · photo [IMG_2458](../../02-as-built/photos/Technical-room/IMG_2458.jpeg)
-- <a id="tech-socket-2"></a>**3 · tech-socket-2:** socket, 100 cm high · 88 cm from the NE corner · circuit F18 = washing machine (16 A) · feeds [tech-cable-end-1](#tech-cable-end-1) · photo [IMG_2458](../../02-as-built/photos/Technical-room/IMG_2458.jpeg)
+- <a id="tech-socket-1"></a>**1 · tech-socket-1:** socket, 100 cm high · 126 cm from the NW corner · circuit F18 = washing machine and Master bathroom socket (16 A) · feeds [tech-hub-1](#tech-hub-1) · photo [IMG_2458](../../02-as-built/photos/Technical-room/IMG_2458.jpeg)
+- <a id="tech-socket-2"></a>**3 · tech-socket-2:** socket, 100 cm high · 88 cm from the NE corner · F19 = dryer and Guest bathroom socket (16 A) on the plan (check) · feeds [tech-cable-end-1](#tech-cable-end-1) · photo [IMG_2458](../../02-as-built/photos/Technical-room/IMG_2458.jpeg)
 
 ## South wall
 
@@ -60,6 +61,7 @@ To the Kid room: drywall ("knauf") · 275 cm long
 <img src="img/front-ws2.gen.svg" width="110" align="right" alt="front of tech-switch-2">
 
 - **Existing box (not measured):** 105 cm high · 16 cm from the SE corner · photo [IMG_2031](../../02-as-built/photos/Technical-room/IMG_2031.jpeg)
+- **What it does:** ▲ ▼: shutter of the terrace door
 - **Front:** Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly 2PM Gen4
@@ -73,7 +75,7 @@ To the Kid room: drywall ("knauf") · 275 cm long
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, anthracite · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3
 - **Cable:** from [kid-socket-2](kid.gen.md#kid-socket-2) · inside the hollow drywall ("knauf")
-- **Open:** [24](../../OPEN-DECISIONS.md#d24)
+- **Open:** [16](../../OPEN-DECISIONS.md#d16), [24](../../OPEN-DECISIONS.md#d24)
 
 ## West wall
 
@@ -86,17 +88,20 @@ To the Corridor: drywall ("knauf") · 166 cm long
 
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of tech-presence-1">
 
-- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 15 cm from the door
+- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 15 cm north of the door
+- **What it does:** room empty → lights off; the fan of the heat pump is masked. The sensor sits just above the box
+- **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m
 - **Frame and box:** VIMAR box set for the USB-C outlet
-- **Power:** phase and neutral from the box [tech-switch-1](#tech-switch-1) below
+- **Power:** phase ("faza") and neutral ("nula") from the box [tech-switch-1](#tech-switch-1) below
 
 <a id="tech-switch-1"></a>
 ### 8 · tech-switch-1 · switch
 
 <img src="img/front-ws2.gen.svg" width="110" align="right" alt="front of tech-switch-1">
 
-- **Existing box (not measured):** 110 cm high · 15 cm from the door · photo [IMG_2459](../../02-as-built/photos/Technical-room/IMG_2459.jpeg)
+- **Existing box (not measured):** 110 cm high · 15 cm north of the door · photo [IMG_2459](../../02-as-built/photos/Technical-room/IMG_2459.jpeg)
+- **What it does:** ▲ brighter · ▼ darker, then off: the Technical room lights. The dimmer behind it dims the 6 ceiling spots
 - **Front:** Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly Dimmer Gen3

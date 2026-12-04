@@ -1,9 +1,9 @@
-# One-time file, converts the hand tables (lights.md, boxes.md, products.md) and the model (.sh3d) to Python data for the other scripts, last modified by Fable 5.2 on 2026-12-04 19:10
+# One-time file, converts the hand tables (lights.md, boxes.md, products.md) and the model (.sh3d) to Python data for the other scripts, last modified by Fable 5.2 on 2026-12-04 18:50
 """The shared reader. No libraries needed (system python3 works).
 Hand tables: 05-works/lights.md, 05-works/boxes.md (one row per light, per box), 06-shopping/products.md (one row per product),
              05-works/smart-home.md (table of circuits), 05-works/README.md (table "Terms"), 02-as-built/README.md (table "Walls": site checks).
 Model:       04-model/Hrneticka.sh3d: every position and size.
-Used by 05-works/scripts/rooms.py (room pages), 06-shopping/scripts/shopping.py (shopping list), 07-blender/scripts/make_lights.py (render lamps).
+Used by 05-works/scripts/rooms.py (room pages), 05-works/scripts/sheets.py (print file) and 06-shopping/scripts/shopping.py (shopping list).
 Run it alone to check the tables against the model: python3 05-works/scripts/data.py"""
 import sys, os, re, math, json, zipfile, xml.etree.ElementTree as ET
 
@@ -56,6 +56,13 @@ def aid(code): return re.sub(r'[^a-z0-9]+', '-', code.lower()).strip('-')     # 
 def hr(term):
     """Trade term with the word a worker uses, in quotes: wall chasing ("štemanje kanala")."""
     return f'{term} ("{TERMS[term]}")' if term in TERMS else term
+def terms_once(text):
+    """The first time a wiring term of the table "Terms" stands in a page, the worker's word follows it in quotes."""
+    for term, word in TERMS.items():
+        if f'{term} ("' in text or f'"{word}"' in text: continue
+        text = re.sub(rf'(?<![\w/#(\[-]){re.escape(term)}(?![\w/-])(?![^\[\]\n]*\]\()', lambda m: f'{m.group(0)} ("{word}")', text, count=1)
+    return text
+def hr_word(term): return f'"{TERMS[term]}"' if term in TERMS else ''          # only the worker's word, in quotes
 def circ(text):
     """F2 -> F2 = lights and shutters of the Hall and the rooms (10 A): a fuse number alone says nothing to a reader."""
     def one(m):
@@ -96,10 +103,31 @@ def _clip(poly, y0, keep_below):
         if ok(p): out.append(p)
         if ok(p) != ok(q): out.append((p[0] + (q[0] - p[0]) * (y0 - p[1]) / (q[1] - p[1]), y0))
     return [p for i, p in enumerate(out) if p != out[i - 1]]
+def _clipx(poly, x0, keep_left): return [(x, y) for y, x in _clip([(y, x) for x, y in poly], x0, keep_left)]
+def _join(a, b):
+    """Two touching polygons with straight north-south and east-west sides, as one outline."""
+    xs, ys = sorted({p[0] for p in a + b}), sorted({p[1] for p in a + b})
+    cell = {(i, j) for i in range(len(xs) - 1) for j in range(len(ys) - 1) if any(inside(q, (xs[i] + xs[i + 1]) / 2, (ys[j] + ys[j + 1]) / 2) for q in (a, b))}
+    edge = {}                                                                          # the sides of the cells that have no cell behind them
+    for i, j in cell:
+        for p, q, nb in (((i, j), (i + 1, j), (i, j - 1)), ((i + 1, j), (i + 1, j + 1), (i + 1, j)), ((i + 1, j + 1), (i, j + 1), (i, j + 1)), ((i, j + 1), (i, j), (i - 1, j))):
+            if nb not in cell: edge[p] = q
+    p = start = min(edge); out = []
+    while True:
+        out.append((xs[p[0]], ys[p[1]])); p = edge[p]
+        if p == start: break
+    return [q for k, q in enumerate(out) if not (out[k - 1][0] == q[0] == out[(k + 1) % len(out)][0] or out[k - 1][1] == q[1] == out[(k + 1) % len(out)][1])]
 POLY = {r.get('name'): [(float(p.get('x')), float(p.get('y'))) for p in r.findall('point')] for r in root.iter('room')}
 # The model has one room "Hall". Its narrow south arm is the Corridor: everything south of the wall with the Living room door.
 _h = POLY['Hall']; _y = max(y for x, y in _h if x == max(p[0] for p in _h))
 POLY['Corridor'] = _clip(_h, _y + 0.01, False); POLY['Hall'] = _clip(_h, _y, True)
+# The Hall outline of the model also holds the strip behind the door "hall → living room" (Zel added that door later). The door's wall is
+# the corner a worker sees: the Hall ends at its west face, and the strip east of it is part of the Living room. Read from the door in the model.
+_d = next((e for e in root.iter('doorOrWindow') if 'hall → living' in e.get('name', '')), None)
+if _d is not None:
+    _dx = float(_d.get('x')); _w = max(x for x, y in POLY['Hall'] if x < _dx)                # the west face of the door's wall
+    if any(x > _dx for x, y in POLY['Hall']):
+        POLY['Living room'] = _join(POLY['Living room'], _clipx(POLY['Hall'], 2 * _dx - _w, False)); POLY['Hall'] = _clipx(POLY['Hall'], _w, True)
 
 ITEMS = {}   # code -> x, y, h (centre height), what (as-built text), photos
 SHAPES = {}  # code -> the pieces seen on the wall (plate, front, lamp body), each with x, y, width, depth, angle, height, elevation (cm)
@@ -111,7 +139,7 @@ for e in root.iter():
     if e.tag == 'pieceOfFurniture' and m.group(2) in (' – front', ' – ', ': 24 V box') and not m.group(3).startswith('arm'):   # what shows on the wall, for the cut-outs
         SHAPES.setdefault(m.group(1) + (': 24 V box' if '24 V box' in e.get('name') else ''), []).append(dict(
             front=m.group(2) == ' – front', x=float(e.get('x')), y=float(e.get('y')), w=float(e.get('width')), d=float(e.get('depth')), ang=float(e.get('angle') or 0),
-            h=float(e.get('height')), el=float(e.get('elevation') or 0)))
+            h=float(e.get('height')), el=float(e.get('elevation') or 0), name=m.group(3).lstrip(': ')))
     if m.group(2) in (' – front', ' – bracket'): continue
     code, kind = m.group(1), {': outlet': 'outlet', ' – as built: ': 'as built', ' – ': 'fixture', ': 24 V box': 'outlet'}.get(m.group(2), 'source')
     if m.group(2) == ': 24 V box': code += ': 24 V box'

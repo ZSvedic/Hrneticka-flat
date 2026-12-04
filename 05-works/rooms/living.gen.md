@@ -8,7 +8,7 @@
 
 One up/down pair steps the Living group: the Living room, Hall and Corridor together, in four steps. The same pair is at [hall-switch-1](hall.gen.md#hall-switch-1) and [hall-switch-2](hall.gen.md#hall-switch-2).
 
-- **[2 · living-switch-3](#living-switch-3)** (north wall): ▲ ▼: shutter of the window beside it
+- **[2 · living-switch-3](#living-switch-3)** (north wall): ▲ ▼: shutter ("roleta") of the window beside it
 - **[9 · living-switch-4](#living-switch-4)** (east wall): ▲ ▼: shutter of the window beside it
 - **[14 · living-switch-2](#living-switch-2)** (south wall): 4 buttons: east shutter ▲ ▼ · west shutter ▲ ▼ of the terrace door. 2 buttons: Terrace lights ▲ ▼
 - **[16 · living-display-1](#living-display-1)** (south wall): the whole flat on a touch screen
@@ -21,22 +21,23 @@ One up/down pair steps the Living group: the Living room, Hall and Corridor toge
 
 ![Plan of the Living room](img/living-plan.gen.svg)
 
-**32 items:** 11 new outlets and boxes (6 wait: do not drill yet) · 3 existing ones change · 18 stay as they are.
+**32 items:** 11 new outlets and boxes (6 wait: do not drill yet) · 3 existing ones change · 18 need no work in the wall.
 
-Numbers run clockwise from the north wall. Blue = new · blue ring = existing, changes · grey = stays · red = do not drill yet · dashed line = the new cable in the wall (a proposal).
+Numbers run clockwise from the north wall. Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall ("knauf"), brown wall chasing ("štemanje kanala") in concrete ("beton").
 
-## North wall
+## North wall, to the Balcony
 
 To the Balcony: concrete ("beton") · 851 cm long
 
-![North wall of the Living room, seen from inside](img/living-north-wall.gen.svg)
+![North wall, to the Balcony of the Living room, seen from inside](img/living-north-wall-to-the-balcony.gen.svg)
 
 <a id="living-switch-3"></a>
 ### 2 · living-switch-3 · switch
 
 <img src="img/front-ws2.gen.svg" width="110" align="right" alt="front of living-switch-3">
 
-- **Existing box (about 6 cm deep):** 110 cm high · 28 cm from the window · photo [IMG_2480](../../02-as-built/photos/Living-room/IMG_2480.jpeg), [IMG_2534](../../02-as-built/photos/Living-room/IMG_2534.jpeg)
+- **Existing box (about 6 cm deep):** 110 cm high · 28 cm east of the window · photo [IMG_2480](../../02-as-built/photos/Living-room/IMG_2480.jpeg), [IMG_2534](../../02-as-built/photos/Living-room/IMG_2534.jpeg)
+- **What it does:** ▲ ▼: shutter of the window beside it
 - **Front:** Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly 2PM Gen4
@@ -46,24 +47,24 @@ To the Balcony: concrete ("beton") · 851 cm long
 <a id="living-picture-light-1"></a>
 ### 3 · living-picture-light-1 · light over the bicycle picture
 
-- **DO NOT DRILL YET · New outlet ("novi izvod"):** 241 cm high · 45 cm from the window
+- **DO NOT DRILL YET · New outlet ("novi izvod"):** 241 cm high · 45 cm east of the window
 - **Lamp:** Paulmann Xana 95575
 - **Dimmed by:** the device of [living-led-strip-1](#living-led-strip-1)
 - **Cable:** from [living-led-strip-1](#living-led-strip-1) · wall chasing ("štemanje kanala") in concrete ("beton")
-- **Open:** [3](../../OPEN-DECISIONS.md#d3)
+- **Open:** [3](../../OPEN-DECISIONS.md#d3), [16](../../OPEN-DECISIONS.md#d16)
 
 <a id="living-led-strip-1"></a>
-### 8 · living-led-strip-1 · up-light on the TV shelf, behind a raised lip. Its power supply and dimmer also feed the two pucks and living-picture-light-1
+### 8 · living-led-strip-1 · up-light on the TV shelf, behind a raised lip. Its power supply ("napajanje") and dimmer ("dimer") also feed the two pucks and living-picture-light-1
 
 - **New outlet ("novi izvod"):** 192 cm high · 60 cm from the NE corner
 - **Lamp:** One Light COB strip 7844/EW
 - **Dimmed by:** Shelly Plus RGBW PM + Mean Well LPV-60-24
 - **Cable:** from [living-socket-4](#living-socket-4) · wall chasing ("štemanje kanala") in concrete ("beton")
 
-**Stays as it is:**
+**No work in the wall:**
 
 - <a id="living-socket-3"></a>**1 · living-socket-3:** socket, 47 cm high · 39 cm from the NW corner · photo [IMG_2480](../../02-as-built/photos/Living-room/IMG_2480.jpeg)
-- <a id="living-shelf-light-1"></a>**4 · living-shelf-light-1:** LED puck under the TV shelf, 185 cm high · 113 cm from the window · IKEA MITTLED LED spot · dimmed at [living-led-strip-1](#living-led-strip-1) · [living-led-strip-1](#living-led-strip-1)
+- <a id="living-shelf-light-1"></a>**4 · living-shelf-light-1:** LED puck under the TV shelf, 185 cm high · 113 cm east of the window · IKEA MITTLED LED spot · dimmed at [living-led-strip-1](#living-led-strip-1) · [living-led-strip-1](#living-led-strip-1)
 - <a id="living-socket-4"></a>**5 · living-socket-4:** socket, 43 cm high · 118 cm from the NE corner · circuit F15 = Living room sockets (16 A) · feeds [living-led-strip-1](#living-led-strip-1) · photo [IMG_2480](../../02-as-built/photos/Living-room/IMG_2480.jpeg)
 - <a id="living-socket-5"></a>**6 · living-socket-5:** socket, 43 cm high · 87 cm from the NE corner · photo [IMG_2480](../../02-as-built/photos/Living-room/IMG_2480.jpeg)
 - <a id="living-shelf-light-2"></a>**7 · living-shelf-light-2:** LED puck under the TV shelf, 185 cm high · 70 cm from the NE corner · IKEA MITTLED LED spot · dimmed at [living-led-strip-1](#living-led-strip-1) · [living-led-strip-1](#living-led-strip-1)
@@ -79,7 +80,8 @@ Outside wall: concrete ("beton") · 468 cm long
 
 <img src="img/front-ws2.gen.svg" width="110" align="right" alt="front of living-switch-4">
 
-- **Existing box (not measured):** 109 cm high · 30 cm from the window · photo [IMG_2481](../../02-as-built/photos/Living-room/IMG_2481.jpeg)
+- **Existing box (not measured):** 109 cm high · 30 cm south of the window · photo [IMG_2481](../../02-as-built/photos/Living-room/IMG_2481.jpeg)
+- **What it does:** ▲ ▼: shutter of the window beside it
 - **Front:** Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 1-gang, white
 - **Behind it:** Shelly 2PM Gen4
@@ -91,8 +93,9 @@ Outside wall: concrete ("beton") · 468 cm long
 
 <img src="img/front-cover.gen.svg" width="202" align="right" alt="front of living-picture-light-2: 24 V box">
 
-- **DO NOT DRILL YET · New flush box ("nova podžbukna kutija"), about 16×10×7 cm, next to the socket:** 35 cm high · 45 cm from the window
-- **What:** holds the 24 V power supply and the dimmer of [living-picture-light-2](#living-picture-light-2)
+- **DO NOT DRILL YET · New flush box ("nova podžbukna kutija"), about 16×10×7 cm, next to the socket:** 35 cm high · 45 cm south of the window
+- **What it does:** holds the 24 V power supply and the dimmer of [living-picture-light-2](#living-picture-light-2)
+- **Wall:** concrete ("beton")
 - **Frame and box:** Flush box with a blank white cover
 - **Behind it:** Mean Well LPV-20-24 + Shelly Plus RGBW PM
 - **Power:** from [living-socket-6](#living-socket-6)
@@ -102,19 +105,19 @@ Outside wall: concrete ("beton") · 468 cm long
 <a id="living-picture-light-2"></a>
 ### 12 · living-picture-light-2 · light over the painting (not chosen), two bars
 
-- **DO NOT DRILL YET · New outlet ("novi izvod"):** 217 cm high · 95 cm from the window
+- **DO NOT DRILL YET · New outlet ("novi izvod"):** 217 cm high · 95 cm south of the window
 - **Lamp:** Paulmann Xana 95575 × 2
 - **Dimmed by:** the device of [living-picture-light-2: 24 V box](#living-picture-light-2-24-v-box)
 - **Cable:** from [living-picture-light-2: 24 V box](#living-picture-light-2-24-v-box) · wall chasing ("štemanje kanala") in concrete ("beton")
-- **Open:** [3](../../OPEN-DECISIONS.md#d3)
+- **Open:** [3](../../OPEN-DECISIONS.md#d3), [16](../../OPEN-DECISIONS.md#d16)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="living-socket-6"></a>**10 · living-socket-6:** socket, 35 cm high · 30 cm from the window · circuit F15 = Living room sockets (16 A) · feeds [living-picture-light-2: 24 V box](#living-picture-light-2-24-v-box) · photo [IMG_2481](../../02-as-built/photos/Living-room/IMG_2481.jpeg), [IMG_2536](../../02-as-built/photos/Living-room/IMG_2536.jpeg)
+- <a id="living-socket-6"></a>**10 · living-socket-6:** socket, 35 cm high · 30 cm south of the window · circuit F15 = Living room sockets (16 A) · feeds [living-picture-light-2: 24 V box](#living-picture-light-2-24-v-box) · photo [IMG_2481](../../02-as-built/photos/Living-room/IMG_2481.jpeg), [IMG_2536](../../02-as-built/photos/Living-room/IMG_2536.jpeg)
 
 ## South wall
 
-To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") · 851 cm long
+To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") · 918 cm long
 
 ![South wall of the Living room, seen from inside](img/living-south-wall.gen.svg)
 
@@ -123,28 +126,31 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 
 <img src="img/front-ws4+ws2.gen.svg" width="188" align="right" alt="front of living-switch-2">
 
-- **Existing box (about 7 cm deep; must take two fronts and three modules):** 111 cm high · 29 cm from the terrace door · photo [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg), [IMG_2535](../../02-as-built/photos/Living-room/IMG_2535.jpeg)
+- **Existing box (about 7 cm deep; must take two fronts and three modules):** 111 cm high · 29 cm west of the terrace door · photo [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg), [IMG_2535](../../02-as-built/photos/Living-room/IMG_2535.jpeg)
+- **What it does:** 4 buttons: east shutter ▲ ▼ · west shutter ▲ ▼ of the terrace door. 2 buttons: Terrace lights ▲ ▼
 - **Front:** Shelly Wall Switch 4, white + Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 2-gang, white
 - **Behind it:** 2 × Shelly 2PM Gen4 + Shelly i4 Gen4
-- **Power:** circuit F1 = Living room lights and shutters (10 A)
+- **Power:** circuit F1 = Living room lights and shutters (10 A). No blue wire seen in this box (IMG_2535): find the neutral ("nula") of this circuit on site
 - **Open:** [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
 
 <a id="living-picture-light-3"></a>
 ### 15 · living-picture-light-3 · light over the Canadair picture (two bars; cable channel on the wall from the outlet)
 
-- **DO NOT DRILL YET · New outlet ("novi izvod"):** 213 cm high · 191 cm from the terrace door
+- **DO NOT DRILL YET · New outlet ("novi izvod"):** 213 cm high · 191 cm west of the terrace door
 - **Lamp:** Paulmann Xana 95575 × 2
 - **Dimmed by:** the device of [living-picture-light-3: 24 V box](#living-picture-light-3-24-v-box)
 - **Cable:** from [living-picture-light-3: 24 V box](#living-picture-light-3-24-v-box) · inside the hollow drywall ("knauf")
-- **Open:** [3](../../OPEN-DECISIONS.md#d3)
+- **Open:** [3](../../OPEN-DECISIONS.md#d3), [16](../../OPEN-DECISIONS.md#d16)
 
 <a id="living-display-1"></a>
 ### 16 · living-display-1 · wall display
 
 <img src="img/front-display.gen.svg" width="224" align="right" alt="front of living-display-1">
 
-- **DO NOT DRILL YET · New flush box ("nova podžbukna kutija"), type from the display's manual:** 145 cm high · 135 cm from the SW corner
+- **DO NOT DRILL YET · New flush box ("nova podžbukna kutija"), type from the display's manual:** 145 cm high · 201 cm from the SW corner
+- **What it does:** the whole flat on a touch screen
+- **Wall:** drywall ("knauf")
 - **Front:** Shelly Wall Display X2i
 - **Frame and box:** Flush wall box for the display
 - **Power:** from [living-socket-1](#living-socket-1)
@@ -155,8 +161,9 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 
 <img src="img/front-cover.gen.svg" width="202" align="right" alt="front of living-picture-light-3: 24 V box">
 
-- **DO NOT DRILL YET · New flush box ("nova podžbukna kutija"), about 16×10×7 cm, next to the socket:** 42 cm high · 128 cm from the SW corner
-- **What:** holds the 24 V power supply and the dimmer of [living-picture-light-3](#living-picture-light-3)
+- **DO NOT DRILL YET · New flush box ("nova podžbukna kutija"), about 16×10×7 cm, next to the socket:** 42 cm high · 194 cm from the SW corner
+- **What it does:** holds the 24 V power supply and the dimmer of [living-picture-light-3](#living-picture-light-3)
+- **Wall:** drywall ("knauf")
 - **Frame and box:** Flush box with a blank white cover
 - **Behind it:** Mean Well LPV-20-24 + Shelly Plus RGBW PM
 - **Power:** from [living-socket-1](#living-socket-1)
@@ -168,17 +175,21 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of living-presence-1">
 
-- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 111 cm from the SW corner
+- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 177 cm from the SW corner
+- **What it does:** Living group: room empty → lights off. The sensor sits just above the box, on a 45° wedge turned to the sofa
+- **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m + Corner adapter for the Shelly Presence
 - **Frame and box:** VIMAR box set for the USB-C outlet
-- **Power:** phase and neutral from the box [living-switch-1](#living-switch-1) below
+- **Power:** phase ("faza") and neutral from the box [living-switch-1](#living-switch-1) below
 
 <a id="living-switch-1"></a>
 ### 20 · living-switch-1 · switch
 
 <img src="img/front-ws2.gen.svg" width="110" align="right" alt="front of living-switch-1">
 
-- **New flush box ("nova podžbukna kutija"), bigger: today a 4-module oval box, 5–6 cm deep, too small for the module:** 111 cm high · 111 cm from the SW corner · photo [IMG_2478](../../02-as-built/photos/Living-room/IMG_2478.jpeg), [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg), [IMG_2540](../../02-as-built/photos/Living-room/IMG_2540.jpeg), [IMG_2541](../../02-as-built/photos/Living-room/IMG_2541.jpeg)
+- **New flush box ("nova podžbukna kutija"), bigger: today a 4-module oval box, 5–6 cm deep, too small for the module:** 111 cm high · 177 cm from the SW corner · photo [IMG_2478](../../02-as-built/photos/Living-room/IMG_2478.jpeg), [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg), [IMG_2540](../../02-as-built/photos/Living-room/IMG_2540.jpeg), [IMG_2541](../../02-as-built/photos/Living-room/IMG_2541.jpeg)
+- **What it does:** ▲ brighter · ▼ darker, then off: the Living group
+- **Wall:** drywall ("knauf")
 - **Front:** Shelly Wall Switch 2, white
 - **Frame and box:** Shelly frame 1-gang, white + Bigger flush box for drywall
 - **Behind it:** Shelly i4 Gen4
@@ -189,23 +200,24 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 <a id="living-socket-1"></a>
 ### 21 · living-socket-1 · socket
 
-- **New flush box ("nova podžbukna kutija"), 4 modules: replaces the single socket:** 42 cm high · 111 cm from the SW corner · photo [IMG_2478](../../02-as-built/photos/Living-room/IMG_2478.jpeg), [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg), [IMG_2537](../../02-as-built/photos/Living-room/IMG_2537.jpeg)
-- **What:** double socket, for the night light
+- **New flush box ("nova podžbukna kutija"), 4 modules: replaces the single socket:** 42 cm high · 177 cm from the SW corner · photo [IMG_2478](../../02-as-built/photos/Living-room/IMG_2478.jpeg), [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg), [IMG_2537](../../02-as-built/photos/Living-room/IMG_2537.jpeg)
+- **What it does:** double socket, for the night light
+- **Wall:** drywall ("knauf")
 - **Front:** VIMAR double socket set, 4 modules
 - **Power:** circuit F15 = Living room sockets (16 A)
 - **Feeds:** [living-display-1](#living-display-1), [living-picture-light-3: 24 V box](#living-picture-light-3-24-v-box)
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="living-socket-2"></a>**13 · living-socket-2:** socket, 44 cm high · 68 cm from the terrace door · photo [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg)
-- <a id="living-thermostat-1"></a>**19 · living-thermostat-1:** thermostat, 142 cm high · 111 cm from the SW corner · photo [IMG_2478](../../02-as-built/photos/Living-room/IMG_2478.jpeg), [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg)
-- <a id="living-intercom-1"></a>**22 · living-intercom-1:** video intercom, 152 cm high · 97 cm from the SW corner · photo [IMG_2478](../../02-as-built/photos/Living-room/IMG_2478.jpeg), [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg)
+- <a id="living-socket-2"></a>**13 · living-socket-2:** socket, 44 cm high · 68 cm east of the terrace door · photo [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg)
+- <a id="living-thermostat-1"></a>**19 · living-thermostat-1:** thermostat, 142 cm high · 177 cm from the SW corner · photo [IMG_2478](../../02-as-built/photos/Living-room/IMG_2478.jpeg), [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg)
+- <a id="living-intercom-1"></a>**22 · living-intercom-1:** video intercom, 152 cm high · 163 cm from the SW corner · photo [IMG_2478](../../02-as-built/photos/Living-room/IMG_2478.jpeg), [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg)
 
-## West wall
+## West wall, to the Master bedroom
 
-To the Hall and the Master bedroom: drywall ("knauf") · 468 cm long
+To the Master bedroom: drywall ("knauf") · 354 cm long
 
-![West wall of the Living room, seen from inside](img/living-west-wall.gen.svg)
+![West wall, to the Master bedroom of the Living room, seen from inside](img/living-west-wall-to-the-master-bedroom.gen.svg)
 
 <a id="living-led-strip-2"></a>
 ### 25 · living-led-strip-2 · kitchen bar under the wall cabinets
@@ -215,17 +227,19 @@ To the Hall and the Master bedroom: drywall ("knauf") · 468 cm long
 - **Dimmed by:** Shelly Plus RGBW PM + Mean Well LPV-60-24
 - **Cable:** from [living-socket-7](#living-socket-7) · inside the hollow drywall ("knauf")
 
-**Stays as it is:**
+**No work in the wall:**
 
-- <a id="living-socket-9"></a>**23 · living-socket-9:** socket, 57 cm high · 148 cm from the SW corner · photo [IMG_2479](../../02-as-built/photos/Living-room/IMG_2479.jpeg)
+- <a id="living-socket-9"></a>**23 · living-socket-9:** socket, 57 cm high · 34 cm from the SW corner · photo [IMG_2479](../../02-as-built/photos/Living-room/IMG_2479.jpeg)
 - <a id="living-socket-8"></a>**24 · living-socket-8:** socket, 58 cm high · 159 cm from the NW corner · photo [IMG_2479](../../02-as-built/photos/Living-room/IMG_2479.jpeg)
 - <a id="living-socket-7"></a>**26 · living-socket-7:** socket, 119 cm high · 73 cm from the NW corner · circuit F14 = kitchen worktop sockets (16 A) · feeds [living-led-strip-2](#living-led-strip-2) · photo [IMG_2479](../../02-as-built/photos/Living-room/IMG_2479.jpeg)
+
+**Nothing on:** the north wall, to the Master bedroom; the west wall, to the Hall.
 
 ## Ceiling
 
 - <a id="living-ceiling-light-3"></a>**27 · living-ceiling-light-3:** ceiling lamp by the kitchen, 121 cm from the west wall, 182 cm from the north wall · (not chosen) ceiling fitting · 1 × IKEA KAJPLATS E27 · smart bulb · existing ceiling outlet
 - <a id="living-pendant-1"></a>**28 · living-pendant-1:** dining pendant, 295 cm from the west wall, 231 cm from the north wall · (owned) IKEA PILSKOTT LED pendant 97 · smart lamp · existing ceiling outlet · open: [1](../../OPEN-DECISIONS.md#d1)
-- <a id="living-ceiling-light-1"></a>**29 · living-ceiling-light-1:** ceiling lamp, 337 cm from the west wall, 429 cm from the north wall · (not chosen) ceiling fitting · 1 × IKEA KAJPLATS E27 · smart bulb · existing ceiling outlet
+- <a id="living-ceiling-light-1"></a>**29 · living-ceiling-light-1:** ceiling lamp, 403 cm from the west wall, 429 cm from the north wall · (not chosen) ceiling fitting · 1 × IKEA KAJPLATS E27 · smart bulb · existing ceiling outlet
 - <a id="living-ceiling-light-2"></a>**30 · living-ceiling-light-2:** ceiling lamp, 684 cm from the west wall, 230 cm from the north wall · (not chosen) ceiling fitting · 1 × IKEA KAJPLATS E27 · smart bulb · existing ceiling outlet
 
 ## In the room
