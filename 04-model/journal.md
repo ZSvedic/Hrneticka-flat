@@ -76,3 +76,5 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-04: reading lights = NYMÅNE (Zel)
 - guest-wall-light-1 (anthracite) and kid-wall-light-1 (white): the shielded 3D model groups replaced by the NYMÅNE pieces used elsewhere (box 7×7×16, bracket, sources `: up` / `: down`); bracket centred on the unchanged `: outlet` markers. Model checked with `S15Tool check`. Plan **v39**.
+
+- Same day: guest-wall-light-2 box and bracket white → anthracite (FF2B2B2B), as in the shopping list (Zel). Colour only, no plan change, no render.
