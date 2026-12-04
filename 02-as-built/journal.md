@@ -47,3 +47,9 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 ## 2026-12-03: room rename (Zel)
 - Bedroom → Master bedroom (`masbed`), Bedroom bathroom → Master bathroom (`masbath`), Bathroom → Guest bathroom (`guesbath`), Laundry → Technical room (`tech`). Item codes keep type and number (e.g. bedroom-wall-light-2 → masbed-wall-light-2); full old → new table in `05-works/old-codes.md`. Earlier entries in this journal keep the old names.
 - `as-built.md` v31: names and codes. Photo folders `photos/Bedroom` → `photos/Master-bedroom`, `photos/Laundry` → `photos/Technical-room` (no document linked into them).
+
+## 2026-12-04: simpler repo, stage 1: moves and renames only (Zel)
+- What: the garage photos moved here from `06-shopping/images/` (`photos/Garage/`).
+- Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
+- Next: the walls table for all rooms (stage 3).
+- Same day, stage 2: `as-built.md` v32 has a new table "Walls" (material and other side per wall), Kid room rows only; `05-works/scripts/rooms.py` reads it. South and west wall of the Kid room: material not known (knock test, item 15).

@@ -1,6 +1,6 @@
 # How the files fit together
 
-**Version:** v1 (2026-12-04)
+**Version:** v2 (2026-12-04)
 
 What is made by hand, what a script makes from what, and what is never committed. Click a box to open the file on GitHub. Update this diagram when a script or a generated file is added, removed or renamed (`AGENTS.md`).
 
@@ -27,6 +27,10 @@ flowchart LR
     plan("Hrneticka-plan.gen.png"):::gen
   end
   subgraph S4["4 · Works (05-works)"]
+    lights["lights.md<br/>one row per light"]:::hand
+    boxt["boxes.md<br/>one row per box"]:::hand
+    roomspy[["rooms.py"]]:::script
+    rooms("rooms/<room>.gen.md<br/>page per room + wall drawings"):::gen
     lp["light-points.md"]:::hand
     sh["smart-home.md"]:::hand
     epts["electrician-points.md<br/>Croatian text per point"]:::hand
@@ -73,6 +77,10 @@ flowchart LR
   sh3d --> sync --> unz
   sh3d --> plansvg --> plan
   lp -. by hand .-> sh
+  sh3d --> roomspy
+  asb -- walls --> roomspy
+  lights --> roomspy
+  boxt --> roomspy --> rooms
   sh3d --> elpy
   epts --> elpy --> el
   sh3d --> boxes --> el
@@ -103,6 +111,10 @@ flowchart LR
   click unz href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/Home.gen.xml" _blank
   click plansvg href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/scripts/plan_svg.py" _blank
   click plan href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/04-model/Hrneticka-plan.gen.png" _blank
+  click lights href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/lights.md" _blank
+  click boxt href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/boxes.md" _blank
+  click roomspy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/rooms.py" _blank
+  click rooms href "https://github.com/ZSvedic/Hrneticka-flat/tree/main/05-works/rooms" _blank
   click lp href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/light-points.md" _blank
   click sh href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home.md" _blank
   click epts href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/electrician-points.md" _blank
@@ -132,7 +144,7 @@ flowchart LR
 |---|---|
 | `01-building`, `02-as-built`, `03-design` | All hand-made |
 | `04-model` | `Hrneticka.sh3d` by hand; `Home.gen.xml` and `Hrneticka-plan.gen.png` generated |
-| `05-works` | Generated: `Hrneticka-elektricar.md/.pdf`, `smart-home-brief.pdf/-plan.png`, the switch list inside `smart-home-brief.md`. The rest by hand |
+| `05-works` | Generated: `rooms/` (pages and drawings), `Hrneticka-elektricar.md/.pdf`, `smart-home-brief.pdf/-plan.png`, the switch list inside `smart-home-brief.md`. The rest by hand |
 | `06-shopping` | By hand, except the lamp counts inside `shopping-list.md` |
 | `07-blender` | All hand-made (scripts, `groups.json`, `cams.txt`) |
 | `08-renders` | All generated (except README and journal) |

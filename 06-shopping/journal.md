@@ -107,3 +107,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 
 ## 2026-12-04: item 4 decided, 31 GU10 (Zel)
 - Reading lights = NYMÅNE up/down: anthracite 4 (52 €), white 3 (39 €); both Explore Long rows and the sample line removed; section 5 = 189 €, total about 4,550 €. `lamps.md`: the two lights and the hall/corridor spots now role gu10. `lamps.py`: 31 GU10, 0 warnings. Shopping list **v42**.
+
+## 2026-12-04: simpler repo, stage 1: moves and renames only (Zel)
+- What: `lamps.py` moved to `scripts/` and reads the model file itself; `images/` moved to `03-design/images/` and `02-as-built/photos/Garage/`.
+- Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
+- Next: the shopping list is generated from the room tables (stage 3).

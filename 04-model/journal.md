@@ -78,3 +78,8 @@ Newest at the bottom. History before 2026-11-29: `../journal-archive.md`.
 - guest-wall-light-1 (anthracite) and kid-wall-light-1 (white): the shielded 3D model groups replaced by the NYMÅNE pieces used elsewhere (box 7×7×16, bracket, sources `: up` / `: down`); bracket centred on the unchanged `: outlet` markers. Model checked with `S15Tool check`. Plan **v39**.
 
 - Same day: guest-wall-light-2 box and bracket white → anthracite (FF2B2B2B), as in the shopping list (Zel). Colour only, no plan change, no render.
+
+## 2026-12-04: simpler repo, stage 1: moves and renames only (Zel)
+- What: tools moved to `scripts/` (`plan_svg.py`, `make_sh3d.py`, `sync_model.sh`, Java, `models/`, local `jars/`); the unpacked folder `Hrneticka/` (166 files) is replaced by one readable copy `Home.gen.xml`, kept equal to the model by the commit hook; the plan is `Hrneticka-plan.gen.png`. Relink the hook once per clone: `ln -sf ../../04-model/scripts/sync_model.sh .git/hooks/pre-commit`.
+- Why: Zel wants the repo simpler and easy to follow by links. The name now says the kind of file: `scripts/` = the agent's tools, `.gen.` = generated, the rest hand-written (`AGENTS.md`, "Goals of this repo"). No content changed; every script gives the same output as before.
+- Next: nothing.
