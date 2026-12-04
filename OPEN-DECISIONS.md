@@ -33,7 +33,7 @@ What waits for Zel. A number never changes. A settled item is removed: the decis
 **Site visit list (item 15), power off:**
 - **Boxes: shape, number of modules, depth.** All switch boxes except living-switch-1; masbed-socket-2 (must take a narrow socket and the bed buttons); the hair-dryer sockets in both bathrooms (a free module for the sensor's USB-C outlet?).
 - **Neutral (blue wire)** in each switch box. Seen in living-switch-1 and -3: confirm with a tester.
-- **Count the shutters.** One module per motor: the plan shows about 13, the boxes add up to 11.
+- **Count the shutters.** One module per motor. The shopping list has 11. Zel thinks 10: the Master bedroom may have 2, not 3.
 - **Mirror outlets:** do they have their own wire at hall-switch-3 and masbed-switch-3? Is the round cover over the Guest bathroom basin the mirror outlet?
 - **Exact spots** of tech-switch-2 and guest-switch-1 (read from photos so far). Bedside socket heights.
 - **Balcony lantern:** fed through masbed-switch-1? What does the rocker in masbed-socket-1 switch?

@@ -66,4 +66,3 @@ Counted here by hand; everything else is counted from the rows of `lights.md` an
 | IKEA MÖRKRÄDD night light, pack of 2 | 1 | living-socket-1, hall-socket-1 |
 | Shelly Flood Gen4 | 1 | Technical room |
 | Shelly 1PM Mini Gen4 | 1 | the light inside the Master bedroom wardrobe (door switch; fed from masbed-socket-4) |
-| Shelly 2PM Gen4 | 2 | shutters not yet matched to a switch: the plan shows about 13 motors, the boxes add up to 11. Count on site (open decision 15) |

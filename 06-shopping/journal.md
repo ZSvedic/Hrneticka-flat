@@ -246,3 +246,6 @@ Lampenwelt.at prices include a Black Friday discount.
 Not priced yet: terrace-wall-light-1 and -2 (type unknown), ceiling fittings for the 7 room ceiling lights of section 4, closet light fittings, 2 wall-mounted black nightstands 45×35 for the Master bedroom (drawer + top shelf, like `images/Zidni nocni ormaric.jpeg`; Zel, 2026-12-01).
 
 ### From section "Display, sensors, fans (Zel, 2026-12-01; presence 2026-12-03)"
+
+## 2026-12-04: shutter modules 13 → 11 (Zel)
+- The 2 extra Shelly 2PM in `products.md` are removed: the list now buys one module per shutter as counted from the switch boxes, 11. Zel thinks the real number is 10 (Master bedroom: 2 shutters, not 3). Count in the flat (`OPEN-DECISIONS.md` item 15), then correct the row of masbed-switch-1 in `05-works/boxes.md`.
