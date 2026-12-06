@@ -16,15 +16,17 @@ What waits for Zel. A number never changes. A settled item is removed: the decis
 | <a id="d28"></a>28 | **The light inside the Master bedroom wardrobe has no code.** It is bought (a Shelly 1PM Mini) but is on no page and no drawing | A give it the code `masbed-cable-end-1`: one more point for the electrician (58) · B leave it as a note | [Design](03-design/README.md#master-bedroom) |
 | <a id="d29"></a>29 | **The strip behind the Hall → Living room door** is part of the Hall in the model, but a worker sees it as Living room. The pages already measure from the corners a worker sees | A also correct the two room outlines in the model · B leave the model | [model journal](04-model/journal.md) |
 
-## For the consultants and the electrician
+## For us and the electrician
+No consultants (2026-12-06). Zel and Claude answer these from the manuals and from samples; the electrician on site.
+
 | # | Question | Where |
 |---|---|---|
 | <a id="d6"></a>6 | Constant power to the smart lights at every switch | [Smart home](05-works/smart-home.md) |
 | <a id="d7"></a>7 | Does the switch by the front door cut the ceiling circuits today? Plan: bridge it. Its box must take two fronts ("all off" + ▲▼) | [Hall](05-works/rooms/hall.gen.md#hall-switch-2) |
 | <a id="d13"></a>13 | Remotes where no module fits a box: A IKEA remote (AAA) · B battery-free switch · C keep looking | [journal](05-works/journal.md) |
 | <a id="d21"></a>21 | Does a Shelly front (70×70 mm) with its frame fit the Italian boxes? Shelly gives no screw spacing. Try one on a real box first | [boxes.md](05-works/boxes.md) |
-| <a id="d22"></a>22 | Later, not in the first offer: the 2 Daikin AC units and the TV join Home Assistant; then whether the heat pump joins "all off". **The DIRIGERA:** Zel said later, but the owned IKEA lamps and the KAJPLATS bulbs reach Home Assistant only through it: A join it from the start · B those lamps stay in the IKEA app until then | [Smart home](05-works/smart-home.md) |
-| <a id="d30"></a>30 | Settings nobody chose yet: do the sensors outside the three bedrooms also turn lights **on**? · minutes until a bathroom fan stops · the Philips Hue outdoor sensor is Zigbee: through the ZBT-2 stick? · the Shelly Presence upright or lying · which button goes to which input of each module · the cable size for the new light feeds from the socket circuits | [Smart home](05-works/smart-home.md) |
+| <a id="d22"></a>22 | Later, not at the start: the 2 Daikin AC units and the TV join Home Assistant; then whether the heat pump joins "all off". **The DIRIGERA:** Zel said later, but the owned IKEA lamps and the KAJPLATS bulbs reach Home Assistant only through it: A join it from the start · B those lamps stay in the IKEA app until then | [Smart home](05-works/smart-home.md) |
+| <a id="d30"></a>30 | Settings nobody chose yet: do the sensors outside the three bedrooms also turn lights **on**? · minutes until a bathroom fan stops · the Philips Hue outdoor sensor is Zigbee: through the ZBT-2 stick? · the Shelly Presence upright or lying · the cable size for the new light feeds from the socket circuits | [Smart home](05-works/smart-home.md) |
 | <a id="d26"></a>26 | Box type and depth for the wall display, from its manual | [Living room](05-works/rooms/living.gen.md#living-display-1) |
 
 ## Check on site
@@ -36,8 +38,9 @@ What waits for Zel. A number never changes. A settled item is removed: the decis
 
 **Site visit list (item 15), power off:**
 - **Boxes: shape, number of modules, depth.** All switch boxes except living-switch-1; masbed-socket-2 (must take a narrow socket and the bed buttons); the hair-dryer sockets in both bathrooms (a free module for the sensor's USB-C outlet?).
-- **Neutral (blue wire)** in each switch box. Seen in living-switch-1 and -3: confirm with a tester. Not seen in living-switch-2.
-- **Circuits** against the plan: the Master bathroom socket and the washing machine on F18, the Guest bathroom socket and the dryer on F19; hall-switch-3 on F3.
+- **Neutral (blue wire):** none in the shutter switch boxes (voltmeter, 2026-12-06): a blue wire is pulled to each. Test the other switch boxes. One shows in living-switch-1.
+- **Existing wires:** find them with a detector where a new cable starts at one (living-led-strip-1, kid-wall-light-2 and -3, guest-wall-light-1), and before a new box is drilled above an existing one.
+- **Breaker test:** switch off one breaker at a time and write down what goes dead: sockets, lamps, shutters. Then the **circuits** against the plan: the Master bathroom socket and the washing machine on F18, the Guest bathroom socket and the dryer on F19; hall-switch-3 on F3.
 - **Count the shutters.** One module per motor: 11 of the 13 Shelly 2PM on the shopping list. Zel thinks 10: the Master bedroom may have 2, not 3. The electrical plan shows 14 shutter outlets.
 - **Mirror outlets:** do they have their own wire at hall-switch-3 and masbed-switch-3? Is the round cover over the Guest bathroom basin the mirror outlet?
 - **Exact spots** of tech-switch-2 and guest-switch-1 (read from photos so far). Bedside socket heights. The Guest room switch column by the door: its distance from the door frame (drawn in the middle of the 20 cm of wall).
@@ -49,9 +52,8 @@ What waits for Zel. A number never changes. A settled item is removed: the decis
 ## Buy and try a sample first
 | # | What |
 |---|---|
-| <a id="d16"></a>16 | **One of each:** SOLHETTA GU10 with a Shelly Dimmer Gen3 (smooth at 2 × 2.5 W?) · a Shelly Wall Switch with its frame on a real box · IKEA NYMÅNE (black enough? where does the cable enter? room for the dimmer?) · VIMAR 09066 + 09203 (do both fit the south bedside box?) · Paulmann Xana with Shelly Plus RGBW PM and the 24 V power supply (smooth? does the head tilt?) · Philips Wyatt: look at the heads in the Art Rasvjeta showroom |
+| <a id="d16"></a>16 | **One of each:** SOLHETTA GU10 with a Shelly Dimmer Gen3 (smooth at 2 × 2.5 W?) · a Shelly Wall Switch with its frame on a real box · IKEA NYMÅNE (black enough? where does the cable enter? room for the dimmer?) · VIMAR 09066 + 09203 (do both fit the south bedside box?) · Paulmann Xana with Shelly Plus RGBW PM and the 24 V power supply (smooth? does the head tilt?) · Philips Wyatt: look at the heads in the Art Rasvjeta showroom · **on the day the Shelly parcel arrives, before anything is mounted:** one front with a 2PM Gen4 and one with an i4 Gen4: does the holder grip, do the front's wires reach the screws, does a press arrive ([what was checked](05-works/journal.md)) |
 | <a id="d17"></a>17 | **REA mirror 70×70:** colour of the light, IP44, wired without a plug, light at the edge |
 
 ## Who waits
-- **Consultants:** send Zel's corrections (draft in `private/`) with links to [smart home](05-works/smart-home.md) and the [room pages](05-works/README.md). Their new offer may settle 7, 13 and 21.
-- **Electrician:** 57 points on the room pages; 11 of them are red (do not drill yet) until 3, 14, 23, 25 and 26 are settled. First the walk-through with the [print file](05-works/print.gen.pdf).
+- **Electrician:** the works start this week (Zel, 2026-12-06). 57 points on the room pages; 11 of them wait (a red square: do not drill yet) until 3, 14, 23, 25 and 26 are settled. First the walk-through with the [print file](05-works/print.gen.pdf); the screws of each module: [wiring](05-works/wiring.md).
