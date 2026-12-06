@@ -31,7 +31,7 @@ Every light, switch and socket of this room, with drawings: [Living room page](.
 - Dining without an island (Zel's sketch).
 
 **Decided**
-- **TV wall:** TV 85" on an oak TV unit 240, Zel's two speakers and wooden wall panel; accent wall plum-grey #5C5860. TV shelf 250 with a raised lip hiding an LED up-light (`living-led-strip-1`) and two LED pucks under it (`living-shelf-light-1`, `-2`).
+- **TV wall:** TV 85" on an oak TV unit 240, Zel's two speakers and wooden wall panel; accent wall plum-grey #5C5860. TV shelf 250 with a raised lip hiding an LED up-light (`living-led-strip-1`; an angled profile, closed side to the room) and two LED pucks under it (`living-shelf-light-1`, `-2`).
 - **Sofa:** one continuous L-shaped corner sofa 300×230, beige fabric; oval coffee table 120×70; Zel's old argentum rug 260×200; oak C side table 50×32×62, the same sliding table as in the Kid room, at the sofa's north arm (Zel, 2026-12-02; its foot slides under the sofa only if the sofa has at least 3 cm of free height below).
 - **Floor lamp:** `living-floor-lamp-2` beside the TV (`living-floor-lamp-1` behind the sofa and `living-table-lamp-1` removed; Zel, 2026-12-02).
 - **Desk:** 150×75 with an ergonomic chair, monitor and laptop. Above it the bicycle picture (72×91) with a Paulmann Xana picture light, 35 cm (`living-picture-light-1`).
@@ -72,7 +72,7 @@ Every light, switch and socket of this room, with drawings: [Corridor page](../0
 **Wishes:** use the open niche in the west wall.
 
 **Decided**
-- **Niche:** 5 oak shelves 60×27 with art pieces (books, vases). LED profiles with opal cover under the front edge of the shelves and under the niche ceiling, five in all, 200 lm/m (`corridor-led-strip-1`).
+- **Niche:** 5 oak shelves 60×27 with art pieces (books, vases). Angled LED profiles with opal cover under the front edge of the shelves and under the niche ceiling, five in all, 200 lm/m (`corridor-led-strip-1`). Their closed side faces the room: the light goes back to the wall, and nobody looks into it (Zel, 2026-12-06).
 - A runner and two photo frames 40×50.
 - Ceiling: two as-built recessed spots (`corridor-spot-1`, `-2`).
 - The smart-home hub is not here any more: it goes in the Technical room (Zel, 2026-12-02).
