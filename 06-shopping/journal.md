@@ -68,3 +68,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Zel could not see how the 7909TR/AL mounts: it is a build-in profile. Replaced by 7 angled and 2 flat profiles; about 92 € less.
 - Checked on the maker's pages: both come with end caps and 6 clips and take strips up to 10 W/m (ours: 8 and 10 W/m).
 - **Next:** when the profiles arrive, try how the clips hold the angled profile on a flat board; if they do not, small screws through its back.
+
+### 2026-12-06: strip brightness, router
+- **Weaker strips at Art Rasvjeta** (2700 K, 5 m rolls): One Light 7839/EW, about 360 lm/m, CRI 90, 42.20 €; VK COB 3 W/m, 300 lm/m, 20.50 €, CRI and width not given; One Light 7820/EW, 384 lm/m, single dots, 20.30 €. The 7844/EW on the list: 680 lm/m, 43.90 €. Why it was picked is not recorded. Not decided: [open decision 31](../OPEN-DECISIONS.md#d31).
+- A smaller power supply saves nothing: LPV-20 and LPV-60 cost about the same.
+- **Router** added: Ubiquiti UniFi Express (Zel's brother). Not checked: how many Wi-Fi devices it serves ([open decision 33](../OPEN-DECISIONS.md#d33)).

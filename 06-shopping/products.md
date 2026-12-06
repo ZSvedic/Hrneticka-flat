@@ -44,6 +44,7 @@ One row per product: the single home for its link, shop and price. The names her
 | VIMAR double socket set, 4 modules | – | VIMAR dealer | 20 est. | – | 2 universal sockets, 4-module box, carrier, plate |
 | Bigger flush box for drywall | – | electrician | 10 est. | – | for living-switch-1 |
 | Home Assistant Green | https://www.reichelt.com/hr/en/shop/product/home_assistant_green-441682 | reichelt HR | 188.03 | – | the hub; out of stock on 2026-11-29 |
+| Ubiquiti UniFi Express | https://megabajt.hr/proizvod/ubiquiti-networks-unifi-express/ | Megabajt | 149.24 | – | Wi-Fi router (Wi-Fi 6). Sold out in Ubiquiti's own EU store on 2026-12-06; the newer [Express 7](https://eu.store.ui.com/eu/en/products/ux7) costs about 232 €. Check before buying: stock, and that it serves all the Shelly devices ([open decision 33](../OPEN-DECISIONS.md#d33)) |
 | CAT6 cable, RJ45 socket and box | – | local shop | 25 est. | – | for the hub |
 | Home Assistant Connect ZBT-2 | https://www.reichelt.com/hr/en/shop/product/home_assistant_connect_zbt-2-441685 | reichelt HR | 47.27 | – | Zigbee stick with a 1 m USB cable; backup only |
 | Blue wire 1.5 mm², 30 m | – | local shop | 15 est. | – | for the neutral in the switch boxes |
@@ -61,6 +62,7 @@ Counted here by hand; everything else is counted from the rows of `lights.md` an
 |---|---|---|
 | Home Assistant Connect ZBT-2 | 1 | Zigbee backup for the hub |
 | Blue wire 1.5 mm², 30 m | 1 | a neutral into every switch box |
+| Ubiquiti UniFi Express | 1 | Wi-Fi for the flat (Zel's brother, 2026-12-06) |
 | One Light angled profile 7908A/AL | 7 | the hidden LED strips (9.9 m): TV shelf, Corridor niche, Hall niche, the two wardrobe tops. 6 are enough if every rest is used |
 | One Light flat profile 7902/AL | 2 | the kitchen strip (3.0 m) |
 | 24 V cable and wall channel | 1 | the picture lights |
