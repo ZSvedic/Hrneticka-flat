@@ -8,7 +8,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Picture lights** (Zel, 2026-12-01): Paulmann Xana, 24 V, dimmed by a Shelly. Why: the picture lights that ship to Croatia cannot be dimmed; dimmable ones with good colour (CRI 90+) are UK-only or expensive.
 - **Reading lights** guest-wall-light-1, kid-wall-light-1 (Zel, 2026-12-04): IKEA NYMÅNE up/down. Why: no shielded up/down light was found in Croatian shops; the Nordlux Explore Long shines down only.
 - **LED strips** (Claude's proposal, 2026-12-02): Shelly Plus RGBW PM (30.90 €), not Gledopto Zigbee (12.99 €). Why: Zel wants Matter and Wi-Fi first.
-- **Profiles for the LED strips** (Zel, 2026-12-06): the small angled One Light 7908A/AL wherever a strip is hidden (TV shelf, Corridor niche, Hall niche, wardrobe tops); the flat 7902/AL only under the kitchen cabinets. Why: a flat profile under a shelf edge is a bump that shines into the eyes. The angled one sits at the edge with its closed side to the room.
+- **Profiles for the LED strips** (Zel, 2026-12-06): the small angled One Light 7908A/AL wherever a strip is hidden (TV shelf, Corridor niche, Hall niche, wardrobe tops); the flat 7902/AL only under the kitchen cabinets. Why: a flat profile under a shelf edge is a bump that shines into the eyes. The angled one sits at the edge with its closed side to the room. Colour: plain aluminium (Zel, 2026-12-06); One Light makes the angled one in no other colour, the flat ones also in white and black.
 - **Plates** (Zel, 2026-12-03): only the Shelly frames and the two double-socket plates are bought. Why: the builder fits the others after the second painting.
 
 ## Looked at and not chosen
