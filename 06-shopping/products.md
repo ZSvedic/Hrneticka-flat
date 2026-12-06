@@ -47,7 +47,8 @@ One row per product: the single home for its link, shop and price. The names her
 | CAT6 cable, RJ45 socket and box | – | local shop | 25 est. | – | for the hub |
 | Home Assistant Connect ZBT-2 | https://www.reichelt.com/hr/en/shop/product/home_assistant_connect_zbt-2-441685 | reichelt HR | 47.27 | – | Zigbee stick with a 1 m USB cable; backup only |
 | Blue wire 1.5 mm², 30 m | – | local shop | 15 est. | – | for the neutral in the switch boxes |
-| One Light aluminium profile 7909TR/AL | https://art-rasvjeta.hr/alu-profil-2m-pc-opal-diffuser/5113/product/ | Art Rasvjeta | 26.20 | – | 2 m, opal cover |
+| One Light angled profile 7908A/AL | https://art-rasvjeta.hr/alu-profil-za-led-traku-2mopal-difuzor-kutni/4899/product/ | Art Rasvjeta | 10.20 | – | 2 m, 16 × 16 mm, opal cover, with end caps and 6 clips. For strips up to 10 mm wide and 10 W/m. Sits at the front edge, closed side to the room: the light goes back to the wall |
+| One Light flat profile 7902/AL | https://art-rasvjeta.hr/alu-profil-nadgradni-17x9x2000mm-aluminij/4862/product/ | Art Rasvjeta | 9.80 | – | 2 m, 17 × 9 mm, opal cover, with end caps and 6 clips. For strips up to 10 W/m |
 | 24 V cable and wall channel | – | local shop | 25 est. | – | about 15 m of 2 × 1.5 mm², and a thin channel for the two-bar picture lights |
 | Philips Hue outdoor sensor | https://art-rasvjeta.hr/outdoor-philips-hue-vanjski-senzor-pokreta/5771/product/ | Art Rasvjeta | 65.00 | – | light and motion sensor: the scenes follow the daylight |
 | IKEA MÖRKRÄDD night light, pack of 2 | https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/ | IKEA Zagreb | 4.99 | – | plug-in, own light sensor; not smart |
@@ -60,7 +61,8 @@ Counted here by hand; everything else is counted from the rows of `lights.md` an
 |---|---|---|
 | Home Assistant Connect ZBT-2 | 1 | Zigbee backup for the hub |
 | Blue wire 1.5 mm², 30 m | 1 | a neutral into every switch box |
-| One Light aluminium profile 7909TR/AL | 7 | the LED strips (12.9 m) |
+| One Light angled profile 7908A/AL | 7 | the hidden LED strips (9.9 m): TV shelf, Corridor niche, Hall niche, the two wardrobe tops. 6 are enough if every rest is used |
+| One Light flat profile 7902/AL | 2 | the kitchen strip (3.0 m) |
 | 24 V cable and wall channel | 1 | the picture lights |
 | Philips Hue outdoor sensor | 1 | Terrace or Balcony |
 | IKEA MÖRKRÄDD night light, pack of 2 | 1 | living-socket-1, hall-socket-1 |
