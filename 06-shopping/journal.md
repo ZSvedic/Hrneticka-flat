@@ -56,3 +56,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - A reviewer counted all rows by hand: every quantity and the total match the tables.
 - "Used in" links now open the parts table of the room page.
 - LED strip 7844/EW: 9.9 m needed, 10 m bought ([open decision 27](../OPEN-DECISIONS.md#d27)).
+
+### 2026-12-06: the fronts with the Gen4 modules
+- Zel cannot try a sample before ordering: the works start this week. Checked online instead: [05-works journal](../05-works/journal.md), "Facts checked once".
+- Notes added to the Shelly Wall Switch 2, i4 Gen4 and 2PM Gen4 rows of [`products.md`](products.md). No quantity changed.
+- Next: one front with each module on the day the parcel arrives ([open decision 16](../OPEN-DECISIONS.md#d16)).

@@ -20,12 +20,12 @@ One row per product: the single home for its link, shop and price. The names her
 | IKEA SOLHETTA GU10 | https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/ | IKEA Zagreb | 2.49 | – | 345 lm, 2.5 W, 2700 K, dimmable, not smart |
 | IKEA KAJPLATS E27 | https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/ | IKEA Zagreb | 8.99 | – | smart bulb, 1,055 lm, opal |
 | Shelly Wall Switch 1, white | – | Shelly EU store | 8.90 | – | 1 button, 70×70 mm, frame not included |
-| Shelly Wall Switch 2, white | https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white | Shelly EU store | 8.90 | – | 2 buttons, 70×70 mm, frame not included |
+| Shelly Wall Switch 2, white | https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white | Shelly EU store | 8.90 | – | 2 buttons, 70×70 mm, frame not included. Try one with each module on the day the parcel arrives (open decision 16) |
 | Shelly Wall Switch 4, white | https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white | Shelly EU store | 8.90 | – | 4 buttons, 70×70 mm, frame not included |
 | Shelly frame 1-gang, white | https://www.shelly.com/products/shelly-frame-for-wall-switch-white | Shelly EU store | 4.90 | – | out of stock on 2026-12-03 |
 | Shelly frame 2-gang, white | – | Shelly EU store | 8.90 | – | with plate |
-| Shelly i4 Gen4 | https://www.shelly.com/products/shelly-i4-gen4 | Shelly EU store | 16.90 | – | reads 4 buttons, no relay; 37×42×15 mm; needs a neutral |
-| Shelly 2PM Gen4 | https://www.shelly.com/products/shelly-2pm-gen4 | Shelly EU store | 29.90 | – | 2 channels; one per shutter motor, or 2 plain lamps; 37×42×16 mm |
+| Shelly i4 Gen4 | https://www.shelly.com/products/shelly-i4-gen4 | Shelly EU store | 16.90 | – | reads 4 buttons, no relay; 37×42×15 mm: 1 mm thinner than the i4 Gen3 the front's holder is listed for; needs a neutral |
+| Shelly 2PM Gen4 | https://www.shelly.com/products/shelly-2pm-gen4 | Shelly EU store | 29.90 | – | 2 channels; one per shutter motor, or 2 plain lamps; 37×42×16 mm, the housing of the 2PM Gen3; needs a neutral |
 | Shelly Dimmer Gen3 | https://www.shelly.com/products/shelly-dimmer-gen3 | Shelly EU store | 29.90 | – | dimmer for plain bulbs, 2 inputs; the Gen4 is sold out |
 | Shelly 1PM Mini Gen4 | https://www.shelly.com/products/shelly-1pm-mini-gen4 | Shelly EU store | 21.90 | – | 1 channel, 29×34×16 mm; needs a neutral |
 | Shelly Plus RGBW PM | https://www.shelly.com/products/shelly-plus-rgbw-pm | Shelly EU store | 30.90 | – | Wi-Fi dimmer for 24 V, 42×37×12 mm |
