@@ -37,7 +37,7 @@ L 257.86728 41.58
 L 257.86728 33.264 
 L 41.58 33.264 
 z
-" clip-path="url(#pabe53c85a2)" style="fill: #ecdcc6; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#pabe53c85a2)" style="fill: url(#h6dac762299); stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 41.58 365.904 
@@ -62,9 +62,17 @@ L 160.38 371.844
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #555555" x="257.86728" y="26.136" transform="rotate(-0 257.86728 26.136)">NE corner</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="149.72364" y="39.160928" transform="rotate(-0 149.72364 39.160928)">concrete ("beton")</text>
+    <g id="patch_4">
+     <path d="M 126.923132 41.108272 
+L 172.524148 41.108272 
+L 172.524148 34.210928 
+L 126.923132 34.210928 
+z
+" style="fill: #ecdcc6"/>
+    </g>
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="149.72364" y="39.160928" transform="rotate(-0 149.72364 39.160928)">concrete ("beton")</text>
    </g>
-   <g id="patch_4">
+   <g id="patch_5">
     <path d="M 105.88644 138.402 
 C 108.564461 138.402 111.133158 137.338011 113.026804 135.444364 
 C 114.920451 133.550718 115.98444 130.982021 115.98444 128.304 
@@ -75,20 +83,15 @@ C 96.852429 123.057282 95.78844 125.625979 95.78844 128.304
 C 95.78844 130.982021 96.852429 133.550718 98.746076 135.444364 
 C 100.639722 137.338011 103.208419 138.402 105.88644 138.402 
 z
-" clip-path="url(#pabe53c85a2)" style="fill: #ffffff; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pabe53c85a2)" style="fill: #ffffff; stroke: #1f6fd1; stroke-width: 2.52; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_5">
-    <path d="M 197.36244 138.402 
-C 200.040461 138.402 202.609158 137.338011 204.502804 135.444364 
-C 206.396451 133.550718 207.46044 130.982021 207.46044 128.304 
-C 207.46044 125.625979 206.396451 123.057282 204.502804 121.163636 
-C 202.609158 119.269989 200.040461 118.206 197.36244 118.206 
-C 194.684419 118.206 192.115722 119.269989 190.222076 121.163636 
-C 188.328429 123.057282 187.26444 125.625979 187.26444 128.304 
-C 187.26444 130.982021 188.328429 133.550718 190.222076 135.444364 
-C 192.115722 137.338011 194.684419 138.402 197.36244 138.402 
+   <g id="patch_6">
+    <path d="M 187.9713 137.69514 
+L 206.75358 137.69514 
+L 206.75358 118.91286 
+L 187.9713 118.91286 
 z
-" clip-path="url(#pabe53c85a2)" style="fill: #fde2e0; stroke: #d12a1f; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pabe53c85a2)" style="fill: #fde2e0; stroke: #d12a1f; stroke-width: 2.38; stroke-linejoin: miter"/>
    </g>
    <g id="text_6">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="105.88644" y="130.954493" transform="rotate(-0 105.88644 130.954493)">1</text>
@@ -108,5 +111,111 @@ z
   <clipPath id="pabe53c85a2">
    <rect x="0" y="0" width="299.44728" height="425.304"/>
   </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h6dac762299" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ecdcc6"/>
+   <path d="M -36 36 
+L 36 -36 
+M -33 39 
+L 39 -33 
+M -30 42 
+L 42 -30 
+M -27 45 
+L 45 -27 
+M -24 48 
+L 48 -24 
+M -21 51 
+L 51 -21 
+M -18 54 
+L 54 -18 
+M -15 57 
+L 57 -15 
+M -12 60 
+L 60 -12 
+M -9 63 
+L 63 -9 
+M -6 66 
+L 66 -6 
+M -3 69 
+L 69 -3 
+M 0 72 
+L 72 0 
+M 3 75 
+L 75 3 
+M 6 78 
+L 78 6 
+M 9 81 
+L 81 9 
+M 12 84 
+L 84 12 
+M 15 87 
+L 87 15 
+M 18 90 
+L 90 18 
+M 21 93 
+L 93 21 
+M 24 96 
+L 96 24 
+M 27 99 
+L 99 27 
+M 30 102 
+L 102 30 
+M 33 105 
+L 105 33 
+M 36 108 
+L 108 36 
+M -36 36 
+L 36 108 
+M -33 33 
+L 39 105 
+M -30 30 
+L 42 102 
+M -27 27 
+L 45 99 
+M -24 24 
+L 48 96 
+M -21 21 
+L 51 93 
+M -18 18 
+L 54 90 
+M -15 15 
+L 57 87 
+M -12 12 
+L 60 84 
+M -9 9 
+L 63 81 
+M -6 6 
+L 66 78 
+M -3 3 
+L 69 75 
+M 0 0 
+L 72 72 
+M 3 -3 
+L 75 69 
+M 6 -6 
+L 78 66 
+M 9 -9 
+L 81 63 
+M 12 -12 
+L 84 60 
+M 15 -15 
+L 87 57 
+M 18 -18 
+L 90 54 
+M 21 -21 
+L 93 51 
+M 24 -24 
+L 96 48 
+M 27 -27 
+L 99 45 
+M 30 -30 
+L 102 42 
+M 33 -33 
+L 105 39 
+M 36 -36 
+L 108 36 
+" style="fill: #777777; stroke: #777777; stroke-width: 0.5; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
  </defs>
 </svg>

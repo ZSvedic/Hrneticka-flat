@@ -46,7 +46,7 @@ L 368.07804 85.536
 L 190.00872 85.536 
 L 190.00872 365.904 
 z
-" clip-path="url(#p0a2e7399ad)" style="fill: none; stroke-dasharray: 3.2,2.4; stroke-dashoffset: 0; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#p0a2e7399ad)" style="fill: none; stroke-dasharray: 0.8,1.76; stroke-dashoffset: 0; stroke: #aaaaaa; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 41.58 365.904 
@@ -62,6 +62,11 @@ L 160.38 371.844
     <path d="M 279.18 365.904 
 L 279.18 371.844 
 " clip-path="url(#p0a2e7399ad)" style="fill: none; stroke: #888888; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 172.23624 330.264 
+L 172.23624 41.58 
+" clip-path="url(#p0a2e7399ad)" style="fill: none; stroke-dasharray: 6.3,1.8,1.35,1.8; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.9"/>
    </g>
    <g id="text_1">
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #999999" x="279.04338" y="101.103" transform="rotate(-0 279.04338 101.103)">wardrobe</text>
@@ -84,30 +89,38 @@ L 279.18 371.844
    <g id="text_7">
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #555555" x="204.82902" y="26.136" transform="rotate(-0 204.82902 26.136)">275 cm long · ceiling 280 · heights in cm, to the centre</text>
    </g>
-   <g id="line2d_4">
+   <g id="line2d_5">
     <path d="M 172.23624 330.264 
 L 172.23624 330.264 
 L 279.15624 330.264 
 L 279.15624 62.964 
-" clip-path="url(#p0a2e7399ad)" style="fill: none; stroke-dasharray: 10,6; stroke-dashoffset: 0; stroke: #1f6fd1; stroke-width: 2"/>
+" clip-path="url(#p0a2e7399ad)" style="fill: none; stroke-dasharray: 7,4.2; stroke-dashoffset: 0; stroke: #1f6fd1; stroke-width: 1.4"/>
    </g>
    <g id="text_8">
-    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="204.82902" y="39.132569" transform="rotate(-0 204.82902 39.132569)">drywall ("knauf")</text>
-   </g>
-   <g id="patch_5">
-    <path d="M 172.23624 340.362 
-C 174.914261 340.362 177.482958 339.298011 179.376604 337.404364 
-C 181.270251 335.510718 182.33424 332.942021 182.33424 330.264 
-C 182.33424 327.585979 181.270251 325.017282 179.376604 323.123636 
-C 177.482958 321.229989 174.914261 320.166 172.23624 320.166 
-C 169.558219 320.166 166.989522 321.229989 165.095876 323.123636 
-C 163.202229 325.017282 162.13824 327.585979 162.13824 330.264 
-C 162.13824 332.942021 163.202229 335.510718 165.095876 337.404364 
-C 166.989522 339.298011 169.558219 340.362 172.23624 340.362 
+    <g id="patch_5">
+     <path d="M 184.172223 41.136631 
+L 225.485817 41.136631 
+L 225.485817 34.182569 
+L 184.172223 34.182569 
 z
-" clip-path="url(#p0a2e7399ad)" style="fill: #e4e4e4; stroke: #999999; stroke-width: 1.4; stroke-linejoin: miter"/>
+" style="fill: #dbe7f7"/>
+    </g>
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="204.82902" y="39.132569" transform="rotate(-0 204.82902 39.132569)">drywall ("knauf")</text>
    </g>
    <g id="patch_6">
+    <path d="M 172.23624 338.54436 
+C 174.432217 338.54436 176.538548 337.671889 178.091339 336.119099 
+C 179.644129 334.566308 180.5166 332.459977 180.5166 330.264 
+C 180.5166 328.068023 179.644129 325.961692 178.091339 324.408901 
+C 176.538548 322.856111 174.432217 321.98364 172.23624 321.98364 
+C 170.040263 321.98364 167.933932 322.856111 166.381141 324.408901 
+C 164.828351 325.961692 163.95588 328.068023 163.95588 330.264 
+C 163.95588 332.459977 164.828351 334.566308 166.381141 336.119099 
+C 167.933932 337.671889 170.040263 338.54436 172.23624 338.54436 
+z
+" clip-path="url(#p0a2e7399ad)" style="fill: #ffffff; stroke-dasharray: 1.05,1.575; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.05; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
     <path d="M 279.15624 73.062 
 C 281.834261 73.062 284.402958 71.998011 286.296604 70.104364 
 C 288.190251 68.210718 289.25424 65.642021 289.25424 62.964 

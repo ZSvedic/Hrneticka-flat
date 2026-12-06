@@ -46,7 +46,7 @@ L 256.76244 312.444
 L 76.18644 312.444 
 L 76.18644 365.904 
 z
-" clip-path="url(#pabe53c85a2)" style="fill: none; stroke-dasharray: 3.2,2.4; stroke-dashoffset: 0; stroke: #bbbbbb; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pabe53c85a2)" style="fill: none; stroke-dasharray: 0.8,1.76; stroke-dashoffset: 0; stroke: #aaaaaa; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 41.58 365.904 
@@ -76,15 +76,23 @@ L 160.38 371.844
    <g id="line2d_3">
     <path d="M 166.47444 330.264 
 L 166.47444 128.304 
-" clip-path="url(#pabe53c85a2)" style="fill: none; stroke-dasharray: 10,6; stroke-dashoffset: 0; stroke: #1f6fd1; stroke-width: 2"/>
+" clip-path="url(#pabe53c85a2)" style="fill: none; stroke-dasharray: 7,4.2; stroke-dashoffset: 0; stroke: #1f6fd1; stroke-width: 1.4"/>
    </g>
    <g id="text_6">
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="166.47444" y="342.267" transform="rotate(-0 166.47444 342.267)">from masbed-socket-4</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="149.72364" y="39.132569" transform="rotate(-0 149.72364 39.132569)">drywall ("knauf")</text>
+    <g id="patch_5">
+     <path d="M 129.066843 41.136631 
+L 170.380437 41.136631 
+L 170.380437 34.182569 
+L 129.066843 34.182569 
+z
+" style="fill: #dbe7f7"/>
+    </g>
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="149.72364" y="39.132569" transform="rotate(-0 149.72364 39.132569)">drywall ("knauf")</text>
    </g>
-   <g id="patch_5">
+   <g id="patch_6">
     <path d="M 166.47444 138.402 
 C 169.152461 138.402 171.721158 137.338011 173.614804 135.444364 
 C 175.508451 133.550718 176.57244 130.982021 176.57244 128.304 

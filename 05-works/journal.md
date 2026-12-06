@@ -5,8 +5,10 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 ## Decisions in force, and why
 
 **Wiring**
-- **A neutral wire in every switch box** (Zel, 2026-12-01): where a box has none, the electrician brings one from the socket below. Why: every switch gets a Shelly module, and most modules need a neutral. The kinds without one draw power through the lamp, need a minimum load and do not suit smart bulbs.
-- **Same circuit** (Claude's rule, 2026-12-01): a module takes phase and neutral from the same circuit. Why: a neutral from another circuit can trip the safety switch (RCD) and breaks the wiring rules. So a module that only reads buttons may use the socket below; one that switches a lamp, fan or shutter uses its own lighting circuit.
+- **A neutral wire in every switch box** (Zel, 2026-12-01): where a box has none, the electrician brings one. For a module that only reads buttons: from the socket below. For a shutter switch: the next line. Why: every switch gets a Shelly module, and most modules need a neutral. The kinds without one draw power through the lamp, need a minimum load and do not suit smart bulbs.
+- **Shutter switches: a blue wire is pulled** (Zel, 2026-12-06, option A). Why: the voltmeter found no neutral there, all three wires are in use (phase, up, down), and the earth wire must never serve as a neutral. The wire comes down the existing pipe from the box the brown wire comes from, so it is the same circuit whatever its number.
+- **Same circuit** (Claude's rule, 2026-12-01): a module takes phase and neutral from the same circuit. Why: a breaker cuts only the phase, so a borrowed neutral can carry current while its own breaker is off; it carries the current of two circuits and no breaker guards it; and the safety switch (RCD) trips. So a module that only reads buttons may use the socket below; one that switches a lamp, fan or shutter uses its own lighting circuit.
+- **A new outlet on a concrete wall starts at the existing wire above its feeding box** (Zel, 2026-12-06), where that is a shorter cut than from the box. Why: the electrician says a wire runs straight up from every box. living-led-strip-1, now fed from the nearer living-socket-5, needs about 30 cm of cutting instead of 1.8 m. The joint is the electrician's choice ([rules](README.md#rules)). In drywall nothing changes: the cable runs in the hollow.
 - **Module behind the switch** (Zel, 2026-11-30). Why: the measured boxes are 50–80 mm deep. A module works behind any switch brand: the switch only closes a contact.
 - **Shelly Dimmer Gen3, not Gen4** (Zel, 2026-12-03). Why: the Gen4 was sold out. Without a neutral the Gen3 needs an extra part (bypass) under 20 W; with a neutral it does not.
 - **GU10 lamps: plain dimmable bulbs behind a dimmer** (Zel, 2026-11-30, option B). LEDARE is not sold at IKEA Croatia: SOLHETTA is the local bulb.
@@ -19,6 +21,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Plates** (Zel, 2026-12-03): we buy only the Shelly frames and the two double-socket plates. The builder fits all other plates after the second painting (end of December).
 
 **Devices**
+- **No consultants** (Zel, 2026-12-06): the firms he asked had no time. Zel and Claude choose and set up the devices; the electrician wires from [`wiring.md`](wiring.md).
 - **Hub in the Technical room** (Zel, 2026-12-02), not in the Corridor. Why: the drywalls around it let the radio signal through.
 - **Matter and Wi-Fi first** (Zel, 2026-12-02). So the LED strips got Wi-Fi dimmers (Shelly Plus RGBW PM) instead of Zigbee ones.
 - **Presence sensor on a USB-C box** (Zel, 2026-12-03). Why: any USB-C sensor can replace it later. In the bathrooms it sits at the height of the hair-dryer socket, to cut as few tiles as possible.
@@ -40,6 +43,8 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Colour** (Zel, 2026-11-27): ambient lights 2700 K; ceiling lights may be 3000 K; colour quality CRI 90 or better. Check a new bulb or lamp against it.
 
 ## Looked at and not chosen
+- **Shutter module at the motor end** (2026-12-06): no new wire, but the front's buttons would sit metres from the module on 230 V wires. Shelly rates them for 12 V DC / 18 V AC, right at a module.
+- **living-led-strip-1: power supply down by the socket**, only 24 V going up (2026-12-06): Zel chose the joint at shelf height.
 - **Freelight Matisse 45 picture light:** colour quality (CRI) not given; it has its own dimmer on the lamp, so a Shelly could only switch it.
 - **VIMAR push-buttons as fronts everywhere:** Zel chose Shelly's own fronts (2026-12-01).
 - **VIMAR half-buttons 09755.2:** they belong to Vimar's wireless range.
@@ -59,12 +64,14 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - hall-switch-2 ([open decision 7](../OPEN-DECISIONS.md#d7)): p. 56 shows it as one of two switches for the same light, the other at hall-switch-1.
 
 **On site**
-- Neutral test, power off: two wires (three behind two rockers) and no blue wire = no neutral. A blue wire can usually be pulled through the pipe from the nearest junction box.
+- Neutral test, power off: two wires (three behind two rockers) and no blue wire = no neutral. A blue wire can usually be pulled through the pipe from the nearest junction box. A blue wire in a shutter switch box can be a direction wire: living-switch-3.
 - Where each box takes its neutral: column Feed in [`boxes.md`](boxes.md). living-switch-1 and hall-switch-2 are on F1 and F2 there. If the tester finds no neutral in them: their module only reads buttons, so it may take phase and neutral from the socket below (living-socket-1; hall-socket-2, F17 on the plan).
 - **Smart lock (Nuki), checked 2026-11-25:** possible with the Smart Lock Ultra (own cylinder), or the Pro on a new cylinder with emergency function. First ask the door maker whether a new cylinder keeps the door's security and fire rating.
 
 **Devices** (web, 2026-11-29 to 2026-12-03)
-- Shelly Dimmer Gen3: about 40×40×20 mm is a retailer's figure: check.
+- Shelly Dimmer Gen3: 38×42.5×16.5 mm (shelly.com, 2026-12-06).
+- **Shelly Wall Switch fronts with the Gen4 modules** (shelly.com and the Shelly forum, 2026-12-06). The front's list of modules: all Plus ones, the Gen3 ones, and of Gen4 only the 1 and 1PM. The 2PM Gen4 has the housing and the screws of the listed 2PM Gen3 (37×42×16 mm, S1 and S2). The i4 Gen4 is 1 mm thinner than the listed i4 Gen3 (37×42×15). The buttons are rated 12 V DC / 18 V AC, 50 mA; a forum expert says a module puts only a small voltage of its own across a button, and the front is meant only for Shelly modules. Shelly states none of this for the two modules: Zel tries one of each on arrival ([open decision 16](../OPEN-DECISIONS.md#d16)). If a front fails, any plain push-button works with the same wiring.
+- The screws of each module: [`wiring.md`](wiring.md).
 - Shelly Presence Gen4: best 2 m high, tilted about 15°; sees 140°; finds a still person up to 3 m. Mirrors make false readings behind the wall: its room-boundary setting removes them.
 - Shelly Gen4 modules run Matter or Zigbee, one at a time, plus Wi-Fi.
 - Home Assistant Green has no Zigbee or Thread radio. IKEA's KAJPLATS bulbs are Matter over Thread, so they go through the DIRIGERA. The Connect ZBT-2 stick does Zigbee or Thread, one at a time.
@@ -75,11 +82,12 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 **Background for open decisions**
 - Remotes ([13](../OPEN-DECISIONS.md#d13)): IKEA RODRET and SOMRIG take 1 AAA, STYRBAR and BILRESA 2 AAA; none takes one AA. A: RODRET with a rechargeable battery. B: battery-free switches (EnOcean, or Zigbee Green Power such as Friends of Hue). C: keep looking.
 - Dining ([1](../OPEN-DECISIONS.md#d1)): moving the table all the way leaves about 67 cm between the north chairs and the kitchen worktop; half way, about 90 cm.
-- Consultants' first offer (2026-12-02, private). Check that the next one has: the module types and counts of [`boxes.md`](boxes.md), the fronts, an outdoor light sensor, the Zigbee stick, the layout for the electrician, the shopping-list check.
 
 **Scripts**
 - `scripts/data.py` reads the model file itself (`Home.gen.xml` can be stale until a commit). Run alone, it checks the tables against the model.
 - It finds tables by heading and column name ("Terms" in `README.md`, "Short name" in `smart-home.md`, "Walls" in `02-as-built/README.md`): do not rename them.
+- `scripts/wiring.py` finds a module by the table column "Terminal" in [`wiring.md`](wiring.md), and the rules by the heading "Rules". A section title is "what: product".
+- `scripts/rooms.py`: an existing box is an "as built" item of the model. `tap()` decides where a new cable starts at an existing wire.
 - `scripts/sheets.py`: the plate of the two bed-button boxes is not in the model (drawn 120 × 80 mm). Zel accepted the assumed size (2026-12-04); check it against the real plate.
 
 ## Log
@@ -102,3 +110,10 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **Put back** after the shortening cut too much: what each module does at hall-switch-3 and masbed-switch-3, which neutral a switching module takes, the full "all off" list, the "detached" and "cover" settings, the relay for Terrace lamps that cannot be dimmed.
 - **Wiring terms** (neutral, phase, shutter …) get the worker's word the first time on a page: table "Terms" in the [README](README.md#terms).
 - Steps with the same lights are one line on a room page.
+
+### 2026-12-06: Zel's notes on the printout
+- **Black and white:** blue and brown cables, and three of the four dots, gave the same grey. Now the shape of a dot and the pattern of a line carry the meaning; the colours stay.
+- **Shutter switches:** no neutral in the boxes (voltmeter). A blue wire is pulled to each of the eight.
+- **Existing wires** (the electrician): drawn above every existing box. Four outlets on concrete now start at one: living-led-strip-1, kid-wall-light-2 and -3, guest-wall-light-1.
+- **New page [`wiring.md`](wiring.md)**, with a drawing per module, also in the print file. Why: no consultants, and the electrician has not worked with Shelly.
+- **Next:** the detector and the breaker test on site ([site visit list](../OPEN-DECISIONS.md)); the front with each module on the day the parcel arrives.

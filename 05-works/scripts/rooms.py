@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and the tables lights.md and boxes.md into one page per room with drawings, last modified by Fable 5.2 on 2026-12-04 18:50
+# One-time file, converts the model (.sh3d) and the tables lights.md and boxes.md into one page per room with drawings, last modified by Fable 5.2 on 2026-12-06 16:10
 """Room pages: flat -> room -> wall (north, east, south, west) -> box or light -> parts.
 Reads  through data.py: 04-model/Hrneticka.sh3d (every position and size), 05-works/lights.md, 05-works/boxes.md (what each light and box is),
        05-works/smart-home.md (circuits), 05-works/README.md (table "Terms"), 06-shopping/products.md (product links), 02-as-built/README.md (table "Walls").
 Writes 05-works/rooms/<room>.gen.md and the drawings 05-works/rooms/img/*.gen.svg. Nothing there is edited by hand.
 Usage (repo root): <venv>/bin/python 05-works/scripts/rooms.py [room code ...]      (no code = all 11 rooms)
 A number on a drawing is the item's number on the page; it runs clockwise: north, east, south, west wall, then the ceiling.
-Wall material: a wall to another room of the flat is drywall, every other wall is concrete (the architect's plan); the table "Walls" overrides it."""
+Wall material: a wall to another room of the flat is drywall, every other wall is concrete (the architect's plan); the table "Walls" overrides it.
+Signs read without colour (the pages are also printed in black and white): the shape of a dot says its state, the pattern of a line says what it is.
+Existing wires (the electrician, 2026-12-06): one runs straight up to the ceiling from every existing box. They are drawn, and a new outlet on a
+concrete wall takes its power from the wire above its feeding box where that is a shorter cut than from the box itself."""
 import sys, os, re, math, glob, datetime
 import matplotlib
 matplotlib.use('Agg')
@@ -15,7 +18,7 @@ from matplotlib.patches import Rectangle, Circle, Polygon
 import data as D
 from data import ROOMS, KIND, LIGHTS, BOXES, ITEMS, nothing, parts, hr, circ, aid
 
-plt.rcParams.update({'svg.fonttype': 'none', 'svg.hashsalt': 'hrneticka', 'font.family': 'sans-serif', 'font.sans-serif': ['Helvetica', 'Arial', 'DejaVu Sans']})
+plt.rcParams.update({'svg.fonttype': 'none', 'svg.hashsalt': 'hrneticka', 'font.family': 'sans-serif', 'font.sans-serif': ['Helvetica', 'Arial', 'DejaVu Sans'], 'hatch.linewidth': 0.5})
 OUT = os.path.join(D.W5, 'rooms'); IMG = os.path.join(OUT, 'img'); os.makedirs(IMG, exist_ok=True)
 CEIL = 280; STEP = 2
 SIDE = {'N': 'north', 'E': 'east', 'S': 'south', 'W': 'west'}
@@ -123,13 +126,57 @@ def feed_code(code):
     m = re.search(D.CODE, B['Feed']) if B else None
     return m.group(0) if m and m.group(0) in ITEMS else None
 
+EXIST = ('socket', 'switch', 'thermostat', 'intercom')        # the boxes that are in the wall today (the model's "as built" items)
+def wires(w, items):
+    """The existing wires on a wall, as the electrician says: [(cm from the left end, height of the lowest box)], one per column of boxes.
+    None is drawn where a door or window is above the box."""
+    cols = []
+    for it in sorted((i for i in items if i['what'] and i['kind'] in EXIST), key=lambda i: u(w, along(w, i))):
+        x = u(w, along(w, it))
+        if cols and x - cols[-1][0] < 6: cols[-1][1] = min(cols[-1][1], it['h'])
+        else: cols.append([x, it['h']])
+    over = lambda x, h: any(min(u(w, o['a']), u(w, o['b'])) - 5 < x < max(u(w, o['a']), u(w, o['b'])) + 5 and o['el'] + o['h'] > h for o in w['ops'])
+    return [(x, h) for x, h in cols if not over(x, h)]
+def tap(w, it, items):
+    """A new outlet on a concrete wall, well above its feeding box on the same wall: it takes its power from the existing wire above that box,
+    at its own height. A short cut sideways replaces the long one up from the box. -> (the feed item, cm sideways), or None. items = this wall's."""
+    fc = feed_code(it['code']); f = next((i for i in items if i['code'] == fc), None)
+    if not f or it['st'] not in ('new', 'wait') or mat_at(w, along(w, it)) != 'concrete' or it['h'] - f['h'] < 40: return None
+    a, b = u(w, along(w, f)), u(w, along(w, it))
+    if abs(a - b) < 3 or not any(abs(x - a) < 6 for x, h in wires(w, items)): return None
+    for o in w['ops']:                                      # a door or window between the wire and the outlet
+        if o['el'] <= it['h'] <= o['el'] + o['h'] and min(a, b) < u(w, (o['a'] + o['b']) / 2) < max(a, b): return None
+    return f, round(abs(a - b))
+
 # ---- drawings ------------------------------------------------------------------------------------------------------------------
-COL = {'new': ('#1f6fd1', '#1f6fd1', 'white'), 'wait': ('#fde2e0', '#d12a1f', '#a01810'), 'change': ('white', '#1f6fd1', '#1f6fd1'), 'same': ('#e4e4e4', '#999', '#444')}
-MATCOL = {'drywall': '#1f6fd1', 'concrete': '#9a5a00', '?': '#8a3fd1'}; MATBAND = {'drywall': '#dbe7f7', 'concrete': '#ecdcc6'}
-LEGEND = 'Blue dot = new · blue ring = existing, changes · grey = no work in the wall · red = do not drill yet · dashed line = the new cable (a proposal): blue inside drywall, brown cut into concrete'
-def marker(ax, x, y, num, st, r=8.5, fs=7.5):
+COL = {'new': ('#1f6fd1', '#1f6fd1', 'white'), 'wait': ('#fde2e0', '#d12a1f', '#a01810'), 'change': ('white', '#1f6fd1', '#1f6fd1'), 'same': ('white', '#777', '#444')}
+MATCOL = {'drywall': '#1f6fd1', 'concrete': '#9a5a00', '?': '#8a3fd1'}; MATBAND = {'drywall': '#dbe7f7', 'concrete': '#ecdcc6'}; MATHATCH = {'concrete': 'xxxx'}
+WIRE = dict(color='#777', lw=0.9, ls=(0, (7, 2, 1.5, 2)))     # an existing wire: grey, dash-dot
+FURNLINE = dict(ec='#aaa', lw=0.8, ls=(0, (1, 2.2)))               # furniture: thin dotted, so it is not read as a cable
+LEGEND = ('Filled dot = new · ring = existing, changes · small dotted ring = no work in the wall · square = do not drill yet · '
+          'new cable (a proposal): thin dashed line inside drywall, thick line with ticks cut into concrete · '
+          'grey dash-dot line = existing wire, as the electrician says (not measured) · small square on it = the new cable starts there')
+def dot(x, y, r, st, lw=1.4, z=5):
+    """The sign of an item. Its shape says the state, so it also reads on a black-and-white print:
+    filled circle = new, ring = existing that changes, square = do not drill yet, small dotted ring = no work in the wall."""
     fc, ec, tc = COL[st]
-    ax.add_patch(Circle((x, y), r, fc=fc, ec=ec, lw=1.4, zorder=5)); ax.text(x, y - 0.4, str(num), ha='center', va='center', fontsize=fs, color=tc, fontweight='bold', zorder=6)
+    if st == 'wait': return Rectangle((x - r * 0.93, y - r * 0.93), r * 1.86, r * 1.86, fc=fc, ec=ec, lw=lw * 1.7, zorder=z)
+    if st == 'same': return Circle((x, y), r * 0.82, fc=fc, ec=ec, lw=lw * 0.75, ls=(0, (1, 1.5)), zorder=z)
+    return Circle((x, y), r, fc=fc, ec=ec, lw=lw * (1.8 if st == 'change' else 1), zorder=z)
+def marker(ax, x, y, num, st, r=8.5, fs=7.5):
+    ax.add_patch(dot(x, y, r, st)); ax.text(x, y - 0.4, str(num), ha='center', va='center', fontsize=fs, color=COL[st][2], fontweight='bold', zorder=6)
+def cable(ax, xs, ys, mat, k=1.0, z=3):
+    """A new cable. Thin dashed = inside drywall. Thick with cross ticks = cut into concrete. k = the size of the ticks (1 on a wall drawing in cm)."""
+    col = MATCOL.get(mat, MATCOL['?'])
+    if mat != 'concrete': ax.plot(xs, ys, color=col, lw=1.4, ls=(0, (5, 3)), zorder=z); return
+    ax.plot(xs, ys, color=col, lw=2.6, solid_capstyle='butt', solid_joinstyle='miter', zorder=z)
+    for x0, y0, x1, y1 in zip(xs, ys, xs[1:], ys[1:]):
+        n = math.hypot(x1 - x0, y1 - y0)
+        if n < 1e-6: continue
+        dx, dy = (x1 - x0) / n, (y1 - y0) / n; m = max(1, round(n / (9 * k)))
+        for i in range(m):
+            cx, cy = x0 + dx * (i + 0.5) * n / m, y0 + dy * (i + 0.5) * n / m
+            ax.plot([cx - dy * 3.6 * k, cx + dy * 3.6 * k], [cy + dx * 3.6 * k, cy - dx * 3.6 * k], color=col, lw=1.1, solid_capstyle='butt', zorder=z)
 def save(fig, name):
     p = os.path.join(IMG, name + '.gen.svg'); fig.savefig(p, format='svg', metadata={'Date': None, 'Creator': None}); plt.close(fig)
     return 'img/' + name + '.gen.svg'
@@ -147,20 +194,20 @@ def draw_wall(ax, code, w, items, k=1.0):
     ax.set_xlim(-35, L + 35); ax.set_ylim(-50, CEIL + 28); ax.set_aspect('equal'); ax.axis('off')
     ax.add_patch(Rectangle((0, 0), L, CEIL, fc='#f7f5f0', ec='#444', lw=1.2))
     for u0, u1, m in w['mats']:                           # a band under the ceiling: what the wall is made of, and where that changes
-        ax.add_patch(Rectangle((u0, CEIL - 7), u1 - u0, 7, fc=MATBAND.get(m, '#eee'), ec='#777', lw=0.5, zorder=1))
+        ax.add_patch(Rectangle((u0, CEIL - 7), u1 - u0, 7, fc=MATBAND.get(m, '#eee'), ec='#777', lw=0.5, hatch=MATHATCH.get(m), zorder=1))
         free, x = [], u0                                    # the word goes in the widest stretch that no door or window covers
         for a, b in sorted(sorted((u(w, max(o['a'], w['a'])), u(w, min(o['b'], w['b'])))) for o in w['ops'] if o['el'] + o['h'] > CEIL - 40):
             if a > x: free.append((x, min(a, u1)))
             x = max(x, b)
         if x < u1: free.append((x, u1))
         f0, f1 = max(free, key=lambda f: f[1] - f[0], default=(u0, u0))
-        if f1 - f0 > 45: ax.text((f0 + f1) / 2, CEIL - 3.7, hr(m), ha='center', va='center', fontsize=5.5 * k, color='#333', zorder=4)
+        if f1 - f0 > 45: ax.text((f0 + f1) / 2, CEIL - 3.7, hr(m), ha='center', va='center', fontsize=5.5 * k, color='#222', zorder=4, bbox=dict(boxstyle='square,pad=0.15', fc=MATBAND.get(m, '#eee'), ec='none'))
     for f in D.FURN:                                       # furniture of this room that stands against this wall
         if not D.inside(D.POLY[ROOMS[code]], f['x'], f['y']): continue
         ps = [p[0] if w['ax'] == 'h' else p[1] for p in f['pts']]; qs = [p[1] if w['ax'] == 'h' else p[0] for p in f['pts']]
         if min(abs(q - w['c']) for q in qs) < 12 and max(ps) > w['a'] and min(ps) < w['b']:
             u0, u1 = sorted((u(w, max(min(ps), w['a'])), u(w, min(max(ps), w['b']))))
-            ax.add_patch(Rectangle((u0, 0), u1 - u0, min(f['h'], CEIL), fc='none', ec='#bbb', lw=0.8, ls=(0, (4, 3))))
+            ax.add_patch(Rectangle((u0, 0), u1 - u0, min(f['h'], CEIL), fc='none', **FURNLINE))
             ax.text((u0 + u1) / 2, min(f['h'], CEIL) - 9, f['label'].lower(), ha='center', va='top', fontsize=6.5 * k, color='#999')
     busy = []                                              # rectangles a name must not cover: openings, cables, markers
     for o in w['ops']:
@@ -182,10 +229,15 @@ def draw_wall(ax, code, w, items, k=1.0):
         if x != x0: ax.plot([x0, x], [y, y], color='#333', lw=0.9, zorder=4); ax.add_patch(Circle((x0, y), 1.8, fc='#333', ec='none', zorder=4))
         pos.append((x, y))
     here = {it['code']: p for it, p in zip(items, pos)}
+    for x, h in wires(w, items):                           # the existing wire above every existing box, up to the ceiling
+        ax.plot([x, x], [h, CEIL - 7], zorder=2, **WIRE); busy.append((x - 2, h, x + 2, CEIL - 7))
     for it, (uu, hh) in zip(items, pos):                   # the new cable from the feeding socket or box (a proposal), between the dots as drawn
         if it['st'] not in ('new', 'wait'): continue
-        fc = feed_code(it['code']); col = MATCOL.get(mat_at(w, along(w, it)), MATCOL['?'])
-        if fc in here:
+        fc = feed_code(it['code']); mat = mat_at(w, along(w, it)); col = MATCOL.get(mat, MATCOL['?']); t = tap(w, it, items)
+        if t:                                              # from the existing wire above the feeding box: a short cut sideways
+            us = u(w, along(w, t[0])); cable(ax, [us, uu], [hh, hh], mat)
+            ax.add_patch(Rectangle((us - 3.6, hh - 3.6), 7.2, 7.2, fc='white', ec='#222', lw=1.2, zorder=4)); busy.append((min(us, uu) - 5, hh - 5, max(us, uu) + 5, hh + 5))
+        elif fc in here:
             us, sh = here[fc]
             block = [o for o in w['ops'] if o['el'] <= sh and min(us, uu) < u(w, (o['a'] + o['b']) / 2) < max(us, uu)]
             yy = min(max(o['el'] + o['h'] for o in block) + 15, CEIL - 12) if block else sh
@@ -193,10 +245,10 @@ def draw_wall(ax, code, w, items, k=1.0):
                 d = min((11, -11), key=lambda d: (not 0 < uu + d < L, sum(abs(px - uu - d) < 10 and min(sh, hh) < py < max(sh, hh) for px, py in pos)))
                 xs, ys = [us, us + d, uu + d, uu], [sh, sh + (12 if hh > sh else -12), hh - (12 if hh > sh else -12), hh]
             else: xs, ys = [us, us, uu, uu], [sh, yy, yy, hh]
-            ax.plot(xs, ys, color=col, lw=2, ls=(0, (5, 3)), zorder=3)
+            cable(ax, xs, ys, mat)
             busy += [(min(a, b) - 3, min(c, d2) - 3, max(a, b) + 3, max(c, d2) + 3) for a, b, c, d2 in zip(xs, xs[1:], ys, ys[1:])]
         elif fc and it['code'] in LIGHTS and hh > 60:
-            ax.plot([uu, uu], [30, hh], color=col, lw=2, ls=(0, (5, 3)), zorder=3); busy.append((uu - 3, 30, uu + 3, hh))
+            cable(ax, [uu, uu], [30, hh], mat); busy.append((uu - 3, 30, uu + 3, hh))
             ax.text(uu, 24, f'from {fc}', fontsize=6.5 * k, ha='center', va='top', color=col)
     busy += [(x - 9, y - 9, x + 9, y + 9) for x, y in pos]
     for it, (x, y) in zip(items, pos):                     # the name goes where it covers least: right, left, below or above the marker
@@ -219,7 +271,7 @@ def plan_svg(code, name, walls, items):
     ax.add_patch(Polygon(poly, closed=True, fc='#fbfaf7', ec='#999' if out else '#333', lw=1.2 if out else 3.5, ls=(0, (6, 3)) if out else '-', joinstyle='miter'))
     for f in D.FURN:
         if D.inside(poly, f['x'], f['y']):
-            ax.add_patch(Polygon(f['pts'], closed=True, fc='none', ec='#c4c4c4', lw=0.8))
+            ax.add_patch(Polygon(f['pts'], closed=True, fc='none', **FURNLINE))
             ax.text(f['x'], f['y'], f['label'].lower(), ha='center', va='center', fontsize=6.5, color='#aaa')
     simple = len([w for w in walls if not w['gap']]) <= 4
     for w in walls:
@@ -247,7 +299,8 @@ def plan_svg(code, name, walls, items):
         if len(nums) == 1: marker(ax, g['x'], g['y'], nums[0], st, r=11, fs=7.5)
         else:
             fc, ec, tc = COL[st]; t = f'{nums[0]}–{nums[-1]}' if nums == list(range(nums[0], nums[-1] + 1)) else ' '.join(map(str, nums))
-            ax.text(g['x'], g['y'], t, ha='center', va='center', fontsize=7.5, color=tc, fontweight='bold', zorder=6, bbox=dict(boxstyle='round,pad=0.35', fc=fc, ec=ec, lw=1.4))
+            ax.text(g['x'], g['y'], t, ha='center', va='center', fontsize=7.5, color=tc, fontweight='bold', zorder=6,
+                    bbox=dict(boxstyle='square,pad=0.35' if st == 'wait' else 'round,pad=0.35', fc=fc, ec=ec, lw={'wait': 2.4, 'change': 2.4, 'same': 1.0}.get(st, 1.4), ls=(0, (1, 1.5)) if st == 'same' else '-'))
         names = [i['code'].split('-', 1)[1] for i in g['its'] if i['kind'] in ('switch', 'display', 'button')]; w = g['its'][0].get('wall')
         if names and w:                                    # the switches by name, so "How it works" can be found on the plan
             dx, dy, ha, va = {'W': (22, 0, 'left', 'center'), 'E': (-22, 0, 'right', 'center'), 'N': (0, 20, 'center', 'top'), 'S': (0, -20, 'center', 'bottom')}[w['side']]
@@ -342,8 +395,10 @@ def page(code):
                   f"- **Lamp:** {L['Product']}" + (f" × {L['Lamps']}" if L['Lamps'] != '1' else '') + ('' if nothing(L['Bulbs']) else f" · {L['Bulbs']}")]
             d = L['Dimmed by']
             if d.startswith('→'): o.append(f"- **Dimmed by:** the device of {link(d[1:].strip(), code)}")
-            elif not nothing(d): o.append(f"- **Dimmed by:** {' + '.join(parts(d))}")
-            if 'new' in L['Work']: o.append(f"- **Cable:** from {link(fd, code)} · {how}" if fd in ITEMS else f'- **Cable:** {linkify(circ(fd), code)}')
+            elif not nothing(d): o.append(f"- **Dimmed by:** {' + '.join(parts(d))}" + (' · [which wire into which screw](../wiring.md)' if any(D.bought(p) for p in parts(d)) else ''))
+            tp = tap(it['wall'], it, [i for i in items if i['place'] == it['place']]) if it.get('wall') else None
+            if tp: o.append(f"- **Cable:** from the existing wire above {link(fd, code)}, {tp[1]} cm sideways at the height of the outlet · {how} · the joint: [rules](../README.md#rules)")
+            elif 'new' in L['Work']: o.append(f"- **Cable:** from {link(fd, code)} · {how}" if fd in ITEMS else f'- **Cable:** {linkify(circ(fd), code)}')
             elif not nothing(fd): o.append(f'- **Feed:** {linkify(circ(fd), code)}')
             if waits(L['Waits']): o.append(f"- **Open:** {waits(L['Waits'])}")
         elif B and it['st'] != 'same':
@@ -355,7 +410,7 @@ def page(code):
             if not nothing(B['What it does']): o.append(f"- **What it does:** {linkify(B['What it does'], code)}")
             if 'new' in B['Work'] and mat != '?': o.append(f"- **Wall:** {hr(mat)}")
             for col, lab in (('Front', 'Front'), ('Frame and box', 'Frame and box'), ('Behind', 'Behind it')):
-                if parts(B[col]): o.append(f"- **{lab}:** {' + '.join(parts(B[col]))}")
+                if parts(B[col]): o.append(f"- **{lab}:** {' + '.join(parts(B[col]))}" + (' · [which wire into which screw](../wiring.md)' if col == 'Behind' else ''))
             o.append(f"- **Power:** {linkify(circ(B['Feed'] if not re.fullmatch(r'F\d+', B['Feed']) else 'circuit ' + B['Feed']), code)}")
             if c in feeds: o.append(f'- **Feeds:** {short(feeds[c], code)}')
             if waits(B['Waits']): o.append(f"- **Open:** {waits(B['Waits'])}")

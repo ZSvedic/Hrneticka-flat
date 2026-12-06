@@ -57,6 +57,11 @@ L 41.58 371.844
 L 160.38 371.844 
 " clip-path="url(#p93b7acba00)" style="fill: none; stroke: #888888; stroke-width: 0.7; stroke-linecap: square"/>
    </g>
+   <g id="line2d_3">
+    <path d="M 85.61916 199.584 
+L 85.61916 41.58 
+" clip-path="url(#p93b7acba00)" style="fill: none; stroke-dasharray: 6.3,1.8,1.35,1.8; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.9"/>
+   </g>
    <g id="text_1">
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #555577" transform="translate(165.026299 248.168375) rotate(-90)">door</text>
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #555577" transform="translate(171.674248 252.939859) rotate(-90)">70×210</text>
@@ -74,20 +79,28 @@ L 160.38 371.844
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #555555" x="279.14436" y="26.136" transform="rotate(-0 279.14436 26.136)">NE corner</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="160.36218" y="39.132569" transform="rotate(-0 160.36218 39.132569)">drywall ("knauf")</text>
-   </g>
-   <g id="patch_5">
-    <path d="M 85.61916 209.682 
-C 88.297181 209.682 90.865878 208.618011 92.759524 206.724364 
-C 94.653171 204.830718 95.71716 202.262021 95.71716 199.584 
-C 95.71716 196.905979 94.653171 194.337282 92.759524 192.443636 
-C 90.865878 190.549989 88.297181 189.486 85.61916 189.486 
-C 82.941139 189.486 80.372442 190.549989 78.478796 192.443636 
-C 76.585149 194.337282 75.52116 196.905979 75.52116 199.584 
-C 75.52116 202.262021 76.585149 204.830718 78.478796 206.724364 
-C 80.372442 208.618011 82.941139 209.682 85.61916 209.682 
+    <g id="patch_5">
+     <path d="M 139.705383 41.136631 
+L 181.018977 41.136631 
+L 181.018977 34.182569 
+L 139.705383 34.182569 
 z
-" clip-path="url(#p93b7acba00)" style="fill: #e4e4e4; stroke: #999999; stroke-width: 1.4; stroke-linejoin: miter"/>
+" style="fill: #dbe7f7"/>
+    </g>
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="160.36218" y="39.132569" transform="rotate(-0 160.36218 39.132569)">drywall ("knauf")</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 85.61916 207.86436 
+C 87.815137 207.86436 89.921468 206.991889 91.474259 205.439099 
+C 93.027049 203.886308 93.89952 201.779977 93.89952 199.584 
+C 93.89952 197.388023 93.027049 195.281692 91.474259 193.728901 
+C 89.921468 192.176111 87.815137 191.30364 85.61916 191.30364 
+C 83.423183 191.30364 81.316852 192.176111 79.764061 193.728901 
+C 78.211271 195.281692 77.3388 197.388023 77.3388 199.584 
+C 77.3388 201.779977 78.211271 203.886308 79.764061 205.439099 
+C 81.316852 206.991889 83.423183 207.86436 85.61916 207.86436 
+z
+" clip-path="url(#p93b7acba00)" style="fill: #ffffff; stroke-dasharray: 1.05,1.575; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.05; stroke-linejoin: miter"/>
    </g>
    <g id="text_7">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="85.61916" y="202.234493" transform="rotate(-0 85.61916 202.234493)">1</text>

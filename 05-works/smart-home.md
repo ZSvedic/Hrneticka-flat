@@ -23,13 +23,14 @@ What is on at each step, and what every button does: the room pages.
 - **Every light is smart:** a smart lamp or bulb on constant power, or a plain lamp behind a smart dimmer. GU10 lamps: plain dimmable bulbs with a Shelly Dimmer Gen3.
 - **A switch** = a Shelly Wall Switch front (70 × 70 mm, in a Shelly frame) with a Shelly module behind it, in the existing box (VIMAR Neve Up, 50–80 mm deep). Where the lights are smart themselves, the module only reports the press (Shelly setting "detached") and Home Assistant sets the lights: the old lamp wires are joined, so the lamps always have power. Where the lamp is plain (bathrooms, ceiling spots, Terrace), the module in the box switches or dims it.
 - **A neutral wire (blue) in every switch box.** Rule: a module takes phase and neutral from the same circuit. A module that only reads buttons (Shelly i4) may take both from the socket below. A module that switches a lamp, a fan or a shutter takes the neutral of that lighting circuit, never the socket's. Two circuits in one box (kid-switch-2): never join their neutrals.
-- **A new wall light** takes its power from the nearest socket. No new cable from the fuse board, no cutting into the concrete ceiling.
+- **The shutter switch boxes have no neutral** (voltmeter, 2026-12-06). The electrician pulls a blue wire down the existing pipe, from the box the brown wire comes from. Then phase and neutral are the same circuit, whatever its number.
+- **A new wall light** takes its power from the nearest socket, or from that socket's wire in the wall. No new cable from the fuse board, no cutting into the concrete ceiling.
 - **Presence sensor:** Shelly Presence Gen4, just above a small flush box with a USB-C outlet, fed from the box below.
 - **Shutters:** one Shelly 2PM per motor, behind the existing shutter switch, set to "cover" mode (one channel up, one down).
-- **Per box and per light:** [`boxes.md`](boxes.md), [`lights.md`](lights.md). **What to buy:** [shopping list](../06-shopping/shopping-list.gen.md). **Not decided yet:** [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md) (smart home: 6, 7, 13, 14, 21–24, 26).
+- **Per box and per light:** [`boxes.md`](boxes.md), [`lights.md`](lights.md). **Which wire into which screw:** [`wiring.md`](wiring.md). **What to buy:** [shopping list](../06-shopping/shopping-list.gen.md). **Not decided yet:** [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md) (smart home: 6, 7, 13, 14, 21–24, 26).
 
 ## Circuits
-Fuse board +RS2, Hall south wall. From the [electrical plan](../01-building/Electrical-installation-plan.png): the number printed beside each point is its circuit (the circuit list itself is private, see [`01-building`](../01-building/README.md)). Check each circuit with a tester before connecting.
+Fuse board +RS2, Hall south wall. From the [electrical plan](../01-building/Electrical-installation-plan.png): the number printed beside each point is its circuit (the circuit list itself is private, see [`01-building`](../01-building/README.md)). Check each circuit before connecting: switch off one breaker at a time and note what goes dead.
 
 | Circuit | Short name | Breaker | On the electrical plan |
 | --- | --- | --- | --- |
@@ -44,13 +45,8 @@ Fuse board +RS2, Hall south wall. From the [electrical plan](../01-building/Elec
 | F19 | dryer and Guest bathroom socket | B16 | dryer; socket in the Guest bathroom |
 
 ## Who does what
-- **Consultants:** the devices and the Home Assistant setup; the layout for the electrician; a check of the shopping list.
-- **Zel's electrician:** all wiring and boxes, from that layout.
-- **Zel:** lamps and bulbs.
-
-## What we ask the consultants
-1. **An offer now:** devices (ours or yours) and the Home Assistant setup, with a price per part. Not in this offer: the Daikin, TV and DIRIGERA.
-2. **Check the [shopping list](../06-shopping/shopping-list.gen.md):** you know best what we missed.
-3. **The layout for the electrician.** Our draft, with heights and distances for every box and light: the room pages above and the [print file](print.gen.pdf).
+- **Zel's electrician:** all wiring and boxes, from the room pages, the [print file](print.gen.pdf) and [`wiring.md`](wiring.md). He has not worked with Shelly: the drawings there show every screw.
+- **Zel and Claude:** the devices, the Home Assistant setup, the check of the shopping list. No consultants: the firms Zel asked had no time (2026-12-06).
+- **Zel:** lamps and bulbs; he orders everything.
 
 Why things were decided this way: [`journal.md`](journal.md).

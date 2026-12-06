@@ -37,7 +37,7 @@ L 720.54576 41.58
 L 720.54576 33.264 
 L 41.58 33.264 
 z
-" clip-path="url(#pe856fcc4c5)" style="fill: #ecdcc6; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#pe856fcc4c5)" style="fill: url(#h6dac762299); stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 554.29704 381.348 
@@ -53,7 +53,7 @@ L 649.33704 96.228
 L 649.33704 70.092 
 L 554.29704 70.092 
 z
-" clip-path="url(#pe856fcc4c5)" style="fill: url(#hcf98d38748); stroke: #999999; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#pe856fcc4c5)" style="fill: url(#h000378060a); stroke: #999999; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 366.93756 381.348 
@@ -69,7 +69,7 @@ L 461.97756 96.228
 L 461.97756 70.092 
 L 366.93756 70.092 
 z
-" clip-path="url(#pe856fcc4c5)" style="fill: url(#hcf98d38748); stroke: #999999; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#pe856fcc4c5)" style="fill: url(#h000378060a); stroke: #999999; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 41.58 405.108 
@@ -169,20 +169,28 @@ z
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #555555" x="381.06288" y="26.136" transform="rotate(-0 381.06288 26.136)">572 cm long · heights in cm, to the centre</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="381.06288" y="39.160928" transform="rotate(-0 381.06288 39.160928)">concrete ("beton")</text>
-   </g>
-   <g id="patch_10">
-    <path d="M 330.95304 79.002 
-C 333.631061 79.002 336.199758 77.938011 338.093404 76.044364 
-C 339.987051 74.150718 341.05104 71.582021 341.05104 68.904 
-C 341.05104 66.225979 339.987051 63.657282 338.093404 61.763636 
-C 336.199758 59.869989 333.631061 58.806 330.95304 58.806 
-C 328.275019 58.806 325.706322 59.869989 323.812676 61.763636 
-C 321.919029 63.657282 320.85504 66.225979 320.85504 68.904 
-C 320.85504 71.582021 321.919029 74.150718 323.812676 76.044364 
-C 325.706322 77.938011 328.275019 79.002 330.95304 79.002 
+    <g id="patch_10">
+     <path d="M 358.262372 41.108272 
+L 403.863388 41.108272 
+L 403.863388 34.210928 
+L 358.262372 34.210928 
 z
-" clip-path="url(#pe856fcc4c5)" style="fill: #e4e4e4; stroke: #999999; stroke-width: 1.4; stroke-linejoin: miter"/>
+" style="fill: #ecdcc6"/>
+    </g>
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="381.06288" y="39.160928" transform="rotate(-0 381.06288 39.160928)">concrete ("beton")</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 330.95304 77.18436 
+C 333.149017 77.18436 335.255348 76.311889 336.808139 74.759099 
+C 338.360929 73.206308 339.2334 71.099977 339.2334 68.904 
+C 339.2334 66.708023 338.360929 64.601692 336.808139 63.048901 
+C 335.255348 61.496111 333.149017 60.62364 330.95304 60.62364 
+C 328.757063 60.62364 326.650732 61.496111 325.097941 63.048901 
+C 323.545151 64.601692 322.67268 66.708023 322.67268 68.904 
+C 322.67268 71.099977 323.545151 73.206308 325.097941 74.759099 
+C 326.650732 76.311889 328.757063 77.18436 330.95304 77.18436 
+z
+" clip-path="url(#pe856fcc4c5)" style="fill: #ffffff; stroke-dasharray: 1.05,1.575; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.05; stroke-linejoin: miter"/>
    </g>
    <g id="text_15">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="330.95304" y="71.554493" transform="rotate(-0 330.95304 71.554493)">2</text>
@@ -198,7 +206,111 @@ z
   </clipPath>
  </defs>
  <defs>
-  <pattern id="hcf98d38748" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+  <pattern id="h6dac762299" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ecdcc6"/>
+   <path d="M -36 36 
+L 36 -36 
+M -33 39 
+L 39 -33 
+M -30 42 
+L 42 -30 
+M -27 45 
+L 45 -27 
+M -24 48 
+L 48 -24 
+M -21 51 
+L 51 -21 
+M -18 54 
+L 54 -18 
+M -15 57 
+L 57 -15 
+M -12 60 
+L 60 -12 
+M -9 63 
+L 63 -9 
+M -6 66 
+L 66 -6 
+M -3 69 
+L 69 -3 
+M 0 72 
+L 72 0 
+M 3 75 
+L 75 3 
+M 6 78 
+L 78 6 
+M 9 81 
+L 81 9 
+M 12 84 
+L 84 12 
+M 15 87 
+L 87 15 
+M 18 90 
+L 90 18 
+M 21 93 
+L 93 21 
+M 24 96 
+L 96 24 
+M 27 99 
+L 99 27 
+M 30 102 
+L 102 30 
+M 33 105 
+L 105 33 
+M 36 108 
+L 108 36 
+M -36 36 
+L 36 108 
+M -33 33 
+L 39 105 
+M -30 30 
+L 42 102 
+M -27 27 
+L 45 99 
+M -24 24 
+L 48 96 
+M -21 21 
+L 51 93 
+M -18 18 
+L 54 90 
+M -15 15 
+L 57 87 
+M -12 12 
+L 60 84 
+M -9 9 
+L 63 81 
+M -6 6 
+L 66 78 
+M -3 3 
+L 69 75 
+M 0 0 
+L 72 72 
+M 3 -3 
+L 75 69 
+M 6 -6 
+L 78 66 
+M 9 -9 
+L 81 63 
+M 12 -12 
+L 84 60 
+M 15 -15 
+L 87 57 
+M 18 -18 
+L 90 54 
+M 21 -21 
+L 93 51 
+M 24 -24 
+L 96 48 
+M 27 -27 
+L 99 45 
+M 30 -30 
+L 102 42 
+M 33 -33 
+L 105 39 
+M 36 -36 
+L 108 36 
+" style="fill: #777777; stroke: #777777; stroke-width: 0.5; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+  <pattern id="h000378060a" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
    <rect x="0" y="0" width="73" height="73" fill="#e9e9e9"/>
    <path d="M -36 36 
 L 36 -36 
@@ -250,7 +362,7 @@ M 33 105
 L 105 33 
 M 36 108 
 L 108 36 
-" style="fill: #999999; stroke: #999999; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+" style="fill: #999999; stroke: #999999; stroke-width: 0.5; stroke-linecap: butt; stroke-linejoin: miter"/>
   </pattern>
  </defs>
 </svg>

@@ -1,0 +1,132 @@
+# Wiring of the Shelly modules
+
+[Flat](../README.md) › [Works](README.md) › Wiring
+
+For the electrician: which wire goes into which screw of each module.
+
+- **Which module sits in which box:** "Behind it" on each [room page](README.md), from the column "Behind" of [`boxes.md`](boxes.md).
+- **The drawings** are made from the tables below by `scripts/wiring.py`. They are also the last pages of the [print file](print.gen.pdf).
+- **Source:** Shelly's wiring diagrams (a link under each table), read on 2026-12-06. A leaflet comes in each box: if it differs, the leaflet wins.
+- **Not tried yet:** how the front's thin wires reach the screws. Zel tries one front with one module when the parcel arrives ([`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md), item 16).
+
+## Rules
+- Switch the breaker off and check with a tester before a box is opened.
+- Phase ("faza") and neutral ("nula") of one module come from the same circuit. Never take a neutral from another circuit.
+- The green-yellow wire (earth, "uzemljenje") never goes into a module and is never used as a neutral. Join it through as it was.
+- Before an old switch comes out: take a photo of which wire sits in which screw.
+- The front's own thin wires are short. They stay in the box, right at the module.
+- Write the box code (for example living-switch-3) on each module before it goes in. Zel needs it to set the module up.
+- Nothing is set by hand in the box. Zel sets each module up over Wi-Fi when the power is on.
+
+## Shutter: Shelly 2PM Gen4
+One module per shutter ("roleta") motor, behind the shutter switch. A box with two shutters gets two modules: phase and neutral go to both.
+
+| Terminal | Wire | Goes to |
+|---|---|---|
+| L | brown | phase ("faza"): the brown wire that fed the old switch |
+| N | blue, new | neutral ("nula"): the new blue wire, pulled down the pipe from the box the brown wire comes from |
+| O1 | as found | the motor, up: the wire the old switch used for "up" |
+| O2 | as found | the motor, down: the wire the old switch used for "down" |
+| S1 | front's wire | button ▲ |
+| S2 | front's wire | button ▼ |
+| L, second screw | front's wire | the common wire of both buttons |
+
+![Wiring of the shutter module](img/wiring-shutter-shelly-2pm-gen4.gen.svg)
+
+- Up and down the wrong way round? Zel swaps them in the app. No rewiring.
+- Setting (Zel): profile "Cover", then one calibration run.
+- [Shelly 2PM Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-2pm-gen4)
+
+## Button reader: Shelly i4 Gen4
+Where the lamps are smart themselves. The module only reports the press; it switches nothing.
+
+| Terminal | Wire | Goes to |
+|---|---|---|
+| L | brown | phase ("faza") |
+| N | blue | neutral ("nula") of the same circuit as the phase |
+| SW1 | front's wire | button ▲ |
+| SW2 | front's wire | button ▼ |
+| SW3 | front's wire | the third button, on a front with more than two |
+| SW4 | front's wire | the fourth button |
+| L, second screw | front's wire | the common wire of the buttons |
+
+![Wiring of the button reader](img/wiring-button-reader-shelly-i4-gen4.gen.svg)
+
+- The wires that went from the old switch to the lamps: join them to the phase with a connector, so the lamps always have power. They do not go into the module.
+- Where phase and neutral come from: column "Feed" of [`boxes.md`](boxes.md).
+- [Shelly i4 Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-i4-gen4)
+
+## Dimmer for plain bulbs: Shelly Dimmer Gen3
+For the ceiling spots and for the wall lights with GU10 bulbs.
+
+| Terminal | Wire | Goes to |
+|---|---|---|
+| L | brown | phase ("faza") |
+| N | blue | neutral ("nula"). With it, no extra part (bypass) is needed |
+| O | as found | the lamps: the wire that went from the old switch to the lamps |
+| S1 | front's wire | button ▲, brighter |
+| S2 | front's wire | button ▼, darker |
+| L, second screw | front's wire | the common wire of both buttons |
+
+![Wiring of the dimmer](img/wiring-dimmer-for-plain-bulbs-shelly-dimmer-gen3.gen.svg)
+
+- A dimmer ("dimer") of a wall light has no buttons of its own: S1 and S2 stay free. Where it sits is open ([decision 24](../OPEN-DECISIONS.md#d24)).
+- The bed buttons in the Master bedroom go to S1 and S2 of their lamp's dimmer.
+- [Shelly Dimmer Gen3: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-dimmer-gen3)
+
+## Bathroom lights: Shelly 2PM Gen4
+In the switch box outside each bathroom door. The same module as for a shutter, wired for two lamps.
+
+| Terminal | Wire | Goes to |
+|---|---|---|
+| L | brown | phase ("faza") |
+| N | blue | neutral ("nula") of the same circuit as the phase |
+| O1 | as found | the ceiling lamp |
+| O2 | as found | the mirror light |
+| S1 | front's wire | left button ▲ |
+| S2 | front's wire | left button ▼ |
+| L, second screw | front's wire | the common wire of the buttons |
+
+![Wiring of the bathroom lights module](img/wiring-bathroom-lights-shelly-2pm-gen4.gen.svg)
+
+- Setting (Zel): profile "Switch", buttons "detached": Home Assistant makes the two steps.
+- [Shelly 2PM Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-2pm-gen4)
+
+## Bathroom fan: Shelly 1PM Mini Gen4
+In the same box as the bathroom lights module, or at the fan: the electrician picks.
+
+| Terminal | Wire | Goes to |
+|---|---|---|
+| L | brown | phase ("faza"). The front's common wire joins it with a connector |
+| N | blue | neutral ("nula") of the same circuit as the phase |
+| O | as found | the fan |
+| SW | front's wire | right button ▲ |
+
+![Wiring of the fan module](img/wiring-bathroom-fan-shelly-1pm-mini-gen4.gen.svg)
+
+- The right button ▼ stays free: a spare.
+- [Shelly 1PM Mini Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-1pm-mini-gen4)
+
+## LED strips and picture lights: Shelly Plus RGBW PM
+24 V. The power supply ("napajanje", Mean Well LPV) comes first: its brown and blue wires go to phase and neutral of the feeding socket, its red and black wires to this module.
+
+| Terminal | Wire | Goes to |
+|---|---|---|
+| + | red | 24 V plus from the power supply. The plus wire of every strip and lamp joins here |
+| ⊥ | black | 24 V minus from the power supply |
+| O1 | thin 24 V cable | minus of the first strip or lamp |
+| O2 | thin 24 V cable | minus of the second (at living-led-strip-1: the two pucks) |
+| O3 | thin 24 V cable | minus of the third (at living-led-strip-1: living-picture-light-1) |
+| O4 | – | free |
+| I1 to I4 | – | free: there is no wall button, Home Assistant sets the light |
+
+![Wiring of the 24 V dimmer](img/wiring-led-strips-and-picture-lights-shelly-plus-rgbw-pm.gen.svg)
+
+- At most 4 A per output and 10 A together.
+- Setting (Zel): profile "Lights ×4", so each output dims on its own.
+- [Shelly Plus RGBW PM: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-plus-rgbw-pm)
+
+## No drawing needed
+- **Presence sensor:** its USB-C outlet (VIMAR 09292.C) takes phase and neutral from the box named in [`boxes.md`](boxes.md). The sensor plugs into the outlet.
+- **Wall display:** after its manual ([decision 26](../OPEN-DECISIONS.md#d26)).
+- **Bed buttons (VIMAR 09066):** two plain push-buttons ("tipkala"), to S1 and S2 of the lamp's dimmer.

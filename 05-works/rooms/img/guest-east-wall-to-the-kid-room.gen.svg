@@ -54,6 +54,11 @@ L 160.38 371.844
 L 279.18 371.844 
 " clip-path="url(#pb150bbb3b0)" style="fill: none; stroke: #888888; stroke-width: 0.7; stroke-linecap: square"/>
    </g>
+   <g id="line2d_4">
+    <path d="M 297.3564 318.384 
+L 297.3564 41.58 
+" clip-path="url(#pb150bbb3b0)" style="fill: none; stroke-dasharray: 6.3,1.8,1.35,1.8; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.9"/>
+   </g>
    <g id="text_1">
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #777777" x="41.58" y="380.283" transform="rotate(-0 41.58 380.283)">0 m</text>
    </g>
@@ -72,17 +77,25 @@ L 279.18 371.844
    <g id="text_6">
     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #555555" x="206.29026" y="26.136" transform="rotate(-0 206.29026 26.136)">277 cm long · ceiling 280 · heights in cm, to the centre</text>
    </g>
-   <g id="line2d_4">
+   <g id="line2d_5">
     <path d="M 297.3564 318.384 
 L 297.3564 318.384 
 L 154.7964 318.384 
 L 154.7964 158.004 
-" clip-path="url(#pb150bbb3b0)" style="fill: none; stroke-dasharray: 10,6; stroke-dashoffset: 0; stroke: #1f6fd1; stroke-width: 2"/>
+" clip-path="url(#pb150bbb3b0)" style="fill: none; stroke-dasharray: 7,4.2; stroke-dashoffset: 0; stroke: #1f6fd1; stroke-width: 1.4"/>
    </g>
    <g id="text_7">
-    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="206.29026" y="39.132569" transform="rotate(-0 206.29026 39.132569)">drywall ("knauf")</text>
+    <g id="patch_4">
+     <path d="M 185.633463 41.136631 
+L 226.947057 41.136631 
+L 226.947057 34.182569 
+L 185.633463 34.182569 
+z
+" style="fill: #dbe7f7"/>
+    </g>
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="206.29026" y="39.132569" transform="rotate(-0 206.29026 39.132569)">drywall ("knauf")</text>
    </g>
-   <g id="patch_4">
+   <g id="patch_5">
     <path d="M 154.7964 168.102 
 C 157.474421 168.102 160.043118 167.038011 161.936764 165.144364 
 C 163.830411 163.250718 164.8944 160.682021 164.8944 158.004 
@@ -95,18 +108,18 @@ C 149.549682 167.038011 152.118379 168.102 154.7964 168.102
 z
 " clip-path="url(#pb150bbb3b0)" style="fill: #1f6fd1; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_5">
-    <path d="M 297.3564 328.482 
-C 300.034421 328.482 302.603118 327.418011 304.496764 325.524364 
-C 306.390411 323.630718 307.4544 321.062021 307.4544 318.384 
-C 307.4544 315.705979 306.390411 313.137282 304.496764 311.243636 
-C 302.603118 309.349989 300.034421 308.286 297.3564 308.286 
-C 294.678379 308.286 292.109682 309.349989 290.216036 311.243636 
-C 288.322389 313.137282 287.2584 315.705979 287.2584 318.384 
-C 287.2584 321.062021 288.322389 323.630718 290.216036 325.524364 
-C 292.109682 327.418011 294.678379 328.482 297.3564 328.482 
+   <g id="patch_6">
+    <path d="M 297.3564 326.66436 
+C 299.552377 326.66436 301.658708 325.791889 303.211499 324.239099 
+C 304.764289 322.686308 305.63676 320.579977 305.63676 318.384 
+C 305.63676 316.188023 304.764289 314.081692 303.211499 312.528901 
+C 301.658708 310.976111 299.552377 310.10364 297.3564 310.10364 
+C 295.160423 310.10364 293.054092 310.976111 291.501301 312.528901 
+C 289.948511 314.081692 289.07604 316.188023 289.07604 318.384 
+C 289.07604 320.579977 289.948511 322.686308 291.501301 324.239099 
+C 293.054092 325.791889 295.160423 326.66436 297.3564 326.66436 
 z
-" clip-path="url(#pb150bbb3b0)" style="fill: #e4e4e4; stroke: #999999; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#pb150bbb3b0)" style="fill: #ffffff; stroke-dasharray: 1.05,1.575; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.05; stroke-linejoin: miter"/>
    </g>
    <g id="text_8">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="154.7964" y="160.654493" transform="rotate(-0 154.7964 160.654493)">5</text>

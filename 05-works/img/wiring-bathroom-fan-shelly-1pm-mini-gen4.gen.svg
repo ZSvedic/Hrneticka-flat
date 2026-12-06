@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="538.582677pt" height="121.889764pt" viewBox="0 0 538.582677 121.889764" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 121.889764 
+L 538.582677 121.889764 
+L 538.582677 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 5.669291 119.055118 
+L 119.055118 119.055118 
+L 119.055118 22.677165 
+L 5.669291 22.677165 
+z
+" clip-path="url(#p0e58d78c5b)" style="fill: #f2f2f2; stroke: #222222; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 53.858268 43.228346 
+L 119.055118 43.228346 
+L 119.055118 26.220472 
+L 53.858268 26.220472 
+z
+" clip-path="url(#p0e58d78c5b)" style="fill: #ffffff; stroke: #222222; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 53.858268 67.322835 
+L 119.055118 67.322835 
+L 119.055118 50.314961 
+L 53.858268 50.314961 
+z
+" clip-path="url(#p0e58d78c5b)" style="fill: #ffffff; stroke: #222222; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 53.858268 91.417323 
+L 119.055118 91.417323 
+L 119.055118 74.409449 
+L 53.858268 74.409449 
+z
+" clip-path="url(#p0e58d78c5b)" style="fill: #ffffff; stroke: #222222; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 53.858268 115.511811 
+L 119.055118 115.511811 
+L 119.055118 98.503937 
+L 53.858268 98.503937 
+z
+" clip-path="url(#p0e58d78c5b)" style="fill: #ffffff; stroke: #222222; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 119.055118 34.724409 
+L 249.448819 34.724409 
+" clip-path="url(#p0e58d78c5b)" style="fill: none; stroke: #7a4a1e; stroke-width: 2.2"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 119.055118 58.818898 
+L 249.448819 58.818898 
+" clip-path="url(#p0e58d78c5b)" style="fill: none; stroke: #1f6fd1; stroke-width: 2.2"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 119.055118 82.913386 
+L 249.448819 82.913386 
+" clip-path="url(#p0e58d78c5b)" style="fill: none; stroke: #555555; stroke-width: 2.2"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 119.055118 107.007874 
+L 249.448819 107.007874 
+" clip-path="url(#p0e58d78c5b)" style="fill: none; stroke-dasharray: 4.8,1.8; stroke-dashoffset: 0; stroke: #555555; stroke-width: 1.2"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start" x="5.669291" y="11.999697" transform="rotate(-0 5.669291 11.999697)">Shelly 1PM Mini Gen4</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="36.438863" transform="rotate(-0 86.456693 36.438863)">L</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="29.480088" transform="rotate(-0 184.251969 29.480088)">brown</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="32.291074" transform="rotate(-0 256.535433 32.291074)">phase ("faza"). The front's common wire joins it with a</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="40.794737" transform="rotate(-0 256.535433 40.794737)">connector</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="60.533351" transform="rotate(-0 86.456693 60.533351)">N</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="53.574576" transform="rotate(-0 184.251969 53.574576)">blue</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="60.63753" transform="rotate(-0 256.535433 60.63753)">neutral ("nula") of the same circuit as the phase</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="84.627839" transform="rotate(-0 86.456693 84.627839)">O</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="77.669064" transform="rotate(-0 184.251969 77.669064)">as found</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="84.732019" transform="rotate(-0 256.535433 84.732019)">the fan</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="108.722327" transform="rotate(-0 86.456693 108.722327)">SW</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="101.763553" transform="rotate(-0 184.251969 101.763553)">front's wire</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="108.826507" transform="rotate(-0 256.535433 108.826507)">right button ▲</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0e58d78c5b">
+   <rect x="0" y="0" width="538.582677" height="121.889764"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -57,7 +57,7 @@ A decision is written once, in its current state, in the file that owns it. The 
 | [`02-as-built/`](02-as-built/README.md) | The flat today: measured facts, site photos |
 | [`03-design/`](03-design/README.md) | Zel's wishes and the decisions, one section per room |
 | [`04-model/`](04-model/README.md) | The Sweet Home 3D model (all positions), its readable copy `Home.gen.xml`, the plan |
-| [`05-works/`](05-works/README.md) | `lights.md`, `boxes.md` → a page per room, the print file; the smart home |
+| [`05-works/`](05-works/README.md) | `lights.md`, `boxes.md` → a page per room, the print file; the smart home; `wiring.md`: the screws of each module |
 | [`06-shopping/`](06-shopping/README.md) | `products.md` → the shopping list, counted from the rows of `lights.md` and `boxes.md` |
 | [`07-blender/`](07-blender/README.md) | Lighting renders (on request only) |
 | [`08-renders/`](08-renders/README.md) | Render results (written by 07) |
@@ -80,7 +80,7 @@ One agent per module; it edits only its own folder. A change across modules runs
 - The repo holds everything the design needs. Private matters (contracts, prices, the untrimmed building PDFs, contacts) stay on Drive.
 - **Git hook:** `ln -sf ../../04-model/scripts/sync_model.sh .git/hooks/pre-commit`. It rebuilds `04-model/Home.gen.xml` and refuses a commit that edits that file by hand.
 - Every `.py` file you create or edit starts with: `# One-time file, converts X to Y, last modified by <model> on yyyy-mm-dd hh:mm`.
-- System `python3` has no libraries. `plan_svg.py`, `rooms.py`, `sheets.py` and `mix.py` need a venv with matplotlib, pillow, numpy and opencv-python-headless (make one in the session scratchpad).
+- System `python3` has no libraries. `plan_svg.py`, `rooms.py`, `sheets.py`, `wiring.py` and `mix.py` need a venv with matplotlib, pillow, numpy and opencv-python-headless (make one in the session scratchpad).
 - Long jobs: run Blender in the background with `caffeinate -i`.
 - Place: Zagreb, Stenjevec. Plan north (up, −y) points to bearing 25°.
 

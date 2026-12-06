@@ -56,15 +56,23 @@ L 41.58 371.844
    <g id="line2d_2">
     <path d="M 75.9132 330.264 
 L 75.9132 51.084 
-" clip-path="url(#p8b3c49965b)" style="fill: none; stroke-dasharray: 10,6; stroke-dashoffset: 0; stroke: #1f6fd1; stroke-width: 2"/>
+" clip-path="url(#p8b3c49965b)" style="fill: none; stroke-dasharray: 7,4.2; stroke-dashoffset: 0; stroke: #1f6fd1; stroke-width: 1.4"/>
    </g>
    <g id="text_4">
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="75.9132" y="342.267" transform="rotate(-0 75.9132 342.267)">from guest-socket-2</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="77.22" y="39.132569" transform="rotate(-0 77.22 39.132569)">drywall ("knauf")</text>
+    <g id="patch_4">
+     <path d="M 56.563203 41.136631 
+L 97.876797 41.136631 
+L 97.876797 34.182569 
+L 56.563203 34.182569 
+z
+" style="fill: #dbe7f7"/>
+    </g>
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="77.22" y="39.132569" transform="rotate(-0 77.22 39.132569)">drywall ("knauf")</text>
    </g>
-   <g id="patch_4">
+   <g id="patch_5">
     <path d="M 75.9132 61.182 
 C 78.591221 61.182 81.159918 60.118011 83.053564 58.224364 
 C 84.947211 56.330718 86.0112 53.762021 86.0112 51.084 

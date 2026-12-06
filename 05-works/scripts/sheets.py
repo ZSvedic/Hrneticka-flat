@@ -1,4 +1,4 @@
-# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 first page, wall sheets, real-size cut-outs), last modified by Fable 5.2 on 2026-12-04 18:50
+# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 first page, wall sheets, real-size cut-outs), last modified by Fable 5.2 on 2026-12-06 16:30
 """The print file for the walk-through: 05-works/print.gen.pdf, all A4.
 1. First page: how to use the sheets, the legend, the rules (read from 05-works/README.md, section "Rules"), a small plan of the flat,
    the list of sheets per room, and the walls where a new cable is cut into concrete (for the painter).
@@ -6,7 +6,9 @@
    and a table: number, what, code, height, distance along the wall, what to do.
 3. Cut-out sheets (portrait), with a dashed cut border. Only boxes are at real size (Zel, 2026-12-04): switches, sockets, bed buttons,
    presence sensors, the display, 24 V box covers. A lamp gets a small card that marks its outlet ("mark only").
-   The number on a cut-out is the number of the dot on the wall sheet. The cross is the point the height and distance refer to.
+   The number on a cut-out is the number of the dot on the wall sheet. The black cross is the point the height and distance refer to.
+4. Wiring pages (portrait), last: which Shelly module sits in which box (from boxes.md and lights.md), the rules and one drawing per module
+   (from wiring.md, drawn by wiring.py).
 Every page has a 100 mm bar: measure it after printing (print at 100 %, not "fit to page").
 Sizes come from the model (the pieces "<code> – front: …").
 Usage (repo root): <venv>/bin/python 05-works/scripts/sheets.py [room code …]     (needs matplotlib; no room = all rooms; run rooms.py first)"""
@@ -15,7 +17,7 @@ import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.patches import Rectangle, Circle, Polygon
-import data as D, rooms as R
+import data as D, rooms as R, wiring as Wr
 from data import ROOMS, KIND, LIGHTS, BOXES
 
 MM = 1 / 25.4; NATIVE = 10 / (0.0165 * 25.4)                 # the room pages draw a wall at about 1:23.9
@@ -45,7 +47,7 @@ def todo(it):
     return t.strip()
 def view(code): return 'seen from the ' + ROOMS[code].lower() if ROOMS[code] in D.OUTDOOR else 'seen from inside the room'
 
-def cover(pdf, index, cutidx, chased, n_cut):
+def cover(pdf, index, cutidx, chased, n_cut, n_wir):
     """The first page. index: room code -> its wall sheet numbers; cutidx: room code -> its cut-out sheet numbers; chased: (room, wall, codes)."""
     fig, ax, W, H = sheet(pdf, True)
     ax.text(10, 198, 'Hrnetička flat: wall sheets and cut-outs', fontsize=17, fontweight='bold', va='center')
@@ -60,22 +62,25 @@ def cover(pdf, index, cutidx, chased, n_cut):
     for t in ('1. Print at 100 % (not "fit to page"). Measure the 100 mm bar at the bottom of a page.',
               '2. Stick each wall sheet on its wall. A number on it is one dot: a light, a switch, a socket, a sensor.',
               '3. Cut the cut-outs along the dashed lines. A box (switch, socket, sensor, display, cover) is at real size. A lamp has only a small card '
-              '"mark only": its red cross is where the cable comes out.',
-              '4. Stick each cut-out at the height and distance written on it. The red cross is the point that is measured. On an existing box: stick it on the box.',
+              '"mark only": its cross is where the cable comes out.',
+              '4. Stick each cut-out at the height and distance written on it. The cross is the point that is measured. On an existing box: stick it on the box.',
               '5. Mark the dashed cable lines with tape. They are a proposal: the electrician picks the real route.'): para(t)
-    head('Colours')
-    for st, t in (('new', 'new outlet or box'), ('change', 'existing box or outlet that changes'), ('same', 'no work in the wall'), ('wait', 'do not drill yet: an open decision is in the way')):
-        fc, ec, tc = R.COL[st]; ax.add_patch(Circle((12.5, y), 1.9, fc=fc, ec=ec, lw=0.9)); ax.text(17, y, t, fontsize=7.6, va='center'); y -= 4.6
+    head('Signs (the shape tells, also on a black-and-white print)')
+    for i, (st, t) in enumerate((('new', 'new outlet or box'), ('change', 'existing box or outlet that changes'), ('same', 'no work in the wall'), ('wait', 'do not drill yet: an open decision is in the way'))):
+        xx, yy = 10 + 62 * (i % 2), y - 4.6 * (i // 2); ax.add_patch(R.dot(xx + 2.5, yy, 1.9, st, lw=0.9)); ax.text(xx + 7, yy, t, fontsize=7.6, va='center')
+    y -= 9.2
     for m in ('drywall', 'concrete'):
-        ax.plot([10.5, 15], [y, y], color=R.MATCOL[m], lw=1.6, ls=(0, (3, 2))); ax.add_patch(Rectangle((62, y - 1.5), 9, 3, fc=R.MATBAND[m], ec='#777', lw=0.4))
+        R.cable(ax, [10.3, 15.2], [y, y], m, k=0.28); ax.add_patch(Rectangle((72, y - 1.5), 9, 3, fc=R.MATBAND[m], ec='#777', lw=0.4, hatch=R.MATHATCH.get(m)))
         ax.text(17, y, 'new cable ' + ('inside ' + D.hr(m) if m == 'drywall' else 'cut into ' + D.hr(m)), fontsize=7.6, va='center')
-        ax.text(73, y, f'band under the ceiling: this part of the wall is {m}', fontsize=7.6, va='center'); y -= 4.6
+        ax.text(83, y, f'band under the ceiling: {m}', fontsize=7.6, va='center'); y -= 4.6
+    ax.plot([10.3, 15.2], [y, y], **R.WIRE); ax.text(17, y, 'existing wire (the electrician; not measured)', fontsize=7.6, va='center')
+    ax.plot([72, 81], [y, y], **R.WIRE); ax.add_patch(Rectangle((75.3, y - 1.2), 2.4, 2.4, fc='white', ec='#222', lw=0.9, zorder=4)); ax.text(83, y, 'a new cable starts at that wire', fontsize=7.6, va='center'); y -= 4.6
     head('Rules')
     rules = re.search(r'^## Rules\n(.*?)(?=^## )', open(os.path.join(D.W5, 'README.md'), encoding='utf-8').read(), re.S | re.M)
     for l in (rules.group(1).splitlines() if rules else []):
         if l.startswith('- '): para('• ' + re.sub(r'\[([^\]]*)\]\([^)]*\)|[`*]', lambda m: m.group(1) or '', l[2:]))
     n = D.counts()
-    para(f"• {sum(n.values())} points for the electrician: {n['new']} new, {n['wait']} wait (red), {n['change']} existing that change.")
+    para(f"• {sum(n.values())} points for the electrician: {n['new']} new, {n['wait']} wait (square), {n['change']} existing that change.")
     head(f"Walls with a new cable cut into concrete {D.hr_word('wall chasing')}: repair before painting")
     for room, wall, codes in chased: para(f"• {room}, {wall[0].lower() + wall[1:]}: {', '.join(codes)}")
     if not chased: para('• none')
@@ -87,7 +92,7 @@ def cover(pdf, index, cutidx, chased, n_cut):
     for code in index:
         for a, t in ((x, ROOMS[code]), (x + 42, rng(index[code])), (x + 72, rng(cutidx.get(code, [])))): ax.text(a, yy, t, fontsize=7.6, va='center')
         yy -= 4.3
-    ax.text(x, yy - 1, f'Walls of a room are in the order north, east, south, west. The {n_cut} cut-out sheets follow the wall sheets.', fontsize=6.6, va='center', color='#444')
+    ax.text(x, yy - 1, f'Walls of a room: north, east, south, west. Then {n_cut} cut-out sheets. The last {n_wir} pages: wiring of the Shelly modules.', fontsize=6.6, va='center', color='#444')
     polys = [(name, D.POLY[name]) for name in ROOMS.values()]; xs = [p[0] for n, pl in polys for p in pl]; ys = [p[1] for n, pl in polys for p in pl]
     k = min(112 / (max(xs) - min(xs)), (yy - 28) / (max(ys) - min(ys))); px = lambda q: (x + (q[0] - min(xs)) * k, yy - 8 - (q[1] - min(ys)) * k)
     for name, pl in polys:
@@ -112,12 +117,12 @@ def wall_sheet(pdf, code, w, its, n):
     for x, t in zip(cols, ('No.', 'What', 'Code', 'Height', 'Along the wall', 'Do')): ax.text(x, y, t, fontsize=7.5, fontweight='bold', va='center')
     ax.plot([10, W - 10], [y - 2.4, y - 2.4], color='#888', lw=0.5)
     for it in its:
-        y -= 4.6; fc, ec, tc = R.COL[it['st']]
-        ax.add_patch(Circle((13, y), 1.9, fc=fc, ec=ec, lw=0.8)); ax.text(13, y - 0.1, str(it['num']), fontsize=6, fontweight='bold', color=tc, ha='center', va='center')
+        y -= 4.6; tc = R.COL[it['st']][2]
+        ax.add_patch(R.dot(13, y, 1.9, it['st'], lw=0.8)); ax.text(13, y - 0.1, str(it['num']), fontsize=6, fontweight='bold', color=tc, ha='center', va='center', zorder=6)
         t = what(it)
         for x, s in zip(cols[1:], (t[:76] + ('…' if len(t) > 76 else ''), it['code'], f"{it['h']} cm", R.reference(w, R.along(w, it)), todo(it))):
-            ax.text(x, y, s, fontsize=7.5, va='center', color='#a01810' if it['st'] == 'wait' and x == cols[-1] else '#111')
-    ax.text(10, 13.5, R.LEGEND + ' · heights to the centre', fontsize=5.6, va='center', color='#444')
+            stop = it['st'] == 'wait' and x == cols[-1]; ax.text(x, y, s, fontsize=7.5, va='center', color='#a01810' if stop else '#111', fontweight='bold' if stop else 'normal')
+    for i, ln in enumerate(textwrap.wrap(R.LEGEND + ' · heights to the centre', 215)): ax.text(10, 16 - 2.6 * i, ln, fontsize=5.6, va='center', color='#444')
     pdf.savefig(fig); plt.close(fig)
 
 def shape(it):
@@ -141,7 +146,7 @@ def shape(it):
 
 def card(it, code):
     """(width, height, draw(ax, x, y)) of one cut-out in mm; x, y = its bottom left corner on the sheet."""
-    sh = shape(it); c = it['code']; fc, ec, tc = R.COL[it['st']]; B = BOXES.get(c)
+    sh = shape(it); c = it['code']; tc = R.COL[it['st']][2]; B = BOXES.get(c)
     if sh: x0, y0, x1, y1, pieces = sh
     else: x0, y0, x1, y1, pieces = -40, -32, 40, 32, []                                         # an outlet card: the cross marks where the cable comes out
     tall = y1 - y0 > 120                                                                        # a tall cut-out (sensor above its outlet): the text goes beside it
@@ -166,9 +171,9 @@ def card(it, code):
                 for dx in ((-17.5, 17.5) if f == 'ws4' else (0,)):
                     if f == 'ws1': ax.add_patch(Circle((ox + cx, oy - 22), 3, fc='#bbb', ec='none')); continue
                     for sgn in (1, -1): ax.add_patch(Polygon([(ox + cx + dx - 4, oy + 9 * sgn), (ox + cx + dx + 4, oy + 9 * sgn), (ox + cx + dx, oy + 15 * sgn)], closed=True, fc='#bbb', ec='none'))
-        ax.plot([ox - 6, ox + 6], [oy, oy], color='#d12a1f', lw=0.5); ax.plot([ox, ox], [oy - 6, oy + 6], color='#d12a1f', lw=0.5)
+        ax.plot([ox - 6, ox + 6], [oy, oy], color='k', lw=0.6); ax.plot([ox, ox], [oy - 6, oy + 6], color='k', lw=0.6)
         tx = X + W0 + 3 if tall else X + 15; cx = tx + 5 if tall else X + 7.5
-        ax.add_patch(Circle((cx, Y + H - 7.5), 5, fc=fc, ec=ec, lw=1)); ax.text(cx, Y + H - 7.6, str(it['num']), fontsize=10, fontweight='bold', color=tc, ha='center', va='center')
+        ax.add_patch(R.dot(cx, Y + H - 7.5, 5, it['st'], lw=1, z=8)); ax.text(cx, Y + H - 7.6, str(it['num']), fontsize=10, fontweight='bold', color=tc, ha='center', va='center', zorder=9)
         ty = Y + H - (16 if tall else 5.2)
         for t, fs, wt in lines:
             for ln in textwrap.wrap(t, max(12, int(tw / (fs * 0.21)))):
@@ -197,6 +202,40 @@ def cut_sheets(pdf, cards, places):
         draw(ax, x, y)
     if fig is not None: pdf.savefig(fig); plt.close(fig)
 
+def wiring_sheets(pdf):
+    """The last pages, as figures (saved by write() after the cut-outs): which module sits in which box, the rules, one drawing per module."""
+    figs = []; fig = ax = None; y = 0
+    def page():
+        nonlocal fig, ax, y
+        fig, ax, _, _ = sheet(pdf, False); figs.append(fig); y = 283
+        ax.text(10, 289, f'Wiring of the Shelly modules · page {len(figs)}', fontsize=11, fontweight='bold', va='center')
+        ax.text(200, 289, f'from 05-works/wiring.md · the leaflet in the box wins · {TODAY}', fontsize=5.8, ha='right', va='center', color='#444')
+    def head(t):
+        nonlocal y; y -= 3; ax.text(10, y, t, fontsize=9.5, fontweight='bold', va='center', fontfamily=Wr.FONT); y -= 5.5
+    page(); head('Rules')
+    for r in Wr.RULES:
+        for i, ln in enumerate(textwrap.wrap('• ' + r, 125)): ax.text(10 + (2.6 if i else 0), y, ln, fontsize=7.4, va='center'); y -= 4
+    head('Which module sits in which box')
+    cols = (10, 60, 118)
+    for x, t in zip(cols, ('Box or light', 'Module', 'Power from')): ax.text(x, y, t, fontsize=7.2, fontweight='bold', va='center')
+    ax.plot([10, 200], [y - 2.3, y - 2.3], color='#888', lw=0.5); y -= 4.6
+    rows = [(c, D.parts(B['Behind']), D.circ(B['Feed'])) for c, B in BOXES.items() if D.parts(B['Behind'])]
+    rows += [(c, [p for p in D.parts(L['Dimmed by']) if D.bought(p)], 'from ' + L['Feed']) for c, L in LIGHTS.items() if any(D.bought(p) for p in D.parts(L['Dimmed by']))]
+    for c, mods, feed in rows:
+        a, b = textwrap.wrap(' + '.join(mods), 44), textwrap.wrap(feed, 66); h = max(len(a), len(b)) * 3.2 + 1.2
+        if y - h < 16: page(); y -= 4
+        ax.text(cols[0], y, c, fontsize=6.6, va='center', fontweight='bold')
+        for col, lines in ((cols[1], a), (cols[2], b)):
+            for i, ln in enumerate(lines): ax.text(col, y - 3.2 * i, ln, fontsize=6.6, va='center', fontfamily=Wr.FONT if '▲' in ln or '▼' in ln else None)
+        y -= h
+    for sec in Wr.SECTIONS:
+        W, H = Wr.size(sec); intro = textwrap.wrap(Wr.plain(sec[1]), 130)
+        if y - (H + 10 + 3.6 * len(intro)) < 14: page()
+        head(sec[0].split(': ')[0])
+        for ln in intro: ax.text(10, y, ln, fontsize=7, va='center', color='#333', fontfamily=Wr.FONT); y -= 3.6
+        Wr.draw(ax, sec, 10, y); y -= H + 3
+    return figs
+
 def write(codes=None, path=None):
     path = path or os.path.join(D.W5, 'print.gen.pdf'); n = 0; cards, owner, sheets, index, chased = [], [], [], {}, []
     for code in (codes or list(ROOMS)):
@@ -215,9 +254,12 @@ def write(codes=None, path=None):
         if m not in cutidx.setdefault(code, []): cutidx[code].append(m)
     m = max((p[0] for p in places), default=0)
     with PdfPages(path, metadata={'Title': 'Hrnetička flat: wall sheets and cut-outs', 'CreationDate': None, 'ModDate': None, 'Creator': None, 'Producer': None}) as pdf:
-        cover(pdf, index, cutidx, chased, m)
+        wir = wiring_sheets(pdf)
+        cover(pdf, index, cutidx, chased, m, len(wir))
         for s in sheets: wall_sheet(pdf, *s)
         cut_sheets(pdf, cards, places)
-    print(f'1 first page + {n} wall sheets + {m} cut-out sheets ({len(cards)} cut-outs) -> {os.path.relpath(path, D.ROOT)}')
+        for f in wir: pdf.savefig(f); plt.close(f)
+    Wr.write()
+    print(f'1 first page + {n} wall sheets + {m} cut-out sheets ({len(cards)} cut-outs) + {len(wir)} wiring pages -> {os.path.relpath(path, D.ROOT)}')
 
 if __name__ == '__main__': write(sys.argv[1:] or None)
