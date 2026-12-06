@@ -75,6 +75,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - The screws of each module: [`wiring.md`](wiring.md).
 - Shelly Presence Gen4: best 2 m high, tilted about 15°; sees 140°; finds a still person up to 3 m. Mirrors make false readings behind the wall: its room-boundary setting removes them.
 - Shelly Gen4 modules run Matter or Zigbee, one at a time, plus Wi-Fi.
+- **Buzz when dimmed** (shelly.com and forums, 2026-12-06). LED strips: the Shelly Plus RGBW PM switches the 24 V 833 times a second, and a power supply can whine at that rate; its "High frequency mode" (22 kHz) is made against this. A smaller power supply does not help. GU10 bulbs: the Shelly Dimmer Gen3 cuts the mains wave (trailing edge); a buzz depends on the bulb. No report found for SOLHETTA: [try one](../OPEN-DECISIONS.md#d16).
 - Home Assistant Green has no Zigbee or Thread radio. IKEA's KAJPLATS bulbs are Matter over Thread, so they go through the DIRIGERA. The Connect ZBT-2 stick does Zigbee or Thread, one at a time.
 - VIMAR 09066 (data sheet): 22.3 mm wide, box at least 35 mm deep.
 - Xana manual: plain 24 V lamps are chained behind Paulmann's own dimmer box, so another 24 V dimmer should work.
@@ -118,4 +119,5 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **Existing wires** (the electrician): drawn above every existing box. Four outlets on concrete now start at one: living-led-strip-1, kid-wall-light-2 and -3, guest-wall-light-1.
 - **New page [`wiring.md`](wiring.md)**, with a drawing per module, also in the print file. Why: no consultants, and the electrician has not worked with Shelly.
 - **"Is the neutral not shared anyway?"** (Zel's brother): only in the board, and there in two groups, one per safety switch ([circuits](smart-home.md#circuits)). The "same circuit" rule stays.
+- **LED strips at full are 2 to 4 times the design brightness** (Zel's brother). They are dimmed; the limit is not in `lights.md` yet: [open decision 31](../OPEN-DECISIONS.md#d31). His wish for a line per strip on the printout: [32](../OPEN-DECISIONS.md#d32).
 - **Next:** the detector and the breaker test on site ([site visit list](../OPEN-DECISIONS.md)); the front with each module on the day the parcel arrives.

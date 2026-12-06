@@ -124,6 +124,7 @@ In the same box as the bathroom lights module, or at the fan: the electrician pi
 
 - At most 4 A per output and 10 A together.
 - Setting (Zel): profile "Lights ×4", so each output dims on its own.
+- Setting (Zel): "High frequency mode" on, if the power supply whines when the light is dimmed. The module then switches 22,000 times a second (normally 833), which nobody hears.
 - [Shelly Plus RGBW PM: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-plus-rgbw-pm)
 
 ## No drawing needed
