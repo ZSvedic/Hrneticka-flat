@@ -32,6 +32,10 @@ What is on at each step, and what every button does: the room pages.
 ## Circuits
 Fuse board +RS2, Hall south wall. From the [electrical plan](../01-building/Electrical-installation-plan.png): the number printed beside each point is its circuit (the circuit list itself is private, see [`01-building`](../01-building/README.md)). Check each circuit before connecting: switch off one breaker at a time and note what goes dead.
 
+- **One phase, two safety switches** (RCD, "FID sklopka"), 30 mA each: one for F1–F8 (lights, shutters, heating, air conditioning), one for F11–F19 (cooker and all sockets). From the board drawing; the open board is not checked yet.
+- **Each circuit has its own neutral wire.** The neutrals meet only in the board, in two groups, one behind each safety switch.
+- **So:** a light or shutter module with a neutral from a socket (or the other way round) trips a safety switch at once. Between two light circuits nothing trips, and it is still not allowed: [why](journal.md).
+
 | Circuit | Short name | Breaker | On the electrical plan |
 | --- | --- | --- | --- |
 | F1 | Living room lights and shutters | B10 | lighting Living room; plan also shows the Technical room ceiling, the Terrace lamps and the living-room shutter outlets on it |

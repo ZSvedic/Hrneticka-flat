@@ -59,6 +59,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 
 **Electrical plan** (private)
 - Technical text p. 22, rooms p. 56, circuits p. 62.
+- Board +RS2 (drawing p. 62, text pp. 21–24; read 2026-12-06): one phase, 230 V, main breaker C50. Two safety switches (RCD) of 63 A, 30 mA, two poles: Q1 for F1–F8, Q2 for F11–F19, each with its own neutral bar. Every circuit is drawn as its own three-wire cable (phase, neutral, earth). The breakers are drawn with one pole: they cut only the phase. The text does not mention sharing a neutral; it asks for a neutral and an earth wire beside the phase "for each consumer".
 - It gives no box depth, no master switch and no wire counts, so it does not say whether a switch box has a neutral. Usual practice here: only phase and the switched wire.
 - Shutters: 14 outlets, switches at 8 places.
 - hall-switch-2 ([open decision 7](../OPEN-DECISIONS.md#d7)): p. 56 shows it as one of two switches for the same light, the other at hall-switch-1.
@@ -116,4 +117,5 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **Shutter switches:** no neutral in the boxes (voltmeter). A blue wire is pulled to each of the eight.
 - **Existing wires** (the electrician): drawn above every existing box. Four outlets on concrete now start at one: living-led-strip-1, kid-wall-light-2 and -3, guest-wall-light-1.
 - **New page [`wiring.md`](wiring.md)**, with a drawing per module, also in the print file. Why: no consultants, and the electrician has not worked with Shelly.
+- **"Is the neutral not shared anyway?"** (Zel's brother): only in the board, and there in two groups, one per safety switch ([circuits](smart-home.md#circuits)). The "same circuit" rule stays.
 - **Next:** the detector and the breaker test on site ([site visit list](../OPEN-DECISIONS.md)); the front with each module on the day the parcel arrives.
