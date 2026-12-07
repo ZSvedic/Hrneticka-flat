@@ -41,6 +41,7 @@ What a wall is made of decides the work: a cable goes through the hollow of a dr
 - **living-switch-1** (Zel on site, 2026-12-07, IMG_2605): its 4 rockers switch the kitchen lamp (living-ceiling-light-3), the dining lamp, the sofa lamp (living-ceiling-light-2), and the ceiling spots of the Hall and Corridor. Where else the spots are switched: not noted yet.
 - **masbed-switch-1** (Zel on site, 2026-12-07): a 3-module box with three switches: two shutter switches (the balcony door has 2 shutters, not 3) and the switch of the Balcony lantern.
 - **Shutter switches** (Zel, 2026-12-07): they stay where they are pressed; they do not spring back.
+- **10 shutters** (Zel, from memory, 2026-12-07): Living room 4 (north window, east window, 2 at the terrace door), Master bedroom 2, Technical room 1, Kid room 2, Guest room 1. The electrical plan shows 14 shutter outlets.
 - **Modules counted** (Zel on site, 2026-12-07, IMG_2593–IMG_2614): oval boxes living-switch-1 (4), living-switch-2 (4: a rocker and two shutter switches), masbed-switch-1 (3); square boxes with 2 modules hall-switch-1, hall-switch-2, hall-switch-3, living-switch-3, tech-switch-1, tech-socket-1. The other switch boxes are not counted yet.
 - **Second rockers:** tech-switch-1 has two, the lights and (right) the fan; an existing wire runs straight up from the box (IMG_2614). living-switch-3 has a shutter switch and a VIMAR blank cover (IMG_2610).
 - **Technical room ceiling** about 260 (Zel, 2026-12-07); the model has 280 everywhere.

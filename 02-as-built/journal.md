@@ -46,3 +46,4 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - 26 photos (IMG_2593–IMG_2618) in the room folders: hall-switch-2 and hall-switch-3 measured, the modules of 9 boxes, the second rockers of tech-switch-1 (fan) and living-switch-3 (a blank cover), the rockers of living-switch-1, the Guest bathroom mirror outlet a little further south.
 - **Was wrong, hall-switch-3:** drawn 45 west of the Guest bathroom door; it is 18 (IMG_2595).
 - **Not measured:** the round cover near the Living room NW corner (the measurements in IMG_2608 were not saved); the shift of the Guest bathroom mirror outlet is read from IMG_2604.
+- **Shutters:** 10, counted by Zel from memory; the same as the model. So 10 Shelly 2PM for shutters.
