@@ -35,3 +35,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - How the wires run: from ceiling boxes straight down to each switch box and socket, nothing in the floor (the electrician, said; there is no drawing).
 - Why it matters: [`05-works`](../05-works/journal.md) draws these wires and starts new cables at them.
 - Next: check with a detector on site ([site visit list](../OPEN-DECISIONS.md)).
+
+### 2026-12-07: masbed-switch-1 (Zel on site)
+- The balcony door has 2 shutters, not 3. The 3-module box holds two shutter switches and the Balcony lantern switch.
+- Next: the depth of that box.

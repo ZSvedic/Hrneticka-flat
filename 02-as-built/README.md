@@ -38,6 +38,7 @@ What a wall is made of decides the work: a cable goes through the hollow of a dr
 - **How the wires run** (the electrician, said to Zel, 2026-12-06; there is no drawing of what was built): nothing runs in the floor, because of the floor heating. In each room one line crosses the ceiling from ceiling box to ceiling box. From a ceiling box a line goes straight down the wall to the nearest switch box or socket. Not measured: find the wire with a detector before drilling above a box.
 - **Sockets:** VIMAR universal sockets (Schuko + Italian pins), e.g. living-socket-1, single (IMG_2537).
 - **Hall north wall (Master bedroom south wall)** is drywall on metal studs: cut edge at a door jamb (IMG_2538). No socket in the Corridor or at the T (IMG_2539); the Hall has one by the front door (hall-socket-2, IMG_2474).
+- **masbed-switch-1** (Zel on site, 2026-12-07): a 3-module box with three switches: two shutter switches (the balcony door has 2 shutters, not 3) and the switch of the Balcony lantern.
 - **Bed sides (IMG_2467, IMG_2468):** masbed-socket-1 (north) is a 3-module box with one rocker and one Schuko socket; masbed-socket-2 (south) is a smaller box with one Schuko socket only (Zel, 2026-12-02; about 2 modules).
 
 ## Zel's lamps and preferences
