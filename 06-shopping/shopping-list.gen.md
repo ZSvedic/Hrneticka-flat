@@ -84,7 +84,7 @@
 |---|---|---|---|---|---|---|
 | [Mean Well LPV-60-24](https://www.reichelt.com/hr/en/shop/product/switching_power_supply_for_led_60_w_24_v_0_25_a-100627) | 6 | 12.92 | 78 | [Living room](../05-works/rooms/living.gen.md#parts-for-this-room) 2 · [Hall](../05-works/rooms/hall.gen.md#parts-for-this-room) 1 · [Corridor](../05-works/rooms/corridor.gen.md#parts-for-this-room) 1 · [Master bedroom](../05-works/rooms/masbed.gen.md#parts-for-this-room) 1 · [Kid room](../05-works/rooms/kid.gen.md#parts-for-this-room) 1 | – | 24 V power supply, 60 W |
 | [Mean Well LPV-20-24](https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-20) | 3 | 12 est. | 36 | [Living room](../05-works/rooms/living.gen.md#parts-for-this-room) 2 · [Hall](../05-works/rooms/hall.gen.md#parts-for-this-room) 1 | [3](../OPEN-DECISIONS.md#d3) | 24 V power supply, 20 W, 118×35×26 mm |
-| [Home Assistant Green](https://www.reichelt.com/hr/en/shop/product/home_assistant_green-441682) | 1 | 188.03 | 188 | [Technical room](../05-works/rooms/tech.gen.md#parts-for-this-room) 1 | [23](../OPEN-DECISIONS.md#d23) | the hub; out of stock on 2026-11-29 |
+| [Home Assistant Green](https://www.reichelt.com/hr/en/shop/product/home_assistant_green-441682) | 1 | 188.03 | 188 | [Technical room](../05-works/rooms/tech.gen.md#parts-for-this-room) 1 | – | the hub; out of stock on 2026-11-29 |
 | [Home Assistant Connect ZBT-2](https://www.reichelt.com/hr/en/shop/product/home_assistant_connect_zbt-2-441685) | 1 | 47.27 | 47 | Zigbee backup for the hub | – | Zigbee stick with a 1 m USB cable; backup only |
 | **Total** | | | **349** | | | |
 
@@ -115,7 +115,7 @@
 | Product | Qty | € each | € | Used in | Open | Note |
 |---|---|---|---|---|---|---|
 | USB-C cable 0.3 m | 8 | 5 est. | 40 | [Living room](../05-works/rooms/living.gen.md#parts-for-this-room) 1 · [Hall](../05-works/rooms/hall.gen.md#parts-for-this-room) 1 · [Master bedroom](../05-works/rooms/masbed.gen.md#parts-for-this-room) 1 · [Master bathroom](../05-works/rooms/masbath.gen.md#parts-for-this-room) 1 · [Guest bathroom](../05-works/rooms/guesbath.gen.md#parts-for-this-room) 1 · [Technical room](../05-works/rooms/tech.gen.md#parts-for-this-room) 1 · [Kid room](../05-works/rooms/kid.gen.md#parts-for-this-room) 1 · [Guest room](../05-works/rooms/guest.gen.md#parts-for-this-room) 1 | [15](../OPEN-DECISIONS.md#d15) | USB-C to USB-C, white: from the outlet to the sensor |
-| CAT6 cable, RJ45 socket and box | 1 | 25 est. | 25 | [Technical room](../05-works/rooms/tech.gen.md#parts-for-this-room) 1 | [23](../OPEN-DECISIONS.md#d23) | for the hub |
+| CAT6 cable, RJ45 socket and box | 1 | 25 est. | 25 | [Technical room](../05-works/rooms/tech.gen.md#parts-for-this-room) 1 | – | for the hub |
 | Blue wire 1.5 mm², 30 m | 1 | 15 est. | 15 | a neutral into every switch box | – | for the neutral in the switch boxes |
 | 24 V cable and wall channel | 1 | 25 est. | 25 | the picture lights | – | about 15 m of 2 × 1.5 mm², and a thin channel for the two-bar picture lights |
 | **Total** | | | **105** | | | |

@@ -28,7 +28,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 
 **Devices**
 - **No consultants** (Zel, 2026-12-06): the firms he asked had no time. Zel and Claude choose and set up the devices; the electrician wires from [`wiring.md`](wiring.md).
-- **Hub in the Technical room** (Zel, 2026-12-02), not in the Corridor. Why: the drywalls around it let the radio signal through. No wall box for it (Zel, 2026-12-07): it stands on the shelf. Its network cable: [open decision 23](../OPEN-DECISIONS.md#d23).
+- **Hub in the Technical room** (Zel, 2026-12-02), not in the Corridor. Why: the drywalls around it let the radio signal through. It stands on the shelf and plugs into a double socket (Zel, 2026-12-07). A network cable from the Hall cabinet ends in a network socket by the shelf (option A). Why: Home Assistant Green has no Wi-Fi, and Home Assistant advises a cable.
 - **Closet light of the Technical room on 24 V** (Zel, 2026-12-07): channel 2 of the Shelly Plus RGBW PM in the 24 V box of living-picture-light-3, behind the same drywall. Why: that box is there anyway; no 1PM Mini, no 230 V cable. The two Xana bars take 11 W (5.5 W each, Paulmann), so the 20 W power supply leaves 5 W for the closet light at 80 % load.
 - **Technical room fan on a button** (Zel, 2026-12-07): its old rocker was found in tech-switch-1. A 09008 and a 1PM Mini, so it also joins "all off".
 - **hall-switch-2: the pair works the Hall and Corridor spots** (Zel, 2026-12-07), not the Living group. A setting in Home Assistant: it can change later without wiring.
@@ -162,6 +162,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-07: Zel's site notes on the cut-outs
 - Zel stuck the old cut-outs on the walls and wrote on them; 26 photos, now in [`02-as-built/photos/`](../02-as-built/photos/).
 - Applied: 6 sensors up 30 cm, the Hall one on a 45° wedge; hall-switch-3 moved to the door, hall-switch-2 3 cm lower; one wide mirror in the Master bathroom (masbath-mirror-light-2 deleted; open decision 14 settled as C); both bathroom sensors on the mirror outlet; double sockets in the Technical room; the closet light on 24 V; the fan button at tech-switch-1; kid-wall-light-1 at the height of the desk lights; module counts and blank covers from the photos.
-- 58 points: the second mirror is gone; the two Technical room sockets are new boxes. tech-hub-1 still stands until its network cable is decided.
+- 58 points: the second mirror is gone; the two Technical room sockets are new boxes. tech-hub-1 is a network socket only (decision 23, A).
 - [`print-again.gen.pdf`](print-again.gen.pdf) holds the changed pages.
-- **Next:** living-switch-1 with dimmers (Zel chose option C; which lamp on which output: [open decision 37](../OPEN-DECISIONS.md#d37)); the hub's network cable ([23](../OPEN-DECISIONS.md#d23)); the round cover above living-led-strip-2, to be measured.
+- **Next:** living-switch-1 with dimmers (Zel chose option C; which lamp on which output: [open decision 37](../OPEN-DECISIONS.md#d37)); the round cover above living-led-strip-2, to be measured.

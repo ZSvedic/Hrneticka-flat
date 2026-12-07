@@ -14,7 +14,7 @@
 
 ![Plan of the Technical room](img/tech-plan.gen.svg)
 
-**14 items:** 6 new outlets and boxes (2 wait: do not drill yet) · 2 existing ones change · 6 need no work in the wall.
+**14 items:** 6 new outlets and boxes (1 wait: do not drill yet) · 2 existing ones change · 6 need no work in the wall.
 
 Numbers run clockwise from the north wall. Filled dot = new · ring = existing, changes · small dotted ring = no work in the wall · square = do not drill yet · new cable (a proposal): thin dashed line inside drywall ("knauf"), thick line with ticks wall chasing ("štemanje kanala") in concrete ("beton") · grey dash-dot line = existing wire, as the electrician says (not measured) · small square on it = the new cable starts there.
 
@@ -32,18 +32,16 @@ To the Living room: drywall ("knauf") · 275 cm long
 - **Wall:** drywall ("knauf")
 - **Front:** VIMAR double socket set, 4 modules
 - **Power:** circuit F18 = washing machine and Master bathroom socket (16 A)
-- **Feeds:** [tech-hub-1](#tech-hub-1)
 
 <a id="tech-hub-1"></a>
 ### 2 · tech-hub-1 · hub
 
-- **DO NOT DRILL YET · New flush box ("nova podžbukna kutija"), a socket and a network socket:** 165 cm high · 132 cm from the NE corner
-- **What it does:** the smart-home hub. Network cable from the cabinet in the Hall
+- **New flush box ("nova podžbukna kutija"), a network socket only, above the shelf (Zel, 2026-12-07):** 165 cm high · 132 cm from the NE corner
+- **What it does:** the network socket of the smart-home hub, which stands on the shelf and plugs into the double socket [tech-socket-1](#tech-socket-1). Network cable from the cabinet in the Hall: the hub has no Wi-Fi
 - **Wall:** drywall ("knauf")
 - **Front:** Home Assistant Green
 - **Frame and box:** CAT6 cable, RJ45 socket and box
-- **Power:** from [tech-socket-1](#tech-socket-1)
-- **Open:** [23](../../OPEN-DECISIONS.md#d23)
+- **Power:** – (no power in this box)
 
 <a id="tech-socket-2"></a>
 ### 3 · tech-socket-2 · socket
