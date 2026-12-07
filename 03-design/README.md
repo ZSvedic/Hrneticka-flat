@@ -39,7 +39,7 @@ Every light, switch and socket of this room, with drawings: [Living room page](.
 - **South wall:** the Canadair picture 210×60 with two Paulmann Xana picture lights side by side, 70 cm in all (`living-picture-light-3`); a short cable channel on the wall joins the outlet to both arms. It sits under the AC unit, so the AC throws no shadow on the picture.
 - **Kitchen:** L-shape. Hob on the north run; sink and dishwasher on the west run; two tall units 240 high (oven + microwave, fridge) at the hall end. Grey base units, cream wall and tall units, oak worktop and backsplash. LED strip under the wall cabinets, 790 lm/m (`living-led-strip-2`).
 - **Dining:** table 200×100, 7 chairs in bleached wood, no island. One IKEA PILSKOTT LED pendant 97 (1,100 lm), higher end towards the kitchen (`living-pendant-1`).
-- **Ceiling:** three as-built ceiling lamps (`living-ceiling-light-1` to `-3`).
+- **Ceiling:** two as-built ceiling lamps, over the sofa and by the kitchen (`living-ceiling-light-2`, `-3`), with plain dimmable bulbs behind dimmers in living-switch-1 (Zel, 2026-12-07).
 - **Night light:** IKEA MÖRKRÄDD (light sensor) in the socket below the intercom, which becomes a double socket (`living-socket-1`).
 
 **Open**

@@ -48,3 +48,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Master bathroom: masbath-mirror-light-2 deleted; masbath-mirror-light-1 is one 150×70 mirror, top edge just under the outlet, with 18 light sources. Both bathroom sensors sit on their mirror outlet; the Guest bathroom mirror is 10 cm lower and its outlet 10 cm further south (an estimate from IMG_2604).
 - Plates of 4 modules: living-switch-2, tech-socket-1, tech-socket-2. tech-cable-end-1 back to back with the 24 V lamp outlet of living-picture-light-3. kid-wall-light-1 up 46 cm, to the height of the desk lights.
 - No render made.
+
+### 2026-12-07: living-ceiling-light-1 was a junction box
+- Zel: the third Living room "ceiling lamp" is a junction box with a round plastic cover. Its lamp and light source are gone; an uncoded as-built piece marks the box.
+- No render made: the renders still show that lamp until the next render.
