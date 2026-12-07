@@ -77,3 +77,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-07: the Shelly fronts
 - The Wall Switch 2 has its buttons side by side; the Wall Switch 4 is a 2 × 2 grid (shelly.com). Written into both rows of [`products.md`](products.md). Which way the up/down pairs go: [open decision 34](../OPEN-DECISIONS.md#d34).
 - masbed-switch-1 needs no Shelly front: the list is about 74 € shorter.
+
+### 2026-12-07: Shelly fronts for testing only
+- Zel buys one Wall Switch 2 and one Wall Switch 4 to try; the boxes are to get VIMAR push-buttons ([open decision 35](../OPEN-DECISIONS.md#d35)). The list counts 1 of each (column "Buy"), not the 13 and 4 the boxes still name.
+- Wall Switch 1 and the frames are still counted (96 €) but marked "do not order yet".
+- **Next:** when the VIMAR plan is applied, the two test fronts move to the table of extras.
