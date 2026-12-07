@@ -34,3 +34,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **Guest room switch column moved 7 cm west** (guest-switch-2, guest-thermostat-1, guest-socket-2, guest-presence-1), to the middle of the 20 cm of wall west of the door. Why: it stood 3 cm from the door frame, where an 86 mm plate cannot sit (photo IMG_2461). Measure it on site ([site visit list](../OPEN-DECISIONS.md#d15)).
 - **The strip behind the Hall → Living room door** is Hall in the model. `05-works/scripts/data.py` now cuts the Hall at that door, so distances start at corners a worker sees. The outlines in the model are unchanged ([open decision 29](../OPEN-DECISIONS.md#d29)).
 - `scripts/nano_banana.py` and `scripts/run_render_mac.sh` (Sweet Home 3D previews and mood images) removed: nothing used them (Zel, 2026-12-04).
+
+### 2026-12-07: masbed-switch-1 keeps its VIMAR switches
+- Its front is now a VIMAR plate (3 modules), not two Shelly fronts in a 2-gang frame. Why: [`05-works`](../05-works/journal.md) (Zel on site).
