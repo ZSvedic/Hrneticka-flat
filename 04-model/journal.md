@@ -6,6 +6,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **One model file, codes in the names** (Zel, 2026-11-30); no name holds a position. Why: Zel can move anything in Sweet Home 3D without hunting for copies of its position in text files.
 - **Invisible `<code>: outlet` markers:** every outlet or box the electrician must make is an invisible object, so its place lives in the model like everything else. A reused box has no marker: its as-built item is the point. The 24 V boxes of the picture lights are markers too (`<code>: 24 V box (…)`).
 - **`<code> – front: …` pieces** (Zel asked, 2026-12-04): for the renders only. Why: the renders showed bare black carriers and no sensors or display. The coded items stayed, so no list changed. A front is twice as thick as it stands out, to cover the black carrier.
+- **A switch plate is as wide as its box** (2026-12-07): 8.2 cm for 2 modules, 11.8 for 3, 14.2 for 4, the sizes of the socket plates. Known: living-switch-1 (4), living-switch-2 (3 or more: Zel), masbed-switch-1 (3), kid-switch-2 (2), hall-switch-3 (about 2). Every other switch plate has 2 modules: assumed from the photos (square carriers). Correct them when the boxes are measured.
 - **Hall and Corridor are one room, "Hall":** one open T-shape without a door, one room for the architect too. [`05-works/scripts/data.py`](../05-works/scripts/data.py) cuts the Corridor off at the wall with the Living room door. So hall-socket-1 and hall-picture-light-1 are `hall-`: their wall belongs to the Hall outline.
 - **Outlet of living-picture-light-3 moved into the drywall** (Zel, 2026-12-04: "Move Canadair outlet west to the start of drywall"). Why: the marker sat between the two bars, on the concrete part of the south wall. Now the cable runs inside the hollow wall; a cable channel on the wall goes from the outlet to both bars. The bars and light sources did not move: no render needed.
 - **living-presence-1** is on the drywall above the living-switch-1 column (2026-12-04). Why: the first place, above living-switch-2, was concrete and touched the Canadair picture.
@@ -35,5 +36,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **The strip behind the Hall → Living room door** is Hall in the model. `05-works/scripts/data.py` now cuts the Hall at that door, so distances start at corners a worker sees. The outlines in the model are unchanged ([open decision 29](../OPEN-DECISIONS.md#d29)).
 - `scripts/nano_banana.py` and `scripts/run_render_mac.sh` (Sweet Home 3D previews and mood images) removed: nothing used them (Zel, 2026-12-04).
 
-### 2026-12-07: masbed-switch-1 keeps its VIMAR switches
-- Its front is now a VIMAR plate (3 modules), not two Shelly fronts in a 2-gang frame. Why: [`05-works`](../05-works/journal.md) (Zel on site).
+### 2026-12-07: VIMAR plates on every switch box
+- masbed-switch-1 first (Zel on site): a 3-module plate, not two Shelly fronts.
+- Then the 16 other switch fronts: a Shelly front in its frame became a VIMAR plate. No centre moved. Why: [`05-works`](../05-works/journal.md).
+- No render made.
+- **Next:** the plate widths, when Zel's photos of the boxes come.
