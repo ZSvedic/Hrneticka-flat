@@ -112,8 +112,8 @@ One step: on. The up/down pairs are at living-switch-2 (Living room) and kid-swi
 | terrace-wall-light-2 | lamp on the outside wall, already there | (installed) outside wall lamp, type not known | 1 | – | 100 % | → terrace-wall-light-1 | circuit F1 (check) | none | 15 | other terrace |
 
 ## Balcony
-One step: on. The up/down pair is at masbed-switch-1 (Master bedroom).
+One step: on. Its switch is the third one in masbed-switch-1 (Master bedroom): the VIMAR switch stays.
 
 | Code | What | Product | Lamps | Bulbs | Step 1 on | Dimmed by | Feed | Work | Waits | Render |
 |---|---|---|---|---|---|---|---|---|---|---|
-| balcony-wall-light-1 | lantern on the outside wall, already there | (installed) outdoor wall lantern | 1 | – | 100 % | Shelly 1PM Mini Gen4 | check on site: likely circuit F2 through the box masbed-switch-1 | none | 15 | – |
+| balcony-wall-light-1 | lantern on the outside wall, already there | (installed) outdoor wall lantern | 1 | – | 100 % | Shelly 1PM Mini Gen4 | masbed-switch-1 (circuit F2): the module sits in that box, behind the lantern switch | none | – | – |

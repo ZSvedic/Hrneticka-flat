@@ -15,6 +15,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 
 **Switches**
 - **Bed buttons are VIMAR 09066, not Shelly** (Zel, 2026-12-02). Why: a Shelly front is 70×70×12 mm, has no narrow version and cannot share a box with a socket. Zel wants the same switch on both sides. The Kid room and Guest room have none: small rooms.
+- **masbed-switch-1 keeps its three VIMAR switches** (Zel on site, 2026-12-07): two shutter switches and the Balcony lantern switch, with two Shelly 2PM and the lantern's Shelly 1PM Mini behind them. Why: the box is 3 modules wide and two Shelly fronts need at least 14 cm. The lantern's wire is in this box, so its switch goes straight into its module: no button reader (i4). It looks different from the Shelly fronts in the other rooms.
 - **No switches inside the bathrooms** (Zel, 2026-12-02). Why: the white flaps there are hair-dryer sockets. So the fan button moved outside the door.
 - **Fans follow presence, not humidity** (Zel, 2026-12-02): off some minutes after the person leaves. No humidity sensors.
 - **Living group = Living room + Hall + Corridor** (Zel, 2026-12-01, option A). The Hall and Corridor are one open space with no door; the Living room is behind a door.
@@ -46,6 +47,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Shutter module at the motor end** (2026-12-06): no new wire, but the front's buttons would sit metres from the module on 230 V wires. Shelly rates them for 12 V DC / 18 V AC, right at a module.
 - **living-led-strip-1: power supply down by the socket**, only 24 V going up (2026-12-06): Zel chose the joint at shelf height.
 - **Freelight Matisse 45 picture light:** colour quality (CRI) not given; it has its own dimmer on the lamp, so a Shelly could only switch it.
+- **Two Shelly fronts at masbed-switch-1** (2026-12-07): a 4-button front for both shutters and a 1-button front for the lantern, in a 2-gang frame. Wider than the 3-module box; Zel kept the VIMAR switches.
 - **VIMAR push-buttons as fronts everywhere:** Zel chose Shelly's own fronts (2026-12-01).
 - **VIMAR half-buttons 09755.2:** they belong to Vimar's wireless range.
 - **Explore Long reading light** (one bulb, shielded): Zel chose NYMÅNE up/down (2026-12-04).
@@ -80,6 +82,9 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - VIMAR 09066 (data sheet): 22.3 mm wide, box at least 35 mm deep.
 - Xana manual: plain 24 V lamps are chained behind Paulmann's own dimmer box, so another 24 V dimmer should work.
 - vimar.com and shelly.com refuse automated page reads: use a browser.
+
+- **Shelly Wall Switch 2** (shelly.com, 2026-12-07): the two buttons are side by side. Only the Wall Switch 4 has a top and a bottom row. The frame is sold for 1, 2 or 3 fronts. The drawings show ▲ above ▼: [open decision 34](../OPEN-DECISIONS.md#d34).
+- **Shelly 2PM as a shutter module** takes spring-back buttons or stay-put up/down switches (from memory, not read on Shelly's page on 2026-12-07): check in the app when the first one is set up.
 
 **Background for open decisions**
 - Remotes ([13](../OPEN-DECISIONS.md#d13)): IKEA RODRET and SOMRIG take 1 AAA, STYRBAR and BILRESA 2 AAA; none takes one AA. A: RODRET with a rechargeable battery. B: battery-free switches (EnOcean, or Zigbee Green Power such as Friends of Hue). C: keep looking.
@@ -121,3 +126,9 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **"Is the neutral not shared anyway?"** (Zel's brother): only in the board, and there in two groups, one per safety switch ([circuits](smart-home.md#circuits)). The "same circuit" rule stays.
 - **LED strips at full are 2 to 4 times the design brightness** (Zel's brother). They are dimmed; the limit is not in `lights.md` yet: [open decision 31](../OPEN-DECISIONS.md#d31). His wish for a line per strip on the printout: [32](../OPEN-DECISIONS.md#d32).
 - **Next:** the detector and the breaker test on site ([site visit list](../OPEN-DECISIONS.md)); the front with each module on the day the parcel arrives.
+
+### 2026-12-07: masbed-switch-1, on site
+- Zel in the flat: the balcony door has 2 shutters, not 3, and the third switch in the box switches the Balcony lantern.
+- The box keeps its VIMAR switches; 2 × Shelly 2PM for the shutters and the lantern's 1PM Mini behind them. One i4, one 2PM, two fronts and a 2-gang frame fewer: about 74 € less.
+- Zel's brother: the 2-button Shelly front has left and right buttons. True; the drawings are not changed yet ([open decision 34](../OPEN-DECISIONS.md#d34)).
+- **Next:** the depth of this box; the choice in 34, then the front drawings in `scripts/rooms.py` and `scripts/sheets.py`.

@@ -34,6 +34,7 @@ One module per shutter ("roleta") motor, behind the shutter switch. A box with t
 ![Wiring of the shutter module](img/wiring-shutter-shelly-2pm-gen4.gen.svg)
 
 - Up and down the wrong way round? Zel swaps them in the app. No rewiring.
+- masbed-switch-1 keeps its VIMAR shutter switches: their up and down wires go to S1 and S2, their common wire to L.
 - Setting (Zel): profile "Cover", then one calibration run.
 - [Shelly 2PM Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-2pm-gen4)
 
@@ -105,6 +106,7 @@ In the same box as the bathroom lights module, or at the fan: the electrician pi
 ![Wiring of the fan module](img/wiring-bathroom-fan-shelly-1pm-mini-gen4.gen.svg)
 
 - The right button ▼ stays free: a spare.
+- **Balcony lantern** (in masbed-switch-1): the same wiring. O = the lantern's wire, SW = the wire from the VIMAR lantern switch, which stays. Setting (Zel): the input as a stay-put switch, so each flip changes the light.
 - [Shelly 1PM Mini Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-1pm-mini-gen4)
 
 ## LED strips and picture lights: Shelly Plus RGBW PM
