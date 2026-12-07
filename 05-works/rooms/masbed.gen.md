@@ -8,12 +8,12 @@
 
 Bed buttons: ▲ once = own bedside light, twice = step 1 · ▼ once = own bedside light off, twice = the whole room off.
 
-- **[1 · masbed-switch-1](#masbed-switch-1)** (east wall): the three VIMAR switches stay: shutter ("roleta") ▲ ▼ · shutter ▲ ▼ · Balcony lantern on, off
+- **[1 · masbed-switch-1](#masbed-switch-1)** (east wall): shutter ("roleta") ▲ ▼ · shutter ▲ ▼ · switch: Balcony lantern on, off
 - **[2 · masbed-button-1](#masbed-button-1)** (east wall): ▲ ▼ at the north side of the bed. Replaces the rocker in this box
 - **[6 · masbed-button-2](#masbed-button-2)** (east wall): ▲ ▼ at the south side of the bed. The narrow socket replaces the round one, so both fit
 - **[8 · masbed-presence-1](#masbed-presence-1)** (south wall): room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box
 - **[10 · masbed-switch-2](#masbed-switch-2)** (south wall): ▲ brighter · ▼ darker, then off: the Master bedroom lights
-- **[14 · masbed-switch-3](#masbed-switch-3)** (west wall): left ▲ ▼: Master bathroom lights · right ▲: fan · right ▼: spare
+- **[14 · masbed-switch-3](#masbed-switch-3)** (west wall): ▲ ▼: Master bathroom lights · single button: fan
 - **Step 1 ambient** (▲ once): [masbed-wall-light-1](#masbed-wall-light-1), [-2](#masbed-wall-light-2), [-3](#masbed-wall-light-3), [masbed-led-strip-1](#masbed-led-strip-1): on, brightness follows the daylight
 - **Step 2 full** (▲ 2 times): [masbed-ceiling-light-1](#masbed-ceiling-light-1), [masbed-wall-light-1](#masbed-wall-light-1), [-2](#masbed-wall-light-2), [-3](#masbed-wall-light-3), [masbed-led-strip-1](#masbed-led-strip-1): 100 %
 
@@ -32,10 +32,13 @@ To the Living room: drywall ("knauf") · 344 cm long
 <a id="masbed-switch-1"></a>
 ### 1 · masbed-switch-1 · switch
 
-- **Existing box (3 modules; depth not measured: must take three modules behind the switches (about 6 cm, an estimate)):** 109 cm high · 14 cm from the NE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
-- **What it does:** the three VIMAR switches stay: shutter ▲ ▼ · shutter ▲ ▼ · Balcony lantern on, off
+<img src="img/front-vimar-ssr.gen.svg" width="145" align="right" alt="front of masbed-switch-1">
+
+- **Existing box (3 modules; depth not measured: must take three modules behind the buttons (about 6 cm, an estimate)):** 109 cm high · 14 cm from the NE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
+- **What it does:** shutter ▲ ▼ · shutter ▲ ▼ · switch: Balcony lantern on, off
+- **Front:** 2 × VIMAR 09062 shutter push-buttons ("tipkala") + (the VIMAR switch of the Balcony lantern stays)
 - **Behind it:** 2 × Shelly 2PM Gen4 · [which wire into which screw](../wiring.md)
-- **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A). No neutral ("nula") in this box: pull a blue wire down the pipe, from the box its brown wire comes from; it goes to all three modules. One 2PM behind each shutter switch. The third module is the Balcony lantern's, behind the lantern switch
+- **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A). No neutral ("nula") in this box: pull a blue wire down the pipe, from the box its brown wire comes from; it goes to all three modules. One 2PM behind each pair of shutter buttons. The third module is the Balcony lantern's, behind the lantern switch
 - **Open:** [15](../../OPEN-DECISIONS.md#d15)
 
 <a id="masbed-button-1"></a>
@@ -45,7 +48,7 @@ To the Living room: drywall ("knauf") · 344 cm long
 
 - **Existing box (the 3-module box of masbed-socket-1):** 62 cm high · 46 cm from the NE corner
 - **What it does:** ▲ ▼ at the north side of the bed. Replaces the rocker in this box
-- **Front:** VIMAR 09066 two push-buttons ("tipkala")
+- **Front:** VIMAR 09066 two push-buttons
 - **Power:** wired to the dimmer ("dimer") of [masbed-wall-light-2](#masbed-wall-light-2)
 - **Open:** [16](../../OPEN-DECISIONS.md#d16)
 
@@ -104,16 +107,15 @@ To the Living room and the Hall: drywall ("knauf") · 370 cm long
 <a id="masbed-switch-2"></a>
 ### 10 · masbed-switch-2 · switch
 
-<img src="img/front-ws2.gen.svg" width="110" align="right" alt="front of masbed-switch-2">
+<img src="img/front-vimar-p.gen.svg" width="106" align="right" alt="front of masbed-switch-2">
 
-- **Existing box (not measured):** 110 cm high · 18 cm east of the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
+- **Existing box (modules and depth not measured):** 110 cm high · 18 cm east of the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
 - **What it does:** ▲ brighter · ▼ darker, then off: the Master bedroom lights
-- **Front:** Shelly Wall Switch 2, white
-- **Frame and box:** Shelly frame 1-gang, white
+- **Front:** VIMAR 09066 two push-buttons
 - **Behind it:** Shelly i4 Gen4 · [which wire into which screw](../wiring.md)
 - **Power:** phase and neutral from [masbed-socket-3](#masbed-socket-3) below; the old lamp wires are joined, so the ceiling lamp always has power
 - **Feeds:** [masbed-presence-1](#masbed-presence-1)
-- **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
+- **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
 
 **No work in the wall:**
 
@@ -137,15 +139,14 @@ To the Hall and the Master bathroom: drywall ("knauf") · 344 cm long
 <a id="masbed-switch-3"></a>
 ### 14 · masbed-switch-3 · switch
 
-<img src="img/front-ws4.gen.svg" width="110" align="right" alt="front of masbed-switch-3">
+<img src="img/front-vimar-pb.gen.svg" width="106" align="right" alt="front of masbed-switch-3">
 
-- **Existing box (not measured):** 110 cm high · 13 cm south of the door · photo [IMG_2469](../../02-as-built/photos/Master-bedroom/IMG_2469.jpeg)
-- **What it does:** left ▲ ▼: Master bathroom lights · right ▲: fan · right ▼: spare
-- **Front:** Shelly Wall Switch 4, white
-- **Frame and box:** Shelly frame 1-gang, white
+- **Existing box (must have 2 modules; depth not measured. Tight: two buttons and two modules):** 110 cm high · 13 cm south of the door · photo [IMG_2469](../../02-as-built/photos/Master-bedroom/IMG_2469.jpeg)
+- **What it does:** ▲ ▼: Master bathroom lights · single button: fan
+- **Front:** VIMAR 09066 two push-buttons + VIMAR 09008 push-button
 - **Behind it:** Shelly 2PM Gen4 + Shelly 1PM Mini Gen4 · [which wire into which screw](../wiring.md)
 - **Power:** circuit F3 = bathroom lights and fans (10 A). The 2PM switches the lamps (channel 1 ceiling lamp, channel 2 mirror lights) and reads ▲ ▼; the 1PM Mini switches the fan, here or at the fan
-- **Open:** [15](../../OPEN-DECISIONS.md#d15), [21](../../OPEN-DECISIONS.md#d21)
+- **Open:** [15](../../OPEN-DECISIONS.md#d15)
 
 <a id="masbed-wall-light-1"></a>
 ### 15 · masbed-wall-light-1 · up/down light north of the Master bathroom door
@@ -183,12 +184,11 @@ Added up for the whole flat: [shopping list](../../06-shopping/shopping-list.gen
 | [Shelly Dimmer Gen3](https://www.shelly.com/products/shelly-dimmer-gen3) | 3 | [masbed-wall-light-1](#masbed-wall-light-1), [-2](#masbed-wall-light-2), [-3](#masbed-wall-light-3) |
 | [Shelly Plus RGBW PM](https://www.shelly.com/products/shelly-plus-rgbw-pm) | 1 | [masbed-led-strip-1](#masbed-led-strip-1) |
 | [Shelly Presence Gen4](https://www.shelly.com/products/shelly-presence-gen4-white) | 1 | [masbed-presence-1](#masbed-presence-1) |
-| [Shelly Wall Switch 2, white](https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white) | 1 | [masbed-switch-2](#masbed-switch-2) |
-| [Shelly Wall Switch 4, white](https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white) | 1 | [masbed-switch-3](#masbed-switch-3) |
-| [Shelly frame 1-gang, white](https://www.shelly.com/products/shelly-frame-for-wall-switch-white) | 2 | [masbed-switch-2](#masbed-switch-2), [-3](#masbed-switch-3) |
 | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4) | 1 | [masbed-switch-2](#masbed-switch-2) |
 | USB-C cable 0.3 m | 1 | [masbed-presence-1](#masbed-presence-1) |
-| [VIMAR 09066 two push-buttons](https://www.vimar.com/en/int/catalog/product/index/code/09066) | 2 | [masbed-button-1](#masbed-button-1), [-2](#masbed-button-2) |
+| [VIMAR 09008 push-button](https://www.vimar.com/en/int/catalog/product/index/code/09008) | 1 | [masbed-switch-3](#masbed-switch-3) |
+| [VIMAR 09062 shutter push-buttons](https://www.vimar.com/en/int/catalog/product/index/code/09062) | 2 | [masbed-switch-1](#masbed-switch-1) |
+| [VIMAR 09066 two push-buttons](https://www.vimar.com/en/int/catalog/product/index/code/09066) | 4 | [masbed-switch-2](#masbed-switch-2), [-3](#masbed-switch-3), [masbed-button-1](#masbed-button-1), [-2](#masbed-button-2) |
 | [VIMAR 09203 narrow socket](https://www.vimar.com/en/int/catalog/product/index/code/09203) | 1 | [masbed-button-2](#masbed-button-2) |
 | [VIMAR 09292.C USB-C outlet](https://www.vimar.com/en/int/catalog/product/index/code/09292.C) | 1 | [masbed-presence-1](#masbed-presence-1) |
 | VIMAR box set for the USB-C outlet | 1 | [masbed-presence-1](#masbed-presence-1) |

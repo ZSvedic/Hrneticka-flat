@@ -1,4 +1,4 @@
-# One-time file, converts the tables of 05-works/wiring.md to one wiring drawing per Shelly module, last modified by Fable 5.2 on 2026-12-06 17:00
+# One-time file, converts the tables of 05-works/wiring.md to one wiring drawing per Shelly module, last modified by Fable 5.2 on 2026-12-07 21:25
 """Wiring drawings for the electrician: one per section of 05-works/wiring.md that has a table "Terminal | Wire | Goes to".
 A drawing is the module with its screws, and from each screw one line to what it is joined to. The colour of a wire is also written
 on its line, so the drawing reads on a black-and-white print.
@@ -35,8 +35,8 @@ def draw(ax, sec, x, y, k=1.0):
         ax.text(x + BOX - 11.5, cy, plain(r['Terminal']), fontsize=6.6 * k, fontweight='bold', ha='center', va='center', fontfamily=FONT)
         if not free:
             col = next((c for w, c in WIRECOL.items() if re.search(rf'\b{w}\b', wire)), '#555')
-            ax.plot([x + BOX, x + LINE], [cy, cy], color=col, lw=2.2 if 'front' not in wire and 'thin' not in wire else 1.2, solid_capstyle='butt',
-                    ls=(0, (4, 1.5)) if 'front' in wire or 'thin' in wire else '-')      # the thin wires of a front or a 24 V cable: dashed
+            ax.plot([x + BOX, x + LINE], [cy, cy], color=col, lw=2.2 if 'button' not in wire and 'thin' not in wire else 1.2, solid_capstyle='butt',
+                    ls=(0, (4, 1.5)) if 'button' in wire or 'thin' in wire else '-')     # the wires of a button or a 24 V cable: dashed
             ax.text(x + (BOX + LINE) / 2, cy + 2.4, wire, fontsize=6 * k, ha='center', va='center', color='#222', fontfamily=FONT)
         lines = textwrap.wrap(plain(r['Goes to']), WRAP)
         for j, ln in enumerate(lines):

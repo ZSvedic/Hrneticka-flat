@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="138.24pt" height="144pt" viewBox="0 0 138.24 144" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 144 
+L 138.24 144 
+L 138.24 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 10.08 131.04 
+L 128.16 131.04 
+L 128.16 12.96 
+L 10.08 12.96 
+z
+" clip-path="url(#p7d5a2c764c)" style="fill: #fdfdfd; stroke: #888888; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 37.44 103.68 
+L 68.4 103.68 
+L 68.4 40.32 
+L 37.44 40.32 
+z
+" clip-path="url(#p7d5a2c764c)" style="fill: #fafafa; stroke: #333333; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 52.92 77.76 
+C 54.44757 77.76 55.91278 77.15309 56.992935 76.072935 
+C 58.07309 74.99278 58.68 73.52757 58.68 72 
+C 58.68 70.47243 58.07309 69.00722 56.992935 67.927065 
+C 55.91278 66.84691 54.44757 66.24 52.92 66.24 
+C 51.39243 66.24 49.92722 66.84691 48.847065 67.927065 
+C 47.76691 69.00722 47.16 70.47243 47.16 72 
+C 47.16 73.52757 47.76691 74.99278 48.847065 76.072935 
+C 49.92722 77.15309 51.39243 77.76 52.92 77.76 
+z
+" clip-path="url(#p7d5a2c764c)" style="fill: #333333"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 69.84 103.68 
+L 100.8 103.68 
+L 100.8 40.32 
+L 69.84 40.32 
+z
+" clip-path="url(#p7d5a2c764c)" style="fill: #fafafa; stroke: #333333; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 78.12 60.48 
+L 92.52 60.48 
+L 85.32 48.96 
+z
+" clip-path="url(#p7d5a2c764c)" style="fill: #333333"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 78.12 83.52 
+L 92.52 83.52 
+L 85.32 95.04 
+z
+" clip-path="url(#p7d5a2c764c)" style="fill: #333333"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 69.84 72 
+L 100.8 72 
+" clip-path="url(#p7d5a2c764c)" style="fill: none; stroke: #333333; stroke-width: 0.63; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 4.6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #555555" x="52.92" y="119.41418" transform="rotate(-0 52.92 119.41418)">09008</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 4.6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #555555" x="85.32" y="119.41418" transform="rotate(-0 85.32 119.41418)">09066</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7d5a2c764c">
+   <rect x="0" y="0" width="138.24" height="144"/>
+  </clipPath>
+ </defs>
+</svg>

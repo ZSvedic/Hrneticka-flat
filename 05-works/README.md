@@ -15,7 +15,6 @@ What gets drilled, wired and made smart. Start with a room: its page shows how t
 | [`smart-home.md`](smart-home.md) | How the control works: groups, steps, rules, circuits, open points |
 | [`wiring.md`](wiring.md) | **Which wire goes into which screw** of each Shelly module, with a drawing per module. For the electrician |
 | `scripts/` | The agent's tools: `data.py` reads the tables and the model, `rooms.py` writes the room pages, `sheets.py` the print file, `wiring.py` the wiring drawings in `img/` |
-| [`vimar-plan.md`](vimar-plan.md) | **A proposal, not applied:** VIMAR push-buttons instead of Shelly fronts, box by box ([open decision 35](../OPEN-DECISIONS.md#d35)) |
 | [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, facts checked once |
 
 Positions are only in the model ([`04-model`](../04-model/README.md)). Products, links and prices are only in [`06-shopping/products.md`](../06-shopping/products.md). What waits for Zel: [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md).
@@ -24,6 +23,7 @@ Positions are only in the model ([`04-model`](../04-model/README.md)). Products,
 - A new wall light takes its power from the nearest socket, or from that socket's wire in the wall: no new cable from the fuse board, no cutting into the concrete ceiling (Zel, 2026-11-29 and 2026-12-06).
 - A wire runs straight up to the ceiling from every existing box (the electrician; not measured). Find it with a detector before drilling near it.
 - Where a new cable starts at an existing wire, the electrician picks the joint: a small box with a lid ("razvodna kutija"), or a second cable pulled up the same pipe from the box below.
+- Switches are VIMAR Neve Up push-buttons, one module each. The Shelly module sits behind them. The builder fits the plates.
 - A neutral wire (blue) in every switch box. A shutter switch box has none: a blue wire is pulled down its pipe, from the box its brown wire comes from.
 - A square on a drawing (red) = do not drill yet: an open decision is in the way.
 - Cable lines on the drawings are a proposal: the electrician picks the real route.

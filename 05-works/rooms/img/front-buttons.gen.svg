@@ -45,31 +45,31 @@ z
 " clip-path="url(#pa895a24106)" style="fill: #fafafa; stroke: #666666; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 55.08 103.68 
-L 87.48 103.68 
-L 87.48 40.32 
-L 55.08 40.32 
+    <path d="M 55.8 103.68 
+L 86.76 103.68 
+L 86.76 40.32 
+L 55.8 40.32 
 z
 " clip-path="url(#pa895a24106)" style="fill: #fafafa; stroke: #333333; stroke-width: 0.9; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 64.08 61.92 
-L 78.48 61.92 
-L 71.28 50.4 
+    <path d="M 64.08 60.48 
+L 78.48 60.48 
+L 71.28 48.96 
 z
 " clip-path="url(#pa895a24106)" style="fill: #333333"/>
    </g>
    <g id="patch_6">
-    <path d="M 64.08 82.08 
-L 78.48 82.08 
-L 71.28 93.6 
+    <path d="M 64.08 83.52 
+L 78.48 83.52 
+L 71.28 95.04 
 z
 " clip-path="url(#pa895a24106)" style="fill: #333333"/>
    </g>
    <g id="line2d_1">
-    <path d="M 55.08 72 
-L 87.48 72 
-" clip-path="url(#pa895a24106)" style="fill: none; stroke: #999999; stroke-width: 0.6; stroke-linecap: square"/>
+    <path d="M 55.8 72 
+L 86.76 72 
+" clip-path="url(#pa895a24106)" style="fill: none; stroke: #333333; stroke-width: 0.63; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #666666" x="119.52" y="73.595215" transform="rotate(-0 119.52 73.595215)">socket</text>

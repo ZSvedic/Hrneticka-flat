@@ -14,12 +14,17 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **GU10 lamps: plain dimmable bulbs behind a dimmer** (Zel, 2026-11-30, option B). LEDARE is not sold at IKEA Croatia: SOLHETTA is the local bulb.
 
 **Switches**
-- **Bed buttons are VIMAR 09066, not Shelly** (Zel, 2026-12-02). Why: a Shelly front is 70×70×12 mm, has no narrow version and cannot share a box with a socket. Zel wants the same switch on both sides. The Kid room and Guest room have none: small rooms.
-- **masbed-switch-1 keeps its three VIMAR switches** (Zel on site, 2026-12-07): two shutter switches and the Balcony lantern switch, with two Shelly 2PM and the lantern's Shelly 1PM Mini behind them. Why: the box is 3 modules wide and two Shelly fronts need at least 14 cm. The lantern's wire is in this box, so its switch goes straight into its module: no button reader (i4). It looks different from the Shelly fronts in the other rooms.
+- **Every switch is VIMAR Neve Up push-buttons, with the Shelly module behind** (Zel, 2026-12-07). Why: a Shelly front is one 70 × 70 mm square: it cannot share a box with a socket, and two side by side need two frames. VIMAR is modular, narrow pieces under one plate, and matches the sockets. Modules, functions, positions and wiring did not change. White, as in the walls today.
+- **All 10 shutter switches are replaced by VIMAR 09062** (Zel, 2026-12-07, option B, about 140 €). The ones in the walls stay where they are pressed; the new ones spring back, and only one of the two can be pressed at a time.
+- **A free module gets a blank cover** (Zel, 2026-12-07), not a second pair of buttons.
+- **living-switch-1 keeps its 4-module box** (Zel, 2026-12-07). Why: one pair uses one module, so the Shelly i4 lies behind the three free ones. A bigger box was planned only because the module did not fit behind a Shelly front.
+- **The Terrace pair of the Living room is at living-switch-2** (Zel, 2026-12-07): the box has 3 modules or more.
+- **Bed buttons: VIMAR 09066 in the box of the bedside socket** (Zel, 2026-12-02). Zel wants the same on both sides. The Kid room and Guest room have none: small rooms.
+- **masbed-switch-1** (Zel on site, 2026-12-07): two shutters and the Balcony lantern, in a 3-module box. The lantern keeps its VIMAR switch. Its wire is in this box, so the switch goes straight into the lantern's Shelly 1PM Mini: no button reader (i4).
 - **No switches inside the bathrooms** (Zel, 2026-12-02). Why: the white flaps there are hair-dryer sockets. So the fan button moved outside the door.
 - **Fans follow presence, not humidity** (Zel, 2026-12-02): off some minutes after the person leaves. No humidity sensors.
 - **Living group = Living room + Hall + Corridor** (Zel, 2026-12-01, option A). The Hall and Corridor are one open space with no door; the Living room is behind a door.
-- **Plates** (Zel, 2026-12-03): we buy only the Shelly frames and the two double-socket plates. The builder fits all other plates after the second painting (end of December).
+- **Plates** (Zel, 2026-12-03): we buy only the two double-socket plates. The builder fits all other plates after the second painting (end of December).
 
 **Devices**
 - **No consultants** (Zel, 2026-12-06): the firms he asked had no time. Zel and Claude choose and set up the devices; the electrician wires from [`wiring.md`](wiring.md).
@@ -44,11 +49,12 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Colour** (Zel, 2026-11-27): ambient lights 2700 K; ceiling lights may be 3000 K; colour quality CRI 90 or better. Check a new bulb or lamp against it.
 
 ## Looked at and not chosen
-- **Shutter module at the motor end** (2026-12-06): no new wire, but the front's buttons would sit metres from the module on 230 V wires. Shelly rates them for 12 V DC / 18 V AC, right at a module.
+- **Shutter module at the motor end** (2026-12-06): no new wire. Dropped because the buttons of a Shelly front are rated for 12 V DC / 18 V AC and would have sat metres from the module on 230 V wires. VIMAR buttons take 230 V: look at it again if a blue wire cannot be pulled somewhere.
 - **living-led-strip-1: power supply down by the socket**, only 24 V going up (2026-12-06): Zel chose the joint at shelf height.
 - **Freelight Matisse 45 picture light:** colour quality (CRI) not given; it has its own dimmer on the lamp, so a Shelly could only switch it.
-- **Two Shelly fronts at masbed-switch-1** (2026-12-07): a 4-button front for both shutters and a 1-button front for the lantern, in a 2-gang frame. Wider than the 3-module box; Zel kept the VIMAR switches.
-- **VIMAR push-buttons as fronts everywhere:** Zel chose Shelly's own fronts (2026-12-01).
+- **Shelly Wall Switch fronts** (chosen 2026-12-01, dropped 2026-12-07): one size, own frames, and the 2-button front has its buttons side by side, not one above the other. Zel buys one 2-button and one 4-button front to try.
+- **Keeping the shutter switches that are in the walls** (2026-12-07): no cost, and a Shelly 2PM takes stay-put switches. Zel chose new push-buttons.
+- **A second pair of buttons on a free module** (2026-12-07), for example Terrace lights at living-switch-1: Zel chose blank covers.
 - **VIMAR half-buttons 09755.2:** they belong to Vimar's wireless range.
 - **Explore Long reading light** (one bulb, shielded): Zel chose NYMÅNE up/down (2026-12-04).
 - **Removed, codes never reused** (Zel): masbed-floor-lamp-1, masbed-socket-5, living-floor-lamp-1, living-table-lamp-1, kid-button-1, guest-button-1, corridor-hub-1.
@@ -73,18 +79,18 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 
 **Devices** (web, 2026-11-29 to 2026-12-03)
 - Shelly Dimmer Gen3: 38×42.5×16.5 mm (shelly.com, 2026-12-06).
-- **Shelly Wall Switch fronts with the Gen4 modules** (shelly.com and the Shelly forum, 2026-12-06). The front's list of modules: all Plus ones, the Gen3 ones, and of Gen4 only the 1 and 1PM. The 2PM Gen4 has the housing and the screws of the listed 2PM Gen3 (37×42×16 mm, S1 and S2). The i4 Gen4 is 1 mm thinner than the listed i4 Gen3 (37×42×15). The buttons are rated 12 V DC / 18 V AC, 50 mA; a forum expert says a module puts only a small voltage of its own across a button, and the front is meant only for Shelly modules. Shelly states none of this for the two modules: Zel tries one of each on arrival ([open decision 16](../OPEN-DECISIONS.md#d16)). If a front fails, any plain push-button works with the same wiring.
+- **Shelly Wall Switch fronts** (shelly.com and the Shelly forum, 2026-12-06 and 2026-12-07): buttons rated 12 V DC / 18 V AC, 50 mA; listed for the Plus and Gen3 modules, and of Gen4 only the 1 and 1PM. No box uses one.
 - The screws of each module: [`wiring.md`](wiring.md).
 - Shelly Presence Gen4: best 2 m high, tilted about 15°; sees 140°; finds a still person up to 3 m. Mirrors make false readings behind the wall: its room-boundary setting removes them.
 - Shelly Gen4 modules run Matter or Zigbee, one at a time, plus Wi-Fi.
 - **Buzz when dimmed** (shelly.com and forums, 2026-12-06). LED strips: the Shelly Plus RGBW PM switches the 24 V 833 times a second, and a power supply can whine at that rate; its "High frequency mode" (22 kHz) is made against this. A smaller power supply does not help. GU10 bulbs: the Shelly Dimmer Gen3 cuts the mains wave (trailing edge); a buzz depends on the bulb. No report found for SOLHETTA: [try one](../OPEN-DECISIONS.md#d16).
 - Home Assistant Green has no Zigbee or Thread radio. IKEA's KAJPLATS bulbs are Matter over Thread, so they go through the DIRIGERA. The Connect ZBT-2 stick does Zigbee or Thread, one at a time.
 - VIMAR 09066 (data sheet): 22.3 mm wide, box at least 35 mm deep.
+- **VIMAR Neve Up parts** (vimar.com, in a browser, 2026-12-07): 09066 two independent push-buttons · 09062 two push-buttons with arrows, locked against each other · 09008 one push-button (09008.2: the same, 2 modules wide) · 09041 blank module. All white; ".CM" = matt black. Not read: the depth of 09062 and 09008. No prices there.
 - Xana manual: plain 24 V lamps are chained behind Paulmann's own dimmer box, so another 24 V dimmer should work.
 - vimar.com and shelly.com refuse automated page reads: use a browser.
 
-- **Shelly Wall Switch 2** (shelly.com, 2026-12-07): the two buttons are side by side. Only the Wall Switch 4 has a top and a bottom row. The frame is sold for 1, 2 or 3 fronts. The drawings show ▲ above ▼: [open decision 34](../OPEN-DECISIONS.md#d34).
-- **Shelly 2PM as a shutter module** takes spring-back buttons or stay-put up/down switches (from memory, not read on Shelly's page on 2026-12-07): check in the app when the first one is set up.
+- **Shelly 2PM as a shutter module** (Shelly's page for the 2PM Gen4, through a web search, 2026-12-07): with two inputs ("dual") it takes two push-buttons or two stay-put switches.
 
 **Background for open decisions**
 - Remotes ([13](../OPEN-DECISIONS.md#d13)): IKEA RODRET and SOMRIG take 1 AAA, STYRBAR and BILRESA 2 AAA; none takes one AA. A: RODRET with a rechargeable battery. B: battery-free switches (EnOcean, or Zigbee Green Power such as Friends of Hue). C: keep looking.
@@ -94,7 +100,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - `scripts/data.py` reads the model file itself (`Home.gen.xml` can be stale until a commit). Run alone, it checks the tables against the model.
 - It finds tables by heading and column name ("Terms" in `README.md`, "Short name" in `smart-home.md`, "Walls" in `02-as-built/README.md`): do not rename them.
 - `scripts/wiring.py` finds a module by the table column "Terminal" in [`wiring.md`](wiring.md), and the rules by the heading "Rules". A section title is "what: product".
-- `scripts/rooms.py`: an existing box is an "as built" item of the model. `tap()` decides where a new cable starts at an existing wire.
+- `scripts/rooms.py`: an existing box is an "as built" item of the model. `tap()` decides where a new cable starts at an existing wire. `front_kind()` reads the modules of a switch plate from the column "Front" of `boxes.md`, left to right, by the part numbers in `MODS`; `sheets.py` draws the same modules on the cut-out.
 - `scripts/sheets.py`: the plate of the two bed-button boxes is not in the model (drawn 120 × 80 mm). Zel accepted the assumed size (2026-12-04); check it against the real plate.
 
 ## Log
@@ -130,11 +136,12 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-07: masbed-switch-1, on site
 - Zel in the flat: the balcony door has 2 shutters, not 3, and the third switch in the box switches the Balcony lantern.
 - The box keeps its VIMAR switches; 2 × Shelly 2PM for the shutters and the lantern's 1PM Mini behind them. One i4, one 2PM, two fronts and a 2-gang frame fewer: about 74 € less.
-- Zel's brother: the 2-button Shelly front has left and right buttons. True; the drawings are not changed yet ([open decision 34](../OPEN-DECISIONS.md#d34)).
-- **Next:** the depth of this box; the choice in 34, then the front drawings in `scripts/rooms.py` and `scripts/sheets.py`.
+- **Next:** the depth of this box.
 
-### 2026-12-07: Zel is not satisfied with the Shelly fronts
-- His reasons: not modular (a narrow socket or a narrow up/down pair needs VIMAR anyway), one fixed size, two fronts side by side need two frames.
-- Why Shelly fronts were chosen on 2026-12-01 is not recorded.
-- The VIMAR version is worked out box by box in [`vimar-plan.md`](vimar-plan.md): 11 × 09066 and 3 × 09008, the shutter switches stay, no frames. Nothing else is changed yet ([open decision 35](../OPEN-DECISIONS.md#d35)).
-- **Next:** Zel runs a new session that applies the plan; first the checks on site listed in it.
+### 2026-12-07: VIMAR push-buttons in every switch box
+- Zel was not satisfied with the Shelly fronts: not modular, one fixed size, two side by side need two frames. Why they were chosen on 2026-12-01 is not recorded.
+- His choices: every shutter switch is replaced (09062), blank covers on free modules, living-switch-1 keeps its box, white, the Terrace pair stays at living-switch-2.
+- In the tables: 11 × 09066, 10 × 09062, 3 × 09008, 3 blank covers at living-switch-1. The room pages and the cut-outs draw the plate with its modules.
+- Still 57 points: living-switch-1 is now an existing box that changes, not a new box.
+- **Assumed, not measured:** a switch box without a number has 2 modules (the photos show square carriers). The plate widths in the model and the 10 more blank covers on the shopping list follow from that.
+- **Next:** Zel's photos of the boxes (modules, depth) → `boxes.md`, the plates in the model, the blank covers. One 09066 and one 09062 with a module in a real box, before the bulk order ([open decision 16](../OPEN-DECISIONS.md#d16)).

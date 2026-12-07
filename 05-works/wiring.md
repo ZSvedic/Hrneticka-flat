@@ -7,19 +7,19 @@ For the electrician: which wire goes into which screw of each module.
 - **Which module sits in which box:** "Behind it" on each [room page](README.md), from the column "Behind" of [`boxes.md`](boxes.md).
 - **The drawings** are made from the tables below by `scripts/wiring.py`. They are also the last pages of the [print file](print.gen.pdf).
 - **Source:** Shelly's wiring diagrams (a link under each table), read on 2026-12-06. A leaflet comes in each box: if it differs, the leaflet wins.
-- **Not tried yet:** how the front's thin wires reach the screws. Zel tries one front with one module when the parcel arrives ([`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md), item 16).
+- **The buttons** are VIMAR Neve Up push-buttons ("tipkala"), one module each (column "Front" of [`boxes.md`](boxes.md)). A button only joins the phase to one input screw of the module while it is pressed.
 
 ## Rules
 - Switch the breaker off and check with a tester before a box is opened.
 - Phase ("faza") and neutral ("nula") of one module come from the same circuit. Never take a neutral from another circuit.
 - The green-yellow wire (earth, "uzemljenje") never goes into a module and is never used as a neutral. Join it through as it was.
 - Before an old switch comes out: take a photo of which wire sits in which screw.
-- The front's own thin wires are short. They stay in the box, right at the module.
+- A button's wires are normal installation wire, not blue and not green-yellow. They carry 230 V, like the wires of a lamp switch, and stay inside the box.
 - Write the box code (for example living-switch-3) on each module before it goes in. Zel needs it to set the module up.
 - Nothing is set by hand in the box. Zel sets each module up over Wi-Fi when the power is on.
 
 ## Shutter: Shelly 2PM Gen4
-One module per shutter ("roleta") motor, behind the shutter switch. A box with two shutters gets two modules: phase and neutral go to both.
+One module per shutter ("roleta") motor, behind its shutter push-buttons (VIMAR 09062). A box with two shutters gets two modules: phase and neutral go to both.
 
 | Terminal | Wire | Goes to |
 |---|---|---|
@@ -27,15 +27,15 @@ One module per shutter ("roleta") motor, behind the shutter switch. A box with t
 | N | blue, new | neutral ("nula"): the new blue wire, pulled down the pipe from the box the brown wire comes from |
 | O1 | as found | the motor, up: the wire the old switch used for "up" |
 | O2 | as found | the motor, down: the wire the old switch used for "down" |
-| S1 | front's wire | button ▲ |
-| S2 | front's wire | button ▼ |
-| L, second screw | front's wire | the common wire of both buttons |
+| S1 | button wire | button ▲ |
+| S2 | button wire | button ▼ |
+| L, second screw | button wire | the common wire of both buttons |
 
 ![Wiring of the shutter module](img/wiring-shutter-shelly-2pm-gen4.gen.svg)
 
 - Up and down the wrong way round? Zel swaps them in the app. No rewiring.
-- masbed-switch-1 keeps its VIMAR shutter switches: their up and down wires go to S1 and S2, their common wire to L.
-- Setting (Zel): profile "Cover", then one calibration run.
+- The old shutter switch comes out: it stays where it is pressed. The new buttons spring back, and only one of the two can be pressed at a time.
+- Setting (Zel): profile "Cover", two buttons ("dual"), then one calibration run.
 - [Shelly 2PM Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-2pm-gen4)
 
 ## Button reader: Shelly i4 Gen4
@@ -45,11 +45,11 @@ Where the lamps are smart themselves. The module only reports the press; it swit
 |---|---|---|
 | L | brown | phase ("faza") |
 | N | blue | neutral ("nula") of the same circuit as the phase |
-| SW1 | front's wire | button ▲ |
-| SW2 | front's wire | button ▼ |
-| SW3 | front's wire | the third button, on a front with more than two |
-| SW4 | front's wire | the fourth button |
-| L, second screw | front's wire | the common wire of the buttons |
+| SW1 | button wire | button ▲ |
+| SW2 | button wire | button ▼ |
+| SW3 | button wire | a third button in the same box: "all off" at hall-switch-2 |
+| SW4 | – | free |
+| L, second screw | button wire | the common wire of the buttons |
 
 ![Wiring of the button reader](img/wiring-button-reader-shelly-i4-gen4.gen.svg)
 
@@ -65,9 +65,9 @@ For the ceiling spots and for the wall lights with GU10 bulbs.
 | L | brown | phase ("faza") |
 | N | blue | neutral ("nula"). With it, no extra part (bypass) is needed |
 | O | as found | the lamps: the wire that went from the old switch to the lamps |
-| S1 | front's wire | button ▲, brighter |
-| S2 | front's wire | button ▼, darker |
-| L, second screw | front's wire | the common wire of both buttons |
+| S1 | button wire | button ▲, brighter |
+| S2 | button wire | button ▼, darker |
+| L, second screw | button wire | the common wire of both buttons |
 
 ![Wiring of the dimmer](img/wiring-dimmer-for-plain-bulbs-shelly-dimmer-gen3.gen.svg)
 
@@ -84,9 +84,9 @@ In the switch box outside each bathroom door. The same module as for a shutter, 
 | N | blue | neutral ("nula") of the same circuit as the phase |
 | O1 | as found | the ceiling lamp |
 | O2 | as found | the mirror light |
-| S1 | front's wire | left button ▲ |
-| S2 | front's wire | left button ▼ |
-| L, second screw | front's wire | the common wire of the buttons |
+| S1 | button wire | button ▲ of the pair |
+| S2 | button wire | button ▼ of the pair |
+| L, second screw | button wire | the common wire of the buttons |
 
 ![Wiring of the bathroom lights module](img/wiring-bathroom-lights-shelly-2pm-gen4.gen.svg)
 
@@ -98,14 +98,13 @@ In the same box as the bathroom lights module, or at the fan: the electrician pi
 
 | Terminal | Wire | Goes to |
 |---|---|---|
-| L | brown | phase ("faza"). The front's common wire joins it with a connector |
+| L | brown | phase ("faza"). One screw of the fan button joins it with a connector |
 | N | blue | neutral ("nula") of the same circuit as the phase |
 | O | as found | the fan |
-| SW | front's wire | right button ▲ |
+| SW | button wire | the other screw of the fan button (VIMAR 09008) |
 
 ![Wiring of the fan module](img/wiring-bathroom-fan-shelly-1pm-mini-gen4.gen.svg)
 
-- The right button ▼ stays free: a spare.
 - **Balcony lantern** (in masbed-switch-1): the same wiring. O = the lantern's wire, SW = the wire from the VIMAR lantern switch, which stays. Setting (Zel): the input as a stay-put switch, so each flip changes the light.
 - [Shelly 1PM Mini Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-1pm-mini-gen4)
 

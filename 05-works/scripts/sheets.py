@@ -1,4 +1,4 @@
-# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 first page, wall sheets, real-size cut-outs), last modified by Fable 5.2 on 2026-12-06 16:30
+# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 first page, wall sheets, real-size cut-outs), last modified by Fable 5.2 on 2026-12-07 21:25
 """The print file for the walk-through: 05-works/print.gen.pdf, all A4.
 1. First page: how to use the sheets, the legend, the rules (read from 05-works/README.md, section "Rules"), a small plan of the flat,
    the list of sheets per room, and the walls where a new cable is cut into concrete (for the painter).
@@ -10,7 +10,7 @@
 4. Wiring pages (portrait), last: which Shelly module sits in which box (from boxes.md and lights.md), the rules and one drawing per module
    (from wiring.md, drawn by wiring.py).
 Every page has a 100 mm bar: measure it after printing (print at 100 %, not "fit to page").
-Sizes come from the model (the pieces "<code> – front: …").
+Sizes come from the model (the pieces "<code> – front: …"). On a switch plate the modules are drawn from the column "Front" of boxes.md.
 Usage (repo root): <venv>/bin/python 05-works/scripts/sheets.py [room code …]     (needs matplotlib; no room = all rooms; run rooms.py first)"""
 import sys, os, re, math, glob, datetime, textwrap
 import matplotlib; matplotlib.use('Agg')
@@ -164,13 +164,8 @@ def card(it, code):
             if len(pieces) > 1: ax.text(ox + px + pw / 2, oy + py + 3, 'presence sensor' if 'Presence' in name else 'USB-C outlet' if 'USB' in name else name[:24], fontsize=5, ha='center', va='center', color='#888')
         ax.add_patch(Rectangle((X, Y), W, H, fc='none', ec='#111', lw=0.9, ls=(0, (4, 2.5)), zorder=7))                 # the cut line, on top
         k = R.front_kind(c)
-        if k and k.startswith('ws') and sh:
-            ws = k.split('+')
-            for cx, f in zip(([-35.5, 35.5] if len(ws) > 1 else [0]), ws):
-                ax.add_patch(Rectangle((ox + cx - 35, oy - 35), 70, 70, fc='none', ec='#aaa', lw=0.6))
-                for dx in ((-17.5, 17.5) if f == 'ws4' else (0,)):
-                    if f == 'ws1': ax.add_patch(Circle((ox + cx, oy - 22), 3, fc='#bbb', ec='none')); continue
-                    for sgn in (1, -1): ax.add_patch(Polygon([(ox + cx + dx - 4, oy + 9 * sgn), (ox + cx + dx + 4, oy + 9 * sgn), (ox + cx + dx, oy + 15 * sgn)], closed=True, fc='#bbb', ec='none'))
+        if k and k.startswith('vimar-') and sh:                                                 # the modules of the plate, side by side around the centre
+            for i, m in enumerate(k[6:]): R.module(ax, m, ox + (i - (len(k) - 7) / 2) * 22.5, oy, ec='#aaa', ink='#bbb', fc='none', lw=0.6)
         ax.plot([ox - 6, ox + 6], [oy, oy], color='k', lw=0.6); ax.plot([ox, ox], [oy - 6, oy + 6], color='k', lw=0.6)
         tx = X + W0 + 3 if tall else X + 15; cx = tx + 5 if tall else X + 7.5
         ax.add_patch(R.dot(cx, Y + H - 7.5, 5, it['st'], lw=1, z=8)); ax.text(cx, Y + H - 7.6, str(it['num']), fontsize=10, fontweight='bold', color=tc, ha='center', va='center', zorder=9)

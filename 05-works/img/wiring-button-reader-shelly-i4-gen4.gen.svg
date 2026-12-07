@@ -113,11 +113,6 @@ L 249.448819 131.102362
 " clip-path="url(#pa5eddd30bf)" style="fill: none; stroke-dasharray: 4.8,1.8; stroke-dashoffset: 0; stroke: #555555; stroke-width: 1.2"/>
    </g>
    <g id="line2d_6">
-    <path d="M 119.055118 155.19685 
-L 249.448819 155.19685 
-" clip-path="url(#pa5eddd30bf)" style="fill: none; stroke-dasharray: 4.8,1.8; stroke-dashoffset: 0; stroke: #555555; stroke-width: 1.2"/>
-   </g>
-   <g id="line2d_7">
     <path d="M 119.055118 179.291339 
 L 249.448819 179.291339 
 " clip-path="url(#pa5eddd30bf)" style="fill: none; stroke-dasharray: 4.8,1.8; stroke-dashoffset: 0; stroke: #555555; stroke-width: 1.2"/>
@@ -147,7 +142,7 @@ L 249.448819 179.291339
     <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="84.627839" transform="rotate(-0 86.456693 84.627839)">SW1</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="77.669064" transform="rotate(-0 184.251969 77.669064)">front's wire</text>
+    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="77.669064" transform="rotate(-0 184.251969 77.669064)">button wire</text>
    </g>
    <g id="text_10">
     <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="84.732019" transform="rotate(-0 256.535433 84.732019)">button ▲</text>
@@ -156,7 +151,7 @@ L 249.448819 179.291339
     <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="108.722327" transform="rotate(-0 86.456693 108.722327)">SW2</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="101.763553" transform="rotate(-0 184.251969 101.763553)">front's wire</text>
+    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="101.763553" transform="rotate(-0 184.251969 101.763553)">button wire</text>
    </g>
    <g id="text_13">
     <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="108.826507" transform="rotate(-0 256.535433 108.826507)">button ▼</text>
@@ -165,27 +160,24 @@ L 249.448819 179.291339
     <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="132.816815" transform="rotate(-0 86.456693 132.816815)">SW3</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="125.858041" transform="rotate(-0 184.251969 125.858041)">front's wire</text>
+    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="125.858041" transform="rotate(-0 184.251969 125.858041)">button wire</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="132.920995" transform="rotate(-0 256.535433 132.920995)">the third button, on a front with more than two</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="132.920995" transform="rotate(-0 256.535433 132.920995)">a third button in the same box: "all off" at hall-switch-2</text>
    </g>
    <g id="text_17">
     <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="156.911304" transform="rotate(-0 86.456693 156.911304)">SW4</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="149.952529" transform="rotate(-0 184.251969 149.952529)">front's wire</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #777777" x="130.393701" y="157.015483" transform="rotate(-0 130.393701 157.015483)">free</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="157.015483" transform="rotate(-0 256.535433 157.015483)">the fourth button</text>
-   </g>
-   <g id="text_20">
     <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="181.00605" transform="rotate(-0 86.456693 181.00605)">L, second screw</text>
    </g>
-   <g id="text_21">
-    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="174.047017" transform="rotate(-0 184.251969 174.047017)">front's wire</text>
+   <g id="text_20">
+    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="174.047017" transform="rotate(-0 184.251969 174.047017)">button wire</text>
    </g>
-   <g id="text_22">
+   <g id="text_21">
     <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="181.109971" transform="rotate(-0 256.535433 181.109971)">the common wire of the buttons</text>
    </g>
   </g>

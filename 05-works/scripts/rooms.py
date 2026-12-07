@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and the tables lights.md and boxes.md into one page per room with drawings, last modified by Fable 5.2 on 2026-12-06 16:10
+# One-time file, converts the model (.sh3d) and the tables lights.md and boxes.md into one page per room with drawings, last modified by Fable 5.2 on 2026-12-07 21:25
 """Room pages: flat -> room -> wall (north, east, south, west) -> box or light -> parts.
 Reads  through data.py: 04-model/Hrneticka.sh3d (every position and size), 05-works/lights.md, 05-works/boxes.md (what each light and box is),
        05-works/smart-home.md (circuits), 05-works/README.md (table "Terms"), 06-shopping/products.md (product links), 02-as-built/README.md (table "Walls").
@@ -309,21 +309,37 @@ def plan_svg(code, name, walls, items):
     ax.annotate('N', xy=(x1 + 70, y0 - 60), xytext=(x1 + 70, y0 - 8), ha='center', fontsize=10, fontweight='bold', arrowprops=dict(arrowstyle='-|>', color='k'))
     return save(fig, f'{code}-plan')
 
+MODS = (('09066', 'p'), ('09062', 's'), ('09008', 'b'), ('09041', 'x'), ('switch', 'r'))   # a part of the column "Front" -> its sign on a VIMAR plate
+MODLABEL = {'p': '09066', 's': '09062', 'b': '09008', 'x': 'blank', 'r': 'stays'}
+PLATE = {1: 82, 2: 82, 3: 118, 4: 142}                                                     # mm wide for a box of so many modules, as in the model
 def front_kind(code):
+    """What the front of a box looks like. A switch box: 'vimar-' and one letter per module, left to right as in the column "Front"
+    (p = two push-buttons, s = shutter push-buttons, b = one push-button, x = blank cover, r = a switch that stays)."""
     B = BOXES.get(code)
     if not B: return None
-    f = B['Front']; ws = []
-    for p in parts(f):
-        n, p = D.qty(p); m = re.search(r'Wall Switch (\d)', p)
-        if m: ws += [f'ws{m.group(1)}'] * n
-    return '+'.join(ws) if ws else 'presence' if 'Presence' in f else 'display' if 'Display' in f else 'buttons' if '09066' in f else 'cover' if code.endswith('box') else None
+    f = B['Front']
+    if D.kind(code) == 'switch':
+        ms = ''
+        for p in parts(f):
+            n, p = D.qty(p); ms += next((l for k, l in MODS if k in p), '') * n
+        return 'vimar-' + ms if ms else None
+    return 'presence' if 'Presence' in f else 'display' if 'Display' in f else 'buttons' if '09066' in f else 'cover' if code.endswith('box') else None
+def module(ax, m, x, y, ec='#333', ink='#333', fc='#fafafa', lw=0.9):
+    """One VIMAR module (22.5 mm wide, 45 high) with its centre at x, y, in mm."""
+    ax.add_patch(Rectangle((x - 10.75, y - 22), 21.5, 44, fc=fc, ec=ec, lw=lw))
+    if m in 'ps':                                                                          # two buttons, one above the other
+        ax.plot([x - 10.75, x + 10.75], [y, y], color=ec, lw=lw * 0.7)
+        for sgn in (1, -1):
+            ax.add_patch(Polygon([(x - 5, y + 8 * sgn), (x + 5, y + 8 * sgn), (x, y + 16 * sgn)], closed=True, fc=ink, ec='none'))
+            if m == 's': ax.add_patch(Rectangle((x - 1.6, y + (3 if sgn > 0 else -8)), 3.2, 5, fc=ink, ec='none'))     # shutter buttons: arrows with a stem
+    elif m == 'b': ax.add_patch(Circle((x, y), 4, fc=ink, ec='none'))
+    elif m == 'r': ax.plot([x - 5, x + 5], [y + 13, y + 13], color=ink, lw=1.4)             # a rocker: the switch that is there today
 def front_svg(kind):
-    """Schematic front view (sizes in mm): Shelly front 70×70 in its frame, presence sensor 41×64 above its USB-C outlet, display 178×87, blank cover 160×100."""
-    ws = kind.split('+') if kind.startswith('ws') else []
-    W, H0, H1 = {'presence': (86, -50, 122), 'display': (190, -55, 55), 'cover': (170, -60, 60), 'buttons': (130, -50, 50)}.get(kind, (157 if len(ws) > 1 else 86, -50, 50))
+    """Schematic front view (sizes in mm): a VIMAR plate with its modules, presence sensor 41×64 above its USB-C outlet, display 178×87, blank cover 160×100."""
+    ms = kind[6:] if kind.startswith('vimar-') else ''
+    W, H0, H1 = {'presence': (86, -50, 122), 'display': (190, -55, 55), 'cover': (170, -60, 60), 'buttons': (130, -50, 50)}.get(kind, (PLATE.get(len(ms), 142), -50, 50))
     fig = plt.figure(figsize=((W + 14) * 0.02, (H1 - H0) * 0.02), facecolor='white'); ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(-W / 2 - 7, W / 2 + 7); ax.set_ylim(H0, H1); ax.set_aspect('equal'); ax.axis('off')
-    def tri(x, y, s): ax.add_patch(Polygon([(x - 5, y), (x + 5, y), (x, y + 8 * s)], closed=True, fc='#333', ec='none'))
     if kind == 'presence':
         ax.add_patch(Rectangle((-41, -41), 82, 82, fc='white', ec='#888', lw=1))
         for i, t in enumerate(('USB-C', '')):
@@ -337,16 +353,12 @@ def front_svg(kind):
         ax.add_patch(Rectangle((-80, -50), 160, 100, fc='white', ec='#555', lw=1)); ax.text(0, 0, 'blank white cover\n24 V inside', fontsize=6, ha='center', va='center', color='#666')
     elif kind == 'buttons':
         ax.add_patch(Rectangle((-60, -40), 120, 80, fc='white', ec='#888', lw=1)); ax.add_patch(Circle((11, 0), 19, fc='#fafafa', ec='#666', lw=0.7))
-        ax.add_patch(Rectangle((-33.75, -22), 22.5, 44, fc='#fafafa', ec='#333', lw=0.9)); ax.plot([-33.75, -11.25], [0, 0], color='#999', lw=0.6); tri(-22.5, 7, 1); tri(-22.5, -7, -1)
-        ax.text(11, 0, 'socket', fontsize=5.5, ha='center', va='center', color='#666')
-    else:
-        ax.add_patch(Rectangle((-W / 2, -43), W, 86, fc='#fdfdfd', ec='#888', lw=1))
-        for x, f in zip(([-35.5, 35.5] if len(ws) > 1 else [0]), ws):
-            ax.add_patch(Rectangle((x - 35, -35), 70, 70, fc='white', ec='#333', lw=1))
-            if f == 'ws1': ax.add_patch(Circle((x, 0), 4, fc='#333', ec='none')); continue
-            ax.plot([x - 35, x + 35], [0, 0], color='#999', lw=0.6)
-            for dx in ((-17.5, 17.5) if f == 'ws4' else (0,)): tri(x + dx, 14, 1); tri(x + dx, -14, -1)
-            if f == 'ws4': ax.plot([x, x], [-35, 35], color='#999', lw=0.6)
+        module(ax, 'p', -22.5, 0); ax.text(11, 0, 'socket', fontsize=5.5, ha='center', va='center', color='#666')
+    else:                                                                                  # a VIMAR plate: the modules side by side, in the middle
+        ax.add_patch(Rectangle((-W / 2, -41), W, 82, fc='#fdfdfd', ec='#888', lw=1))
+        for i, m in enumerate(ms):
+            x = (i - (len(ms) - 1) / 2) * 22.5; module(ax, m, x, 0, ink='#333' if m != 'x' else '#bbb', ec='#333' if m != 'x' else '#aaa')
+            ax.text(x, -32, MODLABEL[m], fontsize=4.6, ha='center', va='center', color='#555')
     return save(fig, f'front-{kind}'), round((W + 14) * 1.1)
 
 # ---- one page ------------------------------------------------------------------------------------------------------------------
