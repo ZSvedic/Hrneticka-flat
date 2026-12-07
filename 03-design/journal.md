@@ -29,3 +29,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-04: check after the simplification
 - README: the kitchen strip is 790 lm/m as bought; the niche has five light profiles; the Technical room wall light has no switch of its own (step 1 of the room switch); two paths became links.
 - Six pictures in `images/` that nothing linked to are removed (the door, four parquet photos, the Kid room side table; Zel, 2026-12-04). They stay in the git history.
+
+### 2026-12-07: site notes on the cut-outs
+- Master bathroom: one wide mirror instead of two (Zel). Why: the second mirror had no wire, and the sensor gets the outlet of the first.
+- Technical room: two double sockets; the closet light on 24 V from the Living room's picture-light box behind the wall.
+- Kid room: the reading light at the height of the desk lights (Zel: it was too low).

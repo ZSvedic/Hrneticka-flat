@@ -101,10 +101,10 @@ Every light, switch and socket of this room, with drawings: [Master bathroom pag
 **Decided**
 - Walk-in shower 160×80 instead of a bath: glass panel 100×200, rain head. Tiled WC ledge (as built).
 - **Vanity:** floating, black, 160×46, with two oval vessel basins 50×35 (black outside, white inside) and tall mixers.
-- **Mirrors:** two 70×70 with LED border, about 1,000 lm each, ambient group (`masbath-mirror-light-1`, `-2`).
+- **Mirror:** one wide mirror with LED border over both basins, product not chosen (Zel, 2026-12-07). Its top edge just under the mirror outlet; the presence sensor sits on that outlet, above the mirror (`masbath-mirror-light-1`, `masbath-presence-1`).
 - IP44 ceiling lamp (`masbath-ceiling-light-1`).
 
-**Open:** OD 14 (feed for the second mirror); OD 17 (check the REA 70×70 mirror).
+**Open:** OD 17 (which wide mirror).
 
 ## Guest bathroom
 
@@ -113,7 +113,7 @@ Every light, switch and socket of this room, with drawings: [Guest bathroom page
 **Decided**
 - Layout as built: door in the north wall, basin on the east wall, WC on the west, bath.
 - **Vanity:** floating, black, 90×46, clear of the bath (Zel, 2026-12-02), one oval vessel basin 60×40 (black outside, white inside) on the existing basin centre, tall mixer.
-- **Mirror** 70×70 with LED border, about 1,000 lm, ambient group, clear of the hair-dryer socket (`guesbath-mirror-light-1`).
+- **Mirror** 70×70 with LED border, about 1,000 lm, ambient group, clear of the hair-dryer socket (`guesbath-mirror-light-1`). Its top edge just under the mirror outlet; the presence sensor sits on that outlet (Zel, 2026-12-07; `guesbath-presence-1`).
 - IP44 ceiling lamp (`guesbath-ceiling-light-1`). The door has a floor stop near the hinge.
 
 **Open:** OD 17 (mirror check).
@@ -126,12 +126,13 @@ Every light, switch and socket of this room, with drawings: [Technical room page
 
 **Decided**
 - In a row: heat pump, washer, dryer, tall oak cabinet. Oak shelf over the machines, ceiling drying rack (clear of the terrace door's swing), laundry basket.
-- Closets on the north wall with an interior light that switches on with the door; the feed is agreed with the carpenter (`tech-cable-end-1`).
+- Closets on the north wall with an interior light that switches on with the door. The light is 24 V, fed through the wall from the 24 V box of the Canadair picture light in the Living room (Zel, 2026-12-07; `tech-cable-end-1`).
+- Two double sockets for the machines (Zel, 2026-12-07; `tech-socket-1`, `-2`).
 - **Lights:** up/down wall light, step 1 of the room switch (`tech-wall-light-1`); six as-built recessed spots (`tech-spot-1` to `-6`).
 
 - **Smart-home hub** (`tech-hub-1`) and a water leak sensor (Zel, 2026-12-02).
 
-**Open:** the closet feed waits for the carpenter.
+**Open:** the carpenter agrees to a 24 V closet light, at most 5 W ([open decision 25](../OPEN-DECISIONS.md#d25)).
 
 ## Kid room (Sara, 17)
 
@@ -144,7 +145,7 @@ Every light, switch and socket of this room, with drawings: [Kid room page](../0
 - **Option B:** a normal bed 90×200 plus seating by the south door: one tub chair 56×56, a beanbag Ø75 and an oak C side table 50×32×62.
 - **Wardrobe** 150×60 with a raised lip on top hiding an LED up-light 150, 300 lm/m (`kid-led-strip-1`).
 - **Desk** 120×50 with a pinboard 100×60 above it, between two up/down desk lights (`kid-wall-light-2`, `-3`).
-- Up/down reading light at the bed head (`kid-wall-light-1`, IKEA NYMÅNE like the desk lights; no shielding, Zel 2026-12-04). Her old poster and memo board, a wall shelf, IKEA VINDERÖD rug. Accent wall behind the bed: dusty rose #D9B8B2.
+- Up/down reading light at the bed head, at the height of the desk lights (`kid-wall-light-1`, IKEA NYMÅNE like the desk lights; no shielding, Zel 2026-12-04; height Zel 2026-12-07). Her old poster and memo board, a wall shelf, IKEA VINDERÖD rug. Accent wall behind the bed: dusty rose #D9B8B2.
 - Two as-built ceiling lamps (`kid-ceiling-light-1`, `-2`); no bed button (Zel, 2026-12-02).
 - **South double door** to the terrace (160×250): only the west leaf opens.
 
