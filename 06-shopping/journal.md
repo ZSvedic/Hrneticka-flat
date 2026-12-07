@@ -87,3 +87,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-07: Living room ceiling lamps on dimmers
 - +2 Shelly Dimmer Gen3 and +2 IKEA SOLHETTA E27 1055 lm (4.99 €, IKEA Croatia) for the sofa and kitchen lamps. −1 Shelly i4 at living-switch-1, −3 KAJPLATS (one lamp was a junction box).
+
+### 2026-12-07: the dining pendant
+- +1 Shelly Dimmer Gen3 for the dining pendant. The pendant itself is not chosen, so not priced.
