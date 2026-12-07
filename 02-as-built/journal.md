@@ -38,4 +38,5 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-07: masbed-switch-1 (Zel on site)
 - The balcony door has 2 shutters, not 3. The 3-module box holds two shutter switches and the Balcony lantern switch.
-- Next: the depth of that box.
+- living-switch-1 also switches the Hall and Corridor spots. Why it matters: one dimmer is planned for those spots, at hall-switch-1; it must sit where their wire ends.
+- Next: the depth of that box; in which box the wire to the spots ends ([site visit list](../OPEN-DECISIONS.md)).

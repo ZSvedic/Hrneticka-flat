@@ -50,6 +50,7 @@ No consultants (2026-12-06). Zel and Claude answer these from the manuals and fr
 - **Mirror outlets:** do they have their own wire at hall-switch-3 and masbed-switch-3? Is the round cover over the Guest bathroom basin the mirror outlet?
 - **Exact spots** of tech-switch-2 and guest-switch-1 (read from photos so far). Bedside socket heights. The Guest room switch column by the door: its distance from the door frame (drawn in the middle of the 20 cm of wall).
 - **Terrace lamps:** the type, can they be dimmed (else a relay, not a dimmer), and in which box the module goes.
+- **Hall and Corridor spots:** they are switched at living-switch-1 too (Zel on site, 2026-12-07). In which box does the wire to the spots end? Their dimmer goes into that box (planned: hall-switch-1); in the other boxes the old switch wires are joined through.
 - **masbed-switch-1:** the depth of the box. Three modules must fit behind the three VIMAR switches (about 6 cm, an estimate).
 - **Bedside rocker:** what does the rocker in masbed-socket-1 switch? Not the Balcony lantern: its switch is in masbed-switch-1.
 - **Guest bathroom:** does a vanity 90 wide fit between the basin centre and the bath?
