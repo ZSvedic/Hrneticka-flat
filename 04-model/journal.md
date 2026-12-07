@@ -52,3 +52,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-07: living-ceiling-light-1 was a junction box
 - Zel: the third Living room "ceiling lamp" is a junction box with a round plastic cover. Its lamp and light source are gone; an uncoded as-built piece marks the box.
 - No render made: the renders still show that lamp until the next render.
+
+### 2026-12-07: the dining pendant
+- The PILSKOTT pendant stays in the model as a placeholder until the dimmable pendant is chosen. Its code, living-pendant-1, stays.

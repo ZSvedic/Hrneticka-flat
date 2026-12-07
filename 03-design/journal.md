@@ -34,3 +34,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Master bathroom: one wide mirror instead of two (Zel). Why: the second mirror had no wire, and the sensor gets the outlet of the first.
 - Technical room: two double sockets; the closet light on 24 V from the Living room's picture-light box behind the wall.
 - Kid room: the reading light at the height of the desk lights (Zel: it was too low).
+
+### 2026-12-07: the dining pendant
+- A plain dimmable pendant, not chosen yet, instead of the owned PILSKOTT (Zel, option B). Why: the pendant is dimmed in living-switch-1 like the other ceiling lamps, and the PILSKOTT dims itself, so on a dimmer it flickers. Not chosen: A the PILSKOTT behind a relay that stays on.
