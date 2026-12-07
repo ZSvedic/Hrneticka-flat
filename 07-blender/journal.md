@@ -38,3 +38,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - The label of the ambient group in `groups.json` said the Technical room light has its own switch: corrected. `scripts/mix.py` rewrote the mixer data (text only, no render).
 - **The renders are older than the lamp data:** 11 light sources of today's model differ from the last set (the NYMÅNE reading lights, lamp data as bought). A new set only when Zel asks.
 - `scripts/calib.py` (the unit check) removed: it was not part of the chain (Zel, 2026-12-04). Its result stays under "Facts checked once".
+
+### 2026-12-07: render set v29, full (Zel asked)
+- Why: the model changed with Zel's site notes (one wide Master bathroom mirror, bathroom sensors above the mirrors, sensors 30 cm higher, kid-wall-light-1 higher, living-ceiling-light-1 gone: it was a junction box). The renders were also older than the lamp data.
+- 63 renders, 64 samples, no errors. The dining pendant is still drawn as the PILSKOTT: the dimmable one is not chosen.

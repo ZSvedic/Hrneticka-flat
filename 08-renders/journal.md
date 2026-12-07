@@ -18,3 +18,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-04: check after the simplification
 - `mixer-data.gen.js` rewritten by `mix.py`: one group label changed, the pictures are the same.
+
+### 2026-12-07: set v29
+- A full set from today's model: mixer data, lux maps and lux table rewritten by `07-blender/scripts/mix.py`.
