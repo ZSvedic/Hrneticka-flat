@@ -73,3 +73,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **Weaker strips at Art Rasvjeta** (2700 K, 5 m rolls): One Light 7839/EW, about 360 lm/m, CRI 90, 42.20 €; VK COB 3 W/m, 300 lm/m, 20.50 €, CRI and width not given; One Light 7820/EW, 384 lm/m, single dots, 20.30 €. The 7844/EW on the list: 680 lm/m, 43.90 €. Why it was picked is not recorded. Not decided: [open decision 31](../OPEN-DECISIONS.md#d31).
 - A smaller power supply saves nothing: LPV-20 and LPV-60 cost about the same.
 - **Router** added: Ubiquiti UniFi Express (Zel's brother). Not checked: how many Wi-Fi devices it serves ([open decision 33](../OPEN-DECISIONS.md#d33)).
+
+### 2026-12-07: the Shelly fronts
+- The Wall Switch 2 has its buttons side by side; the Wall Switch 4 is a 2 × 2 grid (shelly.com). Written into both rows of [`products.md`](products.md). Which way the up/down pairs go: [open decision 34](../OPEN-DECISIONS.md#d34).
+- masbed-switch-1 needs no Shelly front: the list is about 74 € shorter.

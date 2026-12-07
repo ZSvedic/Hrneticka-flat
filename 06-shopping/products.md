@@ -20,8 +20,8 @@ One row per product: the single home for its link, shop and price. The names her
 | IKEA SOLHETTA GU10 | https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/ | IKEA Zagreb | 2.49 | – | 345 lm, 2.5 W, 2700 K, dimmable, not smart |
 | IKEA KAJPLATS E27 | https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/ | IKEA Zagreb | 8.99 | – | smart bulb, 1,055 lm, opal |
 | Shelly Wall Switch 1, white | – | Shelly EU store | 8.90 | – | 1 button, 70×70 mm, frame not included |
-| Shelly Wall Switch 2, white | https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white | Shelly EU store | 8.90 | – | 2 buttons, 70×70 mm, frame not included. Try one with each module on the day the parcel arrives (open decision 16) |
-| Shelly Wall Switch 4, white | https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white | Shelly EU store | 8.90 | – | 4 buttons, 70×70 mm, frame not included |
+| Shelly Wall Switch 2, white | https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white | Shelly EU store | 8.90 | – | 2 buttons side by side (left, right; no up-down version), 70×70 mm, frame not included. Try one with each module on the day the parcel arrives (open decision 16) |
+| Shelly Wall Switch 4, white | https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white | Shelly EU store | 8.90 | – | 4 buttons in a 2 × 2 grid (top row, bottom row), 70×70 mm, frame not included |
 | Shelly frame 1-gang, white | https://www.shelly.com/products/shelly-frame-for-wall-switch-white | Shelly EU store | 4.90 | – | out of stock on 2026-12-03 |
 | Shelly frame 2-gang, white | – | Shelly EU store | 8.90 | – | with plate |
 | Shelly i4 Gen4 | https://www.shelly.com/products/shelly-i4-gen4 | Shelly EU store | 16.90 | – | reads 4 buttons, no relay; 37×42×15 mm: 1 mm thinner than the i4 Gen3 the front's holder is listed for; needs a neutral |
