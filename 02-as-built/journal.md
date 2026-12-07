@@ -13,6 +13,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Was wrong, Hall:** "no socket in the Hall". hall-socket-2 is by the front door, with hall-switch-2 above it, not on the south wall (IMG_2474).
 - **Was wrong, box sizes:** 2 to 4 modules, not 3 to 4 (IMG_2475).
 - **Was wrong, living-switch-3:** its blue wire was read as a neutral. The voltmeter found none in the shutter switch boxes (Zel, 2026-12-06).
+- **Was wrong, living-ceiling-light-1:** read from IMG_1959, IMG_2024 and IMG_2025 as a third Living room ceiling lamp. It is a junction box with a round plastic cover (Zel, 2026-12-07). The Living room has two ceiling lamps and the dining point.
 - **Was wrong, guest-switch-1:** it is west of the window (IMG_2460, IMG_1963).
 - **Not measured, read from photos by Claude:** the distance of guest-switch-1, the place of tech-switch-2, the round cover over the Guest bathroom basin as the mirror outlet (IMG_2477). See the site visit list ([`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md) item 15).
 - **Front door:** hinged on the south side, opens inwards against the Hall south wall (IMG_2473, IMG_2474).

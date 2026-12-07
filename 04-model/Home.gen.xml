@@ -688,10 +688,7 @@
       <lightSource x="0.5" y="0.5" z="0.5" color="00FFE9C8" diameter="1.0" />
     </light>
     <pieceOfFurniture id="pieceOfFurniture-0c77a0dc-64b5-4ee8-8c58-09f8053d5bfa" catalogId="eTeks#texturableBox" name="masbed-ceiling-light-1 – ceiling lamp Ø30 (as built, photos ±20)" creator="eTeks" model="20/texturableBox.obj" icon="19" x="418" y="478" width="30" depth="30" height="6" color="FFF7F6F2" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" elevation="274" />
-  <light id="light-313d3e4b-8bdd-456e-b565-02345d327fac" catalogId="eTeks#lightSource" name="living-ceiling-light-1: light" creator="eTeks" model="96" icon="95" planIcon="97" x="950" y="735" elevation="269" angle="0" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.18">
-      <lightSource x="0.5" y="0.5" z="0.5" color="00FFE9C8" diameter="1.0" />
-    </light>
-    <pieceOfFurniture id="pieceOfFurniture-4f627783-2331-4f01-ae33-3b9a8887274a" catalogId="eTeks#texturableBox" name="living-ceiling-light-1 – ceiling lamp Ø30 (as built, photos ±20)" creator="eTeks" model="20/texturableBox.obj" icon="19" x="950" y="735" width="30" depth="30" height="6" color="FFF7F6F2" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" elevation="274" />
+    <pieceOfFurniture id="pieceOfFurniture-4f627783-2331-4f01-ae33-3b9a8887274a" catalogId="eTeks#texturableBox" name="As built: junction box with a round plastic cover in the ceiling, not a lamp (Zel 2026-12-07; was living-ceiling-light-1)" creator="eTeks" model="20/texturableBox.obj" icon="19" x="950" y="735" width="10" depth="10" height="1" color="FFF7F6F2" shininess="0.0" modelSize="1661" description="~" license="GNU GPL / CC-BY" elevation="279" />
   <light id="light-5e140670-d3ca-4696-8164-7a0bb9184c4c" catalogId="eTeks#lightSource" name="living-ceiling-light-2: light" creator="eTeks" model="96" icon="95" planIcon="97" x="1297" y="536" elevation="269" angle="0" width="3.0" depth="3.0" height="3.0" modelSize="1286" horizontallyRotatable="false" deformable="false" texturable="false" dropOnTopElevation="-0.1" power="0.25">
       <lightSource x="0.5" y="0.5" z="0.5" color="00FFE9C8" diameter="1.0" />
     </light>
