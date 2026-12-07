@@ -130,7 +130,7 @@ Every light, switch and socket of this room, with drawings: [Technical room page
 - Two double sockets for the machines (Zel, 2026-12-07; `tech-socket-1`, `-2`).
 - **Lights:** up/down wall light, step 1 of the room switch (`tech-wall-light-1`); six as-built recessed spots (`tech-spot-1` to `-6`).
 
-- **Smart-home hub** (`tech-hub-1`) and a water leak sensor (Zel, 2026-12-02).
+- **Smart-home hub** on the shelf, plugged into a double socket, with a network cable from the Hall cabinet to a network socket by the shelf (`tech-hub-1`; Zel, 2026-12-07); a water leak sensor (Zel, 2026-12-02).
 
 **Open:** the carpenter agrees to a 24 V closet light, at most 5 W ([open decision 25](../OPEN-DECISIONS.md#d25)).
 
