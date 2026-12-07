@@ -4,12 +4,13 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 
 ## Decisions in force, and why
 - **Quantities** (Zel, 2026-12-04): counted by `scripts/shopping.py`, not typed (except the last table of [`products.md`](products.md)). Why: typed in four files, the numbers drifted apart.
-- **Shutter modules** (Zel, 2026-12-04): 11 Shelly 2PM, one per shutter, as counted from the switch boxes (the list shows 13: two more switch the bathroom lamps). Zel thinks 10 (Master bedroom: 2 shutters, not 3). Count in the flat ([open decision 15](../OPEN-DECISIONS.md#d15)), then correct masbed-switch-1 in [`boxes.md`](../05-works/boxes.md).
+- **Shutter modules** (Zel, 2026-12-04): one Shelly 2PM per shutter: 10, as counted from the switch boxes (the list shows 12: two more switch the bathroom lamps). Count the shutters in the flat ([open decision 15](../OPEN-DECISIONS.md#d15)).
 - **Picture lights** (Zel, 2026-12-01): Paulmann Xana, 24 V, dimmed by a Shelly. Why: the picture lights that ship to Croatia cannot be dimmed; dimmable ones with good colour (CRI 90+) are UK-only or expensive.
 - **Reading lights** guest-wall-light-1, kid-wall-light-1 (Zel, 2026-12-04): IKEA NYMÅNE up/down. Why: no shielded up/down light was found in Croatian shops; the Nordlux Explore Long shines down only.
 - **LED strips** (Claude's proposal, 2026-12-02): Shelly Plus RGBW PM (30.90 €), not Gledopto Zigbee (12.99 €). Why: Zel wants Matter and Wi-Fi first.
 - **Profiles for the LED strips** (Zel, 2026-12-06): the small angled One Light 7908A/AL wherever a strip is hidden (TV shelf, Corridor niche, Hall niche, wardrobe tops); the flat 7902/AL only under the kitchen cabinets. Why: a flat profile under a shelf edge is a bump that shines into the eyes. The angled one sits at the edge with its closed side to the room. Colour: plain aluminium (Zel, 2026-12-06); One Light makes the angled one in no other colour, the flat ones also in white and black.
-- **Plates** (Zel, 2026-12-03): only the Shelly frames and the two double-socket plates are bought. Why: the builder fits the others after the second painting.
+- **Plates** (Zel, 2026-12-03): only the two double-socket plates are bought. Why: the builder fits the others after the second painting.
+- **Switch fronts: VIMAR Neve Up push-buttons** (Zel, 2026-12-07), from a VIMAR dealer. Why: [05-works journal](../05-works/journal.md). One Shelly Wall Switch 2 and one Wall Switch 4 are bought only to try them.
 
 ## Looked at and not chosen
 - **One Light 7909TR/AL** (on the list until 2026-12-06, 26.20 €): a profile that is plastered into a wall or ceiling, 48 mm wide with its holed strip. Our strips sit on furniture. Claude's mistake; nothing was ordered.
@@ -59,11 +60,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - "Used in" links now open the parts table of the room page.
 - LED strip 7844/EW: 9.9 m needed, 10 m bought ([open decision 27](../OPEN-DECISIONS.md#d27)).
 
-### 2026-12-06: the fronts with the Gen4 modules
-- Zel cannot try a sample before ordering: the works start this week. Checked online instead: [05-works journal](../05-works/journal.md), "Facts checked once".
-- Notes added to the Shelly Wall Switch 2, i4 Gen4 and 2PM Gen4 rows of [`products.md`](products.md). No quantity changed.
-- Next: one front with each module on the day the parcel arrives ([open decision 16](../OPEN-DECISIONS.md#d16)).
-
 ### 2026-12-06: the profiles for the LED strips
 - Zel could not see how the 7909TR/AL mounts: it is a build-in profile. Replaced by 7 angled and 2 flat profiles; about 92 € less.
 - Checked on the maker's pages: both come with end caps and 6 clips and take strips up to 10 W/m (ours: 8 and 10 W/m).
@@ -74,11 +70,10 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - A smaller power supply saves nothing: LPV-20 and LPV-60 cost about the same.
 - **Router** added: Ubiquiti UniFi Express (Zel's brother). Not checked: how many Wi-Fi devices it serves ([open decision 33](../OPEN-DECISIONS.md#d33)).
 
-### 2026-12-07: the Shelly fronts
-- The Wall Switch 2 has its buttons side by side; the Wall Switch 4 is a 2 × 2 grid (shelly.com). Written into both rows of [`products.md`](products.md). Which way the up/down pairs go: [open decision 34](../OPEN-DECISIONS.md#d34).
-- masbed-switch-1 needs no Shelly front: the list is about 74 € shorter.
-
-### 2026-12-07: Shelly fronts for testing only
-- Zel buys one Wall Switch 2 and one Wall Switch 4 to try; the boxes are to get VIMAR push-buttons ([open decision 35](../OPEN-DECISIONS.md#d35)). The list counts 1 of each (column "Buy"), not the 13 and 4 the boxes still name.
-- Wall Switch 1 and the frames are still counted (96 €) but marked "do not order yet".
-- **Next:** when the VIMAR plan is applied, the two test fronts move to the table of extras.
+### 2026-12-07: VIMAR push-buttons instead of Shelly fronts
+- New rows in [`products.md`](products.md): VIMAR 09062, 09008, 09041. Gone: Shelly Wall Switch 1, both Shelly frames, the bigger flush box for living-switch-1.
+- The two test fronts are in the table of extras.
+- The list: about 4,549 €. VIMAR dealer: 587 €, of it 140 € for the 10 new shutter push-buttons. Every VIMAR price is an estimate.
+- Part numbers read on vimar.com, which shows no prices. A Croatian dealer with prices on its site: aleta.hr (not read for these parts).
+- Blank covers: 3 counted at living-switch-1, 10 more estimated.
+- **Next:** the dealer's prices; count the blank covers when the boxes are measured.

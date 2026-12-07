@@ -4,6 +4,7 @@ One row per product: the single home for its link, shop and price. The names her
 
 - **Price €:** as seen on the shop's page (Shelly EU store: 2026-12-03; IKEA: 2026-11-30). `est.` = an estimate, not seen on a shop page.
 - **Buy:** only when the amount to buy is not the count of the rows, e.g. LED strips are bought by the roll.
+- **VIMAR parts:** range Neve Up, white, as in the walls today. Part numbers read on vimar.com (2026-12-07); the prices are estimates: ask the dealer.
 - Prefer Croatian shops, then EU shops that deliver to Croatia. Zel orders; the agent never buys.
 
 | Product | Link | Shop | Price € | Buy | Note |
@@ -19,13 +20,10 @@ One row per product: the single home for its link, shop and price. The names her
 | One Light COB strip 7843E/EW | https://art-rasvjeta.hr/led-traka-cob-24vdc-10wm-400ledm-790lmm-2700k-ip20-5mm-cri90/30022/product/ | Art Rasvjeta | 30.40 | 1 roll | a 5 m roll, 24 V, 10 W/m, 790 lm/m, CRI 90 |
 | IKEA SOLHETTA GU10 | https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/ | IKEA Zagreb | 2.49 | – | 345 lm, 2.5 W, 2700 K, dimmable, not smart |
 | IKEA KAJPLATS E27 | https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/ | IKEA Zagreb | 8.99 | – | smart bulb, 1,055 lm, opal |
-| Shelly Wall Switch 1, white | – | Shelly EU store | 8.90 | – | 1 button, 70×70 mm, frame not included. **Do not order yet:** not needed if the boxes get VIMAR push-buttons (open decision 35) |
-| Shelly Wall Switch 2, white | https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white | Shelly EU store | 8.90 | 1 for testing | **For testing only** (Zel, 2026-12-07): the boxes are to get VIMAR push-buttons (open decision 35). 2 buttons side by side (left, right; no up-down version), 70×70 mm, frame not included. Try one with each module on the day the parcel arrives (open decision 16) |
-| Shelly Wall Switch 4, white | https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white | Shelly EU store | 8.90 | 1 for testing | **For testing only** (Zel, 2026-12-07): the boxes are to get VIMAR push-buttons (open decision 35). 4 buttons in a 2 × 2 grid (top row, bottom row), 70×70 mm, frame not included |
-| Shelly frame 1-gang, white | https://www.shelly.com/products/shelly-frame-for-wall-switch-white | Shelly EU store | 4.90 | – | out of stock on 2026-12-03 and 2026-12-07. **Do not order yet:** not needed if the boxes get VIMAR push-buttons (open decision 35); one is enough to mount a test front |
-| Shelly frame 2-gang, white | – | Shelly EU store | 8.90 | – | with plate. **Do not order yet:** not needed if the boxes get VIMAR push-buttons (open decision 35) |
-| Shelly i4 Gen4 | https://www.shelly.com/products/shelly-i4-gen4 | Shelly EU store | 16.90 | – | reads 4 buttons, no relay; 37×42×15 mm: 1 mm thinner than the i4 Gen3 the front's holder is listed for; needs a neutral |
-| Shelly 2PM Gen4 | https://www.shelly.com/products/shelly-2pm-gen4 | Shelly EU store | 29.90 | – | 2 channels; one per shutter motor, or 2 plain lamps; 37×42×16 mm, the housing of the 2PM Gen3; needs a neutral |
+| Shelly Wall Switch 2, white | https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white | Shelly EU store | 8.90 | – | **For testing only** (Zel, 2026-12-07): no box uses it. 2 buttons side by side, 70×70 mm, frame not included |
+| Shelly Wall Switch 4, white | https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white | Shelly EU store | 8.90 | – | **For testing only** (Zel, 2026-12-07): no box uses it. 4 buttons in a 2 × 2 grid, 70×70 mm, frame not included |
+| Shelly i4 Gen4 | https://www.shelly.com/products/shelly-i4-gen4 | Shelly EU store | 16.90 | – | reads 4 buttons, no relay; 37×42×15 mm; needs a neutral |
+| Shelly 2PM Gen4 | https://www.shelly.com/products/shelly-2pm-gen4 | Shelly EU store | 29.90 | – | 2 channels; one per shutter motor, or 2 plain lamps; 37×42×16 mm; needs a neutral |
 | Shelly Dimmer Gen3 | https://www.shelly.com/products/shelly-dimmer-gen3 | Shelly EU store | 29.90 | – | dimmer for plain bulbs, 2 inputs; the Gen4 is sold out |
 | Shelly 1PM Mini Gen4 | https://www.shelly.com/products/shelly-1pm-mini-gen4 | Shelly EU store | 21.90 | – | 1 channel, 29×34×16 mm; needs a neutral |
 | Shelly Plus RGBW PM | https://www.shelly.com/products/shelly-plus-rgbw-pm | Shelly EU store | 30.90 | – | Wi-Fi dimmer for 24 V, 42×37×12 mm |
@@ -39,10 +37,12 @@ One row per product: the single home for its link, shop and price. The names her
 | VIMAR box set for the USB-C outlet | – | VIMAR dealer | 9 est. | – | round Ø60 flush box, 2M frame 09603.1, blank module 09041, plate 09662.01 (the plate only if the builder has none) |
 | USB-C cable 0.3 m | – | local shop | 5 est. | – | USB-C to USB-C, white: from the outlet to the sensor |
 | Corner adapter for the Shelly Presence | https://shellyparts.de/en/products/eckadapter-fur-shelly-presence-sensor | Shellyparts.de | 14 est. | – | 45° wedge; 3.98 € + about 10 € shipping |
-| VIMAR 09066 two push-buttons | https://www.vimar.com/en/int/catalog/product/index/code/09066 | VIMAR dealer | 12 est. | – | 1 module, white |
+| VIMAR 09066 two push-buttons | https://www.vimar.com/en/int/catalog/product/index/code/09066 | VIMAR dealer | 12 est. | – | Neve Up, 1 module, white. Two push-buttons, one above the other, no symbols: every ▲ ▼ pair. The box must be 35 mm deep |
+| VIMAR 09062 shutter push-buttons | https://www.vimar.com/en/int/catalog/product/index/code/09062 | VIMAR dealer | 14 est. | – | Neve Up, 1 module, white. Two push-buttons with arrows; only one can be pressed at a time. One per shutter |
+| VIMAR 09008 push-button | https://www.vimar.com/en/int/catalog/product/index/code/09008 | VIMAR dealer | 6 est. | – | Neve Up, 1 module, white. One push-button: "all off", a fan |
+| VIMAR 09041 blank cover | https://www.vimar.com/en/int/catalog/product/index/code/09041 | VIMAR dealer | 2 est. | – | Neve Up, 1 module, white. Closes a free module of a box |
 | VIMAR 09203 narrow socket | https://www.vimar.com/en/int/catalog/product/index/code/09203 | VIMAR dealer | 6 est. | – | 1 module, white; takes a Euro plug, not a round one |
 | VIMAR double socket set, 4 modules | – | VIMAR dealer | 20 est. | – | 2 universal sockets, 4-module box, carrier, plate |
-| Bigger flush box for drywall | – | electrician | 10 est. | – | for living-switch-1 |
 | Home Assistant Green | https://www.reichelt.com/hr/en/shop/product/home_assistant_green-441682 | reichelt HR | 188.03 | – | the hub; out of stock on 2026-11-29 |
 | Ubiquiti UniFi Express | https://megabajt.hr/proizvod/ubiquiti-networks-unifi-express/ | Megabajt | 149.24 | – | Wi-Fi router (Wi-Fi 6). Sold out in Ubiquiti's own EU store on 2026-12-06; the newer [Express 7](https://eu.store.ui.com/eu/en/products/ux7) costs about 232 €. Check before buying: stock, and that it serves all the Shelly devices ([open decision 33](../OPEN-DECISIONS.md#d33)) |
 | CAT6 cable, RJ45 socket and box | – | local shop | 25 est. | – | for the hub |
@@ -70,3 +70,6 @@ Counted here by hand; everything else is counted from the rows of `lights.md` an
 | IKEA MÖRKRÄDD night light, pack of 2 | 1 | living-socket-1, hall-socket-1 |
 | Shelly Flood Gen4 | 1 | Technical room |
 | Shelly 1PM Mini Gen4 | 1 | the light inside the Master bedroom wardrobe (door switch; fed from masbed-socket-4) |
+| Shelly Wall Switch 2, white | 1 | for testing (Zel, 2026-12-07) |
+| Shelly Wall Switch 4, white | 1 | for testing (Zel, 2026-12-07) |
+| VIMAR 09041 blank cover | 10 | an estimate: one for each switch box with a single button, if it has 2 modules. Count again when the boxes are measured (open decision 15) |
