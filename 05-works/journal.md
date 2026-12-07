@@ -132,3 +132,9 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - The box keeps its VIMAR switches; 2 × Shelly 2PM for the shutters and the lantern's 1PM Mini behind them. One i4, one 2PM, two fronts and a 2-gang frame fewer: about 74 € less.
 - Zel's brother: the 2-button Shelly front has left and right buttons. True; the drawings are not changed yet ([open decision 34](../OPEN-DECISIONS.md#d34)).
 - **Next:** the depth of this box; the choice in 34, then the front drawings in `scripts/rooms.py` and `scripts/sheets.py`.
+
+### 2026-12-07: Zel is not satisfied with the Shelly fronts
+- His reasons: not modular (a narrow socket or a narrow up/down pair needs VIMAR anyway), one fixed size, two fronts side by side need two frames.
+- Why Shelly fronts were chosen on 2026-12-01 is not recorded.
+- The VIMAR version is worked out box by box in [`vimar-plan.md`](vimar-plan.md): 11 × 09066 and 3 × 09008, the shutter switches stay, no frames. Nothing else is changed yet ([open decision 35](../OPEN-DECISIONS.md#d35)).
+- **Next:** Zel runs a new session that applies the plan; first the checks on site listed in it.

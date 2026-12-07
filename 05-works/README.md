@@ -15,6 +15,7 @@ What gets drilled, wired and made smart. Start with a room: its page shows how t
 | [`smart-home.md`](smart-home.md) | How the control works: groups, steps, rules, circuits, open points |
 | [`wiring.md`](wiring.md) | **Which wire goes into which screw** of each Shelly module, with a drawing per module. For the electrician |
 | `scripts/` | The agent's tools: `data.py` reads the tables and the model, `rooms.py` writes the room pages, `sheets.py` the print file, `wiring.py` the wiring drawings in `img/` |
+| [`vimar-plan.md`](vimar-plan.md) | **A proposal, not applied:** VIMAR push-buttons instead of Shelly fronts, box by box ([open decision 35](../OPEN-DECISIONS.md#d35)) |
 | [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, facts checked once |
 
 Positions are only in the model ([`04-model`](../04-model/README.md)). Products, links and prices are only in [`06-shopping/products.md`](../06-shopping/products.md). What waits for Zel: [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md).
