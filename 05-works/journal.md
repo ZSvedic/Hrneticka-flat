@@ -28,9 +28,15 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 
 **Devices**
 - **No consultants** (Zel, 2026-12-06): the firms he asked had no time. Zel and Claude choose and set up the devices; the electrician wires from [`wiring.md`](wiring.md).
-- **Hub in the Technical room** (Zel, 2026-12-02), not in the Corridor. Why: the drywalls around it let the radio signal through.
+- **Hub in the Technical room** (Zel, 2026-12-02), not in the Corridor. Why: the drywalls around it let the radio signal through. No wall box for it (Zel, 2026-12-07): it stands on the shelf. Its network cable: [open decision 23](../OPEN-DECISIONS.md#d23).
+- **Closet light of the Technical room on 24 V** (Zel, 2026-12-07): channel 2 of the Shelly Plus RGBW PM in the 24 V box of living-picture-light-3, behind the same drywall. Why: that box is there anyway; no 1PM Mini, no 230 V cable. The two Xana bars take 11 W (5.5 W each, Paulmann), so the 20 W power supply leaves 5 W for the closet light at 80 % load.
+- **Technical room fan on a button** (Zel, 2026-12-07): its old rocker was found in tech-switch-1. A 09008 and a 1PM Mini, so it also joins "all off".
+- **hall-switch-2: the pair works the Hall and Corridor spots** (Zel, 2026-12-07), not the Living group. A setting in Home Assistant: it can change later without wiring.
 - **Matter and Wi-Fi first** (Zel, 2026-12-02). So the LED strips got Wi-Fi dimmers (Shelly Plus RGBW PM) instead of Zigbee ones.
-- **Presence sensor on a USB-C box** (Zel, 2026-12-03). Why: any USB-C sensor can replace it later. In the bathrooms it sits at the height of the hair-dryer socket, to cut as few tiles as possible.
+- **Presence sensor on a USB-C box** (Zel, 2026-12-03). Why: any USB-C sensor can replace it later.
+- **Sensors at 230, not 200** (Zel, 2026-12-07): up to the door frames. Not in the bathrooms.
+- **Bathroom sensor on the mirror outlet** (Zel, 2026-12-07, option A): the sensor sits on that box, the mirror hangs under it. The mirror wire is joined to the phase at the door box, and a Shelly 1PM Mini in the mirror box switches the mirror. Why: no new hole in the tiles, no cable behind the mirror, and the sensor sees the room over the mirror.
+- **Bathroom door boxes keep the 2PM and the 1PM Mini** (Zel, 2026-12-07): Zel wants a separate fan button. ▲, ▼ and the fan button need three inputs; two 1PM Minis have two. Channel 2 of the 2PM is now free.
 - **living-presence-1 on the entrance drywall** (Zel, 2026-12-03). Why: the first spot, above living-switch-2, was concrete and clashed with the Canadair picture. It needs a 45° wedge because the sensor's plate only screws flat.
 - **Night lights plug in** (IKEA MÖRKRÄDD, not the Xiaomi battery lights; Zel, 2026-11-30). The Corridor and the middle of the Hall had no socket: hence hall-socket-1.
 
@@ -152,3 +158,10 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - [`print-again.gen.pdf`](print-again.gen.pdf), 10 pages: the first page, wall sheet 3 (living-switch-1 is no longer a new box), the 17 cut-outs on 4 sheets, the wiring pages.
 - Not in it: 15 wall sheets where only the product name in a table row changed.
 - **Next:** when the boxes are measured, some plate widths change: write the file again with those codes.
+
+### 2026-12-07: Zel's site notes on the cut-outs
+- Zel stuck the old cut-outs on the walls and wrote on them; 26 photos, now in [`02-as-built/photos/`](../02-as-built/photos/).
+- Applied: 6 sensors up 30 cm, the Hall one on a 45° wedge; hall-switch-3 moved to the door, hall-switch-2 3 cm lower; one wide mirror in the Master bathroom (masbath-mirror-light-2 deleted; open decision 14 settled as C); both bathroom sensors on the mirror outlet; double sockets in the Technical room; the closet light on 24 V; the fan button at tech-switch-1; kid-wall-light-1 at the height of the desk lights; module counts and blank covers from the photos.
+- 58 points: the second mirror is gone; the two Technical room sockets are new boxes. tech-hub-1 still stands until its network cable is decided.
+- [`print-again.gen.pdf`](print-again.gen.pdf) holds the changed pages.
+- **Next:** living-switch-1 with dimmers (Zel chose option C; which lamp on which output: [open decision 37](../OPEN-DECISIONS.md#d37)); the hub's network cable ([23](../OPEN-DECISIONS.md#d23)); the round cover above living-led-strip-2, to be measured.

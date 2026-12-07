@@ -104,7 +104,7 @@ To the Guest room and the Corridor: drywall ("knauf") · 386 cm long
 <a id="kid-wall-light-1"></a>
 ### 8 · kid-wall-light-1 · reading light at the bed head
 
-- **New outlet ("novi izvod"):** 129 cm high · 98 cm from the SW corner
+- **New outlet ("novi izvod"):** 175 cm high · 98 cm from the SW corner
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, white · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
 - **Cable:** from [kid-socket-1](#kid-socket-1) · inside the hollow drywall ("knauf")
@@ -115,7 +115,7 @@ To the Guest room and the Corridor: drywall ("knauf") · 386 cm long
 
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of kid-presence-1">
 
-- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 18 cm south of the door
+- **New flush box ("nova podžbukna kutija"), round Ø60:** 230 cm high · 18 cm south of the door
 - **What it does:** room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box
 - **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m

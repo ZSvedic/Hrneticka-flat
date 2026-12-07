@@ -8,13 +8,13 @@
 
 - **[5 · tech-switch-2](#tech-switch-2)** (south wall): ▲ ▼: shutter ("roleta") of the terrace door
 - **[7 · tech-presence-1](#tech-presence-1)** (west wall): room empty → lights off; the fan of the heat pump is masked. The sensor sits just above the box
-- **[8 · tech-switch-1](#tech-switch-1)** (west wall): ▲ brighter · ▼ darker, then off: the Technical room lights. The dimmer ("dimer") behind it dims the 6 ceiling spots
+- **[8 · tech-switch-1](#tech-switch-1)** (west wall): ▲ brighter · ▼ darker, then off: the Technical room lights. The dimmer ("dimer") behind it dims the 6 ceiling spots · single button: fan (Zel, 2026-12-07)
 - **Step 1 wall light** (▲ once): [tech-wall-light-1](#tech-wall-light-1): on, brightness follows the daylight
 - **Step 2 full** (▲ 2 times): [tech-spot-1](#tech-spot-1), [-2](#tech-spot-2), [-3](#tech-spot-3), [-4](#tech-spot-4), [-5](#tech-spot-5), [-6](#tech-spot-6), [tech-wall-light-1](#tech-wall-light-1): 100 %
 
 ![Plan of the Technical room](img/tech-plan.gen.svg)
 
-**14 items:** 4 new outlets and boxes (2 wait: do not drill yet) · 2 existing ones change · 8 need no work in the wall.
+**14 items:** 6 new outlets and boxes (2 wait: do not drill yet) · 2 existing ones change · 6 need no work in the wall.
 
 Numbers run clockwise from the north wall. Filled dot = new · ring = existing, changes · small dotted ring = no work in the wall · square = do not drill yet · new cable (a proposal): thin dashed line inside drywall ("knauf"), thick line with ticks wall chasing ("štemanje kanala") in concrete ("beton") · grey dash-dot line = existing wire, as the electrician says (not measured) · small square on it = the new cable starts there.
 
@@ -23,6 +23,16 @@ Numbers run clockwise from the north wall. Filled dot = new · ring = existing, 
 To the Living room: drywall ("knauf") · 275 cm long
 
 ![North wall of the Technical room, seen from inside](img/tech-north-wall.gen.svg)
+
+<a id="tech-socket-1"></a>
+### 1 · tech-socket-1 · socket
+
+- **New flush box ("nova podžbukna kutija"), square, 2 modules: made bigger to 4 modules in the drywall (Zel, 2026-12-07); the west one: washing machine on the plan:** 100 cm high · 126 cm from the NW corner · photo [IMG_2458](../../02-as-built/photos/Technical-room/IMG_2458.jpeg)
+- **What it does:** double socket
+- **Wall:** drywall ("knauf")
+- **Front:** VIMAR double socket set, 4 modules
+- **Power:** circuit F18 = washing machine and Master bathroom socket (16 A)
+- **Feeds:** [tech-hub-1](#tech-hub-1)
 
 <a id="tech-hub-1"></a>
 ### 2 · tech-hub-1 · hub
@@ -35,19 +45,23 @@ To the Living room: drywall ("knauf") · 275 cm long
 - **Power:** from [tech-socket-1](#tech-socket-1)
 - **Open:** [23](../../OPEN-DECISIONS.md#d23)
 
+<a id="tech-socket-2"></a>
+### 3 · tech-socket-2 · socket
+
+- **New flush box ("nova podžbukna kutija"), square, 2 modules: made bigger to 4 modules in the drywall (Zel, 2026-12-07); the east one: dryer on the plan:** 100 cm high · 88 cm from the NE corner · photo [IMG_2458](../../02-as-built/photos/Technical-room/IMG_2458.jpeg)
+- **What it does:** double socket
+- **Wall:** drywall ("knauf")
+- **Front:** VIMAR double socket set, 4 modules
+- **Power:** F19 = dryer and Guest bathroom socket (16 A) on the plan (check)
+
 <a id="tech-cable-end-1"></a>
-### 4 · tech-cable-end-1 · cable for the light inside the closet; on when the door opens, not in the steps
+### 4 · tech-cable-end-1 · cable for the light inside the closet: 24 V, at most 5 W; on when the door opens, not in the steps
 
-- **DO NOT DRILL YET · New outlet ("novi izvod"):** 210 cm high · 32 cm from the NE corner
+- **DO NOT DRILL YET · New outlet ("novi izvod"):** 213 cm high · 17 cm from the NE corner
 - **Lamp:** (carpenter) closet light
-- **Dimmed by:** Shelly 1PM Mini Gen4 · [which wire into which screw](../wiring.md)
-- **Cable:** from [tech-socket-2](#tech-socket-2) · inside the hollow drywall ("knauf")
-- **Open:** [25](../../OPEN-DECISIONS.md#d25)
-
-**No work in the wall:**
-
-- <a id="tech-socket-1"></a>**1 · tech-socket-1:** socket, 100 cm high · 126 cm from the NW corner · circuit F18 = washing machine and Master bathroom socket (16 A) · feeds [tech-hub-1](#tech-hub-1) · photo [IMG_2458](../../02-as-built/photos/Technical-room/IMG_2458.jpeg)
-- <a id="tech-socket-2"></a>**3 · tech-socket-2:** socket, 100 cm high · 88 cm from the NE corner · F19 = dryer and Guest bathroom socket (16 A) on the plan (check) · feeds [tech-cable-end-1](#tech-cable-end-1) · photo [IMG_2458](../../02-as-built/photos/Technical-room/IMG_2458.jpeg)
+- **Dimmed by:** the device of [living-picture-light-3: 24 V box](living.gen.md#living-picture-light-3-24-v-box)
+- **Cable:** from [living-picture-light-3: 24 V box](living.gen.md#living-picture-light-3-24-v-box) · inside the hollow drywall ("knauf")
+- **Open:** [3](../../OPEN-DECISIONS.md#d3), [25](../../OPEN-DECISIONS.md#d25)
 
 ## South wall
 
@@ -87,7 +101,7 @@ To the Corridor: drywall ("knauf") · 166 cm long
 
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of tech-presence-1">
 
-- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 15 cm north of the door
+- **New flush box ("nova podžbukna kutija"), round Ø60:** 230 cm high · 15 cm north of the door
 - **What it does:** room empty → lights off; the fan of the heat pump is masked. The sensor sits just above the box
 - **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m
@@ -97,13 +111,13 @@ To the Corridor: drywall ("knauf") · 166 cm long
 <a id="tech-switch-1"></a>
 ### 8 · tech-switch-1 · switch
 
-<img src="img/front-vimar-p.gen.svg" width="106" align="right" alt="front of tech-switch-1">
+<img src="img/front-vimar-pb.gen.svg" width="106" align="right" alt="front of tech-switch-1">
 
-- **Existing box (modules and depth not measured):** 110 cm high · 15 cm north of the door · photo [IMG_2459](../../02-as-built/photos/Technical-room/IMG_2459.jpeg)
-- **What it does:** ▲ brighter · ▼ darker, then off: the Technical room lights. The dimmer behind it dims the 6 ceiling spots
-- **Front:** VIMAR 09066 two push-buttons
-- **Behind it:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
-- **Power:** circuit F1 = Living room lights and shutters (10 A)
+- **Existing box (square, 2 modules (Zel, 2026-12-07); depth not measured. Tight: two buttons and two modules):** 110 cm high · 15 cm north of the door · photo [IMG_2459](../../02-as-built/photos/Technical-room/IMG_2459.jpeg)
+- **What it does:** ▲ brighter · ▼ darker, then off: the Technical room lights. The dimmer behind it dims the 6 ceiling spots · single button: fan (Zel, 2026-12-07)
+- **Front:** VIMAR 09066 two push-buttons + VIMAR 09008 push-button
+- **Behind it:** Shelly Dimmer Gen3 + Shelly 1PM Mini Gen4 · [which wire into which screw](../wiring.md)
+- **Power:** circuit F1 = Living room lights and shutters (10 A). The 1PM Mini switches the fan, here or at the fan
 - **Feeds:** [tech-presence-1](#tech-presence-1)
 - **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
 
@@ -128,12 +142,14 @@ Added up for the whole flat: [shopping list](../../06-shopping/shopping-list.gen
 | [Home Assistant Green](https://www.reichelt.com/hr/en/shop/product/home_assistant_green-441682) | 1 | [tech-hub-1](#tech-hub-1) |
 | [IKEA NYMÅNE up/down, hardwired, anthracite](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/) | 1 | [tech-wall-light-1](#tech-wall-light-1) |
 | [IKEA SOLHETTA GU10](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/) | 8 | [tech-spot-1](#tech-spot-1), [-2](#tech-spot-2), [-3](#tech-spot-3), [-4](#tech-spot-4), [-5](#tech-spot-5), [-6](#tech-spot-6), [tech-wall-light-1](#tech-wall-light-1) |
-| [Shelly 1PM Mini Gen4](https://www.shelly.com/products/shelly-1pm-mini-gen4) | 1 | [tech-cable-end-1](#tech-cable-end-1) |
+| [Shelly 1PM Mini Gen4](https://www.shelly.com/products/shelly-1pm-mini-gen4) | 1 | [tech-switch-1](#tech-switch-1) |
 | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4) | 1 | [tech-switch-2](#tech-switch-2) |
 | [Shelly Dimmer Gen3](https://www.shelly.com/products/shelly-dimmer-gen3) | 2 | [tech-wall-light-1](#tech-wall-light-1), [tech-switch-1](#tech-switch-1) |
 | [Shelly Presence Gen4](https://www.shelly.com/products/shelly-presence-gen4-white) | 1 | [tech-presence-1](#tech-presence-1) |
 | USB-C cable 0.3 m | 1 | [tech-presence-1](#tech-presence-1) |
+| [VIMAR 09008 push-button](https://www.vimar.com/en/int/catalog/product/index/code/09008) | 1 | [tech-switch-1](#tech-switch-1) |
 | [VIMAR 09062 shutter push-buttons](https://www.vimar.com/en/int/catalog/product/index/code/09062) | 1 | [tech-switch-2](#tech-switch-2) |
 | [VIMAR 09066 two push-buttons](https://www.vimar.com/en/int/catalog/product/index/code/09066) | 1 | [tech-switch-1](#tech-switch-1) |
 | [VIMAR 09292.C USB-C outlet](https://www.vimar.com/en/int/catalog/product/index/code/09292.C) | 1 | [tech-presence-1](#tech-presence-1) |
 | VIMAR box set for the USB-C outlet | 1 | [tech-presence-1](#tech-presence-1) |
+| VIMAR double socket set, 4 modules | 2 | [tech-socket-1](#tech-socket-1), [-2](#tech-socket-2) |

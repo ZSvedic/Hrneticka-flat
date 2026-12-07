@@ -29,7 +29,7 @@ To the Corridor: drywall ("knauf") · 112 cm long
 
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of guest-presence-1">
 
-- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 10 cm west of the door
+- **New flush box ("nova podžbukna kutija"), round Ø60:** 230 cm high · 10 cm west of the door
 - **What it does:** room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box
 - **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m

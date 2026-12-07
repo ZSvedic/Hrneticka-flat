@@ -72,7 +72,25 @@ z
     </g>
     <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="149.72364" y="39.160928" transform="rotate(-0 149.72364 39.160928)">concrete ("beton")</text>
    </g>
+   <g id="line2d_3">
+    <path d="M 105.88644 128.304 
+L 127.27044 128.304 
+" clip-path="url(#pabe53c85a2)" style="fill: none; stroke: #333333; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
    <g id="patch_5">
+    <path d="M 105.88644 130.4424 
+C 106.45355 130.4424 106.99751 130.217085 107.398517 129.816077 
+C 107.799525 129.41507 108.02484 128.87111 108.02484 128.304 
+C 108.02484 127.73689 107.799525 127.19293 107.398517 126.791923 
+C 106.99751 126.390915 106.45355 126.1656 105.88644 126.1656 
+C 105.31933 126.1656 104.77537 126.390915 104.374363 126.791923 
+C 103.973355 127.19293 103.74804 127.73689 103.74804 128.304 
+C 103.74804 128.87111 103.973355 129.41507 104.374363 129.816077 
+C 104.77537 130.217085 105.31933 130.4424 105.88644 130.4424 
+z
+" clip-path="url(#pabe53c85a2)" style="fill: #333333"/>
+   </g>
+   <g id="patch_6">
     <path d="M 105.88644 138.402 
 C 108.564461 138.402 111.133158 137.338011 113.026804 135.444364 
 C 114.920451 133.550718 115.98444 130.982021 115.98444 128.304 
@@ -85,13 +103,18 @@ C 100.639722 137.338011 103.208419 138.402 105.88644 138.402
 z
 " clip-path="url(#pabe53c85a2)" style="fill: #ffffff; stroke: #1f6fd1; stroke-width: 2.52; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_6">
-    <path d="M 187.9713 137.69514 
-L 206.75358 137.69514 
-L 206.75358 118.91286 
-L 187.9713 118.91286 
+   <g id="patch_7">
+    <path d="M 127.27044 138.402 
+C 129.948461 138.402 132.517158 137.338011 134.410804 135.444364 
+C 136.304451 133.550718 137.36844 130.982021 137.36844 128.304 
+C 137.36844 125.625979 136.304451 123.057282 134.410804 121.163636 
+C 132.517158 119.269989 129.948461 118.206 127.27044 118.206 
+C 124.592419 118.206 122.023722 119.269989 120.130076 121.163636 
+C 118.236429 123.057282 117.17244 125.625979 117.17244 128.304 
+C 117.17244 130.982021 118.236429 133.550718 120.130076 135.444364 
+C 122.023722 137.338011 124.592419 138.402 127.27044 138.402 
 z
-" clip-path="url(#pabe53c85a2)" style="fill: #fde2e0; stroke: #d12a1f; stroke-width: 2.38; stroke-linejoin: miter"/>
+" clip-path="url(#pabe53c85a2)" style="fill: #ffffff; stroke: #1f6fd1; stroke-width: 2.52; stroke-linejoin: miter"/>
    </g>
    <g id="text_6">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="105.88644" y="130.954493" transform="rotate(-0 105.88644 130.954493)">1</text>
@@ -100,10 +123,10 @@ z
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="105.88644" y="149.030438" transform="rotate(-0 105.88644 149.030438)">mirror light · 200</text>
    </g>
    <g id="text_8">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #a01810" x="197.36244" y="130.954493" transform="rotate(-0 197.36244 130.954493)">2</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="127.27044" y="130.954493" transform="rotate(-0 127.27044 130.954493)">2</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="197.36244" y="111.014437" transform="rotate(-0 197.36244 111.014437)">mirror light · 200</text>
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="141.52644" y="130.539278" transform="rotate(-0 141.52644 130.539278)">presence sensor · 200</text>
    </g>
   </g>
  </g>

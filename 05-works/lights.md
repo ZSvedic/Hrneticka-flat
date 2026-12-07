@@ -64,14 +64,13 @@ Part of the Living group, with the same four steps. Its switches are in the Hall
 | Code | What | Product | Lamps | Bulbs | Step 1 mirrors | Step 2 full | Dimmed by | Feed | Work | Waits | Render |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | masbath-ceiling-light-1 | ceiling lamp, splash-proof (IP44) | IKEA BARLAST ceiling light | 1 | – | off | on | → masbed-switch-3 | existing ceiling outlet | none | – | ceiling bath |
-| masbath-mirror-light-1 | west mirror with light | REA LED mirror 70×70 TOP | 1 | – | on | on | → masbed-switch-3 | existing mirror outlet | existing outlet | 15, 17 | mirrorbar mirrorbar |
-| masbath-mirror-light-2 | east mirror with light | REA LED mirror 70×70 TOP | 1 | – | on | on | → masbed-switch-3 | not decided | wait: new outlet | 14, 17 | mirrorbar mirrorbar |
+| masbath-mirror-light-1 | one wide mirror with light (Zel, 2026-12-07) | (not chosen) LED mirror 150×70 | 1 | – | on | on | → masbath-presence-1 | existing mirror outlet, always on | existing outlet | 15, 17 | mirrorbar mirrorbar |
 
 ## Guest bathroom
 | Code | What | Product | Lamps | Bulbs | Step 1 mirror | Step 2 full | Dimmed by | Feed | Work | Waits | Render |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | guesbath-ceiling-light-1 | ceiling lamp, splash-proof (IP44) | IKEA BARLAST ceiling light | 1 | – | off | on | → hall-switch-3 | existing ceiling outlet | none | – | ceiling bath |
-| guesbath-mirror-light-1 | mirror with light over the basin | REA LED mirror 70×70 TOP | 1 | – | on | on | → hall-switch-3 | existing mirror outlet (round white cover over the basin) | existing outlet | 15, 17 | mirrorbar mirrorbar |
+| guesbath-mirror-light-1 | mirror with light over the basin | REA LED mirror 70×70 TOP | 1 | – | on | on | → guesbath-presence-1 | existing mirror outlet (round white cover over the basin), always on | existing outlet | 15, 17 | mirrorbar mirrorbar |
 
 ## Technical room
 | Code | What | Product | Lamps | Bulbs | Step 1 wall light | Step 2 full | Dimmed by | Feed | Work | Waits | Render |
@@ -83,7 +82,7 @@ Part of the Living group, with the same four steps. Its switches are in the Hall
 | tech-spot-5 | ceiling spot | (as built) recessed spot | 1 | 1 × IKEA SOLHETTA GU10 | off | 100 % | → tech-switch-1 | existing ceiling outlet | none | – | ceiling gu10 |
 | tech-spot-6 | ceiling spot | (as built) recessed spot | 1 | 1 × IKEA SOLHETTA GU10 | off | 100 % | → tech-switch-1 | existing ceiling outlet | none | – | ceiling gu10 |
 | tech-wall-light-1 | up/down light on the south wall | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | kid-socket-2 | new outlet | 16, 24 | techwall gu10 |
-| tech-cable-end-1 | cable for the light inside the closet; on when the door opens, not in the steps | (carpenter) closet light | 1 | – | – | – | Shelly 1PM Mini Gen4 | tech-socket-2 | wait: new outlet | 25 | – |
+| tech-cable-end-1 | cable for the light inside the closet: 24 V, at most 5 W; on when the door opens, not in the steps | (carpenter) closet light | 1 | – | – | – | → living-picture-light-3: 24 V box | living-picture-light-3: 24 V box | wait: new outlet | 3, 25 | – |
 
 ## Kid room
 | Code | What | Product | Lamps | Bulbs | Step 1 ambient | Step 2 full | Dimmed by | Feed | Work | Waits | Render |

@@ -112,8 +112,8 @@ L 283.2192 41.58
    <g id="line2d_6">
     <path d="M 283.2192 235.224 
 L 296.2872 220.968 
-L 296.2872 142.56 
-L 283.2192 128.304 
+L 296.2872 106.92 
+L 283.2192 92.664 
 " clip-path="url(#p7a2e10afea)" style="fill: none; stroke-dasharray: 7,4.2; stroke-dashoffset: 0; stroke: #1f6fd1; stroke-width: 1.4"/>
    </g>
    <g id="text_10">
@@ -128,15 +128,15 @@ z
     <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="261.63918" y="39.132569" transform="rotate(-0 261.63918 39.132569)">drywall ("knauf")</text>
    </g>
    <g id="patch_7">
-    <path d="M 283.2192 138.402 
-C 285.897221 138.402 288.465918 137.338011 290.359564 135.444364 
-C 292.253211 133.550718 293.3172 130.982021 293.3172 128.304 
-C 293.3172 125.625979 292.253211 123.057282 290.359564 121.163636 
-C 288.465918 119.269989 285.897221 118.206 283.2192 118.206 
-C 280.541179 118.206 277.972482 119.269989 276.078836 121.163636 
-C 274.185189 123.057282 273.1212 125.625979 273.1212 128.304 
-C 273.1212 130.982021 274.185189 133.550718 276.078836 135.444364 
-C 277.972482 137.338011 280.541179 138.402 283.2192 138.402 
+    <path d="M 283.2192 102.762 
+C 285.897221 102.762 288.465918 101.698011 290.359564 99.804364 
+C 292.253211 97.910718 293.3172 95.342021 293.3172 92.664 
+C 293.3172 89.985979 292.253211 87.417282 290.359564 85.523636 
+C 288.465918 83.629989 285.897221 82.566 283.2192 82.566 
+C 280.541179 82.566 277.972482 83.629989 276.078836 85.523636 
+C 274.185189 87.417282 273.1212 89.985979 273.1212 92.664 
+C 273.1212 95.342021 274.185189 97.910718 276.078836 99.804364 
+C 277.972482 101.698011 280.541179 102.762 283.2192 102.762 
 z
 " clip-path="url(#p7a2e10afea)" style="fill: #1f6fd1; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
@@ -180,10 +180,10 @@ z
 " clip-path="url(#p7a2e10afea)" style="fill: #ffffff; stroke-dasharray: 1.05,1.575; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.05; stroke-linejoin: miter"/>
    </g>
    <g id="text_11">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="283.2192" y="130.954493" transform="rotate(-0 283.2192 130.954493)">8</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="283.2192" y="95.314493" transform="rotate(-0 283.2192 95.314493)">8</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="268.9632" y="130.539278" transform="rotate(-0 268.9632 130.539278)">presence sensor · 200</text>
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="268.9632" y="94.899278" transform="rotate(-0 268.9632 94.899278)">presence sensor · 230</text>
    </g>
    <g id="text_13">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="283.2192" y="202.234493" transform="rotate(-0 283.2192 202.234493)">9</text>

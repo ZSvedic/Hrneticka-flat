@@ -6,7 +6,7 @@
 
 ## How it works
 
-One up/down pair steps the Living group: the Living room, Hall and Corridor together, in four steps. The same pair is at [hall-switch-1](hall.gen.md#hall-switch-1) and [hall-switch-2](hall.gen.md#hall-switch-2).
+One up/down pair steps the Living group: the Living room, Hall and Corridor together, in four steps. The same pair is at [hall-switch-1](hall.gen.md#hall-switch-1).
 
 - **[2 · living-switch-3](#living-switch-3)** (north wall): ▲ ▼: shutter ("roleta") of the window beside it
 - **[9 · living-switch-4](#living-switch-4)** (east wall): ▲ ▼: shutter of the window beside it
@@ -36,9 +36,9 @@ To the Balcony: concrete ("beton") · 851 cm long
 
 <img src="img/front-vimar-s.gen.svg" width="106" align="right" alt="front of living-switch-3">
 
-- **Existing box (about 6 cm deep):** 110 cm high · 28 cm east of the window · photo [IMG_2480](../../02-as-built/photos/Living-room/IMG_2480.jpeg), [IMG_2534](../../02-as-built/photos/Living-room/IMG_2534.jpeg)
+- **Existing box (2 modules (Zel, 2026-12-07), about 6 cm deep):** 110 cm high · 28 cm east of the window · photo [IMG_2480](../../02-as-built/photos/Living-room/IMG_2480.jpeg), [IMG_2534](../../02-as-built/photos/Living-room/IMG_2534.jpeg)
 - **What it does:** ▲ ▼: shutter of the window beside it
-- **Front:** VIMAR 09062 shutter push-buttons ("tipkala")
+- **Front:** VIMAR 09062 shutter push-buttons ("tipkala") + (VIMAR blank cover)
 - **Behind it:** Shelly 2PM Gen4 · [which wire into which screw](../wiring.md)
 - **Power:** circuit F1 = Living room lights and shutters (10 A). No neutral ("nula") in this box: pull a blue wire down the pipe, from the box its brown wire comes from
 - **Open:** [15](../../OPEN-DECISIONS.md#d15)
@@ -122,11 +122,11 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 <a id="living-switch-2"></a>
 ### 14 · living-switch-2 · switch
 
-<img src="img/front-vimar-ssp.gen.svg" width="145" align="right" alt="front of living-switch-2">
+<img src="img/front-vimar-sspx.gen.svg" width="172" align="right" alt="front of living-switch-2">
 
-- **Existing box (3 modules or more (Zel, 2026-12-07), about 7 cm deep; must take three modules behind the buttons):** 111 cm high · 29 cm west of the terrace door · photo [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg), [IMG_2535](../../02-as-built/photos/Living-room/IMG_2535.jpeg)
+- **Existing box (4 modules (Zel, 2026-12-07), about 7 cm deep; must take three modules behind the buttons):** 111 cm high · 29 cm west of the terrace door · photo [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg), [IMG_2535](../../02-as-built/photos/Living-room/IMG_2535.jpeg)
 - **What it does:** east shutter ▲ ▼ · west shutter ▲ ▼ of the terrace door · ▲ ▼: Terrace lights
-- **Front:** 2 × VIMAR 09062 shutter push-buttons + VIMAR 09066 two push-buttons
+- **Front:** 2 × VIMAR 09062 shutter push-buttons + VIMAR 09066 two push-buttons + VIMAR 09041 blank cover
 - **Behind it:** 2 × Shelly 2PM Gen4 + Shelly i4 Gen4 · [which wire into which screw](../wiring.md)
 - **Power:** circuit F1 = Living room lights and shutters (10 A). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from
 - **Open:** [15](../../OPEN-DECISIONS.md#d15)
@@ -159,12 +159,12 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 <img src="img/front-cover.gen.svg" width="202" align="right" alt="front of living-picture-light-3: 24 V box">
 
 - **DO NOT DRILL YET · New flush box ("nova podžbukna kutija"), about 16×10×7 cm, next to the socket:** 42 cm high · 194 cm from the SW corner
-- **What it does:** holds the 24 V power supply and the dimmer of [living-picture-light-3](#living-picture-light-3)
+- **What it does:** holds the 24 V power supply and the dimmer. Channel 1: [living-picture-light-3](#living-picture-light-3). Channel 2: the closet light of the Technical room behind the wall ([tech-cable-end-1](tech.gen.md#tech-cable-end-1)), at most 5 W
 - **Wall:** drywall ("knauf")
 - **Frame and box:** Flush box with a blank white cover
 - **Behind it:** Mean Well LPV-20-24 + Shelly Plus RGBW PM · [which wire into which screw](../wiring.md)
 - **Power:** from [living-socket-1](#living-socket-1)
-- **Feeds:** [living-picture-light-3](#living-picture-light-3)
+- **Feeds:** [living-picture-light-3](#living-picture-light-3), [tech-cable-end-1](tech.gen.md#tech-cable-end-1)
 - **Open:** [3](../../OPEN-DECISIONS.md#d3)
 
 <a id="living-presence-1"></a>
@@ -172,7 +172,7 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of living-presence-1">
 
-- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 177 cm from the SW corner
+- **New flush box ("nova podžbukna kutija"), round Ø60:** 230 cm high · 177 cm from the SW corner
 - **What it does:** Living group: room empty → lights off. The sensor sits just above the box, on a 45° wedge turned to the sofa
 - **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m + Corner adapter for the Shelly Presence
@@ -188,9 +188,9 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 - **What it does:** ▲ brighter · ▼ darker, then off: the Living group. The pair sits in the module nearest the door
 - **Front:** 3 × VIMAR 09041 blank cover + VIMAR 09066 two push-buttons
 - **Behind it:** Shelly i4 Gen4 · [which wire into which screw](../wiring.md)
-- **Power:** circuit F1 = Living room lights and shutters (10 A); the old lamp wires are joined, so the lamps always have power
+- **Power:** circuit F1 = Living room lights and shutters (10 A); the old lamp wires are joined, so the lamps always have power. Changes with open decision 37: a dimmer per lamp wire
 - **Feeds:** [living-presence-1](#living-presence-1)
-- **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15), [37](../../OPEN-DECISIONS.md#d37)
 
 <a id="living-socket-1"></a>
 ### 21 · living-socket-1 · socket
@@ -264,7 +264,7 @@ Added up for the whole flat: [shopping list](../../06-shopping/shopping-list.gen
 | [Shelly Wall Display X2i](https://www.shelly.com/blogs/documentation/Shelly-Wall-Display-X2i) | 1 | [living-display-1](#living-display-1) |
 | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4) | 2 | [living-switch-1](#living-switch-1), [-2](#living-switch-2) |
 | USB-C cable 0.3 m | 1 | [living-presence-1](#living-presence-1) |
-| [VIMAR 09041 blank cover](https://www.vimar.com/en/int/catalog/product/index/code/09041) | 3 | [living-switch-1](#living-switch-1) |
+| [VIMAR 09041 blank cover](https://www.vimar.com/en/int/catalog/product/index/code/09041) | 4 | [living-switch-1](#living-switch-1), [-2](#living-switch-2) |
 | [VIMAR 09062 shutter push-buttons](https://www.vimar.com/en/int/catalog/product/index/code/09062) | 4 | [living-switch-2](#living-switch-2), [-3](#living-switch-3), [-4](#living-switch-4) |
 | [VIMAR 09066 two push-buttons](https://www.vimar.com/en/int/catalog/product/index/code/09066) | 2 | [living-switch-1](#living-switch-1), [-2](#living-switch-2) |
 | [VIMAR 09292.C USB-C outlet](https://www.vimar.com/en/int/catalog/product/index/code/09292.C) | 1 | [living-presence-1](#living-presence-1) |

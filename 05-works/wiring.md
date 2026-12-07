@@ -76,20 +76,21 @@ For the ceiling spots and for the wall lights with GU10 bulbs.
 - [Shelly Dimmer Gen3: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-dimmer-gen3)
 
 ## Bathroom lights: Shelly 2PM Gen4
-In the switch box outside each bathroom door. The same module as for a shutter, wired for two lamps.
+In the switch box outside each bathroom door. The same module as for a shutter; it switches the ceiling lamp. The mirror has its own module, at the mirror.
 
 | Terminal | Wire | Goes to |
 |---|---|---|
 | L | brown | phase ("faza") |
 | N | blue | neutral ("nula") of the same circuit as the phase |
 | O1 | as found | the ceiling lamp |
-| O2 | as found | the mirror light |
+| O2 | – | free |
 | S1 | button wire | button ▲ of the pair |
 | S2 | button wire | button ▼ of the pair |
 | L, second screw | button wire | the common wire of the buttons |
 
 ![Wiring of the bathroom lights module](img/wiring-bathroom-lights-shelly-2pm-gen4.gen.svg)
 
+- The wire that went from the old switch to the mirror: join it to the phase with a connector, so the mirror outlet always has power.
 - Setting (Zel): profile "Switch", buttons "detached": Home Assistant makes the two steps.
 - [Shelly 2PM Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-2pm-gen4)
 
@@ -105,7 +106,25 @@ In the same box as the bathroom lights module, or at the fan: the electrician pi
 
 ![Wiring of the fan module](img/wiring-bathroom-fan-shelly-1pm-mini-gen4.gen.svg)
 
+- **Technical room fan** (in tech-switch-1, beside the dimmer of the spots): the same wiring.
 - **Balcony lantern** (in masbed-switch-1): the same wiring. O = the lantern's wire, SW = the wire from the VIMAR lantern switch, which stays. Setting (Zel): the input as a stay-put switch, so each flip changes the light.
+- [Shelly 1PM Mini Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-1pm-mini-gen4)
+
+## Mirror: Shelly 1PM Mini Gen4
+In the mirror outlet box of each bathroom, above the mirror, behind the USB-C outlet of the presence sensor.
+
+| Terminal | Wire | Goes to |
+|---|---|---|
+| L | brown | phase ("faza"): the mirror wire, always on now |
+| N | blue | neutral ("nula") of the same wire |
+| O | as found | the mirror's cable, down behind the mirror |
+| SW | – | free: the buttons are outside the door |
+
+![Wiring of the mirror module](img/wiring-mirror-shelly-1pm-mini-gen4.gen.svg)
+
+- The USB-C outlet (VIMAR 09292.C) takes phase and neutral from the same wires.
+- Setting (Zel): profile "Switch". Home Assistant turns the mirror on with step 1.
+- Check with the electrician: the box has room for the module, and a module behind the mirror is fine for him.
 - [Shelly 1PM Mini Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-1pm-mini-gen4)
 
 ## LED strips and picture lights: Shelly Plus RGBW PM
@@ -116,7 +135,7 @@ In the same box as the bathroom lights module, or at the fan: the electrician pi
 | + | red | 24 V plus from the power supply. The plus wire of every strip and lamp joins here |
 | ⊥ | black | 24 V minus from the power supply |
 | O1 | thin 24 V cable | minus of the first strip or lamp |
-| O2 | thin 24 V cable | minus of the second (at living-led-strip-1: the two pucks) |
+| O2 | thin 24 V cable | minus of the second (at living-led-strip-1: the two pucks; at living-picture-light-3: the closet light of the Technical room) |
 | O3 | thin 24 V cable | minus of the third (at living-led-strip-1: living-picture-light-1) |
 | O4 | – | free |
 | I1 to I4 | – | free: there is no wall button, Home Assistant sets the light |
@@ -129,6 +148,6 @@ In the same box as the bathroom lights module, or at the fan: the electrician pi
 - [Shelly Plus RGBW PM: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-plus-rgbw-pm)
 
 ## No drawing needed
-- **Presence sensor:** its USB-C outlet (VIMAR 09292.C) takes phase and neutral from the box named in [`boxes.md`](boxes.md). The sensor plugs into the outlet.
+- **Presence sensor:** its USB-C outlet (VIMAR 09292.C) takes phase and neutral from the box named in [`boxes.md`](boxes.md). The sensor plugs into the outlet. In the bathrooms: see "Mirror" above.
 - **Wall display:** after its manual ([decision 26](../OPEN-DECISIONS.md#d26)).
 - **Bed buttons (VIMAR 09066):** two plain push-buttons ("tipkala"), to S1 and S2 of the lamp's dimmer.

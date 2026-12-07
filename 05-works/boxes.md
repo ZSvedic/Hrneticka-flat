@@ -14,14 +14,14 @@ One row per wall box that changes or feeds something: switches, sensors, the dis
 A line of text under a room's title is shown at the top of that room's page. Rules for every switch box: `smart-home.md`.
 
 ## Living room
-One up/down pair steps the Living group: the Living room, Hall and Corridor together, in four steps. The same pair is at hall-switch-1 and hall-switch-2.
+One up/down pair steps the Living group: the Living room, Hall and Corridor together, in four steps. The same pair is at hall-switch-1.
 
 | Code | Box | Front | What it does | Behind | Frame and box | Feed | Work | Waits |
 |---|---|---|---|---|---|---|---|---|
-| living-switch-1 | existing, 4-module oval box, 5–6 cm deep: it stays (Zel, 2026-12-07). The module lies behind the three free modules | 3 × VIMAR 09041 blank cover; VIMAR 09066 two push-buttons | ▲ brighter · ▼ darker, then off: the Living group. The pair sits in the module nearest the door | Shelly i4 Gen4 | – | circuit F1; the old lamp wires are joined, so the lamps always have power | existing box | 6, 15 |
+| living-switch-1 | existing, 4-module oval box, 5–6 cm deep: it stays (Zel, 2026-12-07). The module lies behind the three free modules | 3 × VIMAR 09041 blank cover; VIMAR 09066 two push-buttons | ▲ brighter · ▼ darker, then off: the Living group. The pair sits in the module nearest the door | Shelly i4 Gen4 | – | circuit F1; the old lamp wires are joined, so the lamps always have power. Changes with open decision 37: a dimmer per lamp wire | existing box | 6, 15, 37 |
 | living-display-1 | new, type from the display's manual | Shelly Wall Display X2i | the whole flat on a touch screen | – | Flush wall box for the display | from living-socket-1 | wait: new box | 26 |
-| living-switch-2 | existing, 3 modules or more (Zel, 2026-12-07), about 7 cm deep; must take three modules behind the buttons | 2 × VIMAR 09062 shutter push-buttons; VIMAR 09066 two push-buttons | east shutter ▲ ▼ · west shutter ▲ ▼ of the terrace door · ▲ ▼: Terrace lights | 2 × Shelly 2PM Gen4; Shelly i4 Gen4 | – | circuit F1. No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from | existing box | 15 |
-| living-switch-3 | existing, about 6 cm deep | VIMAR 09062 shutter push-buttons | ▲ ▼: shutter of the window beside it | Shelly 2PM Gen4 | – | circuit F1. No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from | existing box | 15 |
+| living-switch-2 | existing, 4 modules (Zel, 2026-12-07), about 7 cm deep; must take three modules behind the buttons | 2 × VIMAR 09062 shutter push-buttons; VIMAR 09066 two push-buttons; VIMAR 09041 blank cover | east shutter ▲ ▼ · west shutter ▲ ▼ of the terrace door · ▲ ▼: Terrace lights | 2 × Shelly 2PM Gen4; Shelly i4 Gen4 | – | circuit F1. No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from | existing box | 15 |
+| living-switch-3 | existing, 2 modules (Zel, 2026-12-07), about 6 cm deep | VIMAR 09062 shutter push-buttons; (VIMAR blank cover) | ▲ ▼: shutter of the window beside it | Shelly 2PM Gen4 | – | circuit F1. No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from | existing box | 15 |
 | living-switch-4 | existing, modules and depth not measured | VIMAR 09062 shutter push-buttons | ▲ ▼: shutter of the window beside it | Shelly 2PM Gen4 | – | circuit F1. No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from | existing box | 15 |
 | living-presence-1 | new, round Ø60 | VIMAR 09292.C USB-C outlet; Shelly Presence Gen4; USB-C cable 0.3 m; Corner adapter for the Shelly Presence | Living group: room empty → lights off. The sensor sits just above the box, on a 45° wedge turned to the sofa | – | VIMAR box set for the USB-C outlet | phase and neutral from the box living-switch-1 below | new box | – |
 | living-socket-1 | new, 4 modules: replaces the single socket | VIMAR double socket set, 4 modules | double socket, for the night light | – | – | F15 | new box | – |
@@ -29,17 +29,17 @@ One up/down pair steps the Living group: the Living room, Hall and Corridor toge
 | living-socket-6 | existing, round, about 8 cm deep | – | – | – | – | F15 | none | – |
 | living-socket-7 | existing | – | – | – | – | F14 | none | – |
 | living-picture-light-2: 24 V box | new, about 16×10×7 cm, next to the socket | – | holds the 24 V power supply and the dimmer of living-picture-light-2 | Mean Well LPV-20-24; Shelly Plus RGBW PM | Flush box with a blank white cover | from living-socket-6 | wait: new box | 3 |
-| living-picture-light-3: 24 V box | new, about 16×10×7 cm, next to the socket | – | holds the 24 V power supply and the dimmer of living-picture-light-3 | Mean Well LPV-20-24; Shelly Plus RGBW PM | Flush box with a blank white cover | from living-socket-1 | wait: new box | 3 |
+| living-picture-light-3: 24 V box | new, about 16×10×7 cm, next to the socket | – | holds the 24 V power supply and the dimmer. Channel 1: living-picture-light-3. Channel 2: the closet light of the Technical room behind the wall (tech-cable-end-1), at most 5 W | Mean Well LPV-20-24; Shelly Plus RGBW PM | Flush box with a blank white cover | from living-socket-1 | wait: new box | 3 |
 
 ## Hall
 The Hall belongs to the Living group: the same four steps as the Living room. hall-switch-3 is the switch of the Guest bathroom.
 
 | Code | Box | Front | What it does | Behind | Frame and box | Feed | Work | Waits |
 |---|---|---|---|---|---|---|---|---|
-| hall-switch-1 | existing, modules and depth not measured | VIMAR 09066 two push-buttons | ▲ ▼: the Living group. The dimmer behind it dims the 7 ceiling spots of the Hall and Corridor | Shelly Dimmer Gen3 | – | circuit F2 | existing box | 6, 15 |
-| hall-switch-2 | existing, must have 2 modules; depth not measured | VIMAR 09008 push-button; VIMAR 09066 two push-buttons | single button: all off (every light off, shutters closed) · ▲ ▼: the Living group | Shelly i4 Gen4 | – | circuit F2 | existing box | 7, 15 |
-| hall-switch-3 | existing, square, looks like 2 modules; depth not measured. Tight: two buttons and two modules | VIMAR 09066 two push-buttons; VIMAR 09008 push-button | ▲ ▼: Guest bathroom lights · single button: fan | Shelly 2PM Gen4; Shelly 1PM Mini Gen4 | – | circuit F3 (check). The 2PM switches the lamps (channel 1 ceiling lamp, channel 2 mirror light) and reads ▲ ▼; the 1PM Mini switches the fan, here or at the fan | existing box | 15 |
-| hall-presence-1 | new, round Ø60 | VIMAR 09292.C USB-C outlet; Shelly Presence Gen4; USB-C cable 0.3 m | Hall and Corridor empty → lights off. The sensor sits just above the box and looks down the Corridor | – | VIMAR box set for the USB-C outlet | from hall-socket-1 | new box | – |
+| hall-switch-1 | existing, 2 modules (Zel, 2026-12-07); depth not measured | VIMAR 09066 two push-buttons; VIMAR 09041 blank cover | ▲ ▼: the Living group. The dimmer behind it dims the 7 ceiling spots of the Hall and Corridor | Shelly Dimmer Gen3 | – | circuit F2 | existing box | 6, 15 |
+| hall-switch-2 | existing, 2 modules (Zel, 2026-12-07); depth not measured | VIMAR 09008 push-button; VIMAR 09066 two push-buttons | single button: all off (every light off, shutters closed) · ▲ ▼: the Hall and Corridor spots (Zel, 2026-12-07) | Shelly i4 Gen4 | – | circuit F2 | existing box | 7, 15 |
+| hall-switch-3 | existing, square, 2 modules (Zel, 2026-12-07); depth not measured. Tight: two buttons and two modules | VIMAR 09066 two push-buttons; VIMAR 09008 push-button | ▲ ▼: Guest bathroom lights · single button: fan | Shelly 2PM Gen4; Shelly 1PM Mini Gen4 | – | circuit F3 (check). The 2PM switches the ceiling lamp (channel 1; channel 2 free) and reads ▲ ▼; the 1PM Mini switches the fan, here or at the fan. The mirror wire is joined to the phase, so the mirror outlet always has power | existing box | 15 |
+| hall-presence-1 | new, round Ø60 | VIMAR 09292.C USB-C outlet; Shelly Presence Gen4; USB-C cable 0.3 m; Corner adapter for the Shelly Presence | Hall and Corridor empty → lights off. The sensor sits just above the box, on a 45° wedge turned into the Hall | – | VIMAR box set for the USB-C outlet | from hall-socket-1 | new box | – |
 | hall-socket-1 | new, 4 modules | VIMAR double socket set, 4 modules | new double socket, for the night light | – | – | from masbed-socket-3 behind the wall, circuit F17 | new box | – |
 | hall-picture-light-1: 24 V box | new, about 16×10×7 cm, next to the socket | – | holds the 24 V power supply and the dimmer of hall-picture-light-1 | Mean Well LPV-20-24; Shelly Plus RGBW PM | Flush box with a blank white cover | from hall-socket-1 | wait: new box | 3 |
 
@@ -50,7 +50,7 @@ Bed buttons: ▲ once = own bedside light, twice = step 1 · ▼ once = own beds
 |---|---|---|---|---|---|---|---|---|
 | masbed-switch-1 | existing, 3 modules; depth not measured: must take three modules behind the buttons (about 6 cm, an estimate) | 2 × VIMAR 09062 shutter push-buttons; (the VIMAR switch of the Balcony lantern stays) | shutter ▲ ▼ · shutter ▲ ▼ · switch: Balcony lantern on, off | 2 × Shelly 2PM Gen4 | – | circuit F2. No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from; it goes to all three modules. One 2PM behind each pair of shutter buttons. The third module is the Balcony lantern's, behind the lantern switch | existing box | 15 |
 | masbed-switch-2 | existing, modules and depth not measured | VIMAR 09066 two push-buttons | ▲ brighter · ▼ darker, then off: the Master bedroom lights | Shelly i4 Gen4 | – | phase and neutral from masbed-socket-3 below; the old lamp wires are joined, so the ceiling lamp always has power | existing box | 6, 15 |
-| masbed-switch-3 | existing, must have 2 modules; depth not measured. Tight: two buttons and two modules | VIMAR 09066 two push-buttons; VIMAR 09008 push-button | ▲ ▼: Master bathroom lights · single button: fan | Shelly 2PM Gen4; Shelly 1PM Mini Gen4 | – | circuit F3. The 2PM switches the lamps (channel 1 ceiling lamp, channel 2 mirror lights) and reads ▲ ▼; the 1PM Mini switches the fan, here or at the fan | existing box | 15 |
+| masbed-switch-3 | existing, must have 2 modules; depth not measured. Tight: two buttons and two modules | VIMAR 09066 two push-buttons; VIMAR 09008 push-button | ▲ ▼: Master bathroom lights · single button: fan | Shelly 2PM Gen4; Shelly 1PM Mini Gen4 | – | circuit F3. The 2PM switches the ceiling lamp (channel 1; channel 2 free) and reads ▲ ▼; the 1PM Mini switches the fan, here or at the fan. The mirror wire is joined to the phase, so the mirror outlet always has power | existing box | 15 |
 | masbed-button-1 | existing: the 3-module box of masbed-socket-1 | VIMAR 09066 two push-buttons | ▲ ▼ at the north side of the bed. Replaces the rocker in this box | – | – | wired to the dimmer of masbed-wall-light-2 | existing box | 16 |
 | masbed-button-2 | existing: the box of masbed-socket-2, about 2 modules | VIMAR 09066 two push-buttons; VIMAR 09203 narrow socket | ▲ ▼ at the south side of the bed. The narrow socket replaces the round one, so both fit | – | – | wired to the dimmer of masbed-wall-light-3 | existing box | 15, 16 |
 | masbed-presence-1 | new, round Ø60 | VIMAR 09292.C USB-C outlet; Shelly Presence Gen4; USB-C cable 0.3 m | room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box | – | VIMAR box set for the USB-C outlet | phase and neutral from the box masbed-switch-2 below; the cable passes beside the thermostat | new box | – |
@@ -64,7 +64,7 @@ No switch inside. Its switch is masbed-switch-3, outside the door in the Master 
 
 | Code | Box | Front | What it does | Behind | Frame and box | Feed | Work | Waits |
 |---|---|---|---|---|---|---|---|---|
-| masbath-presence-1 | new, round Ø60; none if the socket box beside it has a free module | VIMAR 09292.C USB-C outlet; Shelly Presence Gen4; USB-C cable 0.3 m | room empty → lights off, then the fan. The sensor sits beside the socket, clear of the mirrors | – | VIMAR box set for the USB-C outlet | from masbath-socket-1 | new box | 15 |
+| masbath-presence-1 | existing: the mirror outlet box, above the mirror (Zel, 2026-12-07). Check that it takes the VIMAR frame and the module | VIMAR 09292.C USB-C outlet; Shelly Presence Gen4; USB-C cable 0.3 m | room empty → lights off, then the fan. The sensor sits just above the box; the mirror hangs under it. The module behind the outlet switches the mirror | Shelly 1PM Mini Gen4 | VIMAR box set for the USB-C outlet | the mirror wire, always on from masbed-switch-3 (circuit F3) | existing box | 15 |
 | masbath-socket-1 | existing, hair-dryer socket with a flap | – | – | – | – | F18 on the plan (check) | none | 15 |
 
 ## Guest bathroom
@@ -72,18 +72,18 @@ No switch inside. Its switch is hall-switch-3, outside the door in the Hall. The
 
 | Code | Box | Front | What it does | Behind | Frame and box | Feed | Work | Waits |
 |---|---|---|---|---|---|---|---|---|
-| guesbath-presence-1 | new, round Ø60; none if the socket box beside it has a free module | VIMAR 09292.C USB-C outlet; Shelly Presence Gen4; USB-C cable 0.3 m | room empty → lights off, then the fan. The sensor sits beside the socket, about 10 cm clear of the mirror | – | VIMAR box set for the USB-C outlet | from guesbath-socket-1 | new box | 15 |
+| guesbath-presence-1 | existing: the mirror outlet box, above the mirror (Zel, 2026-12-07). Check that it takes the VIMAR frame and the module | VIMAR 09292.C USB-C outlet; Shelly Presence Gen4; USB-C cable 0.3 m | room empty → lights off, then the fan. The sensor sits just above the box; the mirror hangs under it. The module behind the outlet switches the mirror | Shelly 1PM Mini Gen4 | VIMAR box set for the USB-C outlet | the mirror wire, always on from hall-switch-3 (circuit F3) | existing box | 15 |
 | guesbath-socket-1 | existing, hair-dryer socket with a flap | – | – | – | – | F19 on the plan (check) | none | 15 |
 
 ## Technical room
 | Code | Box | Front | What it does | Behind | Frame and box | Feed | Work | Waits |
 |---|---|---|---|---|---|---|---|---|
-| tech-switch-1 | existing, modules and depth not measured | VIMAR 09066 two push-buttons | ▲ brighter · ▼ darker, then off: the Technical room lights. The dimmer behind it dims the 6 ceiling spots | Shelly Dimmer Gen3 | – | circuit F1 | existing box | 6, 15 |
+| tech-switch-1 | existing, square, 2 modules (Zel, 2026-12-07); depth not measured. Tight: two buttons and two modules | VIMAR 09066 two push-buttons; VIMAR 09008 push-button | ▲ brighter · ▼ darker, then off: the Technical room lights. The dimmer behind it dims the 6 ceiling spots · single button: fan (Zel, 2026-12-07) | Shelly Dimmer Gen3; Shelly 1PM Mini Gen4 | – | circuit F1. The 1PM Mini switches the fan, here or at the fan | existing box | 6, 15 |
 | tech-switch-2 | existing, modules and depth not measured | VIMAR 09062 shutter push-buttons | ▲ ▼: shutter of the terrace door | Shelly 2PM Gen4 | – | circuit F2. No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from | existing box | 15 |
 | tech-presence-1 | new, round Ø60 | VIMAR 09292.C USB-C outlet; Shelly Presence Gen4; USB-C cable 0.3 m | room empty → lights off; the fan of the heat pump is masked. The sensor sits just above the box | – | VIMAR box set for the USB-C outlet | phase and neutral from the box tech-switch-1 below | new box | – |
 | tech-hub-1 | new: a socket and a network socket | Home Assistant Green | the smart-home hub. Network cable from the cabinet in the Hall | – | CAT6 cable, RJ45 socket and box | from tech-socket-1 | wait: new box | 23 |
-| tech-socket-1 | existing, the west one: washing machine on the plan | – | – | – | – | F18 | none | – |
-| tech-socket-2 | existing, the east one: dryer on the plan | – | – | – | – | F19 on the plan (check) | none | – |
+| tech-socket-1 | existing, square, 2 modules: made bigger to 4 modules in the drywall (Zel, 2026-12-07); the west one: washing machine on the plan | VIMAR double socket set, 4 modules | double socket | – | – | F18 | new box | – |
+| tech-socket-2 | existing, square, 2 modules: made bigger to 4 modules in the drywall (Zel, 2026-12-07); the east one: dryer on the plan | VIMAR double socket set, 4 modules | double socket | – | – | F19 on the plan (check) | new box | – |
 
 ## Kid room
 | Code | Box | Front | What it does | Behind | Frame and box | Feed | Work | Waits |

@@ -25,9 +25,9 @@ What is on at each step, and what every button does: the room pages.
 - **A neutral wire (blue) in every switch box.** Rule: a module takes phase and neutral from the same circuit. A module that only reads buttons (Shelly i4) may take both from the socket below. A module that switches a lamp, a fan or a shutter takes the neutral of that lighting circuit, never the socket's. Two circuits in one box (kid-switch-2): never join their neutrals.
 - **The shutter switch boxes have no neutral** (voltmeter, 2026-12-06). The electrician pulls a blue wire down the existing pipe, from the box the brown wire comes from. Then phase and neutral are the same circuit, whatever its number.
 - **A new wall light** takes its power from the nearest socket, or from that socket's wire in the wall. No new cable from the fuse board, no cutting into the concrete ceiling.
-- **Presence sensor:** Shelly Presence Gen4, just above a small flush box with a USB-C outlet, fed from the box below.
+- **Presence sensor:** Shelly Presence Gen4, just above a small flush box with a USB-C outlet, fed from the box below. In the bathrooms it sits on the mirror outlet, above the mirror: the mirror wire is always on, and a module there switches the mirror (Zel, 2026-12-07).
 - **Shutters:** one Shelly 2PM per motor, behind its shutter push-buttons, set to "cover" mode (one channel up, one down).
-- **Per box and per light:** [`boxes.md`](boxes.md), [`lights.md`](lights.md). **Which wire into which screw:** [`wiring.md`](wiring.md). **What to buy:** [shopping list](../06-shopping/shopping-list.gen.md). **Not decided yet:** [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md) (smart home: 6, 7, 13, 14, 22–24, 26).
+- **Per box and per light:** [`boxes.md`](boxes.md), [`lights.md`](lights.md). **Which wire into which screw:** [`wiring.md`](wiring.md). **What to buy:** [shopping list](../06-shopping/shopping-list.gen.md). **Not decided yet:** [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md) (smart home: 6, 7, 13, 22–24, 26, 37).
 
 ## Circuits
 Fuse board +RS2, Hall south wall. From the [electrical plan](../01-building/Electrical-installation-plan.png): the number printed beside each point is its circuit (the circuit list itself is private, see [`01-building`](../01-building/README.md)). Check each circuit before connecting: switch off one breaker at a time and note what goes dead.

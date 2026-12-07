@@ -15,7 +15,7 @@ One row per product: the single home for its link, shop and price. The names her
 | Paulmann Xana 95575 | https://www.lumories.hr/p/paulmann-assistance-xana-led-svjetlo-za-slike-dodatak-10002116.html | Lumories | 46.73 | – | picture light, 35 cm, 24 V, 420 lm, 2700 K; delivery 9–13 days |
 | IKEA MITTLED LED spot | https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/ | IKEA Zagreb | 9.99 | – | 150 lm, 2700 K; wired to the 24 V dimmer, not IKEA's driver |
 | IKEA BARLAST ceiling light | https://www.ikea.com/hr/hr/p/barlast-led-stropna-zidna-lampa-bijela-00525908/ | IKEA Zagreb | 5.99 | – | IP44, 900 lm, 2700 K |
-| REA LED mirror 70×70 TOP | https://www.mall.hr/ogledala/rea-ogledalo-led-70x70cm-top-100169672243 | mall.hr | 109.00 | – | check before buying (open decision 17) |
+| REA LED mirror 70×70 TOP | https://www.mall.hr/ogledala/rea-ogledalo-led-70x70cm-top-100169672243 | mall.hr | 109.00 | – | Guest bathroom. Check before buying (open decision 17) |
 | One Light COB strip 7844/EW | https://art-rasvjeta.hr/led-traka-24vdc-8wm-cob-led-680lmm-2700k-ip20-8mm-5m-cri90/4907/product/ | Art Rasvjeta | 43.90 | 2 rolls | a 5 m roll, 24 V, 8 W/m, 680 lm/m, CRI 90. 9.9 m needed: nothing spare (open decision 27) |
 | One Light COB strip 7843E/EW | https://art-rasvjeta.hr/led-traka-cob-24vdc-10wm-400ledm-790lmm-2700k-ip20-5mm-cri90/30022/product/ | Art Rasvjeta | 30.40 | 1 roll | a 5 m roll, 24 V, 10 W/m, 790 lm/m, CRI 90 |
 | IKEA SOLHETTA GU10 | https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/ | IKEA Zagreb | 2.49 | – | 345 lm, 2.5 W, 2700 K, dimmable, not smart |
@@ -72,4 +72,4 @@ Counted here by hand; everything else is counted from the rows of `lights.md` an
 | Shelly 1PM Mini Gen4 | 1 | the light inside the Master bedroom wardrobe (door switch; fed from masbed-socket-4) |
 | Shelly Wall Switch 2, white | 1 | for testing (Zel, 2026-12-07) |
 | Shelly Wall Switch 4, white | 1 | for testing (Zel, 2026-12-07) |
-| VIMAR 09041 blank cover | 10 | an estimate: one for each switch box with a single button, if it has 2 modules. Count again when the boxes are measured (open decision 15) |
+| VIMAR 09041 blank cover | 7 | an estimate: one for each switch box with a single button whose modules are not counted yet (living-switch-4, masbed-switch-2, tech-switch-2, kid-switch-1, kid-switch-3, guest-switch-1, guest-switch-2), if it has 2 modules. Count again when the boxes are measured (open decision 15) |

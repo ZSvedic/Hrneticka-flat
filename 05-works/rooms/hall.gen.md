@@ -9,9 +9,9 @@
 The Hall belongs to the Living group: the same four steps as the Living room. [hall-switch-3](#hall-switch-3) is the switch of the Guest bathroom.
 
 - **[2 · hall-switch-1](#hall-switch-1)** (north wall): ▲ ▼: the Living group. The dimmer ("dimer") behind it dims the 7 ceiling spots of the Hall and Corridor
-- **[6 · hall-presence-1](#hall-presence-1)** (north wall): Hall and Corridor empty → lights off. The sensor sits just above the box and looks down the Corridor
+- **[6 · hall-presence-1](#hall-presence-1)** (north wall): Hall and Corridor empty → lights off. The sensor sits just above the box, on a 45° wedge turned into the Hall
 - **[7 · hall-switch-3](#hall-switch-3)** (south wall): ▲ ▼: Guest bathroom lights · single button: fan
-- **[8 · hall-switch-2](#hall-switch-2)** (west wall): single button: all off (every light off, shutters closed) · ▲ ▼: the Living group
+- **[8 · hall-switch-2](#hall-switch-2)** (west wall): single button: all off (every light off, shutters closed) · ▲ ▼: the Hall and Corridor spots (Zel, 2026-12-07)
 - **Steps 1 to 3** (ambient, dining, kitchen; ▲ once to 3 times): [hall-picture-light-1](#hall-picture-light-1), [hall-led-strip-1](#hall-led-strip-1): on, brightness follows the daylight
 - **Step 4 full** (▲ 4 times): [hall-spot-1](#hall-spot-1), [-2](#hall-spot-2), [-3](#hall-spot-3), [-4](#hall-spot-4), [-5](#hall-spot-5), [hall-picture-light-1](#hall-picture-light-1), [hall-led-strip-1](#hall-led-strip-1): 100 %
 
@@ -44,11 +44,11 @@ To the Master bedroom: drywall ("knauf") · 314 cm long
 <a id="hall-switch-1"></a>
 ### 2 · hall-switch-1 · switch
 
-<img src="img/front-vimar-p.gen.svg" width="106" align="right" alt="front of hall-switch-1">
+<img src="img/front-vimar-px.gen.svg" width="106" align="right" alt="front of hall-switch-1">
 
-- **Existing box (modules and depth not measured):** 110 cm high · 10 cm east of the door · photo [IMG_2473](../../02-as-built/photos/Other/IMG_2473.jpeg), [IMG_2019](../../02-as-built/photos/Other/IMG_2019.jpeg)
+- **Existing box (2 modules (Zel, 2026-12-07); depth not measured):** 110 cm high · 10 cm east of the door · photo [IMG_2473](../../02-as-built/photos/Other/IMG_2473.jpeg), [IMG_2019](../../02-as-built/photos/Other/IMG_2019.jpeg)
 - **What it does:** ▲ ▼: the Living group. The dimmer behind it dims the 7 ceiling spots of the Hall and Corridor
-- **Front:** VIMAR 09066 two push-buttons ("tipkala")
+- **Front:** VIMAR 09066 two push-buttons ("tipkala") + VIMAR 09041 blank cover
 - **Behind it:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
 - **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A)
 - **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
@@ -91,10 +91,10 @@ To the Master bedroom: drywall ("knauf") · 314 cm long
 
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of hall-presence-1">
 
-- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 17 cm from the NE corner
-- **What it does:** Hall and Corridor empty → lights off. The sensor sits just above the box and looks down the Corridor
+- **New flush box ("nova podžbukna kutija"), round Ø60:** 230 cm high · 17 cm from the NE corner
+- **What it does:** Hall and Corridor empty → lights off. The sensor sits just above the box, on a 45° wedge turned into the Hall
 - **Wall:** drywall ("knauf")
-- **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m
+- **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m + Corner adapter for the Shelly Presence
 - **Frame and box:** VIMAR box set for the USB-C outlet
 - **Power:** from [hall-socket-1](#hall-socket-1)
 
@@ -109,11 +109,12 @@ To the Guest bathroom: drywall ("knauf") · outside wall: concrete ("beton") · 
 
 <img src="img/front-vimar-pb.gen.svg" width="106" align="right" alt="front of hall-switch-3">
 
-- **Existing box (square, looks like 2 modules; depth not measured. Tight: two buttons and two modules):** 100 cm high · 45 cm west of the door · photo [IMG_1958](../../02-as-built/photos/Other/IMG_1958.jpeg), [IMG_2475](../../02-as-built/photos/Other/IMG_2475.jpeg)
+- **Existing box (square, 2 modules (Zel, 2026-12-07); depth not measured. Tight: two buttons and two modules):** 100 cm high · 18 cm west of the door · photo [IMG_1958](../../02-as-built/photos/Other/IMG_1958.jpeg), [IMG_2475](../../02-as-built/photos/Other/IMG_2475.jpeg)
 - **What it does:** ▲ ▼: Guest bathroom lights · single button: fan
 - **Front:** VIMAR 09066 two push-buttons + VIMAR 09008 push-button
 - **Behind it:** Shelly 2PM Gen4 + Shelly 1PM Mini Gen4 · [which wire into which screw](../wiring.md)
-- **Power:** circuit F3 = bathroom lights and fans (10 A) (check). The 2PM switches the lamps (channel 1 ceiling lamp, channel 2 mirror light) and reads ▲ ▼; the 1PM Mini switches the fan, here or at the fan
+- **Power:** circuit F3 = bathroom lights and fans (10 A) (check). The 2PM switches the ceiling lamp (channel 1; channel 2 free) and reads ▲ ▼; the 1PM Mini switches the fan, here or at the fan. The mirror wire is joined to the phase ("faza"), so the mirror outlet always has power
+- **Feeds:** [guesbath-presence-1](guesbath.gen.md#guesbath-presence-1)
 - **Open:** [15](../../OPEN-DECISIONS.md#d15)
 
 ## West wall
@@ -127,8 +128,8 @@ Outside wall: concrete ("beton") · 161 cm long
 
 <img src="img/front-vimar-bp.gen.svg" width="106" align="right" alt="front of hall-switch-2">
 
-- **Existing box (must have 2 modules; depth not measured):** 110 cm high · 12 cm north of the front door · photo [IMG_2474](../../02-as-built/photos/Other/IMG_2474.jpeg)
-- **What it does:** single button: all off (every light off, shutters closed) · ▲ ▼: the Living group
+- **Existing box (2 modules (Zel, 2026-12-07); depth not measured):** 107 cm high · 12 cm north of the front door · photo [IMG_2474](../../02-as-built/photos/Other/IMG_2474.jpeg)
+- **What it does:** single button: all off (every light off, shutters closed) · ▲ ▼: the Hall and Corridor spots (Zel, 2026-12-07)
 - **Front:** VIMAR 09008 push-button + VIMAR 09066 two push-buttons
 - **Behind it:** Shelly i4 Gen4 · [which wire into which screw](../wiring.md)
 - **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A)
@@ -154,6 +155,7 @@ Added up for the whole flat: [shopping list](../../06-shopping/shopping-list.gen
 
 | Part | Qty | Used in |
 |---|---|---|
+| [Corner adapter for the Shelly Presence](https://shellyparts.de/en/products/eckadapter-fur-shelly-presence-sensor) | 1 | [hall-presence-1](#hall-presence-1) |
 | Flush box with a blank white cover | 1 | [hall-picture-light-1: 24 V box](#hall-picture-light-1-24-v-box) |
 | [IKEA SOLHETTA GU10](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/) | 5 | [hall-spot-1](#hall-spot-1), [-2](#hall-spot-2), [-3](#hall-spot-3), [-4](#hall-spot-4), [-5](#hall-spot-5) |
 | [Mean Well LPV-20-24](https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-20) | 1 | [hall-picture-light-1: 24 V box](#hall-picture-light-1-24-v-box) |
@@ -168,6 +170,7 @@ Added up for the whole flat: [shopping list](../../06-shopping/shopping-list.gen
 | [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4) | 1 | [hall-switch-2](#hall-switch-2) |
 | USB-C cable 0.3 m | 1 | [hall-presence-1](#hall-presence-1) |
 | [VIMAR 09008 push-button](https://www.vimar.com/en/int/catalog/product/index/code/09008) | 2 | [hall-switch-2](#hall-switch-2), [-3](#hall-switch-3) |
+| [VIMAR 09041 blank cover](https://www.vimar.com/en/int/catalog/product/index/code/09041) | 1 | [hall-switch-1](#hall-switch-1) |
 | [VIMAR 09066 two push-buttons](https://www.vimar.com/en/int/catalog/product/index/code/09066) | 3 | [hall-switch-1](#hall-switch-1), [-2](#hall-switch-2), [-3](#hall-switch-3) |
 | [VIMAR 09292.C USB-C outlet](https://www.vimar.com/en/int/catalog/product/index/code/09292.C) | 1 | [hall-presence-1](#hall-presence-1) |
 | VIMAR box set for the USB-C outlet | 1 | [hall-presence-1](#hall-presence-1) |

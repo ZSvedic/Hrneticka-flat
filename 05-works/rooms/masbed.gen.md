@@ -97,7 +97,7 @@ To the Living room and the Hall: drywall ("knauf") · 370 cm long
 
 <img src="img/front-presence.gen.svg" width="110" align="right" alt="front of masbed-presence-1">
 
-- **New flush box ("nova podžbukna kutija"), round Ø60:** 200 cm high · 18 cm east of the door
+- **New flush box ("nova podžbukna kutija"), round Ø60:** 230 cm high · 18 cm east of the door
 - **What it does:** room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box
 - **Wall:** drywall ("knauf")
 - **Front:** VIMAR 09292.C USB-C outlet + Shelly Presence Gen4 + USB-C cable 0.3 m
@@ -145,7 +145,8 @@ To the Hall and the Master bathroom: drywall ("knauf") · 344 cm long
 - **What it does:** ▲ ▼: Master bathroom lights · single button: fan
 - **Front:** VIMAR 09066 two push-buttons + VIMAR 09008 push-button
 - **Behind it:** Shelly 2PM Gen4 + Shelly 1PM Mini Gen4 · [which wire into which screw](../wiring.md)
-- **Power:** circuit F3 = bathroom lights and fans (10 A). The 2PM switches the lamps (channel 1 ceiling lamp, channel 2 mirror lights) and reads ▲ ▼; the 1PM Mini switches the fan, here or at the fan
+- **Power:** circuit F3 = bathroom lights and fans (10 A). The 2PM switches the ceiling lamp (channel 1; channel 2 free) and reads ▲ ▼; the 1PM Mini switches the fan, here or at the fan. The mirror wire is joined to the phase, so the mirror outlet always has power
+- **Feeds:** [masbath-presence-1](masbath.gen.md#masbath-presence-1)
 - **Open:** [15](../../OPEN-DECISIONS.md#d15)
 
 <a id="masbed-wall-light-1"></a>

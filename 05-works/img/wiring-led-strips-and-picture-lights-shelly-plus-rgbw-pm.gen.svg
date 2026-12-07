@@ -152,30 +152,36 @@ L 249.448819 131.102362
     <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="101.763553" transform="rotate(-0 184.251969 101.763553)">thin 24 V cable</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="108.826507" transform="rotate(-0 256.535433 108.826507)">minus of the second (at living-led-strip-1: the two pucks)</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="100.32257" transform="rotate(-0 256.535433 100.32257)">minus of the second (at living-led-strip-1: the two pucks; at</text>
    </g>
    <g id="text_15">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="132.816815" transform="rotate(-0 86.456693 132.816815)">O3</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="108.826507" transform="rotate(-0 256.535433 108.826507)">living-picture-light-3: the closet light of the Technical</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="125.858041" transform="rotate(-0 184.251969 125.858041)">thin 24 V cable</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="117.33017" transform="rotate(-0 256.535433 117.33017)">room)</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="128.669027" transform="rotate(-0 256.535433 128.669027)">minus of the third (at living-led-strip-1: living-picture-</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="132.816815" transform="rotate(-0 86.456693 132.816815)">O3</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="137.172964" transform="rotate(-0 256.535433 137.172964)">light-1)</text>
+    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="125.858041" transform="rotate(-0 184.251969 125.858041)">thin 24 V cable</text>
    </g>
    <g id="text_19">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="156.911304" transform="rotate(-0 86.456693 156.911304)">O4</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="128.669027" transform="rotate(-0 256.535433 128.669027)">minus of the third (at living-led-strip-1: living-picture-</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #777777" x="130.393701" y="157.015483" transform="rotate(-0 130.393701 157.015483)">free</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="137.172964" transform="rotate(-0 256.535433 137.172964)">light-1)</text>
    </g>
    <g id="text_21">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="181.005792" transform="rotate(-0 86.456693 181.005792)">I1 to I4</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="156.911304" transform="rotate(-0 86.456693 156.911304)">O4</text>
    </g>
    <g id="text_22">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #777777" x="130.393701" y="157.015483" transform="rotate(-0 130.393701 157.015483)">free</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="181.005792" transform="rotate(-0 86.456693 181.005792)">I1 to I4</text>
+   </g>
+   <g id="text_24">
     <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #777777" x="130.393701" y="181.109971" transform="rotate(-0 130.393701 181.109971)">free: there is no wall button, Home Assistant sets the light</text>
    </g>
   </g>

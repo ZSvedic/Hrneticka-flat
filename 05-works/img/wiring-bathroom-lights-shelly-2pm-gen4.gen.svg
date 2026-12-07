@@ -103,21 +103,16 @@ L 249.448819 82.913386
 " clip-path="url(#pa5eddd30bf)" style="fill: none; stroke: #555555; stroke-width: 2.2"/>
    </g>
    <g id="line2d_4">
-    <path d="M 119.055118 107.007874 
-L 249.448819 107.007874 
-" clip-path="url(#pa5eddd30bf)" style="fill: none; stroke: #555555; stroke-width: 2.2"/>
-   </g>
-   <g id="line2d_5">
     <path d="M 119.055118 131.102362 
 L 249.448819 131.102362 
 " clip-path="url(#pa5eddd30bf)" style="fill: none; stroke-dasharray: 4.8,1.8; stroke-dashoffset: 0; stroke: #555555; stroke-width: 1.2"/>
    </g>
-   <g id="line2d_6">
+   <g id="line2d_5">
     <path d="M 119.055118 155.19685 
 L 249.448819 155.19685 
 " clip-path="url(#pa5eddd30bf)" style="fill: none; stroke-dasharray: 4.8,1.8; stroke-dashoffset: 0; stroke: #555555; stroke-width: 1.2"/>
    </g>
-   <g id="line2d_7">
+   <g id="line2d_6">
     <path d="M 119.055118 179.291339 
 L 249.448819 179.291339 
 " clip-path="url(#pa5eddd30bf)" style="fill: none; stroke-dasharray: 4.8,1.8; stroke-dashoffset: 0; stroke: #555555; stroke-width: 1.2"/>
@@ -156,36 +151,33 @@ L 249.448819 179.291339
     <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="108.722327" transform="rotate(-0 86.456693 108.722327)">O2</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="101.763553" transform="rotate(-0 184.251969 101.763553)">as found</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #777777" x="130.393701" y="108.826507" transform="rotate(-0 130.393701 108.826507)">free</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="108.826507" transform="rotate(-0 256.535433 108.826507)">the mirror light</text>
-   </g>
-   <g id="text_14">
     <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="132.816815" transform="rotate(-0 86.456693 132.816815)">S1</text>
    </g>
-   <g id="text_15">
+   <g id="text_14">
     <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="125.858041" transform="rotate(-0 184.251969 125.858041)">button wire</text>
    </g>
-   <g id="text_16">
+   <g id="text_15">
     <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="132.920995" transform="rotate(-0 256.535433 132.920995)">button ▲ of the pair</text>
    </g>
-   <g id="text_17">
+   <g id="text_16">
     <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="156.911304" transform="rotate(-0 86.456693 156.911304)">S2</text>
    </g>
-   <g id="text_18">
+   <g id="text_17">
     <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="149.952529" transform="rotate(-0 184.251969 149.952529)">button wire</text>
    </g>
-   <g id="text_19">
+   <g id="text_18">
     <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="157.015483" transform="rotate(-0 256.535433 157.015483)">button ▼ of the pair</text>
    </g>
-   <g id="text_20">
+   <g id="text_19">
     <text style="font-weight: 700; font-size: 6.6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle" x="86.456693" y="181.00605" transform="rotate(-0 86.456693 181.00605)">L, second screw</text>
    </g>
-   <g id="text_21">
+   <g id="text_20">
     <text style="font-size: 6px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: middle; fill: #222222" x="184.251969" y="174.047017" transform="rotate(-0 184.251969 174.047017)">button wire</text>
    </g>
-   <g id="text_22">
+   <g id="text_21">
     <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #111111" x="256.535433" y="181.109971" transform="rotate(-0 256.535433 181.109971)">the common wire of the buttons</text>
    </g>
   </g>

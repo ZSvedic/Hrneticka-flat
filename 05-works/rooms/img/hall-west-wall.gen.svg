@@ -90,15 +90,15 @@ z
     <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="137.13678" y="39.160928" transform="rotate(-0 137.13678 39.160928)">concrete ("beton")</text>
    </g>
    <g id="patch_6">
-    <path d="M 181.44324 245.322 
-C 184.121261 245.322 186.689958 244.258011 188.583604 242.364364 
-C 190.477251 240.470718 191.54124 237.902021 191.54124 235.224 
-C 191.54124 232.545979 190.477251 229.977282 188.583604 228.083636 
-C 186.689958 226.189989 184.121261 225.126 181.44324 225.126 
-C 178.765219 225.126 176.196522 226.189989 174.302876 228.083636 
-C 172.409229 229.977282 171.34524 232.545979 171.34524 235.224 
-C 171.34524 237.902021 172.409229 240.470718 174.302876 242.364364 
-C 176.196522 244.258011 178.765219 245.322 181.44324 245.322 
+    <path d="M 181.44324 248.886 
+C 184.121261 248.886 186.689958 247.822011 188.583604 245.928364 
+C 190.477251 244.034718 191.54124 241.466021 191.54124 238.788 
+C 191.54124 236.109979 190.477251 233.541282 188.583604 231.647636 
+C 186.689958 229.753989 184.121261 228.69 181.44324 228.69 
+C 178.765219 228.69 176.196522 229.753989 174.302876 231.647636 
+C 172.409229 233.541282 171.34524 236.109979 171.34524 238.788 
+C 171.34524 241.466021 172.409229 244.034718 174.302876 245.928364 
+C 176.196522 247.822011 178.765219 248.886 181.44324 248.886 
 z
 " clip-path="url(#p148472ce27)" style="fill: #ffffff; stroke: #1f6fd1; stroke-width: 2.52; stroke-linejoin: miter"/>
    </g>
@@ -116,10 +116,10 @@ z
 " clip-path="url(#p148472ce27)" style="fill: #ffffff; stroke-dasharray: 1.05,1.575; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.05; stroke-linejoin: miter"/>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="181.44324" y="237.874493" transform="rotate(-0 181.44324 237.874493)">8</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="181.44324" y="241.438493" transform="rotate(-0 181.44324 241.438493)">8</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="195.69924" y="237.584454" transform="rotate(-0 195.69924 237.584454)">switch · 110</text>
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="195.69924" y="241.148454" transform="rotate(-0 195.69924 241.148454)">switch · 107</text>
    </g>
    <g id="text_9">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="181.44324" y="324.598493" transform="rotate(-0 181.44324 324.598493)">9</text>

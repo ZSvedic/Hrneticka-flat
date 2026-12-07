@@ -77,3 +77,10 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Part numbers read on vimar.com, which shows no prices. A Croatian dealer with prices on its site: aleta.hr (not read for these parts).
 - Blank covers: 3 counted at living-switch-1, 10 more estimated.
 - **Next:** the dealer's prices; count the blank covers when the boxes are measured.
+
+### 2026-12-07: Zel's site notes
+- 2 REA 70×70 fewer: the Master bathroom gets one wide mirror, not chosen yet, not priced. The REA stays for the Guest bathroom.
+- +2 Shelly 1PM Mini (one per mirror), +1 for the Technical room fan, −1 for the closet light (now on the 24 V dimmer).
+- +2 VIMAR double socket sets (Technical room), +1 corner adapter (Hall sensor), +1 VIMAR 09008 (fan).
+- Blank covers: 2 counted from the boxes now known (hall-switch-1, living-switch-2), 7 still estimated.
+- The list: about 4,433 €, without the wide mirror.
