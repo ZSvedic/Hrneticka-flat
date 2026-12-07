@@ -62,4 +62,4 @@ No consultants (2026-12-06). Zel and Claude answer these from the manuals and fr
 | <a id="d17"></a>17 | **Mirrors.** Guest bathroom, REA 70×70: colour of the light, IP44, wired without a plug, light at the edge. Master bathroom: which wide mirror (about 150×70, the same checks; its cable must reach the outlet above its top edge) |
 
 ## Who waits
-- **Electrician:** the works start this week (Zel, 2026-12-06). 58 points on the room pages; 10 of them wait (a red square: do not drill yet) until 3, 25 and 26 are settled. First the walk-through with the [print file](05-works/print.gen.pdf); the screws of each module: [wiring](05-works/wiring.md).
+- **Electrician:** the works start this week (Zel, 2026-12-06). 58 points on the room pages; 9 of them wait (a red square: do not drill yet) until 3, 25 and 26 are settled. First the walk-through with the [print file](05-works/print.gen.pdf); the screws of each module: [wiring](05-works/wiring.md).
