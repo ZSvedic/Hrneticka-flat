@@ -58,7 +58,7 @@ Where the lamps are smart themselves. The module only reports the press; it swit
 - [Shelly i4 Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-i4-gen4)
 
 ## Dimmer for plain bulbs: Shelly Dimmer Gen3
-For the ceiling spots and for the wall lights with GU10 bulbs.
+For the ceiling spots, the Living room ceiling lamps and the wall lights with GU10 bulbs.
 
 | Terminal | Wire | Goes to |
 |---|---|---|
@@ -73,6 +73,7 @@ For the ceiling spots and for the wall lights with GU10 bulbs.
 
 - A dimmer ("dimer") of a wall light has no buttons of its own: S1 and S2 stay free. Where it sits is open ([decision 24](../OPEN-DECISIONS.md#d24)).
 - The bed buttons in the Master bedroom go to S1 and S2 of their lamp's dimmer.
+- **living-switch-1:** two dimmers. O of the first = the sofa lamp's wire, O of the second = the kitchen lamp's wire (the wires of the old rockers). S1 and S2 of the first = the Living group pair; of the second = the free pair. Setting (Zel): buttons "detached".
 - [Shelly Dimmer Gen3: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-dimmer-gen3)
 
 ## Bathroom lights: Shelly 2PM Gen4

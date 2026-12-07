@@ -13,15 +13,15 @@ One up/down pair steps the Living group: the Living room, Hall and Corridor toge
 - **[14 · living-switch-2](#living-switch-2)** (south wall): east shutter ▲ ▼ · west shutter ▲ ▼ of the terrace door · ▲ ▼: Terrace lights
 - **[16 · living-display-1](#living-display-1)** (south wall): the whole flat on a touch screen
 - **[18 · living-presence-1](#living-presence-1)** (south wall): Living group: room empty → lights off. The sensor sits just above the box, on a 45° wedge turned to the sofa
-- **[20 · living-switch-1](#living-switch-1)** (south wall): ▲ brighter · ▼ darker, then off: the Living group. The pair sits in the module nearest the door
+- **[20 · living-switch-1](#living-switch-1)** (south wall): ▲ brighter · ▼ darker, then off: the Living group (the pair nearest the door) · second ▲ ▼: free, set after moving in (Zel, 2026-12-07). Behind: the dimmers of the sofa lamp and the kitchen lamp
 - **Step 1 ambient** (▲ once): [living-picture-light-1](#living-picture-light-1), [-2](#living-picture-light-2), [-3](#living-picture-light-3), [living-shelf-light-1](#living-shelf-light-1), [-2](#living-shelf-light-2), [living-led-strip-1](#living-led-strip-1), [living-floor-lamp-2](#living-floor-lamp-2): on, brightness follows the daylight · [living-led-strip-2](#living-led-strip-2): 40 %
 - **Step 2 dining** (▲ 2 times): [living-pendant-1](#living-pendant-1): 80 % · [living-picture-light-1](#living-picture-light-1), [-2](#living-picture-light-2), [-3](#living-picture-light-3), [living-shelf-light-1](#living-shelf-light-1), [-2](#living-shelf-light-2), [living-led-strip-1](#living-led-strip-1), [living-floor-lamp-2](#living-floor-lamp-2): on, brightness follows the daylight · [living-led-strip-2](#living-led-strip-2): 40 %
 - **Step 3 kitchen** (▲ 3 times): [living-ceiling-light-3](#living-ceiling-light-3), [living-led-strip-2](#living-led-strip-2): 100 % · [living-pendant-1](#living-pendant-1): 80 % · [living-picture-light-1](#living-picture-light-1), [-2](#living-picture-light-2), [-3](#living-picture-light-3), [living-shelf-light-1](#living-shelf-light-1), [-2](#living-shelf-light-2), [living-led-strip-1](#living-led-strip-1), [living-floor-lamp-2](#living-floor-lamp-2): on, brightness follows the daylight
-- **Step 4 full** (▲ 4 times): [living-ceiling-light-1](#living-ceiling-light-1), [-2](#living-ceiling-light-2), [-3](#living-ceiling-light-3), [living-pendant-1](#living-pendant-1), [living-picture-light-1](#living-picture-light-1), [-2](#living-picture-light-2), [-3](#living-picture-light-3), [living-shelf-light-1](#living-shelf-light-1), [-2](#living-shelf-light-2), [living-led-strip-1](#living-led-strip-1), [-2](#living-led-strip-2), [living-floor-lamp-2](#living-floor-lamp-2): 100 %
+- **Step 4 full** (▲ 4 times): [living-ceiling-light-2](#living-ceiling-light-2), [-3](#living-ceiling-light-3), [living-pendant-1](#living-pendant-1), [living-picture-light-1](#living-picture-light-1), [-2](#living-picture-light-2), [-3](#living-picture-light-3), [living-shelf-light-1](#living-shelf-light-1), [-2](#living-shelf-light-2), [living-led-strip-1](#living-led-strip-1), [-2](#living-led-strip-2), [living-floor-lamp-2](#living-floor-lamp-2): 100 %
 
 ![Plan of the Living room](img/living-plan.gen.svg)
 
-**32 items:** 10 new outlets and boxes (6 wait: do not drill yet) · 4 existing ones change · 18 need no work in the wall.
+**31 items:** 10 new outlets and boxes (6 wait: do not drill yet) · 4 existing ones change · 17 need no work in the wall.
 
 Numbers run clockwise from the north wall. Filled dot = new · ring = existing, changes · small dotted ring = no work in the wall · square = do not drill yet · new cable (a proposal): thin dashed line inside drywall ("knauf"), thick line with ticks wall chasing ("štemanje kanala") in concrete ("beton") · grey dash-dot line = existing wire, as the electrician says (not measured) · small square on it = the new cable starts there.
 
@@ -182,13 +182,13 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 <a id="living-switch-1"></a>
 ### 20 · living-switch-1 · switch
 
-<img src="img/front-vimar-xxxp.gen.svg" width="172" align="right" alt="front of living-switch-1">
+<img src="img/front-vimar-ppxx.gen.svg" width="172" align="right" alt="front of living-switch-1">
 
-- **Existing box (4-module oval box, 5–6 cm deep: it stays (Zel, 2026-12-07). The module lies behind the three free modules):** 111 cm high · 177 cm from the SW corner · photo [IMG_2478](../../02-as-built/photos/Living-room/IMG_2478.jpeg), [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg), [IMG_2540](../../02-as-built/photos/Living-room/IMG_2540.jpeg), [IMG_2541](../../02-as-built/photos/Living-room/IMG_2541.jpeg)
-- **What it does:** ▲ brighter · ▼ darker, then off: the Living group. The pair sits in the module nearest the door
-- **Front:** 3 × VIMAR 09041 blank cover + VIMAR 09066 two push-buttons
-- **Behind it:** Shelly i4 Gen4 · [which wire into which screw](../wiring.md)
-- **Power:** circuit F1 = Living room lights and shutters (10 A); the old lamp wires are joined, so the lamps always have power. Changes with open decision 37: a dimmer per lamp wire
+- **Existing box (4-module oval box, 5–6 cm deep: it stays (Zel, 2026-12-07). The dimmers lie behind the two blank covers; if they do not fit, a dimmer goes into the ceiling box of its lamp):** 111 cm high · 177 cm from the SW corner · photo [IMG_2478](../../02-as-built/photos/Living-room/IMG_2478.jpeg), [IMG_2482](../../02-as-built/photos/Living-room/IMG_2482.jpeg), [IMG_2540](../../02-as-built/photos/Living-room/IMG_2540.jpeg), [IMG_2541](../../02-as-built/photos/Living-room/IMG_2541.jpeg)
+- **What it does:** ▲ brighter · ▼ darker, then off: the Living group (the pair nearest the door) · second ▲ ▼: free, set after moving in (Zel, 2026-12-07). Behind: the dimmers of the sofa lamp and the kitchen lamp
+- **Front:** VIMAR 09066 two push-buttons + VIMAR 09066 two push-buttons + 2 × VIMAR 09041 blank cover
+- **Behind it:** 2 × Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
+- **Power:** circuit F1 = Living room lights and shutters (10 A). Each dimmer takes the lamp wire of its old rocker; their four inputs read the two pairs. The dining pendant: open decision 37. The rocker of the Hall and Corridor spots: its wires are joined through
 - **Feeds:** [living-presence-1](#living-presence-1)
 - **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15), [37](../../OPEN-DECISIONS.md#d37)
 
@@ -232,15 +232,14 @@ To the Master bedroom: drywall ("knauf") · 354 cm long
 
 ## Ceiling
 
-- <a id="living-ceiling-light-3"></a>**27 · living-ceiling-light-3:** ceiling lamp by the kitchen, 121 cm from the west wall, 182 cm from the north wall · (not chosen) ceiling fitting · 1 × IKEA KAJPLATS E27 · smart bulb · existing ceiling outlet
+- <a id="living-ceiling-light-3"></a>**27 · living-ceiling-light-3:** ceiling lamp by the kitchen, 121 cm from the west wall, 182 cm from the north wall · (not chosen) ceiling fitting · 1 × IKEA SOLHETTA E27 1055 lm · dimmed at [living-switch-1](#living-switch-1) · existing ceiling outlet
 - <a id="living-pendant-1"></a>**28 · living-pendant-1:** dining pendant, 295 cm from the west wall, 231 cm from the north wall · (owned) IKEA PILSKOTT LED pendant 97 · smart lamp · existing ceiling outlet · open: [1](../../OPEN-DECISIONS.md#d1)
-- <a id="living-ceiling-light-1"></a>**29 · living-ceiling-light-1:** ceiling lamp, 403 cm from the west wall, 429 cm from the north wall · (not chosen) ceiling fitting · 1 × IKEA KAJPLATS E27 · smart bulb · existing ceiling outlet
-- <a id="living-ceiling-light-2"></a>**30 · living-ceiling-light-2:** ceiling lamp, 684 cm from the west wall, 230 cm from the north wall · (not chosen) ceiling fitting · 1 × IKEA KAJPLATS E27 · smart bulb · existing ceiling outlet
+- <a id="living-ceiling-light-2"></a>**29 · living-ceiling-light-2:** ceiling lamp over the sofa, 684 cm from the west wall, 230 cm from the north wall · (not chosen) ceiling fitting · 1 × IKEA SOLHETTA E27 1055 lm · dimmed at [living-switch-1](#living-switch-1) · existing ceiling outlet
 
 ## In the room
 
-- <a id="living-table-lamp-2"></a>**31 · living-table-lamp-2:** table lamp, only in the model, stands in the room
-- <a id="living-floor-lamp-2"></a>**32 · living-floor-lamp-2:** floor lamp beside the TV, stands in the room · (owned) IKEA PILSKOTT LED floor lamp 112 · smart lamp · a socket, always on
+- <a id="living-table-lamp-2"></a>**30 · living-table-lamp-2:** table lamp, only in the model, stands in the room
+- <a id="living-floor-lamp-2"></a>**31 · living-floor-lamp-2:** floor lamp beside the TV, stands in the room · (owned) IKEA PILSKOTT LED floor lamp 112 · smart lamp · a socket, always on
 
 ## Parts for this room
 
@@ -251,22 +250,23 @@ Added up for the whole flat: [shopping list](../../06-shopping/shopping-list.gen
 | [Corner adapter for the Shelly Presence](https://shellyparts.de/en/products/eckadapter-fur-shelly-presence-sensor) | 1 | [living-presence-1](#living-presence-1) |
 | Flush box with a blank white cover | 2 | [living-picture-light-2: 24 V box](#living-picture-light-2-24-v-box), [living-picture-light-3: 24 V box](#living-picture-light-3-24-v-box) |
 | Flush wall box for the display | 1 | [living-display-1](#living-display-1) |
-| [IKEA KAJPLATS E27](https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/) | 3 | [living-ceiling-light-1](#living-ceiling-light-1), [-2](#living-ceiling-light-2), [-3](#living-ceiling-light-3) |
 | [IKEA MITTLED LED spot](https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/) | 2 | [living-shelf-light-1](#living-shelf-light-1), [-2](#living-shelf-light-2) |
+| [IKEA SOLHETTA E27 1055 lm](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-e27-1055-lm-prigusivo-kuglasto-opalno-bijela-30591464/) | 2 | [living-ceiling-light-2](#living-ceiling-light-2), [-3](#living-ceiling-light-3) |
 | [Mean Well LPV-20-24](https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-20) | 2 | [living-picture-light-2: 24 V box](#living-picture-light-2-24-v-box), [living-picture-light-3: 24 V box](#living-picture-light-3-24-v-box) |
 | [Mean Well LPV-60-24](https://www.reichelt.com/hr/en/shop/product/switching_power_supply_for_led_60_w_24_v_0_25_a-100627) | 2 | [living-led-strip-1](#living-led-strip-1), [-2](#living-led-strip-2) |
 | [One Light COB strip 7843E/EW](https://art-rasvjeta.hr/led-traka-cob-24vdc-10wm-400ledm-790lmm-2700k-ip20-5mm-cri90/30022/product/) | 1 | [living-led-strip-2](#living-led-strip-2) |
 | [One Light COB strip 7844/EW](https://art-rasvjeta.hr/led-traka-24vdc-8wm-cob-led-680lmm-2700k-ip20-8mm-5m-cri90/4907/product/) | 1 | [living-led-strip-1](#living-led-strip-1) |
 | [Paulmann Xana 95575](https://www.lumories.hr/p/paulmann-assistance-xana-led-svjetlo-za-slike-dodatak-10002116.html) | 5 | [living-picture-light-1](#living-picture-light-1), [-2](#living-picture-light-2), [-3](#living-picture-light-3) |
 | [Shelly 2PM Gen4](https://www.shelly.com/products/shelly-2pm-gen4) | 4 | [living-switch-2](#living-switch-2), [-3](#living-switch-3), [-4](#living-switch-4) |
+| [Shelly Dimmer Gen3](https://www.shelly.com/products/shelly-dimmer-gen3) | 2 | [living-switch-1](#living-switch-1) |
 | [Shelly Plus RGBW PM](https://www.shelly.com/products/shelly-plus-rgbw-pm) | 4 | [living-led-strip-1](#living-led-strip-1), [-2](#living-led-strip-2), [living-picture-light-2: 24 V box](#living-picture-light-2-24-v-box), [living-picture-light-3: 24 V box](#living-picture-light-3-24-v-box) |
 | [Shelly Presence Gen4](https://www.shelly.com/products/shelly-presence-gen4-white) | 1 | [living-presence-1](#living-presence-1) |
 | [Shelly Wall Display X2i](https://www.shelly.com/blogs/documentation/Shelly-Wall-Display-X2i) | 1 | [living-display-1](#living-display-1) |
-| [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4) | 2 | [living-switch-1](#living-switch-1), [-2](#living-switch-2) |
+| [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4) | 1 | [living-switch-2](#living-switch-2) |
 | USB-C cable 0.3 m | 1 | [living-presence-1](#living-presence-1) |
-| [VIMAR 09041 blank cover](https://www.vimar.com/en/int/catalog/product/index/code/09041) | 4 | [living-switch-1](#living-switch-1), [-2](#living-switch-2) |
+| [VIMAR 09041 blank cover](https://www.vimar.com/en/int/catalog/product/index/code/09041) | 3 | [living-switch-1](#living-switch-1), [-2](#living-switch-2) |
 | [VIMAR 09062 shutter push-buttons](https://www.vimar.com/en/int/catalog/product/index/code/09062) | 4 | [living-switch-2](#living-switch-2), [-3](#living-switch-3), [-4](#living-switch-4) |
-| [VIMAR 09066 two push-buttons](https://www.vimar.com/en/int/catalog/product/index/code/09066) | 2 | [living-switch-1](#living-switch-1), [-2](#living-switch-2) |
+| [VIMAR 09066 two push-buttons](https://www.vimar.com/en/int/catalog/product/index/code/09066) | 3 | [living-switch-1](#living-switch-1), [-1](#living-switch-1), [-2](#living-switch-2) |
 | [VIMAR 09292.C USB-C outlet](https://www.vimar.com/en/int/catalog/product/index/code/09292.C) | 1 | [living-presence-1](#living-presence-1) |
 | VIMAR box set for the USB-C outlet | 1 | [living-presence-1](#living-presence-1) |
 | VIMAR double socket set, 4 modules | 1 | [living-socket-1](#living-socket-1) |

@@ -17,9 +17,8 @@ A line of text under a room's title is shown at the top of that room's page.
 ## Living room
 | Code | What | Product | Lamps | Bulbs | Step 1 ambient | Step 2 dining | Step 3 kitchen | Step 4 full | Dimmed by | Feed | Work | Waits | Render |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| living-ceiling-light-1 | ceiling lamp | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | off | off | off | 100 % | smart bulb | existing ceiling outlet | none | – | ceiling ceiling |
-| living-ceiling-light-2 | ceiling lamp | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | off | off | off | 100 % | smart bulb | existing ceiling outlet | none | – | ceiling ceiling |
-| living-ceiling-light-3 | ceiling lamp by the kitchen | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | off | off | 100 % | 100 % | smart bulb | existing ceiling outlet | none | – | ceiling ceiling |
+| living-ceiling-light-2 | ceiling lamp over the sofa | (not chosen) ceiling fitting | 1 | 1 × IKEA SOLHETTA E27 1055 lm | off | off | off | 100 % | → living-switch-1 | existing ceiling outlet | none | – | ceiling ceiling |
+| living-ceiling-light-3 | ceiling lamp by the kitchen | (not chosen) ceiling fitting | 1 | 1 × IKEA SOLHETTA E27 1055 lm | off | off | 100 % | 100 % | → living-switch-1 | existing ceiling outlet | none | – | ceiling ceiling |
 | living-pendant-1 | dining pendant | (owned) IKEA PILSKOTT LED pendant 97 | 1 | – | off | 80 % | 80 % | 100 % | smart lamp | existing ceiling outlet | none | 1 | pendant pbar |
 | living-picture-light-1 | light over the bicycle picture | Paulmann Xana 95575 | 1 | – | sensor | sensor | sensor | 100 % | → living-led-strip-1 | living-led-strip-1 | wait: new outlet | 3, 16 | artD piclight |
 | living-picture-light-2 | light over the painting (not chosen), two bars | Paulmann Xana 95575 | 2 | – | sensor | sensor | sensor | 100 % | → living-picture-light-2: 24 V box | living-picture-light-2: 24 V box | wait: new outlet | 3, 16 | artE piclight |

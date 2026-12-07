@@ -84,3 +84,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - +2 VIMAR double socket sets (Technical room), +1 corner adapter (Hall sensor), +1 VIMAR 09008 (fan).
 - Blank covers: 2 counted from the boxes now known (hall-switch-1, living-switch-2), 7 still estimated.
 - The list: about 4,433 €, without the wide mirror.
+
+### 2026-12-07: Living room ceiling lamps on dimmers
+- +2 Shelly Dimmer Gen3 and +2 IKEA SOLHETTA E27 1055 lm (4.99 €, IKEA Croatia) for the sofa and kitchen lamps. −1 Shelly i4 at living-switch-1, −3 KAJPLATS (one lamp was a junction box).
