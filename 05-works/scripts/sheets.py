@@ -1,4 +1,4 @@
-# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 first page, wall sheets, real-size cut-outs), last modified by Fable 5.2 on 2026-12-07 21:25
+# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 first page, wall sheets, real-size cut-outs), last modified by Fable 5.2 on 2026-12-07 21:30
 """The print file for the walk-through: 05-works/print.gen.pdf, all A4.
 1. First page: how to use the sheets, the legend, the rules (read from 05-works/README.md, section "Rules"), a small plan of the flat,
    the list of sheets per room, and the walls where a new cable is cut into concrete (for the painter).
@@ -11,7 +11,10 @@
    (from wiring.md, drawn by wiring.py).
 Every page has a 100 mm bar: measure it after printing (print at 100 %, not "fit to page").
 Sizes come from the model (the pieces "<code> – front: …"). On a switch plate the modules are drawn from the column "Front" of boxes.md.
-Usage (repo root): <venv>/bin/python 05-works/scripts/sheets.py [room code …]     (needs matplotlib; no room = all rooms; run rooms.py first)"""
+Usage (repo root): <venv>/bin/python 05-works/scripts/sheets.py [room code …]     (needs matplotlib; no room = all rooms; run rooms.py first)
+Only what changed, for someone who printed an earlier file: <venv>/bin/python 05-works/scripts/sheets.py --again <list>
+   writes 05-works/print-again.gen.pdf. The list, with commas: item codes (their cut-outs), "first" (the first page), "wall-3" (wall sheet 3), "wiring".
+   The pages are the same as in the full file; only the changed cut-outs are put together on sheets of their own."""
 import sys, os, re, math, glob, datetime, textwrap
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -186,14 +189,14 @@ def layout(cards):
         if y - H < 14: n, x, y, rowh = n + 1, 10, 283, 0
         out.append((n, x, y - H)); x += W + 5; rowh = max(rowh, H)
     return out
-def cut_sheets(pdf, cards, places):
+def cut_sheets(pdf, cards, places, head='Cut-outs', note='boxes at real size · "mark only" = an outlet mark · cut along the dashed lines · the number is the dot on the wall sheet'):
     fig = ax = None; cur = 0
     for (W, H, draw), (n, x, y) in zip(cards, places):
         if n != cur:
             if fig is not None: pdf.savefig(fig); plt.close(fig)
             fig, ax, _, _ = sheet(pdf, False); cur = n
-            ax.text(10, 289, f'Cut-outs · sheet {n}', fontsize=11, fontweight='bold', va='center')
-            ax.text(200, 289, f'boxes at real size · "mark only" = an outlet mark · cut along the dashed lines · the number is the dot on the wall sheet · {TODAY}', fontsize=5.8, ha='right', va='center', color='#444')
+            ax.text(10, 289, f'{head} · sheet {n}', fontsize=11, fontweight='bold', va='center')
+            ax.text(200, 289, f'{note} · {TODAY}', fontsize=5.8, ha='right', va='center', color='#444')
         draw(ax, x, y)
     if fig is not None: pdf.savefig(fig); plt.close(fig)
 
@@ -231,8 +234,9 @@ def wiring_sheets(pdf):
         Wr.draw(ax, sec, 10, y); y -= H + 3
     return figs
 
-def write(codes=None, path=None):
-    path = path or os.path.join(D.W5, 'print.gen.pdf'); n = 0; cards, owner, sheets, index, chased = [], [], [], {}, []
+def write(codes=None, path=None, again=None):
+    """The print file. again = a set of item codes, 'first', 'wall-<n>' and 'wiring': only those pages, with the cut-outs of the codes put together."""
+    path = path or os.path.join(D.W5, 'print-again.gen.pdf' if again else 'print.gen.pdf'); n = 0; cards, owner, ccode, sheets, index, chased = [], [], [], [], {}, []
     for code in (codes or list(ROOMS)):
         walls, real, items = R.room_items(code)
         for w in real:
@@ -243,11 +247,26 @@ def write(codes=None, path=None):
             if cut: chased.append((ROOMS[code], w['title'], cut))
         index.setdefault(code, [])
         for it in items:
-            if it['st'] != 'same': cards.append(card(it, code)); owner.append(code)
+            if it['st'] != 'same': cards.append(card(it, code)); owner.append(code); ccode.append(it['code'])
     places = layout(cards); cutidx = {}
     for code, (m, x, y) in zip(owner, places):
         if m not in cutidx.setdefault(code, []): cutidx[code].append(m)
     m = max((p[0] for p in places), default=0)
+    if again:
+        bad = again - set(ccode) - {'first', 'wiring'} - {f'wall-{s[3]}' for s in sheets}
+        if bad: sys.exit('--again: no cut-out or page for ' + ', '.join(sorted(bad)))
+        sel = [c for c, k in zip(cards, ccode) if k in again]; nw = sum(s[3] and f'wall-{s[3]}' in again for s in sheets)
+        with PdfPages(path, metadata={'Title': 'Hrnetička flat: pages to print again', 'CreationDate': None, 'ModDate': None, 'Creator': None, 'Producer': None}) as pdf:
+            wir = wiring_sheets(pdf)
+            if 'first' in again: cover(pdf, index, cutidx, chased, m, len(wir))
+            for s in sheets:
+                if f'wall-{s[3]}' in again: wall_sheet(pdf, *s)
+            cut_sheets(pdf, sel, layout(sel), head='Changed cut-outs', note='print again: each replaces the old cut-out with the same number · cut along the dashed lines')
+            for f in wir:
+                if 'wiring' in again: pdf.savefig(f)
+                plt.close(f)
+        print(f"{int('first' in again)} first page + {nw} wall sheets + {max((p[0] for p in layout(sel)), default=0)} sheets with {len(sel)} changed cut-outs + {len(wir) if 'wiring' in again else 0} wiring pages -> {os.path.relpath(path, D.ROOT)}")
+        return
     with PdfPages(path, metadata={'Title': 'Hrnetička flat: wall sheets and cut-outs', 'CreationDate': None, 'ModDate': None, 'Creator': None, 'Producer': None}) as pdf:
         wir = wiring_sheets(pdf)
         cover(pdf, index, cutidx, chased, m, len(wir))
@@ -257,4 +276,6 @@ def write(codes=None, path=None):
     Wr.write()
     print(f'1 first page + {n} wall sheets + {m} cut-out sheets ({len(cards)} cut-outs) + {len(wir)} wiring pages -> {os.path.relpath(path, D.ROOT)}')
 
-if __name__ == '__main__': write(sys.argv[1:] or None)
+if __name__ == '__main__':
+    if sys.argv[1:2] == ['--again']: write(again={t.strip() for t in ','.join(sys.argv[2:]).split(',') if t.strip()})
+    else: write(sys.argv[1:] or None)

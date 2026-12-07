@@ -10,6 +10,7 @@ What gets drilled, wired and made smart. Start with a room: its page shows how t
 |---|---|
 | [`rooms/`](rooms/) | **A page per room**, with drawings. Generated: never edit |
 | [`print.gen.pdf`](print.gen.pdf) | **The print file**, A4: a sheet per wall, then cut-outs to stick on the wall: every new or changed switch, socket, sensor and box at real size, and a small card for each lamp outlet. Last: the wiring of the modules. Generated |
+| [`print-again.gen.pdf`](print-again.gen.pdf) | **Only what changed on 2026-12-07** (VIMAR push-buttons), for whoever printed before that day: the first page, wall sheet 3, the 17 switch cut-outs, the wiring pages. 10 pages. Generated |
 | [`lights.md`](lights.md) | **One row per light:** product, bulbs, brightness per step, dimmer, feed, work |
 | [`boxes.md`](boxes.md) | **One row per box** (switch, socket, sensor, display): front, what it does, what is behind it, feed, work |
 | [`smart-home.md`](smart-home.md) | How the control works: groups, steps, rules, circuits, open points |
@@ -58,4 +59,5 @@ Trade terms on the room pages, with the word a worker in Zagreb uses. `scripts/r
 - **Cut-outs** (portrait): cut along the dashed line. The number is the dot on the wall sheet. The cross is the point the height and the distance refer to.
 - Only boxes are at real size: switches, sockets, bed buttons, presence sensors, the display, the 24 V box covers. A lamp gets a small card that marks its outlet.
 - **Black and white works:** the shape of a dot says its state (filled = new, ring = existing that changes, square = do not drill yet, small dotted ring = no work). A cable inside drywall is a thin dashed line; a cable cut into concrete is a thick line with ticks. An existing wire is a grey dash-dot line.
+- **Printed an earlier file?** [`print-again.gen.pdf`](print-again.gen.pdf) holds only the pages that changed since. A changed cut-out replaces the old one with the same number. Made with `scripts/sheets.py --again <list>`; the list of what changed is typed by hand.
 - **Wiring pages** (portrait), last: which module sits in which box, and a drawing per module from [`wiring.md`](wiring.md).

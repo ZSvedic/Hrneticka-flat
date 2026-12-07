@@ -101,6 +101,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - It finds tables by heading and column name ("Terms" in `README.md`, "Short name" in `smart-home.md`, "Walls" in `02-as-built/README.md`): do not rename them.
 - `scripts/wiring.py` finds a module by the table column "Terminal" in [`wiring.md`](wiring.md), and the rules by the heading "Rules". A section title is "what: product".
 - `scripts/rooms.py`: an existing box is an "as built" item of the model. `tap()` decides where a new cable starts at an existing wire. `front_kind()` reads the modules of a switch plate from the column "Front" of `boxes.md`, left to right, by the part numbers in `MODS`; `sheets.py` draws the same modules on the cut-out.
+- `scripts/sheets.py --again <list>` writes `print-again.gen.pdf`: only the listed cut-outs and pages. The list is typed by hand; the script does not find what changed. The file is not rebuilt by a normal run: after the next change of the print file, write it again or delete it.
 - `scripts/sheets.py`: the plate of the two bed-button boxes is not in the model (drawn 120 × 80 mm). Zel accepted the assumed size (2026-12-04); check it against the real plate.
 
 ## Log
@@ -145,3 +146,9 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Still 57 points: living-switch-1 is now an existing box that changes, not a new box.
 - **Assumed, not measured:** a switch box without a number has 2 modules (the photos show square carriers). The plate widths in the model and the 10 more blank covers on the shopping list follow from that.
 - **Next:** Zel's photos of the boxes (modules, depth) → `boxes.md`, the plates in the model, the blank covers. One 09066 and one 09062 with a module in a real box, before the bulk order ([open decision 16](../OPEN-DECISIONS.md#d16)).
+
+### 2026-12-07: a small file to print again
+- Zel had printed the file before the change to VIMAR. Compared card by card: 17 cut-outs changed, all switches; no number, height or distance changed.
+- [`print-again.gen.pdf`](print-again.gen.pdf), 10 pages: the first page, wall sheet 3 (living-switch-1 is no longer a new box), the 17 cut-outs on 4 sheets, the wiring pages.
+- Not in it: 15 wall sheets where only the product name in a table row changed.
+- **Next:** when the boxes are measured, some plate widths change: write the file again with those codes.

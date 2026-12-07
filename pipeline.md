@@ -32,6 +32,7 @@ flowchart LR
     rooms("rooms/<room>.gen.md<br/>page per room + wall drawings"):::gen
     sheetspy[["sheets.py"]]:::script
     printpdf("print.gen.pdf<br/>first page + A4 wall sheets + real-size cut-outs + wiring pages"):::gen
+    printagain("print-again.gen.pdf<br/>only the pages that changed"):::gen
     wiring["wiring.md<br/>which wire into which screw"]:::hand
     wiringpy[["wiring.py"]]:::script
     wimg("img/wiring-*.gen.svg<br/>a drawing per module"):::gen
@@ -81,6 +82,7 @@ flowchart LR
   roomspy --> rooms
   datapy --> sheetspy
   roomspy -- wall drawing --> sheetspy --> printpdf
+  sheetspy -- only what changed --> printagain
   wiring --> wiringpy --> wimg
   wimg -. shown in .-> wiring
   wiringpy -- module drawing --> sheetspy
@@ -125,6 +127,7 @@ flowchart LR
   click roomspy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/rooms.py" _blank
   click sheetspy href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/scripts/sheets.py" _blank
   click printpdf href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/print.gen.pdf" _blank
+  click printagain href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/print-again.gen.pdf" _blank
   click rooms href "https://github.com/ZSvedic/Hrneticka-flat/tree/main/05-works/rooms" _blank
   click wk href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/README.md" _blank
   click sh href "https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home.md" _blank
@@ -151,7 +154,7 @@ flowchart LR
 |---|---|
 | `01-building`, `02-as-built`, `03-design` | All hand-made |
 | `04-model` | `Hrneticka.sh3d` by hand; `Home.gen.xml` and `Hrneticka-plan.gen.png` generated |
-| `05-works` | Generated: `rooms/` (pages and drawings), `img/` (wiring drawings), `print.gen.pdf`. The rest by hand |
+| `05-works` | Generated: `rooms/` (pages and drawings), `img/` (wiring drawings), `print.gen.pdf`, `print-again.gen.pdf`. The rest by hand |
 | `06-shopping` | `products.md` by hand; `shopping-list.gen.md` generated |
 | `07-blender` | All hand-made (scripts, `groups.json`, `cams.txt`) |
 | `08-renders` | All generated (except README and journal) |
