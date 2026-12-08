@@ -10,7 +10,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **LED strips** (Claude's proposal, 2026-12-02): Shelly Plus RGBW PM (30.90 €), not Gledopto Zigbee (12.99 €). Why: Zel wants Matter and Wi-Fi first.
 - **Profiles for the LED strips** (Zel, 2026-12-06): the small angled One Light 7908A/AL wherever a strip is hidden (TV shelf, Corridor niche, Hall niche, wardrobe tops); the flat 7902/AL only under the kitchen cabinets. Why: a flat profile under a shelf edge is a bump that shines into the eyes. The angled one sits at the edge with its closed side to the room. Colour: plain aluminium (Zel, 2026-12-06); One Light makes the angled one in no other colour, the flat ones also in white and black.
 - **Plates** (Zel, 2026-12-03): only the two double-socket plates are bought. Why: the builder fits the others after the second painting.
-- **Switch fronts: VIMAR Neve Up push-buttons** (Zel, 2026-12-07), from a VIMAR dealer. Why: [05-works journal](../05-works/journal.md). One Shelly Wall Switch 2 and one Wall Switch 4 are bought only to try them.
+- **Switch fronts: VIMAR Neve Up push-buttons** (Zel, 2026-12-07), from a VIMAR dealer. Why: [05-works journal](../05-works/journal.md). One Shelly Wall Switch 2 and one Wall Switch 4 are bought only to try them. Neve Up stays (Zel, 2026-12-08): the 09062, 09008 and 09041 come from Art Rasvjeta; the 09066 is not in its web shop.
 
 ## Looked at and not chosen
 - **One Light 7909TR/AL** (on the list until 2026-12-06, 26.20 €): a profile that is plastered into a wall or ceiling, 48 mm wide with its holed strip. Our strips sit on furniture. Claude's mistake; nothing was ordered.
@@ -18,6 +18,8 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Astro Renoir 520/680**: dims, right brightness, but about 3,290 € for 5 lights (Nedgis, MOHD). **Betec Angulus 100 cm** (Wunschlicht): 761 €.
 - **[Freelight Matisse 45](https://www.lumories.hr/p/led-zidna-svjetiljka-matisse-sirina-45-cm-crna-3563259.html)** (156.51 €): CRI not given, own dimmer on the lamp, 34 and 45 cm only.
 - **Home-made** (Zel, 2026-11-30): IKEA SKYDRAG on MOSSLANDA ledges (IKEA sells no bracket for it), One Light bar or strip. IKEA BRYNET is not sold in Croatia.
+- **VIMAR Linea** (Zel's brother, 2026-12-08): about 250–300 € more for the 19 boxes with buttons. At Art Rasvjeta: 30061.B (one key with arrows) 23.00 €, 30062.B (two keys with arrows) 17.70 €, 30008.B 9.10 €, blank cover 1.60 €, frame and white plate about 6 € a box; the 30066.B is not in its web shop. Why not: [05-works journal](../05-works/journal.md).
+- **Home Assistant Green elsewhere** (2026-12-08): sold out at reichelt, the Shelly store, BerryBase, Kubii, HAshop.nl, smartdomo, Alza.at; mediarath and Dinamotech: January; the eWeLink store showed it in stock at 217.50 €.
 - **Humidity sensors for the fans** (Zel, 2026-12-02): the presence sensors do it.
 
 More picture lights, seen 2026-11-29:
@@ -99,7 +101,14 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - A 4-pack of the 2PM Gen4 (115.90 €) is dearer than 4 single ones with the code.
 - **Next:** check the parcel against the list when it arrives.
 
-### 2026-12-08: hub, router, corner holders
-- **Home Assistant Green is sold out** at reichelt HR, at the Shelly EU store (199.90 €) and at Alza.at (204.90 €, "on request"). The ZBT-2 stick is sold out at reichelt too. Where it can be ordered: Domadoo 179 €, back in stock on 2026-12-18; smarterhomeshop.eu 208.80 €, "available to order"; raspberrypi.dk 240.69 €, shown in stock. **Zel picked Domadoo** (2026-12-08): the lowest price, and the hub is not needed before the modules are in the walls. Its delivery page lists Croatia at 18.90–20.90 €; the cart shows "free" until the address is typed. In the cart, not ordered.
-- **Router:** the UniFi Express 7, EU version, single unit, costs 246.25 € in Ubiquiti's EU store (179 € + 18 € memory surcharge + VAT). In the cart, not ordered.
-- **Corner holders:** 2 white ones at Shellyparts.de, 3.98 € each. In the cart, not ordered.
+### 2026-12-08: hub, Zigbee stick, corner holders, router
+- **Ordered at Domadoo** (Zel): the Home Assistant Green (179.00 €) and the ZBT-2 stick (45.00 €); 242.90 € with delivery to a parcel locker. Both wait for the shop's stock, expected on 2026-12-18. Why Domadoo: the lowest price, and the hub is not needed before the modules are in the walls.
+- **Ordered at Shellyparts.de** (Zel): 2 white corner holders, 17.26 € with shipping.
+- **Router, not ordered:** the UniFi Express 7, EU version, single unit, costs 246.25 € in Ubiquiti's EU store (179 € + 18 € memory surcharge + VAT). The model is still [open decision 33](../OPEN-DECISIONS.md#d33).
+- **Next:** check each parcel against the list.
+
+### 2026-12-08: energy meter, VIMAR prices
+- **Shelly Pro 3EM v2** added (Zel's brother): 157.90 €, in stock. Not ordered: [open decision 38](../OPEN-DECISIONS.md#d38). The 10 % code is used up.
+- **Real VIMAR prices** from Art Rasvjeta: 09062 12.00 € (was 14 est.), 09008 2.50 € (was 6 est.), 09041 0.70 € (was 2 est.). Its web shop gives 3–5 working days for each.
+- **"Ordered" notes** in [`products.md`](products.md): the date and the number of pieces bought.
+- **Next:** a shop and a price for the 14 × 09066.

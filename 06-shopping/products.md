@@ -2,9 +2,10 @@
 
 One row per product: the single home for its link, shop and price. The names here are the names used in `05-works/lights.md` and `05-works/boxes.md`. `scripts/shopping.py` counts them and writes [shopping-list.gen.md](shopping-list.gen.md); the room pages link their parts to the product pages.
 
-- **Price €:** as seen on the shop's page (Shelly EU store: 2026-12-03; IKEA: 2026-11-30). `est.` = an estimate, not seen on a shop page.
+- **Price €:** as seen on the shop's page (Shelly EU store: 2026-12-03; IKEA: 2026-11-30; VIMAR at Art Rasvjeta: 2026-12-08). `est.` = an estimate, not seen on a shop page.
 - **Buy:** only when the amount to buy is not the count of the rows, e.g. LED strips are bought by the roll.
-- **VIMAR parts:** range Neve Up, white, as in the walls today. Part numbers read on vimar.com (2026-12-07); the prices are estimates: ask the dealer.
+- **VIMAR parts:** range Neve Up, white, as in the walls today. Part numbers read on vimar.com (2026-12-07). Art Rasvjeta sells the 09062, 09008 and 09041; the other prices are estimates: ask the dealer.
+- **"Ordered" in a note** = bought on that date, with the number of pieces. Buy only the difference to the list.
 - Prefer Croatian shops, then EU shops that deliver to Croatia. Zel orders; the agent never buys.
 
 | Product | Link | Shop | Price € | Buy | Note |
@@ -21,40 +22,41 @@ One row per product: the single home for its link, shop and price. The names her
 | IKEA SOLHETTA GU10 | https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/ | IKEA Zagreb | 2.49 | – | 345 lm, 2.5 W, 2700 K, dimmable, not smart |
 | IKEA SOLHETTA E27 1055 lm | https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-e27-1055-lm-prigusivo-kuglasto-opalno-bijela-30591464/ | IKEA Zagreb | 4.99 | – | 1,055 lm, 2700 K, dimmable, not smart, opal globe 95 mm (2026-12-07). Behind a Shelly Dimmer Gen3 |
 | IKEA KAJPLATS E27 | https://www.ikea.com/hr/hr/p/kajplats-led-zarulja-e27-1055-lm-pametno-bijeli-spektar-kugla-opalno-bijela-20608592/ | IKEA Zagreb | 8.99 | – | smart bulb, 1,055 lm, opal |
-| Shelly Wall Switch 2, white | https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white | Shelly EU store | 8.90 | – | **For testing only** (Zel, 2026-12-07): no box uses it. 2 buttons side by side, 70×70 mm, frame not included |
-| Shelly Wall Switch 4, white | https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white | Shelly EU store | 8.90 | – | **For testing only** (Zel, 2026-12-07): no box uses it. 4 buttons in a 2 × 2 grid, 70×70 mm, frame not included |
-| Shelly i4 Gen4 | https://www.shelly.com/products/shelly-i4-gen4 | Shelly EU store | 16.90 | – | reads 4 buttons, no relay; 37×42×15 mm; needs a neutral |
-| Shelly 2PM Gen4 | https://www.shelly.com/products/shelly-2pm-gen4 | Shelly EU store | 29.90 | – | 2 channels; one per shutter motor, or 2 plain lamps; 37×42×16 mm; needs a neutral |
-| Shelly Dimmer Gen3 | https://www.shelly.com/products/shelly-dimmer-gen3 | Shelly EU store | 29.90 | – | dimmer for plain bulbs, 2 inputs; the Gen4 is sold out |
-| Shelly 1PM Mini Gen4 | https://www.shelly.com/products/shelly-1pm-mini-gen4 | Shelly EU store | 21.90 | – | 1 channel, 29×34×16 mm; needs a neutral |
-| Shelly Plus RGBW PM | https://www.shelly.com/products/shelly-plus-rgbw-pm | Shelly EU store | 30.90 | – | Wi-Fi dimmer for 24 V, 42×37×12 mm |
+| Shelly Wall Switch 2, white | https://www.shelly.com/products/shelly-wall-switch-with-2-buttons-white | Shelly EU store | 8.90 | – | Ordered 2026-12-08 (1). **For testing only** (Zel, 2026-12-07): no box uses it. 2 buttons side by side, 70×70 mm, frame not included |
+| Shelly Wall Switch 4, white | https://www.shelly.com/products/shelly-wall-switch-with-4-buttons-white | Shelly EU store | 8.90 | – | Ordered 2026-12-08 (1). **For testing only** (Zel, 2026-12-07): no box uses it. 4 buttons in a 2 × 2 grid, 70×70 mm, frame not included |
+| Shelly i4 Gen4 | https://www.shelly.com/products/shelly-i4-gen4 | Shelly EU store | 16.90 | – | Ordered 2026-12-08 (6). reads 4 buttons, no relay; 37×42×15 mm; needs a neutral |
+| Shelly 2PM Gen4 | https://www.shelly.com/products/shelly-2pm-gen4 | Shelly EU store | 29.90 | – | Ordered 2026-12-08 (12). 2 channels; one per shutter motor, or 2 plain lamps; 37×42×16 mm; needs a neutral |
+| Shelly Dimmer Gen3 | https://www.shelly.com/products/shelly-dimmer-gen3 | Shelly EU store | 29.90 | – | Ordered 2026-12-08 (15). dimmer for plain bulbs, 2 inputs; the Gen4 is sold out |
+| Shelly 1PM Mini Gen4 | https://www.shelly.com/products/shelly-1pm-mini-gen4 | Shelly EU store | 21.90 | – | Ordered 2026-12-08 (7). 1 channel, 29×34×16 mm; needs a neutral |
+| Shelly Plus RGBW PM | https://www.shelly.com/products/shelly-plus-rgbw-pm | Shelly EU store | 30.90 | – | Ordered 2026-12-08 (9). Wi-Fi dimmer for 24 V, 42×37×12 mm |
 | Mean Well LPV-60-24 | https://www.reichelt.com/hr/en/shop/product/switching_power_supply_for_led_60_w_24_v_0_25_a-100627 | reichelt HR | 12.92 | – | 24 V power supply, 60 W |
 | Mean Well LPV-20-24 | https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-20 | reichelt HR | 12 est. | – | 24 V power supply, 20 W, 118×35×26 mm |
 | Flush box with a blank white cover | – | electrician | 10 est. | – | about 16×10×7 cm; holds a power supply and a dimmer |
-| Shelly Wall Display X2i | https://www.shelly.com/blogs/documentation/Shelly-Wall-Display-X2i | Shelly EU store | 226.90 | – | touch display, 178 × 87 × 36 mm |
+| Shelly Wall Display X2i | https://www.shelly.com/blogs/documentation/Shelly-Wall-Display-X2i | Shelly EU store | 226.90 | – | Ordered 2026-12-08 (1). touch display, 178 × 87 × 36 mm |
 | Flush wall box for the display | – | electrician | 5 est. | – | for drywall |
-| Shelly Presence Gen4 | https://www.shelly.com/products/shelly-presence-gen4-white | Shelly EU store | 69.90 | – | presence sensor, 64×41×26 mm, USB-C |
+| Shelly Presence Gen4 | https://www.shelly.com/products/shelly-presence-gen4-white | Shelly EU store | 69.90 | – | Ordered 2026-12-08 (8). presence sensor, 64×41×26 mm, USB-C |
 | VIMAR 09292.C USB-C outlet | https://www.vimar.com/en/int/catalog/product/index/code/09292.C | VIMAR dealer | 16.16 | – | 5 V 1.5 A, 1 module, white |
 | VIMAR box set for the USB-C outlet | – | VIMAR dealer | 9 est. | – | round Ø60 flush box, 2M frame 09603.1, blank module 09041, plate 09662.01 (the plate only if the builder has none) |
 | USB-C cable 0.3 m | – | local shop | 5 est. | – | USB-C to USB-C, white: from the outlet to the sensor |
-| Corner adapter for the Shelly Presence | https://shellyparts.de/en/products/eckadapter-fur-shelly-presence-sensor | Shellyparts.de | 14 est. | – | 45° wedge; 3.98 € + about 10 € shipping |
-| VIMAR 09066 two push-buttons | https://www.vimar.com/en/int/catalog/product/index/code/09066 | VIMAR dealer | 12 est. | – | Neve Up, 1 module, white. Two push-buttons, one above the other, no symbols: every ▲ ▼ pair. The box must be 35 mm deep |
-| VIMAR 09062 shutter push-buttons | https://www.vimar.com/en/int/catalog/product/index/code/09062 | VIMAR dealer | 14 est. | – | Neve Up, 1 module, white. Two push-buttons with arrows; only one can be pressed at a time. One per shutter |
-| VIMAR 09008 push-button | https://www.vimar.com/en/int/catalog/product/index/code/09008 | VIMAR dealer | 6 est. | – | Neve Up, 1 module, white. One push-button: "all off", a fan |
-| VIMAR 09041 blank cover | https://www.vimar.com/en/int/catalog/product/index/code/09041 | VIMAR dealer | 2 est. | – | Neve Up, 1 module, white. Closes a free module of a box |
+| Corner adapter for the Shelly Presence | https://shellyparts.de/en/products/eckadapter-fur-shelly-presence-sensor | Shellyparts.de | 8.63 | – | 45° wedge, white. Ordered 2026-12-08 (2): 4.18 € each + 8.90 € shipping for both |
+| VIMAR 09066 two push-buttons | https://www.vimar.com/en/int/catalog/product/index/code/09066 | VIMAR dealer | 12 est. | – | Neve Up, 1 module, white. Two push-buttons, one above the other, no symbols: every ▲ ▼ pair. The box must be 35 mm deep. Not in Art Rasvjeta's web shop (2026-12-08): ask them to order it |
+| VIMAR 09062 shutter push-buttons | https://art-rasvjeta.hr/09062-neve-up-tipkalo-dvosmjerno-nono-10a/39813/product/ | Art Rasvjeta | 12.00 | – | Neve Up, 1 module, white. Two push-buttons with arrows that spring back; only one can be pressed at a time. One per shutter. Not the 09060: it looks the same and stays pressed |
+| VIMAR 09008 push-button | https://art-rasvjeta.hr/09008-neve-up-taster-10a/39824/product/ | Art Rasvjeta | 2.50 | – | Neve Up, 1 module, white. One push-button: "all off", a fan |
+| VIMAR 09041 blank cover | https://art-rasvjeta.hr/09041-neve-up-slijepi-poklopac/39818/product/ | Art Rasvjeta | 0.70 | – | Neve Up, 1 module, white. Closes a free module of a box |
 | VIMAR 09203 narrow socket | https://www.vimar.com/en/int/catalog/product/index/code/09203 | VIMAR dealer | 6 est. | – | 1 module, white; takes a Euro plug, not a round one |
 | VIMAR double socket set, 4 modules | – | VIMAR dealer | 20 est. | – | 2 universal sockets, 4-module box, carrier, plate |
-| Home Assistant Green | https://www.domadoo.fr/en/home-assistant-compatible-products/7046-nabu-casa-home-assistant-green-smart-home-hub-0860011789703.html | Domadoo | 179.00 | – | the hub; back in stock on 2026-12-18, can be ordered before (Zel, 2026-12-08). Delivery to Croatia: 18.90–20.90 € on the shop's delivery page |
+| Home Assistant Green | https://www.domadoo.fr/en/home-assistant-compatible-products/7046-nabu-casa-home-assistant-green-smart-home-hub-0860011789703.html | Domadoo | 179.00 | – | the hub. Ordered 2026-12-08 (1); the shop expects stock on 2026-12-18 |
 | Ubiquiti UniFi Express | https://megabajt.hr/proizvod/ubiquiti-networks-unifi-express/ | Megabajt | 149.24 | – | Wi-Fi router (Wi-Fi 6). Sold out in Ubiquiti's own EU store on 2026-12-06; the newer [Express 7](https://eu.store.ui.com/eu/en/products/ux7) costs 246.25 € with the memory surcharge (2026-12-08). Check before buying: stock, and that it serves all the Shelly devices ([open decision 33](../OPEN-DECISIONS.md#d33)) |
 | CAT6 cable, RJ45 socket and box | – | local shop | 25 est. | – | for the hub |
-| Home Assistant Connect ZBT-2 | https://www.reichelt.com/hr/en/shop/product/home_assistant_connect_zbt-2-441685 | reichelt HR | 47.27 | – | Zigbee stick with a 1 m USB cable; backup only; sold out here on 2026-12-08 |
+| Home Assistant Connect ZBT-2 | https://www.domadoo.fr/en/8542-nabu-casa-home-assistant-connect-zbt-2-adaptateur-usb-zigbee-ou-matter-thread-0860011789741.html | Domadoo | 45.00 | – | Zigbee stick with a 1 m USB cable; backup only. Ordered 2026-12-08 (1) with the hub; delivery for both: 18.90 € |
 | Blue wire 1.5 mm², 30 m | – | local shop | 15 est. | – | for the neutral in the switch boxes |
 | One Light angled profile 7908A/AL | https://art-rasvjeta.hr/alu-profil-za-led-traku-2mopal-difuzor-kutni/4899/product/ | Art Rasvjeta | 10.20 | – | 2 m, 16 × 16 mm, opal cover, with end caps and 6 clips. For strips up to 10 mm wide and 10 W/m. Sits at the front edge, closed side to the room: the light goes back to the wall |
 | One Light flat profile 7902/AL | https://art-rasvjeta.hr/alu-profil-nadgradni-17x9x2000mm-aluminij/4862/product/ | Art Rasvjeta | 9.80 | – | 2 m, 17 × 9 mm, opal cover, with end caps and 6 clips. For strips up to 10 W/m |
 | 24 V cable and wall channel | – | local shop | 25 est. | – | about 15 m of 2 × 1.5 mm², and a thin channel for the two-bar picture lights |
 | Philips Hue outdoor sensor | https://art-rasvjeta.hr/outdoor-philips-hue-vanjski-senzor-pokreta/5771/product/ | Art Rasvjeta | 65.00 | – | light and motion sensor: the scenes follow the daylight |
 | IKEA MÖRKRÄDD night light, pack of 2 | https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/ | IKEA Zagreb | 4.99 | – | plug-in, own light sensor; not smart |
-| Shelly Flood Gen4 | https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4 | Shelly EU store | 34.90 | – | water leak sensor |
+| Shelly Flood Gen4 | https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4 | Shelly EU store | 34.90 | – | Ordered 2026-12-08 (1). water leak sensor |
+| Shelly Pro 3EM v2 | https://www.shelly.com/products/shelly-pro-3em-v2 | Shelly EU store | 157.90 | – | energy meter for the fuse board, on the rail, with three 120 A clamps (Zel's brother, 2026-12-08). Not ordered: [open decision 38](../OPEN-DECISIONS.md#d38) |
 
 ## Not tied to one box or light
 Counted here by hand; everything else is counted from the rows of `lights.md` and `boxes.md`.
@@ -70,6 +72,7 @@ Counted here by hand; everything else is counted from the rows of `lights.md` an
 | Philips Hue outdoor sensor | 1 | Terrace or Balcony |
 | IKEA MÖRKRÄDD night light, pack of 2 | 1 | living-socket-1, hall-socket-1 |
 | Shelly Flood Gen4 | 1 | Technical room |
+| Shelly Pro 3EM v2 | 1 | the fuse board: how much power the flat uses (Zel's brother, 2026-12-08) |
 | Shelly 1PM Mini Gen4 | 1 | the light inside the Master bedroom wardrobe (door switch; fed from masbed-socket-4) |
 | Shelly Wall Switch 2, white | 1 | for testing (Zel, 2026-12-07) |
 | Shelly Wall Switch 4, white | 1 | for testing (Zel, 2026-12-07) |
