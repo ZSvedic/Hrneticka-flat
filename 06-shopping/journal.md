@@ -90,3 +90,16 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-07: the dining pendant
 - +1 Shelly Dimmer Gen3 for the dining pendant. The pendant itself is not chosen, so not priced.
+
+### 2026-12-08: the Shelly order is placed
+- Zel ordered every row of the Shelly EU store: 61 pieces, as counted in [`shopping-list.gen.md`](shopping-list.gen.md#shelly-eu-store).
+- Paid: 2,037.14 € = goods 1,971.15 € + Express Courier 65.99 € (1 to 3 working days). The standard delivery was 8.96 €.
+- A 10 % code from the shop's "you left your cart" e-mail took off 207.75 €. The Shelly i4 Gen4 got no discount: the shop excludes it.
+- The Wall Display X2i is black, as in Zel's first cart.
+- A 4-pack of the 2PM Gen4 (115.90 €) is dearer than 4 single ones with the code.
+- **Next:** check the parcel against the list when it arrives.
+
+### 2026-12-08: hub, router, corner holders
+- **Home Assistant Green is sold out** at reichelt HR, at the Shelly EU store (199.90 €) and at Alza.at (204.90 €, "on request"). The ZBT-2 stick is sold out at reichelt too. Where it can be ordered: Domadoo 179 €, back in stock on 2026-12-18; smarterhomeshop.eu 208.80 €, "available to order"; raspberrypi.dk 240.69 €, shown in stock. Not ordered: Zel picks the shop.
+- **Router:** the UniFi Express 7, EU version, single unit, costs 246.25 € in Ubiquiti's EU store (179 € + 18 € memory surcharge + VAT). In the cart, not ordered.
+- **Corner holders:** 2 white ones at Shellyparts.de, 3.98 € each. In the cart, not ordered.
