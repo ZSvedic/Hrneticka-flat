@@ -100,6 +100,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **Next:** check the parcel against the list when it arrives.
 
 ### 2026-12-08: hub, router, corner holders
-- **Home Assistant Green is sold out** at reichelt HR, at the Shelly EU store (199.90 €) and at Alza.at (204.90 €, "on request"). The ZBT-2 stick is sold out at reichelt too. Where it can be ordered: Domadoo 179 €, back in stock on 2026-12-18; smarterhomeshop.eu 208.80 €, "available to order"; raspberrypi.dk 240.69 €, shown in stock. Not ordered: Zel picks the shop.
+- **Home Assistant Green is sold out** at reichelt HR, at the Shelly EU store (199.90 €) and at Alza.at (204.90 €, "on request"). The ZBT-2 stick is sold out at reichelt too. Where it can be ordered: Domadoo 179 €, back in stock on 2026-12-18; smarterhomeshop.eu 208.80 €, "available to order"; raspberrypi.dk 240.69 €, shown in stock. **Zel picked Domadoo** (2026-12-08): the lowest price, and the hub is not needed before the modules are in the walls. Its delivery page lists Croatia at 18.90–20.90 €; the cart shows "free" until the address is typed. In the cart, not ordered.
 - **Router:** the UniFi Express 7, EU version, single unit, costs 246.25 € in Ubiquiti's EU store (179 € + 18 € memory surcharge + VAT). In the cart, not ordered.
 - **Corner holders:** 2 white ones at Shellyparts.de, 3.98 € each. In the cart, not ordered.
