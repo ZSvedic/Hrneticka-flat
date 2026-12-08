@@ -45,6 +45,7 @@ What a wall is made of decides the work: a cable goes through the hollow of a dr
 - **Modules counted** (Zel on site, 2026-12-07, IMG_2593–IMG_2614): oval boxes living-switch-1 (4), living-switch-2 (4: a rocker and two shutter switches), masbed-switch-1 (3); square boxes with 2 modules hall-switch-1, hall-switch-2, hall-switch-3, living-switch-3, tech-switch-1, tech-socket-1. The other switch boxes are not counted yet.
 - **Second rockers:** tech-switch-1 has two, the lights and (right) the fan; an existing wire runs straight up from the box (IMG_2614). living-switch-3 has a shutter switch and a VIMAR blank cover (IMG_2610).
 - **Technical room ceiling** about 260 (Zel, 2026-12-07); the model has 280 everywhere.
+- **Heat pump** (Zel, 2026-12-08, from the [shop page](https://www.ri-klima.hr/dizalice-topline/daikin-dizalice-topline/daikin-altherma-3-ptv-8-kw-dizalica-topline)): Daikin Altherma 3 with a built-in hot-water tank, 8 kW. It heats the rooms and the water; it does not cool. One phase, 230 V. Outdoor unit ERGA08EVH7. Indoor unit, in the Technical room: 59.5 wide, 62.5 deep, 185 high, 101 kg. The shop page calls the indoor unit EHVH04S18E6V, a 4 kW code for an 8 kW set: read the nameplate. The model draws it 60 × 65 × 180.
 - **Bed sides (IMG_2467, IMG_2468):** masbed-socket-1 (north) is a 3-module box with one rocker and one Schuko socket; masbed-socket-2 (south) is a smaller box with one Schuko socket only (Zel, 2026-12-02; about 2 modules).
 
 ## Zel's lamps and preferences

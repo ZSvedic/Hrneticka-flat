@@ -47,3 +47,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **Was wrong, hall-switch-3:** drawn 45 west of the Guest bathroom door; it is 18 (IMG_2595).
 - **Not measured:** the round cover near the Living room NW corner (the measurements in IMG_2608 were not saved); the shift of the Guest bathroom mirror outlet is read from IMG_2604.
 - **Shutters:** 10, counted by Zel from memory; the same as the model. So 10 Shelly 2PM for shutters.
+
+### 2026-12-08: the heat pump model
+- Zel gave the shop page of his heat pump: Daikin Altherma 3 with a hot-water tank, 8 kW. The facts are in the [README](README.md).
+- **Not checked:** the indoor unit's code (the page gives a 4 kW one), and whether it has Daikin's Wi-Fi part (the shop sells it as an extra).
+- Next: read both nameplates ([site visit list](../OPEN-DECISIONS.md)).
