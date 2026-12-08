@@ -15,7 +15,8 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 
 **Switches**
 - **Every switch is VIMAR Neve Up push-buttons, with the Shelly module behind** (Zel, 2026-12-07). Why: a Shelly front is one 70 × 70 mm square: it cannot share a box with a socket, and two side by side need two frames. VIMAR is modular, narrow pieces under one plate, and matches the sockets. Modules, functions, positions and wiring did not change. White, as in the walls today.
-- **All 10 shutter switches are replaced by VIMAR 09062** (Zel, 2026-12-07, option B, about 140 €). The ones in the walls stay where they are pressed; the new ones spring back, and only one of the two can be pressed at a time.
+- **All 10 shutter switches are replaced by VIMAR 09062** (Zel, 2026-12-07, option B; 120 € at Art Rasvjeta). The ones in the walls stay where they are pressed; the new ones spring back, and only one of the two can be pressed at a time.
+- **Neve Up stays; no change to VIMAR Linea** (Zel, 2026-12-08). Zel's brother proposed Linea because the shutter switch they pressed in the flat stays down. That is the switch in the walls today, very likely the 09060. The 09062 on our list looks the same and springs back.
 - **A free module gets a blank cover** (Zel, 2026-12-07), not a second pair of buttons.
 - **living-switch-1 keeps its 4-module box** (Zel, 2026-12-07). Why: one pair uses one module, so the Shelly i4 lies behind the three free ones. A bigger box was planned only because the module did not fit behind a Shelly front.
 - **The Terrace pair of the Living room is at living-switch-2** (Zel, 2026-12-07): the box has 3 modules or more.
@@ -62,6 +63,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Shelly Wall Switch fronts** (chosen 2026-12-01, dropped 2026-12-07): one size, own frames, and the 2-button front has its buttons side by side, not one above the other. Zel buys one 2-button and one 4-button front to try.
 - **Keeping the shutter switches that are in the walls** (2026-12-07): no cost, and a Shelly 2PM takes stay-put switches. Zel chose new push-buttons.
 - **A second pair of buttons on a free module** (2026-12-07), for example Terrace lights at living-switch-1: Zel chose blank covers.
+- **VIMAR Linea** (Zel's brother, 2026-12-08): flat keys that stay level. Its frames and plates do not fit Neve Up: 19 boxes would need new ones, and the switches would no longer match the sockets. About 250–300 € more.
 - **VIMAR half-buttons 09755.2:** they belong to Vimar's wireless range.
 - **Explore Long reading light** (one bulb, shielded): Zel chose NYMÅNE up/down (2026-12-04).
 - **Removed, codes never reused** (Zel): masbed-floor-lamp-1, masbed-socket-5, living-floor-lamp-1, living-table-lamp-1, kid-button-1, guest-button-1, corridor-hub-1.
@@ -94,6 +96,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - Home Assistant Green has no Zigbee or Thread radio. IKEA's KAJPLATS bulbs are Matter over Thread, so they go through the DIRIGERA. The Connect ZBT-2 stick does Zigbee or Thread, one at a time.
 - VIMAR 09066 (data sheet): 22.3 mm wide, box at least 35 mm deep.
 - **VIMAR Neve Up parts** (vimar.com, in a browser, 2026-12-07): 09066 two independent push-buttons · 09062 two push-buttons with arrows, locked against each other · 09008 one push-button (09008.2: the same, 2 modules wide) · 09041 blank module. All white; ".CM" = matt black. Not read: the depth of 09062 and 09008. No prices there.
+- **Stay-put or spring-back** (vimar.com, 2026-12-08): Neve Up 09060 = "2-way switch with directional arrows and central OFF position": it stays pressed. 09062 = "two interlocked push buttons with directional arrows": it springs back. Linea: 30062.B is the same kind as the 09062; 30061.B is one key that springs back to the middle, 30066.B two independent push-buttons, 30008.B one push-button.
 - Xana manual: plain 24 V lamps are chained behind Paulmann's own dimmer box, so another 24 V dimmer should work.
 - vimar.com and shelly.com refuse automated page reads: use a browser.
 
@@ -166,3 +169,9 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - 58 points: the second mirror is gone; the two Technical room sockets are new boxes. tech-hub-1 is a network socket only (decision 23, A).
 - [`print-again.gen.pdf`](print-again.gen.pdf) holds the changed pages.
 - **Next:** choose the dimmable pendant; the round cover above living-led-strip-2, to be measured.
+
+### 2026-12-08: Linea looked at, energy meter
+- Zel's brother wrote that the Neve Up shutter switch is "mechanical" and that Linea is needed. Checked in Vimar's catalogue: the switch in the walls and the 09062 are two different parts. Zel keeps Neve Up.
+- A Shelly Pro 3EM for the fuse board is on the shopping list (Zel's brother). It has no code: it is not a wall box. What it measures and who wires it: [open decision 38](../OPEN-DECISIONS.md#d38).
+- The room pages got new shop links; in [`print.gen.pdf`](print.gen.pdf) only the date changed: nothing to print again.
+- **Next:** one 09062 with a Shelly 2PM in a real box ([open decision 16](../OPEN-DECISIONS.md#d16)); read the code on the back of a shutter switch when one is out.
