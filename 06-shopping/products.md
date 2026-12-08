@@ -46,7 +46,7 @@ One row per product: the single home for its link, shop and price. The names her
 | VIMAR 09203 narrow socket | https://www.vimar.com/en/int/catalog/product/index/code/09203 | VIMAR dealer | 6 est. | – | 1 module, white; takes a Euro plug, not a round one |
 | VIMAR double socket set, 4 modules | – | VIMAR dealer | 20 est. | – | 2 universal sockets, 4-module box, carrier, plate |
 | Home Assistant Green | https://www.domadoo.fr/en/home-assistant-compatible-products/7046-nabu-casa-home-assistant-green-smart-home-hub-0860011789703.html | Domadoo | 179.00 | – | the hub. Ordered 2026-12-08 (1); the shop expects stock on 2026-12-18 |
-| Ubiquiti UniFi Express | https://megabajt.hr/proizvod/ubiquiti-networks-unifi-express/ | Megabajt | 149.24 | – | Wi-Fi router (Wi-Fi 6). Sold out in Ubiquiti's own EU store on 2026-12-06; the newer [Express 7](https://eu.store.ui.com/eu/en/products/ux7) costs 246.25 € with the memory surcharge (2026-12-08). Check before buying: stock, and that it serves all the Shelly devices ([open decision 33](../OPEN-DECISIONS.md#d33)) |
+| Ubiquiti UniFi Express 7 | https://eu.store.ui.com/eu/en/products/ux7 | Ubiquiti EU store | 246.25 | – | Wi-Fi router (Wi-Fi 7), EU version, single unit. Ordered 2026-12-08 (1). 197.00 € before VAT: 179 € + 18 € memory surcharge. Does it serve all the Shelly devices: [open decision 33](../OPEN-DECISIONS.md#d33) |
 | CAT6 cable, RJ45 socket and box | – | local shop | 25 est. | – | for the hub |
 | Home Assistant Connect ZBT-2 | https://www.domadoo.fr/en/8542-nabu-casa-home-assistant-connect-zbt-2-adaptateur-usb-zigbee-ou-matter-thread-0860011789741.html | Domadoo | 45.00 | – | Zigbee stick with a 1 m USB cable; backup only. Ordered 2026-12-08 (1) with the hub; delivery for both: 18.90 € |
 | Blue wire 1.5 mm², 30 m | – | local shop | 15 est. | – | for the neutral in the switch boxes |
@@ -65,7 +65,7 @@ Counted here by hand; everything else is counted from the rows of `lights.md` an
 |---|---|---|
 | Home Assistant Connect ZBT-2 | 1 | Zigbee backup for the hub |
 | Blue wire 1.5 mm², 30 m | 1 | a neutral into every switch box |
-| Ubiquiti UniFi Express | 1 | Wi-Fi for the flat (Zel's brother, 2026-12-06) |
+| Ubiquiti UniFi Express 7 | 1 | Wi-Fi for the flat (a UniFi router: Zel's brother, 2026-12-06) |
 | One Light angled profile 7908A/AL | 7 | the hidden LED strips (9.9 m): TV shelf, Corridor niche, Hall niche, the two wardrobe tops. 6 are enough if every rest is used |
 | One Light flat profile 7902/AL | 2 | the kitchen strip (3.0 m) |
 | 24 V cable and wall channel | 1 | the picture lights |

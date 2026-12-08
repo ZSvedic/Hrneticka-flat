@@ -104,7 +104,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-08: hub, Zigbee stick, corner holders, router
 - **Ordered at Domadoo** (Zel): the Home Assistant Green (179.00 €) and the ZBT-2 stick (45.00 €); 242.90 € with delivery to a parcel locker. Both wait for the shop's stock, expected on 2026-12-18. Why Domadoo: the lowest price, and the hub is not needed before the modules are in the walls.
 - **Ordered at Shellyparts.de** (Zel): 2 white corner holders, 17.26 € with shipping.
-- **Router, not ordered:** the UniFi Express 7, EU version, single unit, costs 246.25 € in Ubiquiti's EU store (179 € + 18 € memory surcharge + VAT). The model is still [open decision 33](../OPEN-DECISIONS.md#d33).
+- **Ordered at Ubiquiti's EU store** (Zel): the UniFi Express 7, EU version, single unit: 197.00 € before VAT (179 € + 18 € memory surcharge), 246.25 € with VAT in the cart. Not the older Express (Wi-Fi 6, 149.24 € at Megabajt) his brother named: it was sold out at the maker, and Zel asked for the 7. Whether it serves all the Shelly devices: [open decision 33](../OPEN-DECISIONS.md#d33).
 - **Next:** check each parcel against the list.
 
 ### 2026-12-08: energy meter, VIMAR prices
