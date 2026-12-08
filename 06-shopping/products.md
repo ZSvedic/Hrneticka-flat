@@ -13,7 +13,7 @@ One row per product: the single home for its link, shop and price. The names her
 | IKEA NYMÅNE up/down, hardwired, anthracite | https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/ | IKEA Zagreb | 12.99 | – | 2 × GU10, 15 × Ø7 cm |
 | IKEA NYMÅNE up/down, hardwired, white | https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-bijela-60397861/ | IKEA Zagreb | 12.99 | – | 2 × GU10, 15 × Ø7 cm |
 | Philips Wyatt | https://art-rasvjeta.hr/wyatt-philips-led-reflektor-spot-2xgu10-crni/41232/product/ | Art Rasvjeta | 49.00 | – | black, 2 × GU10, bar 24 cm. Buy in person after checking the heads (open decision 16) |
-| Paulmann Xana 95575 | https://www.lumories.hr/p/paulmann-assistance-xana-led-svjetlo-za-slike-dodatak-10002116.html | Lumories | 46.73 | – | picture light, 35 cm, 24 V, 420 lm, 2700 K; delivery 9–13 days |
+| Paulmann Xana 95575 | https://www.lumories.hr/p/paulmann-assistance-xana-led-svjetlo-za-slike-dodatak-10002116.html | Lumories | 46.73 | – | picture light, 35 cm, 24 V, 420 lm, 2700 K; delivery 10–15 days. Ordered 2026-12-08 (1): the sample |
 | IKEA MITTLED LED spot | https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/ | IKEA Zagreb | 9.99 | – | 150 lm, 2700 K; wired to the 24 V dimmer, not IKEA's driver |
 | IKEA BARLAST ceiling light | https://www.ikea.com/hr/hr/p/barlast-led-stropna-zidna-lampa-bijela-00525908/ | IKEA Zagreb | 5.99 | – | IP44, 900 lm, 2700 K |
 | REA LED mirror 70×70 TOP | https://www.mall.hr/ogledala/rea-ogledalo-led-70x70cm-top-100169672243 | mall.hr | 109.00 | – | Guest bathroom. Check before buying (open decision 17) |

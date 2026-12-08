@@ -57,7 +57,7 @@
 
 | Product | Qty | € each | € | Used in | Open | Note |
 |---|---|---|---|---|---|---|
-| [Paulmann Xana 95575](https://www.lumories.hr/p/paulmann-assistance-xana-led-svjetlo-za-slike-dodatak-10002116.html) | 6 | 46.73 | 280 | [Living room](../05-works/rooms/living.gen.md#parts-for-this-room) 5 · [Hall](../05-works/rooms/hall.gen.md#parts-for-this-room) 1 | [3](../OPEN-DECISIONS.md#d3), [16](../OPEN-DECISIONS.md#d16) | picture light, 35 cm, 24 V, 420 lm, 2700 K; delivery 9–13 days |
+| [Paulmann Xana 95575](https://www.lumories.hr/p/paulmann-assistance-xana-led-svjetlo-za-slike-dodatak-10002116.html) | 6 | 46.73 | 280 | [Living room](../05-works/rooms/living.gen.md#parts-for-this-room) 5 · [Hall](../05-works/rooms/hall.gen.md#parts-for-this-room) 1 | [3](../OPEN-DECISIONS.md#d3), [16](../OPEN-DECISIONS.md#d16) | picture light, 35 cm, 24 V, 420 lm, 2700 K; delivery 10–15 days. Ordered 2026-12-08 (1): the sample |
 | **Total** | | | **280** | | | |
 
 ## mall.hr

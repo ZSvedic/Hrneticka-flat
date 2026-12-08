@@ -112,3 +112,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **Real VIMAR prices** from Art Rasvjeta: 09062 12.00 € (was 14 est.), 09008 2.50 € (was 6 est.), 09041 0.70 € (was 2 est.). Its web shop gives 3–5 working days for each.
 - **"Ordered" notes** in [`products.md`](products.md): the date and the number of pieces bought.
 - **Next:** a shop and a price for the 14 × 09066.
+
+### 2026-12-08: one Xana as a sample
+- **Ordered at Lumories** (Zel): 1 Paulmann Xana, 50.58 € with delivery, 10–15 days. It is the sample of [open decision 16](../OPEN-DECISIONS.md#d16); the other 5 wait for the test and for the paintings ([open decision 3](../OPEN-DECISIONS.md#d3)).
+- **Next:** the test also needs a 24 V power supply (Mean Well LPV, not ordered); the Shelly Plus RGBW PM is on its way.
