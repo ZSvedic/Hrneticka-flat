@@ -121,4 +121,9 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - [`vimar-neve-up-shelly.html`](https://zsvedic.github.io/Hrneticka-flat/06-shopping/vimar-neve-up-shelly.html): Neve Up push-buttons in carbon matt (`.CM`) that suit Shelly inputs (NO, spring back). Filtered from vimar.com's search "push carbon matt" (37 results), plus 09066.CM, which that search misses.
 - Not chosen: switches that stay put (09001, 09005, 09013, 09060 …), VIMAR dimmers (09135.1, 09153 …), the pull-cord 09052.
 - Zel chose carbon matt: every VIMAR row of [`products.md`](products.md) now links the `.CM` part; prices are the white ones, as estimates.
-- **Next:** prices of the `.CM` parts at Ellabo ([open decision 36](../OPEN-DECISIONS.md#d36)).
+- **Next:** the 09066.CM at Ellabo ([open decision 36](../OPEN-DECISIONS.md#d36)).
+
+### 2026-12-09: VIMAR carbon matt prices at Ellabo
+- Read on Ellabo's pages: 09062.CM 14.15 € (15 days), 09008.CM 3.44 €, 09041.CM 0.90 €, 09203.CM 3.70 € (these three in stock), 09292.C.25.CM 38.95 € (15 days). Ellabo's bot check blocks the Claude app's browser; the site opens in Zel's Chrome.
+- USB outlet: 09292.C.25.CM (USB-C, 25 W). The 09292.CM is USB-A, so it does not fit the USB-C cable to the sensor.
+- 09066.CM is not in Ellabo's web shop.
