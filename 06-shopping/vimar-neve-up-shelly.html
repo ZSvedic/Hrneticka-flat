@@ -15,7 +15,10 @@
   a.card img { height: 150px; max-width: 100%; object-fit: contain; }
   .code { font-weight: 700; font-size: 18px; text-decoration: underline; margin-top: 8px; }
   .name { font-size: 14px; margin-top: 4px; }
-  .why { font-size: 12px; color: #666; margin-top: 6px; }
+  .why { font-size: 13px; color: #444; margin-top: 8px; border-top: 1px solid #eee; padding-top: 8px; }
+  table { border-collapse: collapse; font-size: 14px; }
+  td, th { border: 1px solid #ddd; padding: 5px 10px; text-align: left; vertical-align: top; }
+  th { background: #f4f4f4; }
   footer { margin-top: 32px; font-size: 12px; color: #777; }
 </style>
 </head>
@@ -23,28 +26,51 @@
 <h1>Vimar Neve Up – carbon matt (.CM) devices for Shelly</h1>
 <p class="note">All NO (Normally Open) momentary push buttons → wire to Shelly SW input, input mode "button/momentary". Filtered from the 37 results of the Vimar search "push carbon matt", plus 09066.CM. Links open the official Vimar product sheet.</p>
 
+<h2>Reading VIMAR names</h2>
+<p class="note"><b>Rule:</b> "push" + "NO" + ".CM" → buy it. "switch" → skip it.</p>
+<table>
+<tr><th>Code</th><th>Means</th></tr>
+<tr><td><b>1P / 2P</b></td><td>Poles: how many wires it cuts (1 = live only, 2 = live + neutral)</td></tr>
+<tr><td><b>NO</b></td><td>Normally Open: off at rest, on only while pressed. Shelly needs this.</td></tr>
+<tr><td><b>NC</b></td><td>Normally Closed: on at rest, off while pressed (the opposite)</td></tr>
+<tr><td><b>NO+NO</b></td><td>Two NO buttons in one device</td></tr>
+<tr><td><b>10A / 16A</b></td><td>Maximum current</td></tr>
+<tr><td><b>X (in 16AX)</b></td><td>Rated for tricky loads: LEDs, fluorescents, motors</td></tr>
+<tr><td><b>1-way</b></td><td>Basic on/off switch; stays where you put it</td></tr>
+<tr><td><b>2-way</b></td><td>Switch for one light from two places ("izmjenični"); stays put</td></tr>
+<tr><td><b>Reversing</b></td><td>Middle switch for 3+ places ("križni")</td></tr>
+<tr><td><b>Interlocked</b></td><td>The two buttons can't be pressed together (shutters)</td></tr>
+<tr><td><b>Independent</b></td><td>Two separate buttons</td></tr>
+<tr><td><b>2M</b></td><td>2 modules wide (no suffix = 1 module)</td></tr>
+<tr><td><b>.CM / carb. / car.matt</b></td><td>Carbon matt colour</td></tr>
+<tr><td><b>.0.12 / .0.250</b></td><td>Mechanism only, with a 12 V or 230 V pilot light, no key</td></tr>
+<tr><td><b>mechan.</b></td><td>Mechanism (no key)</td></tr>
+<tr><td><b>2P+E</b></td><td>Socket: 2 pins + earth</td></tr>
+<tr><td><b>GFCI</b></td><td>US socket with earth-fault protection: not for Croatia</td></tr>
+</table>
+
 <h2>A. Push buttons (device + key in one)</h2>
 <p class="note">Main choice. Key is already attached.</p>
 <div class="grid">
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09008.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09008_cm-vimar-neve-up-pulsante-1p-no-10a-carbon-matt.98162.jpg" alt="09008.CM">
     <div class="code">09008.CM</div><div class="name">1P NO 10A push button carbon matt</div>
-    <div class="why">1 module. Lights, scenes.</div>
+    <div class="why">Use for one action: a light on/off, "all off", a fan.</div>
   </a>
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09008.2.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09008_2_cm-vimar-neve-up-pulsante-1p-no-10a-2m-carbon-matt.98161.jpg" alt="09008.2.CM">
     <div class="code">09008.2.CM</div><div class="name">1P NO 10A 2M push button carbon matt</div>
-    <div class="why">2 modules, wide key.</div>
+    <div class="why">Use instead of 09008.CM when you want one big key filling 2 modules.</div>
   </a>
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09066.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09066_cm-vimar-neve-up-due-pulsanti-indipend-1p-no-no-10a-carb-m.103814.jpg" alt="09066.CM">
     <div class="code">09066.CM</div><div class="name">Two independent 1P NO+NO 10A pushes carbon matt</div>
-    <div class="why">2 separate buttons in 1 module → 2 Shelly inputs. Not in the "push carbon matt" search.</div>
+    <div class="why">Use for two actions in one slot: ▲ ▼ for brighter/darker or a scene pair.</div>
   </a>
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09062.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09062_cm-vimar-neve-up-due-pulsanti-interbl-no_no-10a-carbon-m.98178.jpg" alt="09062.CM">
     <div class="code">09062.CM</div><div class="name">Two interlocked 1P NO+NO 10A pushes carbon matt</div>
-    <div class="why">Blinds up/down → Shelly 2PM cover mode. Spec lists glossy finish – verify.</div>
+    <div class="why">Use for a shutter: up/down, both can't be pressed at once.</div>
   </a>
 </div>
 
@@ -54,36 +80,42 @@
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09021.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09021_cm-vimar-neve-up-tasto-1m-non-illuminabile-carbon-matt.92732.jpg" alt="09021.CM">
     <div class="code">09021.CM</div><div class="name">Button 1M not lightable carbon matt</div>
+    <div class="why">Use only if you need a separate key on a 09008.0 mechanism; otherwise take 09008.CM.</div>
   </a>
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09021.N.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09021_n_cm-vimar-neve-up-tasto-1m-neutro-carbon-matt.92740.jpg" alt="09021.N.CM">
     <div class="code">09021.N.CM</div><div class="name">Button 1M neutral carbon matt (lightable)</div>
+    <div class="why">Like 09021.CM, but with a window for the mechanism's pilot light.</div>
   </a>
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09021.L.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09021_l_cm-vimar-neve-up-tasto-1m-simbolo-luce-carbon-matt.92738.jpg" alt="09021.L.CM">
     <div class="code">09021.L.CM</div><div class="name">Button 1M light symbol carbon matt</div>
+    <div class="why">Use when the button must show a light-bulb symbol.</div>
   </a>
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09021.S.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09021_s_cm-vimar-neve-up-tasto-1m-simbolo-accensione-carbon-matt.92744.jpg" alt="09021.S.CM">
     <div class="code">09021.S.CM</div><div class="name">Button 1M switch ON symbol carbon matt</div>
+    <div class="why">Use when the button must show an on/off symbol.</div>
   </a>
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09021.F.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09021_f_cm-vimar-neve-up-tasto-1m-simbolo-ventola-carbon-matt.92734.jpg" alt="09021.F.CM">
     <div class="code">09021.F.CM</div><div class="name">Button 1M fan symbol carbon matt</div>
-    <div class="why">Bathroom fan.</div>
+    <div class="why">Use for a bathroom fan button with a fan symbol.</div>
   </a>
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09021.C.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09021_c_cm-vimar-neve-up-tasto-1m-simbolo-campanello-carbon-matt.92731.jpg" alt="09021.C.CM">
     <div class="code">09021.C.CM</div><div class="name">Button 1M bell symbol carbon matt</div>
-    <div class="why">Doorbell.</div>
+    <div class="why">Use for a doorbell button with a bell symbol.</div>
   </a>
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09022.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09022_cm-vimar-neve-up-tasto-2m-non-illuminabile-carbon-matt.92746.jpg" alt="09022.CM">
     <div class="code">09022.CM</div><div class="name">Button 2M not lightable carbon matt</div>
+    <div class="why">Use for one wide 2-module key on a 09008.0 mechanism.</div>
   </a>
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09022.N.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09022_n_cm-vimar-neve-up-tasto-2m-neutro-carbon-matt.92748.jpg" alt="09022.N.CM">
     <div class="code">09022.N.CM</div><div class="name">Button 2M neutral carbon matt (lightable)</div>
+    <div class="why">Like 09022.CM, with a window for the pilot light.</div>
   </a>
 </div>
 
@@ -92,14 +124,17 @@
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09040.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09040_cm-vimar-neve-up-copriforo-1_2m-carbon-matt.110798.jpg" alt="09040.CM">
     <div class="code">09040.CM</div><div class="name">1/2M blank module carbon matt</div>
+    <div class="why">Use to close a half-module gap.</div>
   </a>
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09041.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09041_cm-vimar-neve-up-copriforo-carbon-matt.98169.jpg" alt="09041.CM">
     <div class="code">09041.CM</div><div class="name">1M blank module carbon matt</div>
+    <div class="why">Use to close one free module.</div>
   </a>
   <a class="card" href="https://www.vimar.com/en/int/catalog/product/index/code/09042.CM" target="_blank" rel="noopener">
     <img src="https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/09042_cm-vimar-neve-up-copriforo-2m-carbon-matt.110800.jpg" alt="09042.CM">
     <div class="code">09042.CM</div><div class="name">2M blank module carbon matt</div>
+    <div class="why">Use to close two free modules with one cover.</div>
   </a>
 </div>
 
