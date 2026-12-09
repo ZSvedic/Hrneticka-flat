@@ -116,3 +116,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-08: one Xana as a sample
 - **Ordered at Lumories** (Zel): 1 Paulmann Xana, 50.58 € with delivery, 10–15 days. It is the sample of [open decision 16](../OPEN-DECISIONS.md#d16); the other 5 wait for the test and for the paintings ([open decision 3](../OPEN-DECISIONS.md#d3)).
 - **Next:** the test also needs a 24 V power supply (Mean Well LPV, not ordered); the Shelly Plus RGBW PM is on its way.
+
+### 2026-12-09: VIMAR carbon matt shortlist
+- [`vimar-neve-up-shelly.html`](https://zsvedic.github.io/Hrneticka-flat/06-shopping/vimar-neve-up-shelly.html): Neve Up push-buttons in carbon matt (`.CM`) that suit Shelly inputs (NO, spring back). Filtered from vimar.com's search "push carbon matt" (37 results), plus 09066.CM, which that search misses.
+- Not chosen: switches that stay put (09001, 09005, 09013, 09060 …), VIMAR dimmers (09135.1, 09153 …), the pull-cord 09052.
+- **Next:** [`products.md`](products.md) still says white: Zel to confirm carbon matt.

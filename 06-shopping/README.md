@@ -5,6 +5,7 @@
 | File | What |
 |---|---|
 | [`shopping-list.gen.md`](shopping-list.gen.md) | **The shopping list:** one table per shop, quantity, price, the rooms that use each product. Generated: never edit |
+| [`vimar-neve-up-shelly.html`](https://zsvedic.github.io/Hrneticka-flat/06-shopping/vimar-neve-up-shelly.html) | VIMAR Neve Up carbon matt push-buttons that work with Shelly, with pictures and links to vimar.com |
 | [`products.md`](products.md) | **One row per product:** link, shop, price. Plus the few things not tied to one box or light |
 | `scripts/shopping.py` | The agent's tool: counts the products from [`lights.md`](../05-works/lights.md) and [`boxes.md`](../05-works/boxes.md) and writes the list |
 | [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, price dates, shop checks |
