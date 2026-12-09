@@ -17,7 +17,7 @@
 | [Shelly EU store](#shelly-eu-store) | 2,337 |
 | [reichelt HR](#reichelt-hr) | 114 |
 | [electrician](#electrician) | 35 |
-| [VIMAR dealer](#vimar-dealer) | 592 |
+| [Ellabo](#ellabo) | 592 |
 | [local shop](#local-shop) | 105 |
 | [Shellyparts.de](#shellypartsde) | 17 |
 | [Domadoo](#domadoo) | 224 |
@@ -97,7 +97,7 @@
 | Flush wall box for the display | 1 | 5 est. | 5 | [Living room](../05-works/rooms/living.gen.md#parts-for-this-room) 1 | [26](../OPEN-DECISIONS.md#d26) | for drywall |
 | **Total** | | | **35** | | | |
 
-## VIMAR dealer
+## Ellabo
 
 | Product | Qty | € each | € | Used in | Open | Note |
 |---|---|---|---|---|---|---|
