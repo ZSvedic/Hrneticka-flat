@@ -5,7 +5,7 @@ One row per wall box that changes or feeds something: switches, sensors, the dis
 **Columns**
 - **Box:** the box in the wall: `existing` or `new`, then its shape and size where known.
 - **Front, Behind, Frame and box:** the parts to buy, separated by `;`, named as in `06-shopping/products.md`. They are added up into the shopping list. `2 × …` = two of them.
-- **Front of a switch box:** VIMAR Neve Up push-buttons, one module each, listed left to right as seen in the room. A part in brackets is there today and stays: it is not bought. The builder fits the plate.
+- **Front of a switch box:** VIMAR Neve Up push-buttons ([pictures](https://zsvedic.github.io/Hrneticka-flat/06-shopping/vimar-neve-up-shelly.html)), one module each, listed left to right as seen in the room. A part in brackets is there today and stays: it is not bought. The builder fits the plate.
 - **What it does:** what each button or sensor does. `–` for a plain socket.
 - **Feed:** where phase and neutral come from. For a socket: its circuit.
 - **Work:** `new box`, `existing box` or `none`. Put `wait:` in front while it must not be drilled yet.

@@ -24,7 +24,7 @@ Positions are only in the model ([`04-model`](../04-model/README.md)). Products,
 - A new wall light takes its power from the nearest socket, or from that socket's wire in the wall: no new cable from the fuse board, no cutting into the concrete ceiling (Zel, 2026-11-29 and 2026-12-06).
 - A wire runs straight up to the ceiling from every existing box (the electrician; not measured). Find it with a detector before drilling near it.
 - Where a new cable starts at an existing wire, the electrician picks the joint: a small box with a lid ("razvodna kutija"), or a second cable pulled up the same pipe from the box below.
-- Switches are VIMAR Neve Up push-buttons, one module each. The Shelly module sits behind them. The builder fits the plates.
+- Switches are VIMAR Neve Up push-buttons, one module each ([VIMAR page](https://zsvedic.github.io/Hrneticka-flat/06-shopping/vimar-neve-up-shelly.html)). The Shelly module sits behind them. The builder fits the plates.
 - A neutral wire (blue) in every switch box. A shutter switch box has none: a blue wire is pulled down its pipe, from the box its brown wire comes from.
 - A square on a drawing (red) = do not drill yet: an open decision is in the way.
 - Cable lines on the drawings are a proposal: the electrician picks the real route.
