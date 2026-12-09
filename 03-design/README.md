@@ -91,6 +91,7 @@ Every light, switch and socket of this room, with drawings: [Master bedroom page
 - **Corner seat** (quarter-round, r 50) and a clothes rail with 3 black hooks.
 - **Lights:** up/down wall light on the drywall to the Master bathroom (`masbed-wall-light-1`); at each side of the bed a Philips Wyatt, black, two GU10 heads on a 24 cm bar mounted upright (Zel, 2026-12-02), one lighting up and one down onto the nightstand; on a rare reading night the lower head turns towards the pillow (`masbed-wall-light-2`, `-3`; Zel, 2026-12-01); no floor lamp (`masbed-floor-lamp-1` and its socket `masbed-socket-5` removed, Zel, 2026-12-01); as-built ceiling lamp (`masbed-ceiling-light-1`); bed buttons (`masbed-button-1`, `-2`).
 - **Balcony window:** three panels; only the west panel opens.
+- **East wall (behind the bed) dark** (Zel, 2026-12-09); the final colour or wallpaper is not chosen (the model shows wallpaper 373733 from the current flat). Its VIMAR fronts: carbon matt plates with white buttons and sockets ([open decision 39](../OPEN-DECISIONS.md#d39), option B).
 
 **Open:** the Wyatt heads must be checked in the Art Rasvjeta showroom before buying: what to check is in the [shopping journal](../06-shopping/journal.md#facts-checked-once).
 

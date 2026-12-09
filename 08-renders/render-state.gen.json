@@ -1,12 +1,12 @@
-{"version": 29, "views": {
+{"version": 30, "views": {
  "01-living-from-kitchen": {"v": 29, "t": "2026-12-07 23:10"},
  "15-living-tv-wall": {"v": 29, "t": "2026-12-07 23:12"},
  "16-living-from-kitchen-corner": {"v": 29, "t": "2026-12-07 23:13"},
  "19-living-from-sofa-corner": {"v": 29, "t": "2026-12-07 23:14"},
- "04-master-bedroom": {"v": 29, "t": "2026-12-07 23:15"},
- "17-master-bedroom-bed-wall": {"v": 29, "t": "2026-12-07 23:16"},
- "21-master-bedroom-nw-corner": {"v": 29, "t": "2026-12-07 23:17"},
- "27-master-bedroom-from-bed": {"v": 29, "t": "2026-12-07 23:19"},
+ "04-master-bedroom": {"v": 30, "t": "2026-12-09 18:38"},
+ "17-master-bedroom-bed-wall": {"v": 30, "t": "2026-12-09 18:39"},
+ "21-master-bedroom-nw-corner": {"v": 30, "t": "2026-12-09 18:41"},
+ "27-master-bedroom-from-bed": {"v": 30, "t": "2026-12-09 18:42"},
  "11-kid-room": {"v": 29, "t": "2026-12-07 23:20"},
  "28-kid-room-from-south-door": {"v": 29, "t": "2026-12-07 23:22"},
  "18-guest-room-desk-wall": {"v": 29, "t": "2026-12-07 23:23"},

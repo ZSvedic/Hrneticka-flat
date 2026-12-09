@@ -55,3 +55,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-07: the dining pendant
 - The PILSKOTT pendant stays in the model as a placeholder until the dimmable pendant is chosen. Its code, living-pendant-1, stays.
+
+### 2026-12-09: Master bedroom east wall dark
+- Zel: that wall will be dark. The model already has it dark: the piece "Accent wall – bed wall, wallpaper 373733".
+- Its three fronts (masbed-switch-1, masbed-socket-1, masbed-socket-2): plate carbon matt #3B3C3E, and a white piece per module in front, `<code> – front: white key <n>` (option B of [open decision 39](../OPEN-DECISIONS.md#d39)).
+- Rendered: the 4 Master bedroom views only (set v30). The other views are stale; the next set needs `--full`.
