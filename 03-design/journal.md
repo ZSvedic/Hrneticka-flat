@@ -1,6 +1,6 @@
 # 03-design: journal
 
-Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/0201de214093178b192e7265b8f4a7e5dc9faecf/03-design/journal.md).
+Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/44eab2904cb3888c03ccbbf9d32c9d03516c112d/03-design/journal.md).
 
 ## Decisions in force, and why
 - **Picture lights: Paulmann Xana** (Zel, 2026-12-01). Why: it dims smoothly at 24 V, costs 46.73 € a bar, and 35 cm fits the width rule (half of a portrait picture, a third to a half of a landscape one). Its colour quality (CRI above 90) misses the wish of 95; Zel accepted.

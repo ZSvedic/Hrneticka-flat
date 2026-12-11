@@ -1,6 +1,6 @@
 # 01-building: journal
 
-Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/0201de214093178b192e7265b8f4a7e5dc9faecf/01-building/journal.md).
+Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/44eab2904cb3888c03ccbbf9d32c9d03516c112d/01-building/journal.md).
 
 ## Decisions in force, and why
 - **Full documents stay private** (Zel, 2026-11-30), in the git-ignored `private/building-docs/`. Why: the electrical designer forbids copying, and the pages cut from the extracts held private persons' data.

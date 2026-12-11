@@ -1,6 +1,6 @@
 # 07-blender: journal
 
-Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/0201de214093178b192e7265b8f4a7e5dc9faecf/07-blender/journal.md).
+Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/44eab2904cb3888c03ccbbf9d32c9d03516c112d/07-blender/journal.md).
 
 ## Decisions in force, and why
 - **Light group and lamp type come from [`05-works/lights.md`](../05-works/lights.md)**, column "Render" (2026-12-04); `scripts/make_lights.py` has no rules table any more. Why: one home per fact; a new light gets its render group in the same row as its product. A new lamp type still needs its data in `groups.json`.

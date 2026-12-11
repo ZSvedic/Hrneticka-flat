@@ -1,6 +1,6 @@
 # 04-model: journal
 
-Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/0201de214093178b192e7265b8f4a7e5dc9faecf/04-model/journal.md).
+Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/44eab2904cb3888c03ccbbf9d32c9d03516c112d/04-model/journal.md).
 
 ## Decisions in force, and why
 - **One model file, codes in the names** (Zel, 2026-11-30); no name holds a position. Why: Zel can move anything in Sweet Home 3D without hunting for copies of its position in text files.

@@ -1,6 +1,6 @@
 # 06-shopping: journal
 
-Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/0201de214093178b192e7265b8f4a7e5dc9faecf/06-shopping/journal.md).
+Why things are the way they are in this folder. The full journal up to 2026-12-04 (every step, every version): [old journal](https://github.com/ZSvedic/Hrneticka-flat/blob/44eab2904cb3888c03ccbbf9d32c9d03516c112d/06-shopping/journal.md).
 
 ## Decisions in force, and why
 - **Quantities** (Zel, 2026-12-04): counted by `scripts/shopping.py`, not typed (except the last table of [`products.md`](products.md)). Why: typed in four files, the numbers drifted apart.
