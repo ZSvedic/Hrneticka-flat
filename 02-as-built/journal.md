@@ -52,3 +52,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Zel gave the shop page of his heat pump: Daikin Altherma 3 with a hot-water tank, 8 kW. The facts are in the [README](README.md).
 - **Not checked:** the indoor unit's code (the page gives a 4 kW one), and whether it has Daikin's Wi-Fi part (the shop sells it as an extra).
 - Next: read both nameplates ([site visit list](../OPEN-DECISIONS.md)).
+
+### 2026-12-11: the garage photos
+- The two garage photos (bicycles on the wall, IMG_2532 and IMG_2533) are in `photos/Other/` now; `photos/Garage/` is gone (Zel).
