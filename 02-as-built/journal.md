@@ -54,4 +54,4 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Next: read both nameplates ([site visit list](../OPEN-DECISIONS.md)).
 
 ### 2026-12-11: the garage photos
-- The two garage photos (bicycles on the wall, IMG_2532 and IMG_2533) are in `photos/Other/` now; `photos/Garage/` is gone (Zel).
+- The two garage photos (bicycles on the wall, IMG_2532 and IMG_2533) are removed from the repo: Zel keeps them on his Drive. `photos/Garage/` is gone.
