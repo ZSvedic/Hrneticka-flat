@@ -1,8 +1,8 @@
 # AGENTS.md: Hrnetička interior design
 
-**Start of a session:** read this file, then [`OPEN-DECISIONS.md`](OPEN-DECISIONS.md) (what waits for Zel), then the `README.md` and the end of `journal.md` of the module you will work in.
+**Start of a session:** read this file, then [`OPEN-DECISIONS.md`](OPEN-DECISIONS.md) (the list of open issues: what waits for Zel), then the `README.md` and the end of `journal.md` of the module you will work in.
 
-**End of a session:** update `OPEN-DECISIONS.md` (add new items, remove settled ones) and the `journal.md` of every module you changed.
+**End of a session:** update the issues in `issues/` and their list in `OPEN-DECISIONS.md` (a line per new issue, none for a done one) and the `journal.md` of every module you changed.
 
 **Issues** (bugs, features, decisions) live in [`issues/`](issues/), one file each, IDs from `HRN040` up.
 Use the `kiss-pm` skill ([`.claude/skills/kiss-pm/`](.claude/skills/kiss-pm/SKILL.md)) for them and for every reply to a human.
