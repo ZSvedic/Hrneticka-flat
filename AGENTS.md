@@ -4,6 +4,9 @@
 
 **End of a session:** update `OPEN-DECISIONS.md` (add new items, remove settled ones) and the `journal.md` of every module you changed.
 
+**Issues** (bugs, features, decisions) live in [`issues/`](issues/), one file each, IDs from `HRN040` up.
+Use the `kiss-pm` skill ([`.claude/skills/kiss-pm/`](.claude/skills/kiss-pm/SKILL.md)) for them and for every reply to a human.
+
 **A journal is short.** It keeps only what matters later, in four parts: *Decisions in force, and why* · *Looked at and not chosen* · *Facts checked once* · *Log* (newest at the bottom: date, what, why, what's next). A decision replaces its old line. No version bumps, no renamed files, no counts, no steps of work: git keeps those. The long journals up to 2026-12-04 and the old `journal-archive.md`: [this commit](https://github.com/ZSvedic/Hrneticka-flat/tree/44eab2904cb3888c03ccbbf9d32c9d03516c112d).
 
 ## Goals of this repo
