@@ -13,7 +13,7 @@ The real, finished flat: what Zel's site photos and measurements show. **This is
 - **Master bedroom north opening:** 300×245 three-panel window, 15 sill; only the west panel opens to the balcony, hinge west (IMG_1956, 2026-11-26).
 - **Kid room:** east door 80×240 on a 20 threshold; south double door 160×250 on a 10 sill, only the west leaf opens (inwards, hinge west) (IMG_1962, 2026-11-26).
 - **Technical room terrace door** 80×240 on a 20 threshold. **Living → terrace door** 300×240, two panels (plan: three).
-- **Terrace and balcony floor** +16 above inside. **Balcony parapet** 100. **Terrace railing** 60 upstand + glass = 117.
+- **Terrace and balcony floor** +16 above inside. **Balcony parapet** 100. **Terrace railing** 60 upstand + glass = 117; the glass is on the terrace side of the upstand, fixed with round steel holders ("standoffs"), and passes in front of its top (IMG_2027, IMG_2028; Zel, 2026-12-12).
 - **Balcony furniture:** normal-height table and chairs, no bar furniture.
 
 ## Walls

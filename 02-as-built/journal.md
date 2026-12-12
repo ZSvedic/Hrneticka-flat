@@ -55,3 +55,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-11: the garage photos
 - The two garage photos (bicycles on the wall, IMG_2532 and IMG_2533) are removed from the repo: Zel keeps them on his Drive. `photos/Garage/` is gone.
+
+### 2026-12-12: terrace glass on the terrace side
+- Zel noticed it: in IMG_2027 and IMG_2028 the glass railing is fixed to the terrace side of the upstand. Written in the [README](README.md); the model copies it.
