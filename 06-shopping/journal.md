@@ -127,3 +127,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Read on Ellabo's pages: 09062.CM 14.15 € (15 days), 09008.CM 3.44 €, 09041.CM 0.90 €, 09203.CM 3.70 € (these three in stock), 09292.C.25.CM 38.95 € (15 days). Ellabo's bot check blocks the Claude app's browser; the site opens in Zel's Chrome.
 - USB outlet: 09292.C.25.CM (USB-C, 25 W). The 09292.CM is USB-A, so it does not fit the USB-C cable to the sensor.
 - 09066.CM is not in Ellabo's web shop.
+
+### 2026-12-12: a link to the lamp rule
+- The README links the rule for which lamp goes on which dimmer ([smart-home.md](../05-works/smart-home.md#lamp-rule)), so it is checked before a lamp is bought.
