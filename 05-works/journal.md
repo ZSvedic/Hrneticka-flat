@@ -36,6 +36,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **hall-switch-2: the pair works the Hall and Corridor spots** (Zel, 2026-12-07), not the Living group. A setting in Home Assistant: it can change later without wiring.
 - **Matter and Wi-Fi first** (Zel, 2026-12-02). So the LED strips got Wi-Fi dimmers (Shelly Plus RGBW PM) instead of Zigbee ones.
 - **Presence sensor on a USB-C box** (Zel, 2026-12-03). Why: any USB-C sensor can replace it later.
+- **Presence sensor upright, never on its side** (Zel, 2026-12-12). Why: Shelly knows only wall, corner, shelf and upside down (180°). Turned 90°, the radar would likely read left-right as up-down, so people and zones would land in the wrong place. Where it must look sideways: the corner adapter.
 - **Sensors at 230, not 200** (Zel, 2026-12-07): up to the door frames. Not in the bathrooms.
 - **Bathroom sensor on the mirror outlet** (Zel, 2026-12-07, option A): the sensor sits on that box, the mirror hangs under it. The mirror wire is joined to the phase at the door box, and a Shelly 1PM Mini in the mirror box switches the mirror. Why: no new hole in the tiles, no cable behind the mirror, and the sensor sees the room over the mirror.
 - **Bathroom door boxes keep the 2PM and the 1PM Mini** (Zel, 2026-12-07): Zel wants a separate fan button. ▲, ▼ and the fan button need three inputs; two 1PM Minis have two. Channel 2 of the 2PM is now free.
@@ -54,6 +55,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **tech-wall-light-1 on the south wall** (Zel, 2026-11-19). Why: on the east wall it was in the way of the Terrace door; the Kid room socket that feeds it is behind the south wall.
 - **living-led-strip-2 one third of the cabinet depth from the wall** (Zel, 2026-11-19). The reviewer proposed the front edge.
 - **Smart modules behind normal push buttons, not wall dimmers** (Zel, 2026-11-28). Why: plain bulbs, one app. IKEA sells no in-wall relay or dimmer, so the modules are another brand.
+- **Which lamp on which dimmer** (Zel, 2026-12-12; [rule](smart-home.md#lamp-rule)). Why: the Shelly Plus RGBW PM gives out 24 V DC, so a lamp with its own 230 V transformer cannot go on it; no Shelly dims a constant-current (mA) transformer.
 - **Colour** (Zel, 2026-11-27): ambient lights 2700 K; ceiling lights may be 3000 K; colour quality CRI 90 or better. Check a new bulb or lamp against it.
 
 ## Looked at and not chosen
@@ -64,6 +66,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Keeping the shutter switches that are in the walls** (2026-12-07): no cost, and a Shelly 2PM takes stay-put switches. Zel chose new push-buttons.
 - **A second pair of buttons on a free module** (2026-12-07), for example Terrace lights at living-switch-1: Zel chose blank covers.
 - **VIMAR Linea** (Zel's brother, 2026-12-08): flat keys that stay level. Its frames and plates do not fit Neve Up: 19 boxes would need new ones, and the switches would no longer match the sockets. About 250–300 € more.
+- **Presence sensor turned 90° on its holder instead of the corner adapter** (Zel's brother's question, 2026-12-12): no such mounting in Shelly's guide; see Decisions.
 - **VIMAR half-buttons 09755.2:** they belong to Vimar's wireless range.
 - **Explore Long reading light** (one bulb, shielded): Zel chose NYMÅNE up/down (2026-12-04).
 - **Removed, codes never reused** (Zel): masbed-floor-lamp-1, masbed-socket-5, living-floor-lamp-1, living-table-lamp-1, kid-button-1, guest-button-1, corridor-hub-1.
@@ -91,6 +94,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Shelly Wall Switch fronts** (shelly.com and the Shelly forum, 2026-12-06 and 2026-12-07): buttons rated 12 V DC / 18 V AC, 50 mA; listed for the Plus and Gen3 modules, and of Gen4 only the 1 and 1PM. No box uses one.
 - The screws of each module: [`wiring.md`](wiring.md).
 - Shelly Presence Gen4: best 2 m high, tilted about 15°; sees 140°; finds a still person up to 3 m. Mirrors make false readings behind the wall: its room-boundary setting removes them.
+- Shelly Presence Gen4 ([Shelly guide](https://kb.shelly.cloud/knowledge-base/shelly-presence-gen4), 2026-12-12): mounted on a wall, in a corner (90° view, 45° to each wall) or on a shelf; "Flipped mounting" = upside down (180°); no 90°. The holder tilts up and down only. Only its own inside temperature, no room temperature or humidity. Power 5 V, 1 A over USB-C, 2.5 W; Shelly warns against fast chargers and multi-port chargers.
 - Shelly Gen4 modules run Matter or Zigbee, one at a time, plus Wi-Fi.
 - **Buzz when dimmed** (shelly.com and forums, 2026-12-06). LED strips: the Shelly Plus RGBW PM switches the 24 V 833 times a second, and a power supply can whine at that rate; its "High frequency mode" (22 kHz) is made against this. A smaller power supply does not help. GU10 bulbs: the Shelly Dimmer Gen3 cuts the mains wave (trailing edge); a buzz depends on the bulb. No report found for SOLHETTA: [try one](../OPEN-DECISIONS.md#d16).
 - Home Assistant Green has no Zigbee or Thread radio. IKEA's KAJPLATS bulbs are Matter over Thread, so they go through the DIRIGERA. The Connect ZBT-2 stick does Zigbee or Thread, one at a time.
@@ -175,3 +179,9 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - A Shelly Pro 3EM for the fuse board is on the shopping list (Zel's brother). It has no code: it is not a wall box. What it measures and who wires it: [open decision 38](../OPEN-DECISIONS.md#d38).
 - The room pages got new shop links; in [`print.gen.pdf`](print.gen.pdf) only the date changed: nothing to print again.
 - **Next:** one 09062 with a Shelly 2PM in a real box ([open decision 16](../OPEN-DECISIONS.md#d16)); read the code on the back of a shutter switch when one is out.
+
+### 2026-12-12: lamp rule, sensor upright, room temperature
+- The rule for which lamp goes on which dimmer is in [smart-home.md](smart-home.md#lamp-rule) (Zel: the Shelly 24 V dimmer works only with 24 V lamps).
+- The presence sensor is mounted upright; the corner adapter stays for living-presence-1 and hall-presence-1.
+- Filed: [HRN040](../issues/HRN040-presence-sensor-above-its-box-or.md) (sensor stuck on its box, Zel's brother), [HRN041](../issues/HRN041-photos-the-thermostats-their-back-the.md) (thermostat photos), [HRN042](../issues/HRN042-room-temperature-and-humidity-in-home.md) (room temperature in Home Assistant).
+- **Next:** Zel's photos for HRN041; then HRN042.
