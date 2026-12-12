@@ -14,7 +14,9 @@ One of each, before the bulk orders. What to check on each sample is below.
 - **Paulmann Xana with Shelly Plus RGBW PM and the 24 V power supply:** one Xana and the dimmers are ordered (2026-12-08); the power supply is not. Smooth? Does the head tilt? Does the power supply whine when dimmed: then "High frequency mode" ([wiring](../05-works/wiring.md)).
 - **Philips Wyatt:** look at the heads in the Art Rasvjeta showroom.
 - **Before the bulk order at the VIMAR dealer:** one 09066 with a Shelly i4 and one 09062 with a Shelly 2PM in a real switch box: do they fit, does a press arrive, does the 09062 spring back (the doubt of Zel's brother, 2026-12-08)?
+- **Shelly Presence Gen4 on the VIMAR 09292.C USB-C outlet:** a day without drop-outs? Shelly warns against fast chargers, and this outlet is a 25 W one.
 - **The two Shelly test fronts** (Wall Switch 2 and 4): Zel's own try, no box uses them.
 
 ## Thread
+- 2026-12-12 Claude: + the presence sensor on the VIMAR USB-C outlet.
 - 2026-12-11 Claude: moved here from OPEN-DECISIONS.md, item 16.
