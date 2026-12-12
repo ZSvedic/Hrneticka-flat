@@ -60,3 +60,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Zel: that wall will be dark. The model already has it dark: the piece "Accent wall – bed wall, wallpaper 373733".
 - Its three fronts (masbed-switch-1, masbed-socket-1, masbed-socket-2): plate carbon matt #3B3C3E, and a white piece per module in front, `<code> – front: white key <n>` (option B of [open decision 39](../OPEN-DECISIONS.md#d39)).
 - Rendered: the 4 Master bedroom views only (set v30). The other views are stale; the next set needs `--full`.
+
+### 2026-12-12: terrace glass moved to the terrace side
+- The 14 glass railing panels stood on the outer face of the upstand; the photos ([as-built](../02-as-built/README.md)) show them on the terrace side. Now 2 cm off the inner face, on all three sides; each run ends at the glass of the next side, so the panels got 1–9 cm narrower. Height unchanged (top 117 above the tiles).
+- Plan PNG drawn again. The terrace renders are stale until the next render.
