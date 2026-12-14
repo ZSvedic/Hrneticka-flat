@@ -15,7 +15,8 @@ Every sensor box already has a 2-module VIMAR frame: the USB-C outlet on one mod
 The sensor's plate is screwed to the wall just above the box; a 0.3 m USB-C cable. A short cable shows between box and sensor.
 
 ### B: Stuck on the box (Zel's brother)
-The sensor's plate is stuck with strong double-sided tape on the blank cover and the frame beside it. No holes, the cable is hidden behind the sensor, the sensor comes off in one piece for service. Changes: each box moves up to the sensor's height (about 2 m) in the model; a 10 cm USB-C cable with an angled plug instead of 0.3 m. The tilt holder still works. The bathroom sensors already sit on the mirror outlet box: there only the cable changes. Claude recommends B.
+The sensor's plate is stuck with strong double-sided tape on the blank cover and the frame beside it. No holes, the cable is hidden behind the sensor, the sensor comes off in one piece for service. Changes: the box stays where it is (the electrician's print file does not change); the sensor sits about 8 cm lower than today, on the box instead of above it; a 10 cm USB-C cable with an angled plug instead of 0.3 m. The tilt holder still works. The bathroom sensors already sit on the mirror outlet box: there only the cable changes. Claude recommends B.
 
 ## Thread
+- 2026-12-14 Claude: corrected B: the boxes do not move (model: box centre 230, sensor today about 8 cm above it).
 - 2026-12-12 Claude: filed from Zel's brother's idea (Zel, chat).
