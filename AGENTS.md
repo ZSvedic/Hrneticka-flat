@@ -110,4 +110,4 @@ One agent per module; it edits only its own folder. A change across modules runs
 - Everything `.gitignore` doesn't list becomes public on push, journals included. No keys, no e-mail addresses, no phone numbers.
 - **Never publish:** `render/`, `private/` (with the building documents in `private/building-docs/`), `04-model/scripts/jars/`, `07-blender/lights.json`, `*.exr`, `*.blend`, anything from Drive (contracts, prices). The plans already in `01-building/` are public.
 - Photos may keep their GPS. Check that they show no people and no readable papers.
-- **To update:** 1. `git status`: nothing private listed. 2. `git add -A && git commit && git push`. 3. Wait until `gh api repos/ZSvedic/Hrneticka-flat/pages/builds/latest` says `built` (an until-loop). 4. `curl` the site and the mixer for 200.
+- **To update:** 1. `git status`: nothing private listed. 2. `git add -A && git commit && git push`. 3. Wait until `gh api "repos/ZSvedic/Hrneticka-flat/actions/runs?head_sha=$(git rev-parse HEAD)" --jq '.workflow_runs[0].conclusion'` says `success` (an until-loop; stop on `failure`). 4. `curl` the site and the mixer for 200.
