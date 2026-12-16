@@ -44,3 +44,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-16: colour of switches and sockets
 - Rule in the [README](README.md#whole-flat): touch = carbon matt, never touch = white. Closes [HRN039](../issues/done/HRN039-colour-of-the-vimar-buttons-and.md). Not chosen: white buttons on the dark Master bedroom wall (HRN039 B); all white. Not checked: that VIMAR sells only white and carbon matt as total look (ask the dealer, [HRN036](../issues/HRN036-vimar-09066-cm-ask-ellabo-to-order-it.md)).
+
+### 2026-12-17: network, Wi-Fi for now
+- Network: Wi-Fi for now. Not chosen: a second cable back to the Hall cabinet (Zel does not want it); the router in the Hall cabinet with an extra access point (costs 100–200 € more; Wi-Fi blocked by the metal cover). Why: Zel, 2026-12-17 ([03-design](../03-design/README.md)).
