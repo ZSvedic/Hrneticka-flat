@@ -145,7 +145,7 @@ Every light, switch and socket of this room, with drawings: [Kid room page](../0
 **Decided**
 - **Option B:** a normal bed 90×200 plus seating by the south door: one tub chair 56×56, a beanbag Ø75 and an oak C side table 50×32×62.
 - **Wardrobe** 150×60 with a raised lip on top hiding an LED up-light 150, 300 lm/m (`kid-led-strip-1`).
-- **Desk** 120×50 with a pinboard 100×60 above it, between two up/down desk lights (`kid-wall-light-2`, `-3`).
+- **Desk 140×60** (Zel, 2026-12-16): her desk today is about 154 wide; 140 still leaves room for the beanbag in the corner. Its north end stays by the terrace door frame. A pinboard 100×60 above it, between two up/down desk lights (`kid-wall-light-2`, `-3`).
 - Up/down reading light at the bed head, at the height of the desk lights (`kid-wall-light-1`, IKEA NYMÅNE like the desk lights; no shielding, Zel 2026-12-04; height Zel 2026-12-07). Her old poster and memo board, a wall shelf, IKEA VINDERÖD rug. Accent wall behind the bed: dusty rose #D9B8B2.
 - Two as-built ceiling lamps (`kid-ceiling-light-1`, `-2`); no bed button (Zel, 2026-12-02).
 - **South double door** to the terrace (160×250): only the west leaf opens.

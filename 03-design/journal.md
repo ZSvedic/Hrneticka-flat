@@ -37,3 +37,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-07: the dining pendant
 - A plain dimmable pendant, not chosen yet, instead of the owned PILSKOTT (Zel, option B). Why: the pendant is dimmed in living-switch-1 like the other ceiling lamps, and the PILSKOTT dims itself, so on a dimmer it flickers. Not chosen: A the PILSKOTT behind a relay that stays on.
+
+### 2026-12-16: Sara's desk 140×60
+- Was 120×50. Her desk today is about 154 wide (photo). Free wall about 243 cm from the terrace door frame to the south wall, beanbag Ø75 in the corner. Not chosen: 150 (touches the beanbag), 160 (no room left). 140 leaves 14–20 cm.
+- Model: desk, pinboard, chair and both desk lights 10 cm south. Zel checks with a tape on site first.
