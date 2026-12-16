@@ -194,3 +194,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - HRN024 A written into [`boxes.md`](boxes.md) (8 feeding sockets: "Behind" and work "existing box"), [`wiring.md`](wiring.md), [`smart-home.md`](smart-home.md). The dimmers stay counted once, in `lights.md`.
 - HRN026: living-display-1 no longer waits.
 - **Next:** the model changes of the [plan](../plan-electrician-visit.md) (desk, sensors, colours), then the Shelly page.
+
+### 2026-12-16: presence sensor on the blank cover
+- [HRN040](../issues/HRN040-presence-sensor-above-its-box-or.md) B: the 8 sensor rows of [`boxes.md`](boxes.md), the front drawing (`rooms.py`), [`smart-home.md`](smart-home.md). Boxes do not move. Cable 10 cm, angled.
+- **Next:** the test of the USB-C outlet with a sensor ([HRN016](../issues/HRN016-buy-and-try-one-sample-of-each.md)).

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and the tables lights.md and boxes.md into one page per room with drawings, last modified by Fable 5.2 on 2026-12-07 21:25
+# One-time file, converts the model (.sh3d) and the tables lights.md and boxes.md into one page per room with drawings, last modified by Opus 5.5 on 2026-12-16 23:35
 """Room pages: flat -> room -> wall (north, east, south, west) -> box or light -> parts.
 Reads  through data.py: 04-model/Hrneticka.sh3d (every position and size), 05-works/lights.md, 05-works/boxes.md (what each light and box is),
        05-works/smart-home.md (circuits), 05-works/README.md (table "Terms"), 06-shopping/products.md (product links), 02-as-built/README.md (table "Walls").
@@ -335,17 +335,16 @@ def module(ax, m, x, y, ec='#333', ink='#333', fc='#fafafa', lw=0.9):
     elif m == 'b': ax.add_patch(Circle((x, y), 4, fc=ink, ec='none'))
     elif m == 'r': ax.plot([x - 5, x + 5], [y + 13, y + 13], color=ink, lw=1.4)             # a rocker: the switch that is there today
 def front_svg(kind):
-    """Schematic front view (sizes in mm): a VIMAR plate with its modules, presence sensor 41×64 above its USB-C outlet, display 178×87, blank cover 160×100."""
+    """Schematic front view (sizes in mm): a VIMAR plate with its modules, presence sensor 41×64 stuck on the blank half beside its USB-C outlet, display 178×87, blank cover 160×100."""
     ms = kind[6:] if kind.startswith('vimar-') else ''
-    W, H0, H1 = {'presence': (86, -50, 122), 'display': (190, -55, 55), 'cover': (170, -60, 60), 'buttons': (130, -50, 50)}.get(kind, (PLATE.get(len(ms), 142), -50, 50))
+    W, H0, H1 = {'presence': (86, -50, 50), 'display': (190, -55, 55), 'cover': (170, -60, 60), 'buttons': (130, -50, 50)}.get(kind, (PLATE.get(len(ms), 142), -50, 50))
     fig = plt.figure(figsize=((W + 14) * 0.02, (H1 - H0) * 0.02), facecolor='white'); ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(-W / 2 - 7, W / 2 + 7); ax.set_ylim(H0, H1); ax.set_aspect('equal'); ax.axis('off')
-    if kind == 'presence':
+    if kind == 'presence':                                                              # HRN040 B: the sensor is stuck on the blank half
         ax.add_patch(Rectangle((-41, -41), 82, 82, fc='white', ec='#888', lw=1))
-        for i, t in enumerate(('USB-C', '')):
+        for i, t in enumerate(('USB-C', 'blank')):
             ax.add_patch(Rectangle((-22.5 + i * 22.5 + 1, -22), 20.5, 44, fc='#fafafa', ec='#666', lw=0.7)); ax.text(-11.25 + i * 22.5, 0, t, fontsize=5.5, ha='center', va='center', rotation=90)
-        ax.add_patch(Rectangle((-20.5, 50), 41, 64, fc='white', ec='#333', lw=1)); ax.text(0, 82, 'presence\nsensor', fontsize=5.5, ha='center', va='center')
-        ax.plot([-11.25, -11.25, 0, 0], [8, 45, 45, 50], color='#555', lw=0.8)
+        ax.add_patch(Rectangle((0, -32), 41, 64, fc='none', ec='#333', lw=1, ls='--')); ax.text(20.5, 36, 'sensor stuck here', fontsize=5, ha='center', va='bottom', color='#333')
     elif kind == 'display':
         ax.add_patch(Rectangle((-89, -43.5), 178, 87, fc='#222', ec='#111', lw=1)); ax.add_patch(Rectangle((-80, -36), 160, 72, fc='#3a3f47', ec='none'))
         ax.text(0, 0, 'wall display', fontsize=6.5, ha='center', va='center', color='white')
