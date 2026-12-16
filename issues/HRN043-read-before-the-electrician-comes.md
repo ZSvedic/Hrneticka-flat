@@ -28,14 +28,15 @@ Four rules:
 
 What changed since the cut-outs went up:
 - [ ] **Presence sensors** (8, e.g. [kid-presence-1](https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/rooms/kid.gen.md#kid-presence-1)): the box does not move. The sensor will sit on the blank half of the plate, not above it.
-- [ ] **Technical room:** [tech-hub-1](https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/rooms/tech.gen.md#tech-hub-1) at eye height is **not** drilled. Instead: a 2-module box with two network modules beside [tech-socket-1](https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/rooms/tech.gen.md#tech-socket-1). Only after his answers in part 3.
+- [ ] **Network: Wi-Fi for now (Zel).** No network box in the Technical room: [tech-hub-1](https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/rooms/tech.gen.md#tech-hub-1) is not drilled. Leave all 6 network cables as they are. Later, in the Hall cabinet: a short cable from the Iskon/HT box to the port of the heat pump's cable; the UniFi router stands on the shelf by the heat pump.
 - [ ] **Kid room desk lights** [kid-wall-light-2](https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/rooms/kid.gen.md#kid-wall-light-2) and [kid-wall-light-3](https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/rooms/kid.gen.md#kid-wall-light-3): 10 cm further south (after the tape check in part 5). Move the two cut-outs by hand.
 - [ ] "Where does each Shelly go?": part 4. **No need to print everything again:** print only **pages 2 and 3** of the [print file](https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/print.gen.pdf) (which module sits in which box, by room, with coloured dots). On the cut-outs you already have, write the colour by hand. The screws: [wiring](https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/wiring.md).
 
 ## 3. Ask him (5 min)
 Network:
 - [ ] Is the intercom's network cable part of the **building's** intercom, or of the flat's own network? Answer:
-- [x] Wired network in the rooms? **Yes (Zel): Living room (TV + intercom), Kid room, Guest room. Not the Master bedroom.** With the router in the Technical room, that needs a second cable back from the router to the Hall cabinet, and a small switch there. Ask him: can a second cable go through the same pipe? Answer:
+- [x] Wired network in the rooms? **Not now: Wi-Fi for now (Zel, 2026-12-17).** The UniFi stands in the Technical room; the internet comes in on the heat pump's cable; a 5-port switch there for the hub and the heat pump. The room cables are used only if Wi-Fi is weak.
+- [ ] Which patch panel number goes to which room, and the print on the three cables at the intercom wall ("CAT", "UTP" = network). Answer:
 - [ ] Can the shelf sockets in the Technical room leave the washing machine's circuit? Answer:
 
 The rest:
@@ -105,6 +106,7 @@ White parts are fine for the tests: carbon matt is mostly not on the shelf. Call
 Bring: phone with the Shelly app and its hotspot · voltmeter · wire detector · tape measure.
 
 ## Thread
+- 2026-12-17 Zel: network is Wi-Fi for now; UniFi in the Technical room on the heat pump's cable, a 5-port switch for the hub and the heat pump.
 - 2026-12-16 Zel: red square does not work (black-and-white print, pictures chosen last); box depth?; what is a feeding socket?; reprint?; network yes in Living, Kid, Guest rooms; the front door switch cuts the ceiling circuits. Claude: part 2 and 3 rewritten.
 - 2026-12-16 Claude: HRN026 settled (display box); the page for tomorrow: [Electrician, day 1](https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/electrician-day-1.md).
 - 2026-12-16 Claude: HRN024 picked A; a fourth rule for the electrician added.
