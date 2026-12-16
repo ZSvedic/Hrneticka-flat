@@ -9,6 +9,24 @@ Use the `kiss-pm` skill ([`.claude/skills/kiss-pm/`](.claude/skills/kiss-pm/SKIL
 
 **A journal is short.** It keeps only what matters later, in four parts: *Decisions in force, and why* · *Looked at and not chosen* · *Facts checked once* · *Log* (newest at the bottom: date, what, why, what's next). A decision replaces its old line. No version bumps, no renamed files, no counts, no steps of work: git keeps those. The long journals up to 2026-12-04 and the old `journal-archive.md`: [this commit](https://github.com/ZSvedic/Hrneticka-flat/tree/44eab2904cb3888c03ccbbf9d32c9d03516c112d).
 
+## Laptop or cloud?
+Run `echo $CLAUDE_CODE_REMOTE`. `true` = **cloud**, anything else = **laptop**. A phone can show either one.
+
+**Laptop:** can do everything.
+
+**Cloud:** has only what is on GitHub: no Blender, no Sweet Home 3D app, no private files. Never try to install them.
+
+| In the cloud | |
+|---|---|
+| ✅ Answer | Questions about sizes and positions, from `04-model/Home.gen.xml`, and about the PDFs. If it isn't there, ask Zel; never guess |
+| ✅ Edit | Markdown, scripts, and Blender's text inputs (`07-blender/groups.json`, `cams.txt`) |
+| ✅ Change the model | With `make_sh3d.py`; steps in `04-model/README.md`. Skip the Java check |
+| ❌ Leave for the laptop | Renders, the Java check, and committing generated drawings (`.gen.svg`, `.gen.png`, `.gen.pdf`) |
+
+**Cloud git:** install the git hook first (see Environment). Run `git pull --rebase` before editing, and push to `main`, not to a new branch. If `Hrneticka.sh3d` conflicts, stop and ask Zel.
+
+**Work left for the laptop:** add an issue titled `Laptop: …`. Laptop sessions check for these first.
+
 ## Goals of this repo
 The readers are Zel, his brother, the electrician and the painter. Each has about 10 seconds: they follow links, they do not read.
 - **Overview → detail → link.** No walls of text. Short sentences, plain words.
@@ -79,7 +97,7 @@ One agent per module; it edits only its own folder. A change across modules runs
 - Never buy, fill in a form or create an account: Zel orders.
 
 ## Environment
-- Everything runs on the Mac in Bash: Java (`/opt/homebrew/opt/openjdk`), Blender 5.3, git, `gh`, `pdftoppm`, ImageMagick, headless Chrome.
+- On the laptop, everything runs in Bash: Java (`/opt/homebrew/opt/openjdk`), Blender 5.3, git, `gh`, `pdftoppm`, ImageMagick, headless Chrome.
 - The repo holds everything the design needs. Private matters (contracts, prices, the untrimmed building PDFs, contacts) stay on Drive.
 - **Git hook:** `ln -sf ../../04-model/scripts/sync_model.sh .git/hooks/pre-commit`. It rebuilds `04-model/Home.gen.xml` and refuses a commit that edits that file by hand.
 - Every `.py` file you create or edit starts with: `# One-time file, converts X to Y, last modified by <model> on yyyy-mm-dd hh:mm`.
