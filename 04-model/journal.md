@@ -64,3 +64,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-12: terrace glass moved to the terrace side
 - The 14 glass railing panels stood on the outer face of the upstand; the photos ([as-built](../02-as-built/README.md)) show them on the terrace side. Now 2 cm off the inner face, on all three sides; each run ends at the glass of the next side, so the panels got 1–9 cm narrower. Height unchanged (top 117 above the tiles).
 - Plan PNG drawn again. The terrace renders are stale until the next render.
+
+### 2026-12-16: Sara's desk 140×60
+- Desk 120×50 → 140×60, north end and wall side unchanged, so its middle moved 10 cm south. Moved 10 cm south with it: pinboard, chair (also 10 cm west), every object of kid-wall-light-2 and -3. Heights unchanged. Why: [03-design](../03-design/README.md).
