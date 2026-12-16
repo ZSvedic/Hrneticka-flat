@@ -21,3 +21,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-07: set v29
 - A full set from today's model: mixer data, lux maps and lux table rewritten by `07-blender/scripts/mix.py`.
+
+### 2026-12-17: render set v32
+- Full set after the model changes of 2026-12-16 (desk 140×60 and its lights, sensors on the blank cover, carbon matt fronts). 63 renders, about 32 min.
