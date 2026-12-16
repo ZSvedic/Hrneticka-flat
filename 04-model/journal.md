@@ -67,3 +67,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-16: Sara's desk 140×60
 - Desk 120×50 → 140×60, north end and wall side unchanged, so its middle moved 10 cm south. Moved 10 cm south with it: pinboard, chair (also 10 cm west), every object of kid-wall-light-2 and -3. Heights unchanged. Why: [03-design](../03-design/README.md).
+
+### 2026-12-16: presence sensors on the blank cover
+- The 8 sensor fronts moved down onto their 2-module plate: centred on its height, on the blank half (right as seen from the room), just in front of the plate. Boxes and markers did not move; the marker names say "stuck on its blank cover". Why: [HRN040](../issues/HRN040-presence-sensor-above-its-box-or.md) B.
