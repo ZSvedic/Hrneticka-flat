@@ -14,7 +14,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **GU10 lamps: plain dimmable bulbs behind a dimmer** (Zel, 2026-11-30, option B). LEDARE is not sold at IKEA Croatia: SOLHETTA is the local bulb.
 
 **Switches**
-- **Every switch is VIMAR Neve Up push-buttons, with the Shelly module behind** (Zel, 2026-12-07). Why: a Shelly front is one 70 × 70 mm square: it cannot share a box with a socket, and two side by side need two frames. VIMAR is modular, narrow pieces under one plate, and matches the sockets. Modules, functions, positions and wiring did not change. White, as in the walls today.
+- **Every switch is VIMAR Neve Up push-buttons, with the Shelly module behind** (Zel, 2026-12-07). Why: a Shelly front is one 70 × 70 mm square: it cannot share a box with a socket, and two side by side need two frames. VIMAR is modular, narrow pieces under one plate, and matches the sockets. Modules, functions, positions and wiring did not change. Colour: carbon matt where people touch, white above eye height (Zel, 2026-12-16, [HRN039](../issues/done/HRN039-colour-of-the-vimar-buttons-and.md)).
 - **All 10 shutter switches are replaced by VIMAR 09062** (Zel, 2026-12-07, option B; 120 € at Art Rasvjeta). The ones in the walls stay where they are pressed; the new ones spring back, and only one of the two can be pressed at a time.
 - **Neve Up stays; no change to VIMAR Linea** (Zel, 2026-12-08). Zel's brother proposed Linea because the shutter switch they pressed in the flat stays down. That is the switch in the walls today, very likely the 09060. The 09062 on our list looks the same and springs back.
 - **A free module gets a blank cover** (Zel, 2026-12-07), not a second pair of buttons.
@@ -25,7 +25,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **No switches inside the bathrooms** (Zel, 2026-12-02). Why: the white flaps there are hair-dryer sockets. So the fan button moved outside the door.
 - **Fans follow presence, not humidity** (Zel, 2026-12-02): off some minutes after the person leaves. No humidity sensors.
 - **Living group = Living room + Hall + Corridor** (Zel, 2026-12-01, option A). The Hall and Corridor are one open space with no door; the Living room is behind a door.
-- **Plates** (Zel, 2026-12-03): we buy only the two double-socket plates. The builder fits all other plates after the second painting (end of December).
+- **Plates** (Zel, 2026-12-16): Zel buys every carbon matt plate (switches, seen sockets); the builder fits them after the second painting (end of December). Why: the builder's plates are white.
 
 **Devices**
 - **No consultants** (Zel, 2026-12-06): the firms he asked had no time. Zel and Claude choose and set up the devices; the electrician wires from [`wiring.md`](wiring.md).
@@ -198,3 +198,10 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-16: presence sensor on the blank cover
 - [HRN040](../issues/HRN040-presence-sensor-above-its-box-or.md) B: the 8 sensor rows of [`boxes.md`](boxes.md), the front drawing (`rooms.py`), [`smart-home.md`](smart-home.md). Boxes do not move. Cable 10 cm, angled.
 - **Next:** the test of the USB-C outlet with a sensor ([HRN016](../issues/HRN016-buy-and-try-one-sample-of-each.md)).
+
+### 2026-12-16: Shelly page, cut-outs with "Behind"
+- New [Shelly page](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html): the five modules by box colour, a mnemonic each, and which goes behind which front. Pictures cut from Zel's photo of the boxes.
+- Print file: the module table moved to the front, by room, with dots in the module's colour. Each box cut-out shows "Behind:" with the same dots (or "nothing") and the VIMAR part number under each module; a sensor cut-out shows "USB-C" and "blank", with the sensor on the blank half. Room pages: the same dots in "Behind it".
+- The 8 sockets that feed a wall light are now "existing, changes": they get a cut-out. Points for the electrician 58 → 66 (and living-display-1 no longer waits). Dimmers still 15.
+- **Next:** new cut-outs are printed only if Zel asks; until then he moves the two Kid room desk-light cut-outs by hand.
+

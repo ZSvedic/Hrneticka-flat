@@ -32,6 +32,7 @@ What is on at each step, and what every button does: the room pages.
 - **Presence sensor:** Shelly Presence Gen4, stuck with double-sided tape on the blank half of a small 2-module flush box; the other half is a USB-C outlet, fed from the box below (Zel, 2026-12-16, [HRN040](../issues/HRN040-presence-sensor-above-its-box-or.md): holds if the outlet powers the sensor in the test). Upright, facing the room; never turned on its side (Zel, 2026-12-12). Where it must look sideways (living-presence-1, hall-presence-1): on the corner adapter. In the bathrooms it sits on the mirror outlet, above the mirror: the mirror wire is always on, and a module there switches the mirror (Zel, 2026-12-07).
 - **Shutters:** one Shelly 2PM per motor, behind its shutter push-buttons, set to "cover" mode (one channel up, one down).
 - **Energy meter:** a Shelly Pro 3EM in the fuse board shows how much power the flat uses (Zel's brother, 2026-12-08). What its three clamps measure is open ([open decision 38](../OPEN-DECISIONS.md#d38)).
+- **The five Shelly modules** (colour, what each does, where each goes): [Shelly page](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html).
 - **Per box and per light:** [`boxes.md`](boxes.md), [`lights.md`](lights.md). **Which wire into which screw:** [`wiring.md`](wiring.md). **What to buy:** [shopping list](../06-shopping/shopping-list.gen.md). **Not decided yet:** [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md) (smart home: 6, 7, 13, 22).
 
 ## Circuits

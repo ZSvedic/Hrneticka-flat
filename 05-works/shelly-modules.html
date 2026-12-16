@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelly modules: which one, where</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 24px; color: #222; max-width: 1100px; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  h2 { font-size: 17px; margin: 28px 0 4px; }
+  p.note { margin: 0 0 12px; color: #555; font-size: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; }
+  a.card { display: block; border: 1px solid #ddd; border-radius: 14px; padding: 14px; text-align: center;
+           text-decoration: none; color: inherit; transition: box-shadow .15s; }
+  a.card:hover { box-shadow: 0 2px 10px rgba(0,0,0,.15); }
+  a.card img { height: 130px; max-width: 100%; object-fit: contain; border-radius: 8px; }
+  .code { font-weight: 700; font-size: 18px; text-decoration: underline; margin-top: 8px; }
+  .name { font-size: 14px; margin-top: 4px; }
+  .why { font-size: 13px; color: #444; margin-top: 8px; border-top: 1px solid #eee; padding-top: 8px; }
+  .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; border: 1px solid #555; vertical-align: -1px; margin-right: 4px; }
+  .black { background: #222; } .green { background: #3c9a3c; } .red { background: #c0302a; } .orange { background: #f08a1c; } .yellow { background: #f2d21b; }
+  table { border-collapse: collapse; font-size: 14px; }
+  td, th { border: 1px solid #ddd; padding: 5px 10px; text-align: left; vertical-align: top; }
+  th { background: #f4f4f4; }
+  footer { margin-top: 32px; font-size: 12px; color: #777; }
+</style>
+</head>
+<body>
+<h1>Shelly modules: which one, where</h1>
+<p class="note">Five kinds of small boxes go behind the push-buttons and sockets. Know them by the colour of their box. <b>Rule: the module sits behind the thing that controls it.</b>
+Which module is in which box: "Behind it" on each <a href="https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/README.md">room page</a> and on the cut-outs. Which wire into which screw: <a href="https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/wiring.md">wiring</a>. How many: <a href="https://github.com/ZSvedic/Hrneticka-flat/blob/main/06-shopping/shopping-list.gen.md">shopping list</a>.</p>
+
+<h2>1. Read the name</h2>
+<table>
+<tr><th>In the name</th><th>Means</th></tr>
+<tr><td><b>a number</b> (1, 2, 4)</td><td>how many things it switches or reads</td></tr>
+<tr><td><b>i</b></td><td>input only: reads buttons, switches nothing</td></tr>
+<tr><td><b>PM</b></td><td>it also measures power</td></tr>
+<tr><td><b>Mini</b></td><td>small</td></tr>
+</table>
+
+<h2>2. The five modules</h2>
+<p class="note">Pictures: the boxes in the flat (Zel, 2026-12-16). Click a card for Shelly's page.</p>
+<div class="grid">
+  <a class="card" href="https://www.shelly.com/products/shelly-2pm-gen4" target="_blank" rel="noopener">
+    <img src="img/shelly/2pm.jpg" alt="Shelly 2PM Gen4">
+    <div class="code"><span class="dot black"></span>2PM Gen4</div><div class="name">black module, white box</div>
+    <div class="why"><b>black = blackout = shutters.</b> Two relays: shutter up and down. In the bathrooms: the ceiling lamp.</div>
+  </a>
+  <a class="card" href="https://www.shelly.com/products/shelly-dimmer-gen3" target="_blank" rel="noopener">
+    <img src="img/shelly/dimmer.jpg" alt="Shelly Dimmer Gen3">
+    <div class="code"><span class="dot green"></span>Dimmer Gen3</div><div class="name">green box</div>
+    <div class="why"><b>green = eco = light down.</b> Dims plain 230 V bulbs and reads its ▲▼. Wall lights, ceiling lamps, spots.</div>
+  </a>
+  <a class="card" href="https://www.shelly.com/products/shelly-1pm-mini-gen4" target="_blank" rel="noopener">
+    <img src="img/shelly/1pm-mini.jpg" alt="Shelly 1PM Mini Gen4">
+    <div class="code"><span class="dot red"></span>1PM Mini Gen4</div><div class="name">red</div>
+    <div class="why"><b>red = the power button.</b> One thing on or off: a fan, a mirror, the Balcony lantern.</div>
+  </a>
+  <a class="card" href="https://www.shelly.com/products/shelly-i4-gen4" target="_blank" rel="noopener">
+    <img src="img/shelly/i4.jpg" alt="Shelly i4 Gen4">
+    <div class="code"><span class="dot orange"></span>i4 Gen4</div><div class="name">orange</div>
+    <div class="why"><b>orange = a car's indicator: signals only.</b> Reads up to 4 buttons, switches nothing. "All off", ▲▼ pairs that only send a command.</div>
+  </a>
+  <a class="card" href="https://www.shelly.com/products/shelly-plus-rgbw-pm" target="_blank" rel="noopener">
+    <img src="img/shelly/rgbw.jpg" alt="Shelly Plus RGBW PM">
+    <div class="code"><span class="dot yellow"></span>Plus RGBW PM</div><div class="name">yellow</div>
+    <div class="why"><b>yellow = light = LED.</b> Dims 24 V: LED strips and picture lights, 4 outputs.</div>
+  </a>
+</div>
+
+<h2>3. Look at the front, know what is behind</h2>
+<table>
+<tr><th>The front shows</th><th>Behind it</th></tr>
+<tr><td>shutter buttons with arrows (VIMAR 09062)</td><td><span class="dot black"></span>black 2PM, one per shutter</td></tr>
+<tr><td>a ▲▼ pair for lights (VIMAR 09066)</td><td><span class="dot green"></span>green Dimmer if the old lamp wire is in that box · <span class="dot orange"></span>orange i4 if the pair only sends a command</td></tr>
+<tr><td>one button (VIMAR 09008)</td><td><span class="dot red"></span>red for a fan · <span class="dot orange"></span>orange for "all off"</td></tr>
+<tr><td>a socket that feeds a wall light</td><td><span class="dot green"></span>green Dimmer of that wall light (<a href="https://github.com/ZSvedic/Hrneticka-flat/blob/main/issues/done/HRN024-where-each-wall-light-dimmer-sits.md">HRN024</a>)</td></tr>
+<tr><td>a big blank white cover by a socket</td><td>small 24 V power supply + <span class="dot yellow"></span>yellow: picture lights only</td></tr>
+<tr><td>a cable end at furniture height (LED strip)</td><td>nothing in the wall; at the furniture: big 24 V power supply + <span class="dot yellow"></span>yellow</td></tr>
+<tr><td>USB-C outlet with the presence sensor</td><td>nothing · in the two bathrooms: <span class="dot red"></span>red, for the mirror</td></tr>
+<tr><td>a lamp or a ceiling outlet</td><td>nothing</td></tr>
+</table>
+<p class="note">Exceptions: living-switch-1 holds three green ones; one that does not fit goes into the ceiling box of its lamp. A bathroom fan's red one may sit at the fan.</p>
+
+<h2>4. Buttons and screws, in one line each</h2>
+<table>
+<tr><th>Button</th><th>Into</th></tr>
+<tr><td>A button</td><td>while pressed, it joins the phase to one "S" screw. That is all it does.</td></tr>
+<tr><td>Shutter ▲ ▼</td><td>S1, S2 of the <span class="dot black"></span>2PM; O1, O2 → the motor</td></tr>
+<tr><td>Light ▲ ▼</td><td>S1, S2 of the <span class="dot green"></span>Dimmer (O → the lamps), or SW1, SW2 of the <span class="dot orange"></span>i4</td></tr>
+<tr><td>One button</td><td>SW of the <span class="dot red"></span>1PM Mini, or SW3 of the <span class="dot orange"></span>i4</td></tr>
+<tr><td>LED order</td><td>socket 230 V → 24 V power supply → <span class="dot yellow"></span>yellow → thin cable → light. Green is never used on 24 V.</td></tr>
+</table>
+<p class="note">Every screw, with a drawing per module: <a href="https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/wiring.md">wiring</a>.</p>
+
+<footer>Hrnetička flat · <a href="https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/README.md">Works</a> · the buttons: <a href="../06-shopping/vimar-neve-up-shelly.html">VIMAR page</a> · 2026-12-16</footer>
+</body>
+</html>

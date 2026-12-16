@@ -197,17 +197,17 @@ z
 " clip-path="url(#pf86425eb9f)" style="fill: #1f6fd1; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
-    <path d="M 359.95212 338.54436 
-C 362.148097 338.54436 364.254428 337.671889 365.807219 336.119099 
-C 367.360009 334.566308 368.23248 332.459977 368.23248 330.264 
-C 368.23248 328.068023 367.360009 325.961692 365.807219 324.408901 
-C 364.254428 322.856111 362.148097 321.98364 359.95212 321.98364 
-C 357.756143 321.98364 355.649812 322.856111 354.097021 324.408901 
-C 352.544231 325.961692 351.67176 328.068023 351.67176 330.264 
-C 351.67176 332.459977 352.544231 334.566308 354.097021 336.119099 
-C 355.649812 337.671889 357.756143 338.54436 359.95212 338.54436 
+    <path d="M 359.95212 340.362 
+C 362.630141 340.362 365.198838 339.298011 367.092484 337.404364 
+C 368.986131 335.510718 370.05012 332.942021 370.05012 330.264 
+C 370.05012 327.585979 368.986131 325.017282 367.092484 323.123636 
+C 365.198838 321.229989 362.630141 320.166 359.95212 320.166 
+C 357.274099 320.166 354.705402 321.229989 352.811756 323.123636 
+C 350.918109 325.017282 349.85412 327.585979 349.85412 330.264 
+C 349.85412 332.942021 350.918109 335.510718 352.811756 337.404364 
+C 354.705402 339.298011 357.274099 340.362 359.95212 340.362 
 z
-" clip-path="url(#pf86425eb9f)" style="fill: #ffffff; stroke-dasharray: 1.05,1.575; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.05; stroke-linejoin: miter"/>
+" clip-path="url(#pf86425eb9f)" style="fill: #ffffff; stroke: #1f6fd1; stroke-width: 2.52; stroke-linejoin: miter"/>
    </g>
    <g id="text_11">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="257.78412" y="160.654493" transform="rotate(-0 257.78412 160.654493)">8</text>
@@ -216,7 +216,7 @@ z
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="243.52812" y="160.197637" transform="rotate(-0 243.52812 160.197637)">wall light · 175</text>
    </g>
    <g id="text_13">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="359.95212" y="332.914493" transform="rotate(-0 359.95212 332.914493)">9</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="359.95212" y="332.914493" transform="rotate(-0 359.95212 332.914493)">9</text>
    </g>
    <g id="text_14">
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="374.20812" y="332.624454" transform="rotate(-0 374.20812 332.624454)">socket · 30</text>

@@ -4,6 +4,7 @@
 
 For the electrician: which wire goes into which screw of each module.
 
+- **The five modules by colour, and which goes behind which front:** [Shelly page](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html).
 - **Which module sits in which box:** "Behind it" on each [room page](README.md), from the column "Behind" of [`boxes.md`](boxes.md).
 - **The drawings** are made from the tables below by `scripts/wiring.py`. They are also the last pages of the [print file](print.gen.pdf).
 - **Source:** Shelly's wiring diagrams (a link under each table), read on 2026-12-06. A leaflet comes in each box: if it differs, the leaflet wins.

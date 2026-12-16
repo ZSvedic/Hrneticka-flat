@@ -156,17 +156,17 @@ z
 " clip-path="url(#p68fb4b20f0)" style="fill: #1f6fd1; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
-    <path d="M 100.8 249.39 
-C 102.952919 249.39 105.017949 250.245364 106.540293 251.767707 
-C 108.062636 253.290051 108.918 255.355081 108.918 257.508 
-C 108.918 259.660919 108.062636 261.725949 106.540293 263.248293 
-C 105.017949 264.770636 102.952919 265.626 100.8 265.626 
-C 98.647081 265.626 96.582051 264.770636 95.059707 263.248293 
-C 93.537364 261.725949 92.682 259.660919 92.682 257.508 
-C 92.682 255.355081 93.537364 253.290051 95.059707 251.767707 
-C 96.582051 250.245364 98.647081 249.39 100.8 249.39 
+    <path d="M 100.8 247.608 
+C 103.425511 247.608 105.943841 248.651126 107.800357 250.507643 
+C 109.656874 252.364159 110.7 254.882489 110.7 257.508 
+C 110.7 260.133511 109.656874 262.651841 107.800357 264.508357 
+C 105.943841 266.364874 103.425511 267.408 100.8 267.408 
+C 98.174489 267.408 95.656159 266.364874 93.799643 264.508357 
+C 91.943126 262.651841 90.9 260.133511 90.9 257.508 
+C 90.9 254.882489 91.943126 252.364159 93.799643 250.507643 
+C 95.656159 248.651126 98.174489 247.608 100.8 247.608 
 z
-" clip-path="url(#p68fb4b20f0)" style="fill: #ffffff; stroke-dasharray: 1.05,1.575; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.05; stroke-linejoin: miter"/>
+" clip-path="url(#p68fb4b20f0)" style="fill: #ffffff; stroke: #1f6fd1; stroke-width: 2.52; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 100.8 208.008 
@@ -326,7 +326,7 @@ z
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="100.8" y="302.523293" transform="rotate(-0 100.8 302.523293)">12</text>
    </g>
    <g id="text_19">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="100.8" y="259.323293" transform="rotate(-0 100.8 259.323293)">13</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="100.8" y="259.323293" transform="rotate(-0 100.8 259.323293)">13</text>
    </g>
    <g id="text_20">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="100.8" y="219.723293" transform="rotate(-0 100.8 219.723293)">14</text>

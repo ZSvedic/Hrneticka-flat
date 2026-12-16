@@ -1,4 +1,4 @@
-# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 first page, wall sheets, real-size cut-outs), last modified by Fable 5.2 on 2026-12-07 21:30
+# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 first page, wall sheets, real-size cut-outs), last modified by Opus 5.5 on 2026-12-17 00:10
 """The print file for the walk-through: 05-works/print.gen.pdf, all A4.
 1. First page: how to use the sheets, the legend, the rules (read from 05-works/README.md, section "Rules"), a small plan of the flat,
    the list of sheets per room, and the walls where a new cable is cut into concrete (for the painter).
@@ -164,18 +164,33 @@ def card(it, code):
         ox, oy = X - x0, Y - y0                                                                  # the reference point on the sheet
         for px, py, pw, ph, name in pieces:
             ax.add_patch(Rectangle((ox + px, oy + py), pw, ph, fc='none', ec='#bbb', lw=0.6))
-            if len(pieces) > 1: ax.text(ox + px + pw / 2, oy + py + 3, 'presence sensor' if 'Presence' in name else 'USB-C outlet' if 'USB' in name else name[:24], fontsize=5, ha='center', va='center', color='#888')
+            if len(pieces) > 1 and 'Presence' in name: ax.text(ox + px + pw / 2, oy + py + 13, 'sensor\nstuck here', fontsize=5, ha='center', va='center', color='#666')
+            elif len(pieces) > 1 and R.front_kind(c) != 'presence': ax.text(ox + px + pw / 2, oy + py + 3, name[:24], fontsize=5, ha='center', va='center', color='#888')
+        if R.front_kind(c) == 'presence' and sh:                                                # HRN040 B: USB-C beside the blank half the sensor is stuck on
+            for i, t in enumerate(('USB-C', 'blank')):
+                mx = ox + (i - 0.5) * 22.5; ax.add_patch(Rectangle((mx - 10.75, oy - 22), 21.5, 44, fc='none', ec='#aaa', lw=0.6))
+                ax.text(mx, oy - 15, t, fontsize=5.5, ha='center', va='center', color='#555', rotation=90)
         ax.add_patch(Rectangle((X, Y), W, H, fc='none', ec='#111', lw=0.9, ls=(0, (4, 2.5)), zorder=7))                 # the cut line, on top
         k = R.front_kind(c)
         if k and k.startswith('vimar-') and sh:                                                 # the modules of the plate, side by side around the centre
-            for i, m in enumerate(k[6:]): R.module(ax, m, ox + (i - (len(k) - 7) / 2) * 22.5, oy, ec='#aaa', ink='#bbb', fc='none', lw=0.6)
+            for i, m in enumerate(k[6:]):
+                mx = ox + (i - (len(k) - 7) / 2) * 22.5; R.module(ax, m, mx, oy, ec='#aaa', ink='#bbb', fc='none', lw=0.6)
+                ax.text(mx, oy - 28, R.MODLABEL[m], fontsize=4.8, ha='center', va='center', color='#555')        # the VIMAR part number
         ax.plot([ox - 6, ox + 6], [oy, oy], color='k', lw=0.6); ax.plot([ox, ox], [oy - 6, oy + 6], color='k', lw=0.6)
         tx = X + W0 + 3 if tall else X + 15; cx = tx + 5 if tall else X + 7.5
+        if B:                                                                                    # "Behind": the Shelly modules, by colour
+            bh = R.behind(c); bx = tx; by = Y + 3.5
+            ax.text(bx, by, 'Behind:' + ('' if bh else ' nothing'), fontsize=6, fontweight='bold', va='center', zorder=6)
+            bx += 10.5
+            for k, col, hx, em, n in bh:
+                for _ in range(n):
+                    ax.add_patch(Circle((bx, by), 1.6, fc=hx, ec='#333', lw=0.4, zorder=8)); bx += 4
+                ax.text(bx - 1, by, k, fontsize=5.5, va='center', zorder=6); bx += len(k) * 1.25 + 3
         ax.add_patch(R.dot(cx, Y + H - 7.5, 5, it['st'], lw=1, z=8)); ax.text(cx, Y + H - 7.6, str(it['num']), fontsize=10, fontweight='bold', color=tc, ha='center', va='center', zorder=9)
         ty = Y + H - (16 if tall else 5.2)
         for t, fs, wt in lines:
             for ln in textwrap.wrap(t, max(12, int(tw / (fs * 0.21)))):
-                if ty < Y + 2.5: break
+                if ty < Y + (7.5 if B else 2.5): break
                 ax.text(tx, ty, ln, fontsize=fs, fontweight=wt, va='center', color='#a01810' if t.startswith('DO NOT') else '#111', zorder=6, fontfamily='DejaVu Sans' if '▲' in ln or '▼' in ln else None,
                         bbox=dict(boxstyle='square,pad=0.08', fc='white', ec='none', alpha=0.85)); ty -= fs * 0.44
             ty -= 0.5
@@ -200,38 +215,54 @@ def cut_sheets(pdf, cards, places, head='Cut-outs', note='boxes at real size · 
         draw(ax, x, y)
     if fig is not None: pdf.savefig(fig); plt.close(fig)
 
-def wiring_sheets(pdf):
-    """The last pages, as figures (saved by write() after the cut-outs): which module sits in which box, the rules, one drawing per module."""
+def wiring_sheets(pdf, only='drawings'):
+    """Pages as figures. only='table': which module sits in which box, by room (after the first page). only='drawings': the rules and one drawing per module (last)."""
     figs = []; fig = ax = None; y = 0
     def page():
         nonlocal fig, ax, y
         fig, ax, _, _ = sheet(pdf, False); figs.append(fig); y = 283
-        ax.text(10, 289, f'Wiring of the Shelly modules · page {len(figs)}', fontsize=11, fontweight='bold', va='center')
+        ax.text(10, 289, (f'Which Shelly module sits in which box · page {len(figs)}' if only == 'table' else f'Wiring of the Shelly modules · page {len(figs)}'), fontsize=11, fontweight='bold', va='center')
         ax.text(200, 289, f'from 05-works/wiring.md · the leaflet in the box wins · {TODAY}', fontsize=5.8, ha='right', va='center', color='#444')
     def head(t):
         nonlocal y; y -= 3; ax.text(10, y, t, fontsize=9.5, fontweight='bold', va='center', fontfamily=Wr.FONT); y -= 5.5
-    page(); head('Rules')
-    for r in Wr.RULES:
-        for i, ln in enumerate(textwrap.wrap('• ' + r, 125)): ax.text(10 + (2.6 if i else 0), y, ln, fontsize=7.4, va='center'); y -= 4
-    head('Which module sits in which box')
-    cols = (10, 60, 118)
+    page()
+    if only == 'drawings':
+        head('Rules')
+        for r in Wr.RULES:
+            for i, ln in enumerate(textwrap.wrap('• ' + r, 125)): ax.text(10 + (2.6 if i else 0), y, ln, fontsize=7.4, va='center'); y -= 4
+        for sec in Wr.SECTIONS:
+            W, H = Wr.size(sec); intro = textwrap.wrap(Wr.plain(sec[1]), 130)
+            if y - (H + 10 + 3.6 * len(intro)) < 14: page()
+            head(sec[0].split(': ')[0])
+            for ln in intro: ax.text(10, y, ln, fontsize=7, va='center', color='#333', fontfamily=Wr.FONT); y -= 3.6
+            Wr.draw(ax, sec, 10, y); y -= H + 3
+        return figs
+    ax.text(10, y, 'Colour of the box: black = 2PM (shutter) · green = Dimmer · red = 1PM Mini · orange = i4 (buttons only) · yellow = RGBW (24 V). Screws: the last pages.', fontsize=7, va='center', color='#333'); y -= 5
+    cols = (10, 66, 122)
     for x, t in zip(cols, ('Box or light', 'Module', 'Power from')): ax.text(x, y, t, fontsize=7.2, fontweight='bold', va='center')
     ax.plot([10, 200], [y - 2.3, y - 2.3], color='#888', lw=0.5); y -= 4.6
     rows = [(c, D.parts(B['Behind']), D.circ(B['Feed'])) for c, B in BOXES.items() if D.parts(B['Behind'])]
-    rows += [(c, [p for p in D.parts(L['Dimmed by']) if D.bought(p)], 'from ' + L['Feed']) for c, L in LIGHTS.items() if any(D.bought(p) for p in D.parts(L['Dimmed by']))]
+    shown = {p[1:].split(': ', 1)[0].strip() for B in BOXES.values() for p in D.parts(B['Behind']) if p.startswith('→')}      # wall-light dimmers: listed at their socket
+    rows += [(c, [p for p in D.parts(L['Dimmed by']) if D.bought(p)], 'from ' + L['Feed']) for c, L in LIGHTS.items() if c not in shown and any(D.bought(p) for p in D.parts(L['Dimmed by']))]
+    order = list(ROOMS); rows.sort(key=lambda r: order.index(D.room_code(r[0])) if D.room_code(r[0]) in order else 99)
+    room = None
     for c, mods, feed in rows:
-        a, b = textwrap.wrap(' + '.join(mods), 44), textwrap.wrap(feed, 66); h = max(len(a), len(b)) * 3.2 + 1.2
+        if D.room_code(c) != room:
+            room = D.room_code(c)
+            if y < 30: page(); y -= 4
+            head(ROOMS.get(room, room))
+        show = [f"{p.split(': ', 1)[1]} (of {p[1:].split(': ', 1)[0].strip()})" if p.startswith('→') else p for p in mods]
+        a, b = textwrap.wrap(' + '.join(show), 44), textwrap.wrap(feed, 66); h = max(len(a), len(b)) * 3.2 + 1.2
         if y - h < 16: page(); y -= 4
         ax.text(cols[0], y, c, fontsize=6.6, va='center', fontweight='bold')
+        dx = cols[1] - 2.5
+        for p in reversed(mods):
+            n, p2 = D.qty(p.split(': ', 1)[-1])
+            hx = next((h for k, _, h, _ in R.SHELLY if k in p2), None)
+            for _ in range(n if hx else 0): ax.add_patch(Circle((dx, y), 1.3, fc=hx, ec='#333', lw=0.3)); dx -= 3.2
         for col, lines in ((cols[1], a), (cols[2], b)):
             for i, ln in enumerate(lines): ax.text(col, y - 3.2 * i, ln, fontsize=6.6, va='center', fontfamily=Wr.FONT if '▲' in ln or '▼' in ln else None)
         y -= h
-    for sec in Wr.SECTIONS:
-        W, H = Wr.size(sec); intro = textwrap.wrap(Wr.plain(sec[1]), 130)
-        if y - (H + 10 + 3.6 * len(intro)) < 14: page()
-        head(sec[0].split(': ')[0])
-        for ln in intro: ax.text(10, y, ln, fontsize=7, va='center', color='#333', fontfamily=Wr.FONT); y -= 3.6
-        Wr.draw(ax, sec, 10, y); y -= H + 3
     return figs
 
 def write(codes=None, path=None, again=None):
@@ -268,13 +299,14 @@ def write(codes=None, path=None, again=None):
         print(f"{int('first' in again)} first page + {nw} wall sheets + {max((p[0] for p in layout(sel)), default=0)} sheets with {len(sel)} changed cut-outs + {len(wir) if 'wiring' in again else 0} wiring pages -> {os.path.relpath(path, D.ROOT)}")
         return
     with PdfPages(path, metadata={'Title': 'Hrnetička flat: wall sheets and cut-outs', 'CreationDate': None, 'ModDate': None, 'Creator': None, 'Producer': None}) as pdf:
-        wir = wiring_sheets(pdf)
+        wir = wiring_sheets(pdf); tab = wiring_sheets(pdf, 'table')
         cover(pdf, index, cutidx, chased, m, len(wir))
+        for f in tab: pdf.savefig(f); plt.close(f)
         for s in sheets: wall_sheet(pdf, *s)
         cut_sheets(pdf, cards, places)
         for f in wir: pdf.savefig(f); plt.close(f)
     Wr.write()
-    print(f'1 first page + {n} wall sheets + {m} cut-out sheets ({len(cards)} cut-outs) + {len(wir)} wiring pages -> {os.path.relpath(path, D.ROOT)}')
+    print(f'1 first page + {len(tab)} module pages + {n} wall sheets + {m} cut-out sheets ({len(cards)} cut-outs) + {len(wir)} wiring pages -> {os.path.relpath(path, D.ROOT)}')
 
 if __name__ == '__main__':
     if sys.argv[1:2] == ['--again']: write(again={t.strip() for t in ','.join(sys.argv[2:]).split(',') if t.strip()})

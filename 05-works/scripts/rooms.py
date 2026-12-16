@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and the tables lights.md and boxes.md into one page per room with drawings, last modified by Opus 5.5 on 2026-12-16 23:35
+# One-time file, converts the model (.sh3d) and the tables lights.md and boxes.md into one page per room with drawings, last modified by Opus 5.5 on 2026-12-17 00:10
 """Room pages: flat -> room -> wall (north, east, south, west) -> box or light -> parts.
 Reads  through data.py: 04-model/Hrneticka.sh3d (every position and size), 05-works/lights.md, 05-works/boxes.md (what each light and box is),
        05-works/smart-home.md (circuits), 05-works/README.md (table "Terms"), 06-shopping/products.md (product links), 02-as-built/README.md (table "Walls").
@@ -311,6 +311,21 @@ def plan_svg(code, name, walls, items):
 
 MODS = (('09066', 'p'), ('09062', 's'), ('09008', 'b'), ('09041', 'x'), ('switch', 'r'))   # a part of the column "Front" -> its sign on a VIMAR plate
 MODLABEL = {'p': '09066', 's': '09062', 'b': '09008', 'x': 'blank', 'r': 'stays'}
+SHELLY = (('2PM', 'black', '#222222', '⚫'), ('Dimmer', 'green', '#3c9a3c', '🟢'), ('1PM Mini', 'red', '#c0302a', '🔴'),
+          ('i4', 'orange', '#f08a1c', '🟠'), ('RGBW', 'yellow', '#f2d21b', '🟡'))           # the colour of each Shelly module's box (Shelly page)
+def behind(code):
+    """[(short name, colour name, hex, emoji, how many)] of the Shelly modules behind a box, from the column "Behind" of boxes.md;
+    a '→ light: part' (a wall-light dimmer behind its feeding socket) counts too. [] = nothing behind."""
+    B = BOXES.get(code); out = []
+    for p in parts(B['Behind']) if B else []:
+        n, p = D.qty(p.split(': ', 1)[-1] if p.startswith('→') else p)
+        for k, col, hx, em in SHELLY:
+            if k in p: out.append((k, col, hx, em, n)); break
+        else:
+            if 'LPV' in p or 'power supply' in p: out.append(('24 V supply', 'grey', '#aaaaaa', '▫️', n))
+    merged = {}
+    for k, col, hx, em, n in out: merged[k] = (k, col, hx, em, merged.get(k, (0,) * 5)[4] + n)
+    return list(merged.values())
 PLATE = {1: 82, 2: 82, 3: 118, 4: 142}                                                     # mm wide for a box of so many modules, as in the model
 def front_kind(code):
     """What the front of a box looks like. A switch box: 'vimar-' and one letter per module, left to right as in the column "Front"
@@ -421,7 +436,11 @@ def page(code):
             if not nothing(B['What it does']): o.append(f"- **What it does:** {linkify(B['What it does'], code)}")
             if 'new' in B['Work'] and mat != '?': o.append(f"- **Wall:** {hr(mat)}")
             for col, lab in (('Front', 'Front'), ('Frame and box', 'Frame and box'), ('Behind', 'Behind it')):
-                if parts(B[col]): o.append(f"- **{lab}:** {' + '.join(parts(B[col]))}" + (' · [which wire into which screw](../wiring.md)' if col == 'Behind' else ''))
+                if not parts(B[col]): continue
+                dots = {k: em for k, _, _, em, _ in behind(c)} if col == 'Behind' else {}
+                nice = lambda p: f"{p.split(': ', 1)[1]} of {p[1:].split(': ', 1)[0].strip()}" if p.startswith('→') and ': ' in p else p
+                ps = [next((f'{em} ' for k, em in dots.items() if k in p), '') + nice(p) for p in parts(B[col])]
+                o.append(f"- **{lab}:** {' + '.join(ps)}" + (' · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)' if col == 'Behind' else ''))
             o.append(f"- **Power:** {linkify(circ(B['Feed'] if not re.fullmatch(r'F\d+', B['Feed']) else 'circuit ' + B['Feed']), code)}")
             if c in feeds: o.append(f'- **Feeds:** {short(feeds[c], code)}')
             if waits(B['Waits']): o.append(f"- **Open:** {waits(B['Waits'])}")

@@ -165,17 +165,17 @@ z
 " clip-path="url(#pd27189e1e7)" style="fill: #1f6fd1; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
-    <path d="M 199.31076 327.85236 
-C 201.506737 327.85236 203.613068 326.979889 205.165859 325.427099 
-C 206.718649 323.874308 207.59112 321.767977 207.59112 319.572 
-C 207.59112 317.376023 206.718649 315.269692 205.165859 313.716901 
-C 203.613068 312.164111 201.506737 311.29164 199.31076 311.29164 
-C 197.114783 311.29164 195.008452 312.164111 193.455661 313.716901 
-C 191.902871 315.269692 191.0304 317.376023 191.0304 319.572 
-C 191.0304 321.767977 191.902871 323.874308 193.455661 325.427099 
-C 195.008452 326.979889 197.114783 327.85236 199.31076 327.85236 
+    <path d="M 199.31076 329.67 
+C 201.988781 329.67 204.557478 328.606011 206.451124 326.712364 
+C 208.344771 324.818718 209.40876 322.250021 209.40876 319.572 
+C 209.40876 316.893979 208.344771 314.325282 206.451124 312.431636 
+C 204.557478 310.537989 201.988781 309.474 199.31076 309.474 
+C 196.632739 309.474 194.064042 310.537989 192.170396 312.431636 
+C 190.276749 314.325282 189.21276 316.893979 189.21276 319.572 
+C 189.21276 322.250021 190.276749 324.818718 192.170396 326.712364 
+C 194.064042 328.606011 196.632739 329.67 199.31076 329.67 
 z
-" clip-path="url(#pd27189e1e7)" style="fill: #ffffff; stroke-dasharray: 1.05,1.575; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.05; stroke-linejoin: miter"/>
+" clip-path="url(#pd27189e1e7)" style="fill: #ffffff; stroke: #1f6fd1; stroke-width: 2.52; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 251.58276 245.322 
@@ -210,7 +210,7 @@ z
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="128.03076" y="65.199278" transform="rotate(-0 128.03076 65.199278)">LED strip · 255</text>
    </g>
    <g id="text_14">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="199.31076" y="322.222493" transform="rotate(-0 199.31076 322.222493)">13</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="199.31076" y="322.222493" transform="rotate(-0 199.31076 322.222493)">13</text>
    </g>
    <g id="text_15">
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #333333" x="199.31076" y="340.465254" transform="rotate(-0 199.31076 340.465254)">socket · 39</text>

@@ -108,17 +108,17 @@ z
     <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="204.82902" y="39.132569" transform="rotate(-0 204.82902 39.132569)">drywall ("knauf")</text>
    </g>
    <g id="patch_6">
-    <path d="M 172.23624 338.54436 
-C 174.432217 338.54436 176.538548 337.671889 178.091339 336.119099 
-C 179.644129 334.566308 180.5166 332.459977 180.5166 330.264 
-C 180.5166 328.068023 179.644129 325.961692 178.091339 324.408901 
-C 176.538548 322.856111 174.432217 321.98364 172.23624 321.98364 
-C 170.040263 321.98364 167.933932 322.856111 166.381141 324.408901 
-C 164.828351 325.961692 163.95588 328.068023 163.95588 330.264 
-C 163.95588 332.459977 164.828351 334.566308 166.381141 336.119099 
-C 167.933932 337.671889 170.040263 338.54436 172.23624 338.54436 
+    <path d="M 172.23624 340.362 
+C 174.914261 340.362 177.482958 339.298011 179.376604 337.404364 
+C 181.270251 335.510718 182.33424 332.942021 182.33424 330.264 
+C 182.33424 327.585979 181.270251 325.017282 179.376604 323.123636 
+C 177.482958 321.229989 174.914261 320.166 172.23624 320.166 
+C 169.558219 320.166 166.989522 321.229989 165.095876 323.123636 
+C 163.202229 325.017282 162.13824 327.585979 162.13824 330.264 
+C 162.13824 332.942021 163.202229 335.510718 165.095876 337.404364 
+C 166.989522 339.298011 169.558219 340.362 172.23624 340.362 
 z
-" clip-path="url(#p0a2e7399ad)" style="fill: #ffffff; stroke-dasharray: 1.05,1.575; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.05; stroke-linejoin: miter"/>
+" clip-path="url(#p0a2e7399ad)" style="fill: #ffffff; stroke: #1f6fd1; stroke-width: 2.52; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 279.15624 73.062 
@@ -134,7 +134,7 @@ z
 " clip-path="url(#p0a2e7399ad)" style="fill: #1f6fd1; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="text_9">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="172.23624" y="332.914493" transform="rotate(-0 172.23624 332.914493)">1</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="172.23624" y="332.914493" transform="rotate(-0 172.23624 332.914493)">1</text>
    </g>
    <g id="text_10">
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #333333" x="157.98024" y="332.624454" transform="rotate(-0 157.98024 332.624454)">socket · 30</text>
