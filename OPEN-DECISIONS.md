@@ -8,7 +8,6 @@ Item 31 of the old list is `HRN031`: a number never changes. A settled issue mov
 | <a id="d1"></a>[HRN001](issues/HRN001-the-pendant-is-not-over-the-dining.md) | The pendant is not over the dining table | decision |
 | <a id="d3"></a>[HRN003](issues/HRN003-paintings-not-chosen-living-room-east.md) | Paintings not chosen: Living room east wall and Hall | decision |
 | <a id="d6"></a>[HRN006](issues/HRN006-constant-power-to-the-smart-lights-at.md) | Constant power to the smart lights at every switch | feature |
-| <a id="d7"></a>[HRN007](issues/HRN007-does-the-switch-by-the-front-door-cut.md) | Does the switch by the front door cut the ceiling circuits? | feature |
 | <a id="d13"></a>[HRN013](issues/HRN013-remotes-where-no-module-fits-a-box.md) | Remotes where no module fits a box | decision |
 | <a id="d15"></a>[HRN015](issues/HRN015-site-visit-list.md) | Site visit list | feature |
 | <a id="d16"></a>[HRN016](issues/HRN016-buy-and-try-one-sample-of-each.md) | Buy and try one sample of each | feature |
