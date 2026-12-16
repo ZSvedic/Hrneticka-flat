@@ -14,6 +14,7 @@ What gets drilled, wired and made smart. Start with a room: its page shows how t
 | [`lights.md`](lights.md) | **One row per light:** product, bulbs, brightness per step, dimmer, feed, work |
 | [`boxes.md`](boxes.md) | **One row per box** (switch, socket, sensor, display): front, what it does, what is behind it, feed, work |
 | [`smart-home.md`](smart-home.md) | How the control works: groups, steps, rules, circuits, open points |
+| [`electrician-day-1.md`](electrician-day-1.md) | **Electrician, day 1** (2026-12-17): the rules to say, what changed, the questions, the photos |
 | [`wiring.md`](wiring.md) | **Which wire goes into which screw** of each Shelly module, with a drawing per module. For the electrician |
 | `scripts/` | The agent's tools: `data.py` reads the tables and the model, `rooms.py` writes the room pages, `sheets.py` the print file, `wiring.py` the wiring drawings in `img/` |
 | [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, facts checked once |

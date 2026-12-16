@@ -54,9 +54,9 @@ Part of the Living group, with the same four steps. Its switches are in the Hall
 | Code | What | Product | Lamps | Bulbs | Step 1 ambient | Step 2 full | Dimmed by | Feed | Work | Waits | Render |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | masbed-ceiling-light-1 | ceiling lamp | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | off | 100 % | smart bulb | existing ceiling outlet | none | – | ceiling ceiling |
-| masbed-wall-light-1 | up/down light north of the Master bathroom door | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | masbed-socket-4 | new outlet | 16, 24 | wall gu10 |
-| masbed-wall-light-2 | bedside light, north side: bar upright, one head up, one down | Philips Wyatt | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | masbed-socket-1 | new outlet | 16, 24 | wall gu10 |
-| masbed-wall-light-3 | bedside light, south side: bar upright, one head up, one down | Philips Wyatt | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | masbed-socket-2 | new outlet | 16, 24 | wall gu10 |
+| masbed-wall-light-1 | up/down light north of the Master bathroom door | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | masbed-socket-4 | new outlet | 16 | wall gu10 |
+| masbed-wall-light-2 | bedside light, north side: bar upright, one head up, one down | Philips Wyatt | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | masbed-socket-1 | new outlet | 16 | wall gu10 |
+| masbed-wall-light-3 | bedside light, south side: bar upright, one head up, one down | Philips Wyatt | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | masbed-socket-2 | new outlet | 16 | wall gu10 |
 | masbed-led-strip-1 | up-light on top of the wardrobe | One Light COB strip 7844/EW | 1 | – | sensor | 100 % | Shelly Plus RGBW PM; Mean Well LPV-60-24 | masbed-socket-4 | new outlet | – | wardtop topup |
 
 ## Master bathroom
@@ -80,7 +80,7 @@ Part of the Living group, with the same four steps. Its switches are in the Hall
 | tech-spot-4 | ceiling spot | (as built) recessed spot | 1 | 1 × IKEA SOLHETTA GU10 | off | 100 % | → tech-switch-1 | existing ceiling outlet | none | – | ceiling gu10 |
 | tech-spot-5 | ceiling spot | (as built) recessed spot | 1 | 1 × IKEA SOLHETTA GU10 | off | 100 % | → tech-switch-1 | existing ceiling outlet | none | – | ceiling gu10 |
 | tech-spot-6 | ceiling spot | (as built) recessed spot | 1 | 1 × IKEA SOLHETTA GU10 | off | 100 % | → tech-switch-1 | existing ceiling outlet | none | – | ceiling gu10 |
-| tech-wall-light-1 | up/down light on the south wall | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | kid-socket-2 | new outlet | 16, 24 | techwall gu10 |
+| tech-wall-light-1 | up/down light on the south wall | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | kid-socket-2 | new outlet | 16 | techwall gu10 |
 | tech-cable-end-1 | cable for the light inside the closet: 24 V, at most 5 W; on when the door opens, not in the steps | (carpenter) closet light | 1 | – | – | – | → living-picture-light-3: 24 V box | living-picture-light-3: 24 V box | wait: new outlet | 3, 25 | – |
 
 ## Kid room
@@ -88,17 +88,17 @@ Part of the Living group, with the same four steps. Its switches are in the Hall
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | kid-ceiling-light-1 | ceiling lamp | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | off | 100 % | smart bulb | existing ceiling outlet | none | – | ceiling ceiling |
 | kid-ceiling-light-2 | ceiling lamp | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | off | 100 % | smart bulb | existing ceiling outlet | none | – | ceiling ceiling |
-| kid-wall-light-1 | reading light at the bed head | IKEA NYMÅNE up/down, hardwired, white | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | kid-socket-1 | new outlet | 16, 24 | wall gu10 |
-| kid-wall-light-2 | desk light, north of the desk | IKEA NYMÅNE up/down, hardwired, white | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | kid-socket-3 | new outlet | 16, 24 | wall gu10 |
-| kid-wall-light-3 | desk light, south of the desk | IKEA NYMÅNE up/down, hardwired, white | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | kid-socket-3 | new outlet | 16, 24 | wall gu10 |
+| kid-wall-light-1 | reading light at the bed head | IKEA NYMÅNE up/down, hardwired, white | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | kid-socket-1 | new outlet | 16 | wall gu10 |
+| kid-wall-light-2 | desk light, north of the desk | IKEA NYMÅNE up/down, hardwired, white | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | kid-socket-3 | new outlet | 16 | wall gu10 |
+| kid-wall-light-3 | desk light, south of the desk | IKEA NYMÅNE up/down, hardwired, white | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | kid-socket-3 | new outlet | 16 | wall gu10 |
 | kid-led-strip-1 | up-light on top of the wardrobe | One Light COB strip 7844/EW | 1 | – | sensor | 100 % | Shelly Plus RGBW PM; Mean Well LPV-60-24 | kid-socket-2 | new outlet | – | wardtop topup |
 
 ## Guest room
 | Code | What | Product | Lamps | Bulbs | Step 1 ambient | Step 2 full | Dimmed by | Feed | Work | Waits | Render |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | guest-ceiling-light-1 | ceiling lamp | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | off | 100 % | smart bulb | existing ceiling outlet | none | – | ceiling ceiling |
-| guest-wall-light-1 | reading light over the sofa bed | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | guest-socket-3 | new outlet | 16, 24 | wall gu10 |
-| guest-wall-light-2 | up/down light between the door and the desk | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | guest-socket-1 | new outlet | 16, 24 | wall gu10 |
+| guest-wall-light-1 | reading light over the sofa bed | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | guest-socket-3 | new outlet | 16 | wall gu10 |
+| guest-wall-light-2 | up/down light between the door and the desk | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | guest-socket-1 | new outlet | 16 | wall gu10 |
 | guest-table-lamp-1 | table lamp, only in the model | (model only) | 1 | – | – | – | – | – | none | – | other desk |
 
 ## Terrace

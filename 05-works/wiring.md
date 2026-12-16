@@ -71,7 +71,7 @@ For the ceiling spots, the Living room ceiling lamps and the wall lights with GU
 
 ![Wiring of the dimmer](img/wiring-dimmer-for-plain-bulbs-shelly-dimmer-gen3.gen.svg)
 
-- A dimmer ("dimer") of a wall light has no buttons of its own: S1 and S2 stay free. Where it sits is open ([decision 24](../OPEN-DECISIONS.md#d24)).
+- A dimmer ("dimer") of a wall light has no buttons of its own: S1 and S2 stay free. It sits behind the socket that feeds the lamp (column "Feed" of [`lights.md`](lights.md)): phase and neutral from that socket, O → the new wire up to the lamp. kid-socket-3 holds two (Zel, 2026-12-16, [HRN024](../issues/done/HRN024-where-each-wall-light-dimmer-sits.md)).
 - The bed buttons in the Master bedroom go to S1 and S2 of their lamp's dimmer.
 - **living-switch-1:** three dimmers. O of each = the wire of its old rocker: the sofa lamp, the kitchen lamp, the dining pendant. S1 and S2 of the first = the Living group pair; of the second = the free pair; of the third: free. Setting (Zel): buttons "detached".
 - [Shelly Dimmer Gen3: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-dimmer-gen3)

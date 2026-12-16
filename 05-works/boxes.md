@@ -4,7 +4,7 @@ One row per wall box that changes or feeds something: switches, sensors, the dis
 
 **Columns**
 - **Box:** the box in the wall: `existing` or `new`, then its shape and size where known.
-- **Front, Behind, Frame and box:** the parts to buy, separated by `;`, named as in `06-shopping/products.md`. They are added up into the shopping list. `2 × …` = two of them.
+- **Front, Behind, Frame and box:** the parts to buy, separated by `;`, named as in `06-shopping/products.md`. They are added up into the shopping list. `2 × …` = two of them. `→ light: part` = the part of that light lies in this box; it is counted in `lights.md`, not here (the wall-light dimmers behind their feeding socket, Zel, 2026-12-16).
 - **Front of a switch box:** VIMAR Neve Up push-buttons ([pictures](https://zsvedic.github.io/Hrneticka-flat/06-shopping/vimar-neve-up-shelly.html)), one module each, listed left to right as seen in the room. A part in brackets is there today and stays: it is not bought. The builder fits the plate.
 - **What it does:** what each button or sensor does. `–` for a plain socket.
 - **Feed:** where phase and neutral come from. For a socket: its circuit.
@@ -19,7 +19,7 @@ One up/down pair steps the Living group: the Living room, Hall and Corridor toge
 | Code | Box | Front | What it does | Behind | Frame and box | Feed | Work | Waits |
 |---|---|---|---|---|---|---|---|---|
 | living-switch-1 | existing, 4-module oval box, 5–6 cm deep: it stays (Zel, 2026-12-07). The dimmers lie behind the two blank covers; those that do not fit go into the ceiling box of their lamp | VIMAR 09066 two push-buttons; VIMAR 09066 two push-buttons; 2 × VIMAR 09041 blank cover | ▲ brighter · ▼ darker, then off: the Living group (the pair nearest the door) · second ▲ ▼: free, set after moving in (Zel, 2026-12-07). Behind: the dimmers of the sofa lamp, the kitchen lamp and the dining pendant | 3 × Shelly Dimmer Gen3 | – | circuit F1. Each dimmer takes the lamp wire of its old rocker; the inputs of two of them read the two pairs. The rocker of the Hall and Corridor spots: its wires are joined through | existing box | 6, 15 |
-| living-display-1 | new, type from the display's manual | Shelly Wall Display X2i | the whole flat on a touch screen | – | Flush wall box for the display | from living-socket-1 | wait: new box | 26 |
+| living-display-1 | new, a standard round Ø60 flush box, at least 40 mm deep (manual: the display is 87 × 178 × 36 mm with its power base, 11 mm without, so the base takes about 25 mm). Hold the power base against the box before drilling | Shelly Wall Display X2i | the whole flat on a touch screen | – | Flush wall box for the display | from living-socket-1: phase to L, neutral to N of the power base. Its output O and input SW stay free | new box | – |
 | living-switch-2 | existing, 4 modules (Zel, 2026-12-07), about 7 cm deep; must take three modules behind the buttons | 2 × VIMAR 09062 shutter push-buttons; VIMAR 09066 two push-buttons; VIMAR 09041 blank cover | east shutter ▲ ▼ · west shutter ▲ ▼ of the terrace door · ▲ ▼: Terrace lights | 2 × Shelly 2PM Gen4; Shelly i4 Gen4 | – | circuit F1. No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from | existing box | 15 |
 | living-switch-3 | existing, 2 modules (Zel, 2026-12-07), about 6 cm deep | VIMAR 09062 shutter push-buttons; (VIMAR blank cover) | ▲ ▼: shutter of the window beside it | Shelly 2PM Gen4 | – | circuit F1. No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from | existing box | 15 |
 | living-switch-4 | existing, modules and depth not measured | VIMAR 09062 shutter push-buttons | ▲ ▼: shutter of the window beside it | Shelly 2PM Gen4 | – | circuit F1. No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from | existing box | 15 |
@@ -54,10 +54,10 @@ Bed buttons: ▲ once = own bedside light, twice = step 1 · ▼ once = own beds
 | masbed-button-1 | existing: the 3-module box of masbed-socket-1 | VIMAR 09066 two push-buttons | ▲ ▼ at the north side of the bed. Replaces the rocker in this box | – | – | wired to the dimmer of masbed-wall-light-2 | existing box | 16 |
 | masbed-button-2 | existing: the box of masbed-socket-2, about 2 modules | VIMAR 09066 two push-buttons; VIMAR 09203 narrow socket | ▲ ▼ at the south side of the bed. The narrow socket replaces the round one, so both fit | – | – | wired to the dimmer of masbed-wall-light-3 | existing box | 15, 16 |
 | masbed-presence-1 | new, round Ø60 | VIMAR 09292.C USB-C outlet; Shelly Presence Gen4; USB-C cable 0.3 m | room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box | – | VIMAR box set for the USB-C outlet | phase and neutral from the box masbed-switch-2 below; the cable passes beside the thermostat | new box | – |
-| masbed-socket-1 | existing, 3 modules; its rocker becomes the bed buttons masbed-button-1 | – | – | – | – | F17 | none | – |
-| masbed-socket-2 | existing, about 2 modules; its round socket becomes a narrow one beside the bed buttons masbed-button-2 | – | – | – | – | F17 | none | – |
+| masbed-socket-1 | existing, 3 modules; its rocker becomes the bed buttons masbed-button-1. Deep enough for the socket and a dimmer | – | socket, and the dimmer of masbed-wall-light-2 behind it | → masbed-wall-light-2: Shelly Dimmer Gen3 | – | F17 | existing box | – |
+| masbed-socket-2 | existing, about 2 modules; its round socket becomes a narrow one beside the bed buttons masbed-button-2. Deep enough for the socket and a dimmer | – | socket, and the dimmer of masbed-wall-light-3 behind it | → masbed-wall-light-3: Shelly Dimmer Gen3 | – | F17 | existing box | – |
 | masbed-socket-3 | existing | – | – | – | – | F17 | none | – |
-| masbed-socket-4 | existing, double | – | – | – | – | F17 | none | – |
+| masbed-socket-4 | existing, double. Deep enough for the socket and a dimmer | – | socket, and the dimmer of masbed-wall-light-1 behind it | → masbed-wall-light-1: Shelly Dimmer Gen3 | – | F17 | existing box | – |
 
 ## Master bathroom
 No switch inside. Its switch is masbed-switch-3, outside the door in the Master bedroom. The fan stops some minutes after the room is empty.
@@ -92,9 +92,9 @@ No switch inside. Its switch is hall-switch-3, outside the door in the Hall. The
 | kid-switch-2 | existing, two narrow switches today (2 modules); depth not measured | VIMAR 09062 shutter push-buttons; VIMAR 09066 two push-buttons | ▲ ▼: shutter of the east terrace door · ▲ ▼: Terrace lights | Shelly 2PM Gen4; Shelly i4 Gen4 | – | shutter: circuit F2; Terrace light: circuit F1 (check). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from. Two circuits may meet in this box: keep their neutrals apart | existing box | 15 |
 | kid-switch-3 | existing, modules and depth not measured | VIMAR 09062 shutter push-buttons | ▲ ▼: shutter of the south terrace door | Shelly 2PM Gen4 | – | circuit F2. No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from | existing box | 15 |
 | kid-presence-1 | new, round Ø60 | VIMAR 09292.C USB-C outlet; Shelly Presence Gen4; USB-C cable 0.3 m | room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box | – | VIMAR box set for the USB-C outlet | phase and neutral from the box kid-switch-1 below; the cable passes beside the thermostat, not through its box | new box | – |
-| kid-socket-1 | existing | – | – | – | – | F16 | none | – |
-| kid-socket-2 | existing | – | – | – | – | F16 | none | – |
-| kid-socket-3 | existing, double | – | – | – | – | F16 | none | – |
+| kid-socket-1 | existing. Deep enough for the socket and a dimmer | – | socket, and the dimmer of kid-wall-light-1 behind it | → kid-wall-light-1: Shelly Dimmer Gen3 | – | F16 | existing box | – |
+| kid-socket-2 | existing. Deep enough for the socket and a dimmer | – | socket, and the dimmer of tech-wall-light-1 behind it | → tech-wall-light-1: Shelly Dimmer Gen3 | – | F16 | existing box | – |
+| kid-socket-3 | existing, double. Deep enough for the socket and two dimmers (tight: check on site) | – | socket, and the dimmers of kid-wall-light-2 and kid-wall-light-3 behind it | → kid-wall-light-2: Shelly Dimmer Gen3; → kid-wall-light-3: Shelly Dimmer Gen3 | – | F16 | existing box | – |
 
 ## Guest room
 | Code | Box | Front | What it does | Behind | Frame and box | Feed | Work | Waits |
@@ -102,6 +102,6 @@ No switch inside. Its switch is hall-switch-3, outside the door in the Hall. The
 | guest-switch-1 | existing, modules and depth not measured | VIMAR 09062 shutter push-buttons | ▲ ▼: shutter of the window | Shelly 2PM Gen4 | – | circuit F2. No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from | existing box | 15 |
 | guest-switch-2 | existing, modules and depth not measured | VIMAR 09066 two push-buttons | ▲ brighter · ▼ darker, then off: the Guest room lights | Shelly i4 Gen4 | – | phase and neutral from guest-socket-2 below; the old lamp wires are joined, so the ceiling lamp always has power | existing box | 6, 15 |
 | guest-presence-1 | new, round Ø60 | VIMAR 09292.C USB-C outlet; Shelly Presence Gen4; USB-C cable 0.3 m | room empty → lights off; moves the shutters; never turns a light on; the bed is masked. The sensor sits just above the box | – | VIMAR box set for the USB-C outlet | phase and neutral from the box guest-switch-2 below; the cable passes beside the thermostat | new box | – |
-| guest-socket-1 | existing, double | – | – | – | – | F16 | none | – |
+| guest-socket-1 | existing, double. Deep enough for the socket and a dimmer | – | socket, and the dimmer of guest-wall-light-2 behind it | → guest-wall-light-2: Shelly Dimmer Gen3 | – | F16 | existing box | – |
 | guest-socket-2 | existing | – | – | – | – | F16 | none | – |
-| guest-socket-3 | existing | – | – | – | – | F16 | none | – |
+| guest-socket-3 | existing. Deep enough for the socket and a dimmer | – | socket, and the dimmer of guest-wall-light-1 behind it | → guest-wall-light-1: Shelly Dimmer Gen3 | – | F16 | existing box | – |

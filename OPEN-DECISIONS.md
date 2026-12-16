@@ -17,9 +17,7 @@ Item 31 of the old list is `HRN031`: a number never changes. A settled issue mov
 | <a id="d19"></a>[HRN019](issues/HRN019-terrace-and-balcony-floor.md) | Terrace and Balcony floor | decision |
 | <a id="d20"></a>[HRN020](issues/HRN020-terrace-shade.md) | Terrace shade | decision |
 | <a id="d22"></a>[HRN022](issues/HRN022-dirigera-from-the-start-or-later.md) | DIRIGERA: from the start or later | decision |
-| <a id="d24"></a>[HRN024](issues/HRN024-where-each-wall-light-dimmer-sits.md) | Where each wall-light dimmer sits | decision |
 | <a id="d25"></a>[HRN025](issues/HRN025-ask-the-carpenter-about-the-closet.md) | Ask the carpenter about the closet light | feature |
-| <a id="d26"></a>[HRN026](issues/HRN026-box-type-and-depth-for-the-wall.md) | Box type and depth for the wall display | feature |
 | <a id="d27"></a>[HRN027](issues/HRN027-led-strips-nothing-spare.md) | LED strips: nothing spare | decision |
 | <a id="d28"></a>[HRN028](issues/HRN028-the-master-bedroom-wardrobe-light-has.md) | The Master bedroom wardrobe light has no code | decision |
 | <a id="d29"></a>[HRN029](issues/HRN029-strip-behind-the-hall-living-room.md) | Strip behind the Hall → Living room door: correct the model? | decision |
@@ -29,11 +27,11 @@ Item 31 of the old list is `HRN031`: a number never changes. A settled issue mov
 | <a id="d33"></a>[HRN033](issues/HRN033-wi-fi-router-does-it-serve-about-55.md) | Wi-Fi router: does it serve about 55 Shelly devices? | feature |
 | <a id="d36"></a>[HRN036](issues/HRN036-vimar-09066-cm-ask-ellabo-to-order-it.md) | VIMAR 09066.CM: ask Ellabo to order it | feature |
 | <a id="d38"></a>[HRN038](issues/HRN038-energy-meter-shelly-pro-3em-what-it.md) | Energy meter Shelly Pro 3EM: what it measures, where it fits | feature |
-| <a id="d39"></a>[HRN039](issues/HRN039-colour-of-the-vimar-buttons-and.md) | Colour of the VIMAR buttons and plates | decision |
 | <a id="d40"></a>[HRN040](issues/HRN040-presence-sensor-above-its-box-or.md) | Presence sensor: above its box or stuck on it | decision |
 | <a id="d41"></a>[HRN041](issues/HRN041-photos-the-thermostats-their-back-the.md) | Photos: the thermostats, their back, the floor-heating manifold | feature |
 | <a id="d42"></a>[HRN042](issues/HRN042-room-temperature-and-humidity-in-home.md) | Room temperature and humidity in Home Assistant | decision |
 | <a id="d43"></a>[HRN043](issues/HRN043-read-before-the-electrician-comes.md) | Read before the electrician comes | feature |
+| <a id="d44"></a>[HRN044](issues/HRN044-vimar-carbon-matt-and-24-v-supplies.md) | VIMAR carbon matt and 24 V supplies: who has stock | feature |
 
 ## Who waits
-- **Electrician:** the works start this week (Zel, 2026-12-06). 58 points on the room pages; 9 of them wait (a red square: do not drill yet) until [HRN003](#d3), [HRN025](#d25) and [HRN026](#d26) are settled. First the walk-through with the [print file](05-works/print.gen.pdf); the screws of each module: [wiring](05-works/wiring.md).
+- **Electrician:** the works start this week (Zel, 2026-12-06). 58 points on the room pages; some wait (a red square: do not drill yet) until [HRN003](#d3) and [HRN025](#d25) are settled. Day 1 (2026-12-17): [what to say, ask and photograph](05-works/electrician-day-1.md). The walk-through with the [print file](05-works/print.gen.pdf); the screws of each module: [wiring](05-works/wiring.md).

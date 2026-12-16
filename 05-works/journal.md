@@ -56,9 +56,12 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **living-led-strip-2 one third of the cabinet depth from the wall** (Zel, 2026-11-19). The reviewer proposed the front edge.
 - **Smart modules behind normal push buttons, not wall dimmers** (Zel, 2026-11-28). Why: plain bulbs, one app. IKEA sells no in-wall relay or dimmer, so the modules are another brand.
 - **Which lamp on which dimmer** (Zel, 2026-12-12; [rule](smart-home.md#lamp-rule)). Why: the Shelly Plus RGBW PM gives out 24 V DC, so a lamp with its own 230 V transformer cannot go on it; no Shelly dims a constant-current (mA) transformer.
+- **Wall-light dimmer behind its feeding socket** (Zel, 2026-12-16, [HRN024](../issues/done/HRN024-where-each-wall-light-dimmer-sits.md) option A): 9 wall lights, 8 sockets; kid-socket-3 holds two. Why: no new hole at the lamp, the dimmer is reached by taking the socket out, and no lamp is in hand to prove that its base or a box under it would hold the dimmer. A socket box too shallow and not deepened: a round box at that lamp only.
+- **Wall display on a round Ø60 box, at least 40 mm deep** ([HRN026](../issues/done/HRN026-box-type-and-depth-for-the-wall.md)): from the display's manual (power base about 25 mm deep, L and N only).
 - **Colour** (Zel, 2026-11-27): ambient lights 2700 K; ceiling lights may be 3000 K; colour quality CRI 90 or better. Check a new bulb or lamp against it.
 
 ## Looked at and not chosen
+- **Wall-light dimmer in a new box at the lamp, or inside the lamp's base** (HRN024 B, C; 2026-12-16): one more hole per lamp and NYMÅNE's 7 cm base may not cover it; no lamp in hand for C.
 - **Shutter module at the motor end** (2026-12-06): no new wire. Dropped because the buttons of a Shelly front are rated for 12 V DC / 18 V AC and would have sat metres from the module on 230 V wires. VIMAR buttons take 230 V: look at it again if a blue wire cannot be pulled somewhere.
 - **living-led-strip-1: power supply down by the socket**, only 24 V going up (2026-12-06): Zel chose the joint at shelf height.
 - **Freelight Matisse 45 picture light:** colour quality (CRI) not given; it has its own dimmer on the lamp, so a Shelly could only switch it.
@@ -185,3 +188,9 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - The presence sensor is mounted upright; the corner adapter stays for living-presence-1 and hall-presence-1.
 - Filed: [HRN040](../issues/HRN040-presence-sensor-above-its-box-or.md) (sensor stuck on its box, Zel's brother), [HRN041](../issues/HRN041-photos-the-thermostats-their-back-the.md) (thermostat photos), [HRN042](../issues/HRN042-room-temperature-and-humidity-in-home.md) (room temperature in Home Assistant).
 - **Next:** Zel's photos for HRN041; then HRN042.
+
+### 2026-12-16: electrician day 1, HRN024, HRN026
+- New page [`electrician-day-1.md`](electrician-day-1.md): what to say, ask and photograph on 2026-12-17.
+- HRN024 A written into [`boxes.md`](boxes.md) (8 feeding sockets: "Behind" and work "existing box"), [`wiring.md`](wiring.md), [`smart-home.md`](smart-home.md). The dimmers stay counted once, in `lights.md`.
+- HRN026: living-display-1 no longer waits.
+- **Next:** the model changes of the [plan](../plan-electrician-visit.md) (desk, sensors, colours), then the Shelly page.
