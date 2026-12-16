@@ -33,6 +33,7 @@ Item 31 of the old list is `HRN031`: a number never changes. A settled issue mov
 | <a id="d40"></a>[HRN040](issues/HRN040-presence-sensor-above-its-box-or.md) | Presence sensor: above its box or stuck on it | decision |
 | <a id="d41"></a>[HRN041](issues/HRN041-photos-the-thermostats-their-back-the.md) | Photos: the thermostats, their back, the floor-heating manifold | feature |
 | <a id="d42"></a>[HRN042](issues/HRN042-room-temperature-and-humidity-in-home.md) | Room temperature and humidity in Home Assistant | decision |
+| <a id="d43"></a>[HRN043](issues/HRN043-read-before-the-electrician-comes.md) | Read before the electrician comes | feature |
 
 ## Who waits
 - **Electrician:** the works start this week (Zel, 2026-12-06). 58 points on the room pages; 9 of them wait (a red square: do not drill yet) until [HRN003](#d3), [HRN025](#d25) and [HRN026](#d26) are settled. First the walk-through with the [print file](05-works/print.gen.pdf); the screws of each module: [wiring](05-works/wiring.md).
