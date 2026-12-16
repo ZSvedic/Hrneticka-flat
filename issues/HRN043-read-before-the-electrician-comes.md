@@ -10,20 +10,21 @@ For Zel, tonight: 30 minutes, six parts, in the order you use them tomorrow (202
 
 Decided today, for the record: sensor on the blank cover ([HRN040](https://github.com/ZSvedic/Hrneticka-flat/blob/main/issues/HRN040-presence-sensor-above-its-box-or.md), B) · network low by the double socket · colours: touch = carbon matt, never touch = white · power supplies from a Zagreb shop · Sara's desk 140 × 60 · a Shelly page.
 
-## 1. Decide tonight (5 min)
+## 1. Decided tonight (done)
 [HRN024](https://github.com/ZSvedic/Hrneticka-flat/blob/main/issues/HRN024-where-each-wall-light-dimmer-sits.md): where the green dimmer of each wall light sits. 9 wall lights: 7 [IKEA NYMÅNE](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/), 2 [Philips Wyatt](https://art-rasvjeta.hr/wyatt-philips-led-reflektor-spot-2xgu10-crni/41232/product/). The dimmer is about 4 × 4 × 2 cm.
 
 - **A: behind the feeding socket.** No new box at the lamp; you reach it by taking the socket out. Needs a deep socket box. **Claude's pick.**
 - **B: a new round flush box at the lamp.** One more hole per lamp; the lamp's base must cover it (NYMÅNE's base is 7 cm: too small to be sure).
 - **C: inside the lamp's base.** Not known to fit: no lamp is in hand yet.
 
-- [ ] Picked: A / B / C. If a socket box turns out too shallow: B at that lamp only.
+- [x] **Picked: A, behind the feeding socket** (Zel, 2026-12-16). If a socket box turns out too shallow: B at that lamp only.
 
 ## 2. Say to the electrician at 09:00 (5 min)
-Three rules:
+Four rules:
 - [ ] A cut-out with a **red square = do not drill yet**: the paintings ([HRN003](https://github.com/ZSvedic/Hrneticka-flat/blob/main/issues/HRN003-paintings-not-chosen-living-room-east.md)), the closet light ([HRN025](https://github.com/ZSvedic/Hrneticka-flat/blob/main/issues/HRN025-ask-the-carpenter-about-the-closet.md)), the wall display ([HRN026](https://github.com/ZSvedic/Hrneticka-flat/blob/main/issues/HRN026-box-type-and-depth-for-the-wall.md)).
 - [ ] **Every switch box gets a neutral (blue wire) and stays as deep as possible**: a Shelly module goes behind the buttons.
 - [ ] **No smart lamp loses its power at a switch**: old switch wires are joined through where the room page says so.
+- [ ] **The dimmer of every wall light goes behind its feeding socket: keep those socket boxes deep.** No box at the lamp; only the dimmed wire goes up. Tight ones: [kid-socket-3](https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/rooms/kid.gen.md#kid-socket-3) (two dimmers), masbed-socket-4, and the two bedside boxes.
 
 What changed since the cut-outs went up:
 - [ ] **Presence sensors** (8, e.g. [kid-presence-1](https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/rooms/kid.gen.md#kid-presence-1)): the box does not move. The sensor will sit on the blank half of the plate, not above it.
@@ -104,4 +105,5 @@ White parts are fine for the tests: carbon matt is mostly not on the shelf. Call
 Bring: phone with the Shelly app and its hotspot · voltmeter · wire detector · tape measure.
 
 ## Thread
+- 2026-12-16 Claude: HRN024 picked A; a fourth rule for the electrician added.
 - 2026-12-16 Claude: written from the plan of 2026-12-16, on Zel's request (chat).

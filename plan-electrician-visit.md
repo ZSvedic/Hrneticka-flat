@@ -5,12 +5,12 @@ The electrician starts all electrical work on 2026-12-17 at 09:00 (grooves and b
 
 ## Order of work
 1. **This plan into the repo:** `plan-electrician-visit.md` in the root. **With it, Zel's reading list for tonight** (see below). One commit, push to `main`, reply with the link to the reading list. Then stop. The rest runs only on "carry out" (whole or per topic).
-2. **Before 09:00:** page "Electrician, day 1" (C) · HRN026 (C) · shop research (F, H) · issues: HRN040 picked B, HRN039 done, HRN024 and HRN036 high.
+2. **Before 09:00:** page "Electrician, day 1" (C) · HRN026 (C) · shop research (F, H) · issues: HRN040 picked B, HRN039 done, HRN024 decided A (below), HRN036 high.
 3. **Model, one commit each** (`make_sh3d.py`, steps in `04-model/README.md`): desk and lights (I) · sensor on the blank cover (A) · front colours (F) · network box (B, after the electrician's answers).
 4. **Pages:** Shelly page (D, E) · VIMAR page (J) · cut-outs with "Behind" dots and part numbers (E, J).
 5. **Laptop issues** (`Laptop: …`) for generated drawings and the print file. Checklist of `AGENTS.md` ("Change a light or a box") for every model change; journals and `OPEN-DECISIONS.md` at the end.
 
-**Waits for Zel or the electrician:** HRN024 · the three network answers (B) · the USB-C power test (A) · the tape check of the desk (I) · seen or hidden per socket (F).
+**Waits for Zel or the electrician:** the three network answers (B) · the USB-C power test (A) · the tape check of the desk (I) · seen or hidden per socket (F).
 
 ## Zel's reading list for tonight (first thing produced)
 The plan is written for the next agent; what Zel needs is spread over it. So: one page for a human with 40 minutes before sleep.
@@ -30,6 +30,14 @@ The plan is written for the next agent; what Zel needs is spread over it. So: on
 
 Not in it: the reasons, the file changes, anything Zel already decided today (one line "decided today" with the six decisions, for the record).
 
+## HRN024: decided A, the wall-light dimmer sits behind the feeding socket
+Zel, 2026-12-16, after the plan and HRN043 were pushed. Not yet written into the repo (plan mode was on).
+- 9 wall lights, each with a green Shelly Dimmer Gen3 (about 4 × 4 × 2 cm) behind the socket named in the column "Feed" of `05-works/lights.md`: `masbed-wall-light-1` → `masbed-socket-4` · `masbed-wall-light-2` → `masbed-socket-1` · `masbed-wall-light-3` → `masbed-socket-2` · `tech-wall-light-1` → `kid-socket-2` · `kid-wall-light-1` → `kid-socket-1` · `kid-wall-light-2` and `-3` → `kid-socket-3` (two dimmers in one box) · `guest-wall-light-1` → `guest-socket-3` · `guest-wall-light-2` → `guest-socket-1`.
+- For the electrician: no box at the lamp; from the socket only the dimmed wire goes up to the lamp. The socket box must be deep enough for the socket and the dimmer; where it is not, he deepens it or, at that lamp only, sets a round box at the lamp (Zel's fallback, from HRN043).
+- Tight ones to check on site: `kid-socket-3` (two dimmers) · `masbed-socket-4` (a dimmer, plus it feeds the wardrobe strip and the wardrobe's 1PM Mini) · `masbed-socket-1` and `-2` (bed buttons in the same box).
+- Changes: HRN024 `picked: A`, thread line, move to `issues/done/`, its line out of `OPEN-DECISIONS.md`. `05-works/boxes.md`: each of the 8 feeding sockets gets "Shelly Dimmer Gen3" in "Behind" (two at `kid-socket-3`) and a row if it has none; `05-works/lights.md`: "Dimmed by" stays, the count of dimmers must not double (check `shopping.py`: 15 before and after). `05-works/wiring.md`: the line "Where it sits is open" → "behind the feeding socket". `05-works/smart-home.md` and `05-works/journal.md`: the decision and why (no new hole at the lamp, reachable by taking the socket out, no lamp in hand to prove B or C). HRN043 part 1: tick A. This plan's copy in the repo: the same edits as here.
+- Tell the electrician at 09:00 (add to HRN043 part 2): "the dimmer of every wall light goes behind its socket: keep those socket boxes deep".
+
 ## A) Presence sensors
 - Already in the plan: a VIMAR 2-module frame on a round Ø60 box, USB-C outlet + blank cover, 8 sensors (`boxes.md` rows `*-presence-1`). The cut-out drew the plate as one empty square with the sensor above it, so it read as a plain box.
 - **Decided: HRN040 option B, the sensor is stuck on the blank cover.** Holds until the test shows the VIMAR 09292.C (25 W) can power the sensor (5 V, 1 A; Shelly warns against fast chargers). Zel buys one tomorrow (G).
@@ -46,7 +54,7 @@ Not in it: the reasons, the file changes, anything Zel already decided today (on
 - Changes after his answers: `tech-hub-1` marker moved and its front added in the model; its row in `boxes.md`; `03-design/README.md` Technical room; `05-works/journal.md`; `products.md` (network modules, drop the new CAT6 run); questions into HRN015.
 
 ## C) Tomorrow 09:00
-- **Zel tonight:** answer HRN024 (wall-light dimmer: A behind the feeding socket · B a new box at the lamp · C in the lamp's base): it decides an extra box per wall light.
+- **HRN024 decided (Zel, 2026-12-16, after the plan was pushed): A, the dimmer of each wall light sits behind its feeding socket.** See "HRN024" above.
 - **Claude after approval:** HRN026 (display box type and depth from its manual) · `tech-hub-1` per B · a page `05-works/electrician-day-1.md` with links and the questions only, linked from `05-works/README.md`.
 - **Walk-through, three rules:** red square = do not drill (HRN003, HRN025, HRN026) · every switch box gets a neutral and stays deep · no smart lamp loses power at a switch (HRN006).
 - **Questions:** B above · HRN007 · HRN015 (modules and depth of 8 switch boxes, breaker test, mirror outlets, Hall spot wire, fuse board space for HRN038) · a Shelly behind each bathroom mirror outlet: fine for him?
@@ -81,7 +89,7 @@ Rule: the module sits behind the thing that controls it.
 | USB-C outlet with the sensor | nothing; in the two bathrooms a red one (mirror) |
 | a lamp or ceiling outlet | nothing |
 
-Exceptions: `living-switch-1` has three green ones, overflow goes into the lamp's ceiling box · a bathroom fan's red one may sit at the fan · wall-light dimmers: HRN024, open.
+Exceptions: `living-switch-1` has three green ones, overflow goes into the lamp's ceiling box · a bathroom fan's red one may sit at the fan · wall-light dimmers: behind the feeding socket (HRN024, A).
 Buttons: a button joins the phase to one S screw while pressed. Shutter ▲▼ → S1, S2 of the 2PM (O1, O2 → motor). Light ▲▼ → S1, S2 of the Dimmer (O → lamps) or SW1, SW2 of the i4. Single → SW of the 1PM Mini or SW3 of the i4. Screws: `wiring.md`.
 LED order: socket 230 V → power supply → yellow → thin cable → light. Green is never used on 24 V.
 
