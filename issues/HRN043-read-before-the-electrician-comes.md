@@ -39,7 +39,7 @@ Network:
 - [ ] Can the shelf sockets in the Technical room leave the washing machine's circuit? Answer:
 
 The rest:
-- [x] The switch by the front door cuts the ceiling circuits: **yes (Zel).** Tell him: its wires are joined through (always on), and the smart push-buttons replace it ([HRN007](https://github.com/ZSvedic/Hrneticka-flat/blob/main/issues/done/HRN007-does-the-switch-by-the-front-door-cut.md)). The same for the master switch.
+- [x] The switch by the front door cuts the ceiling circuits: **yes (Zel).** Tell him: its wires are joined through (always on), and the smart push-buttons replace it ([HRN007](https://github.com/ZSvedic/Hrneticka-flat/blob/main/issues/done/HRN007-does-the-switch-by-the-front-door-cut.md)). It is the master switch of all the flat's lights: both old switches in that box are bridged.
 - [ ] Is a Shelly module behind each bathroom mirror outlet fine for him? Answer:
 - [ ] Which boxes does he bring himself (round, 3/4/7-module, the flush box for the power supplies)? Answer:
 - [ ] The site list, [HRN015](https://github.com/ZSvedic/Hrneticka-flat/blob/main/issues/HRN015-site-visit-list.md): modules and depth of the 8 switch boxes not counted yet · the breaker test · the mirror outlets · where the wire to the Hall spots ends · free places in the fuse board.
