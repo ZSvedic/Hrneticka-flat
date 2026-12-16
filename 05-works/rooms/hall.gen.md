@@ -132,8 +132,8 @@ Outside wall: concrete ("beton") · 161 cm long
 - **What it does:** single button: all off (every light off, shutters closed) · ▲ ▼: the Hall and Corridor spots (Zel, 2026-12-07)
 - **Front:** VIMAR 09008 push-button + VIMAR 09066 two push-buttons
 - **Behind it:** 🟠 Shelly i4 Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
-- **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A)
-- **Open:** [7](../../OPEN-DECISIONS.md#d7), [15](../../OPEN-DECISIONS.md#d15)
+- **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A). Today it cuts the ceiling circuits (Zel, 2026-12-16): its old wires are joined through, so the lamps always have power
+- **Open:** [15](../../OPEN-DECISIONS.md#d15)
 
 **No work in the wall:**
 

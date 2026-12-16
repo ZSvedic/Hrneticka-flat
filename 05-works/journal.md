@@ -85,7 +85,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - Board +RS2 (drawing p. 62, text pp. 21–24; read 2026-12-06): one phase, 230 V, main breaker C50. Two safety switches (RCD) of 63 A, 30 mA, two poles: Q1 for F1–F8, Q2 for F11–F19, each with its own neutral bar. Every circuit is drawn as its own three-wire cable (phase, neutral, earth). The breakers are drawn with one pole: they cut only the phase. The text does not mention sharing a neutral; it asks for a neutral and an earth wire beside the phase "for each consumer".
 - It gives no box depth, no master switch and no wire counts, so it does not say whether a switch box has a neutral. Usual practice here: only phase and the switched wire.
 - Shutters: 14 outlets, switches at 8 places.
-- hall-switch-2 ([open decision 7](../OPEN-DECISIONS.md#d7)): p. 56 shows it as one of two switches for the same light, the other at hall-switch-1.
+- hall-switch-2 ([HRN007](../issues/done/HRN007-does-the-switch-by-the-front-door-cut.md): yes, it cuts the ceiling circuits; bridged): p. 56 shows it as one of two switches for the same light, the other at hall-switch-1.
 
 **On site**
 - Neutral test, power off: two wires (three behind two rockers) and no blue wire = no neutral. A blue wire can usually be pulled through the pipe from the nearest junction box. A blue wire in a shutter switch box can be a direction wire: living-switch-3.
@@ -204,4 +204,9 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Print file: the module table moved to the front, by room, with dots in the module's colour. Each box cut-out shows "Behind:" with the same dots (or "nothing") and the VIMAR part number under each module; a sensor cut-out shows "USB-C" and "blank", with the sensor on the blank half. Room pages: the same dots in "Behind it".
 - The 8 sockets that feed a wall light are now "existing, changes": they get a cut-out. Points for the electrician 58 → 66 (and living-display-1 no longer waits). Dimmers still 15.
 - **Next:** new cut-outs are printed only if Zel asks; until then he moves the two Kid room desk-light cut-outs by hand.
+
+### 2026-12-16: Zel's answers before day 1
+- hall-switch-2 cuts the ceiling circuits today: bridged, push-buttons instead ([HRN007](../issues/done/HRN007-does-the-switch-by-the-front-door-cut.md)).
+- Wired network wanted in the Living room (TV + intercom), Kid room and Guest room, not the Master bedroom. With the router in the Technical room that needs a second cable back to the Hall cabinet; the network box itself still waits for the electrician (plan topic B).
+- Rule for the electrician: a box with a Shelly behind is 60 mm deep or more (button 35 mm + module about 20 mm + wires). The do-not-drill points are named by code, not only by the square: the pictures come last.
 

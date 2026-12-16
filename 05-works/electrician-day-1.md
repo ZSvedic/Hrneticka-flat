@@ -5,10 +5,11 @@
 2026-12-17, 09:00: grooves and boxes first, devices later. Bring the [print file](print.gen.pdf) and this page. The reasons: [plan](../plan-electrician-visit.md).
 
 ## 1. Say first: four rules
-- [ ] **Red square on a cut-out = do not drill yet:** the paintings ([HRN003](../issues/HRN003-paintings-not-chosen-living-room-east.md)), the closet light ([HRN025](../issues/HRN025-ask-the-carpenter-about-the-closet.md)). The wall display may now be drilled: [living-display-1](rooms/living.gen.md#living-display-1) (round box, see [HRN026](../issues/done/HRN026-box-type-and-depth-for-the-wall.md)).
-- [ ] **Every switch box gets a neutral ("nula", blue wire) and stays as deep as possible:** a Shelly module goes behind the push-buttons ("tipkala").
+- [ ] **Skip the 8 points of the pictures and the closet light for now** (pictures are chosen last; [HRN003](../issues/HRN003-paintings-not-chosen-living-room-east.md), [HRN025](../issues/HRN025-ask-the-carpenter-about-the-closet.md)): [living-picture-light-1](rooms/living.gen.md#living-picture-light-1), [-2](rooms/living.gen.md#living-picture-light-2) and [-3](rooms/living.gen.md#living-picture-light-3) with their 24 V boxes, [hall-picture-light-1](rooms/hall.gen.md#hall-picture-light-1) with its 24 V box, [tech-cable-end-1](rooms/tech.gen.md#tech-cable-end-1). On the cut-outs their number sits in a **square**. Everything else may be drilled, the wall display [living-display-1](rooms/living.gen.md#living-display-1) too.
+- [ ] **Every switch box gets a neutral ("nula", blue wire) and is at least 60 mm deep:** push-button 35 mm + Shelly module about 20 mm + wires. A new box: a deep one ("duboka kutija"). An existing box under 60 mm: he deepens it.
 - [ ] **No smart lamp loses its power at a switch** ([HRN006](../issues/HRN006-constant-power-to-the-smart-lights-at.md)): where the room page says so, the old switch wires are joined through.
-- [ ] **The dimmer of every wall light sits behind its feeding socket: keep those socket boxes deep.** No box at the lamp; only the dimmed wire goes up to it. Tight: [kid-socket-3](rooms/kid.gen.md#kid-socket-3) (two dimmers), [masbed-socket-4](rooms/masbed.gen.md#masbed-socket-4), the two bedside boxes [masbed-socket-1](rooms/masbed.gen.md#masbed-socket-1) and [masbed-socket-2](rooms/masbed.gen.md#masbed-socket-2). Too shallow and cannot be deepened: a round box at that lamp only.
+- [ ] **Each wall light's dimmer goes behind the socket that powers it** (its "feeding socket": a short new cable runs from that socket's box up to the lamp). So those socket boxes are 60 mm deep or more; no box at the lamp. The 8 sockets: [masbed-socket-1](rooms/masbed.gen.md#masbed-socket-1), [-2](rooms/masbed.gen.md#masbed-socket-2), [-4](rooms/masbed.gen.md#masbed-socket-4), [kid-socket-1](rooms/kid.gen.md#kid-socket-1), [-2](rooms/kid.gen.md#kid-socket-2), [-3](rooms/kid.gen.md#kid-socket-3) (two dimmers), [guest-socket-1](rooms/guest.gen.md#guest-socket-1), [-3](rooms/guest.gen.md#guest-socket-3). Too shallow and cannot be deepened: a round box at that lamp only.
+- [ ] **The switch by the front door ([hall-switch-2](rooms/hall.gen.md#hall-switch-2)) cuts the ceiling circuits today (Zel): join its wires through**, so the lamps always have power; the push-buttons replace it. The same for the master switch.
 
 ## 2. Changed since the cut-outs went up
 - [ ] **Presence sensors** (8, e.g. [kid-presence-1](rooms/kid.gen.md#kid-presence-1)): the box does not move. The sensor sits on the blank half of its plate ([HRN040](../issues/HRN040-presence-sensor-above-its-box-or.md)).
@@ -19,11 +20,10 @@
 ## 3. Ask him
 Network:
 - [ ] Is the intercom's network cable (cable 6 of the patch panel) part of the **building's** intercom, or of the flat's own network? Answer:
-- [ ] Do we want wired network in the rooms? With the router in the Technical room, the other 5 cables get none unless a second cable comes back. Answer:
+- [x] Wired network: **yes in the Living room (TV + intercom), Kid room, Guest room; not the Master bedroom** (Zel). With the router in the Technical room: a second cable back to the Hall cabinet and a small switch there. Can it go through the same pipe? Answer:
 - [ ] Can the shelf sockets in the Technical room leave the washing machine's circuit (F18)? Answer:
 
 The rest:
-- [ ] Does the switch by the front door cut the ceiling circuits? ([HRN007](../issues/HRN007-does-the-switch-by-the-front-door-cut.md)) Answer:
 - [ ] A Shelly module behind each bathroom mirror outlet ([masbath-presence-1](rooms/masbath.gen.md#masbath-presence-1), [guesbath-presence-1](rooms/guesbath.gen.md#guesbath-presence-1)): fine for him? Answer:
 - [ ] Which boxes does he bring (round, 3/4/7-module, the flush box for the 24 V power supplies)? Answer:
 - [ ] The site list, [HRN015](../issues/HRN015-site-visit-list.md): modules and depth of the 8 switch boxes not counted yet · the breaker test · the mirror outlets · where the wire to the Hall spots ends · free places in the fuse board ([HRN038](../issues/HRN038-energy-meter-shelly-pro-3em-what-it.md)).
