@@ -4,7 +4,7 @@ One row per product: the single home for its link, shop and price. The names her
 
 - **Price €:** as seen on the shop's page (Shelly EU store: 2026-12-03; IKEA: 2026-11-30; VIMAR at Ellabo: 2026-12-09). `est.` = an estimate, not seen on a shop page.
 - **Buy:** only when the amount to buy is not the count of the rows, e.g. LED strips are bought by the roll.
-- **VIMAR parts:** range Neve Up, **carbon matt** (code ending `.CM`; Zel, 2026-12-09). The parts in the walls today are white. Part numbers read on vimar.com (2026-12-09). Shop: Ellabo (Zel, 2026-12-09), not Art Rasvjeta (only white). Prices read on Ellabo; the 09066.CM is not in its web shop. The colour of buttons and plates waits for the walls: [open decision 39](../OPEN-DECISIONS.md#d39). Which `.CM` parts suit Shelly: [the VIMAR page](https://zsvedic.github.io/Hrneticka-flat/06-shopping/vimar-neve-up-shelly.html).
+- **VIMAR parts:** range Neve Up, total look (Zel, 2026-12-16): **carbon matt** (`.CM`, plates `.14`) for what people touch: switches and the sockets people see; **white** (no suffix, plates `.01`) for the sensor boxes and mirror outlets. Rule: [03-design](../03-design/README.md#whole-flat). Zel buys the switch plates (not the builder's white ones). Shops with stock: [HRN044](../issues/HRN044-vimar-carbon-matt-and-24-v-supplies.md) (Art Rasvjeta lists most `.CM` parts online, 2026-12-16; the 09066.CM only by order from Ellabo). Which `.CM` parts suit Shelly: [the VIMAR page](https://zsvedic.github.io/Hrneticka-flat/06-shopping/vimar-neve-up-shelly.html).
 - **"Ordered" in a note** = bought on that date, with the number of pieces. Buy only the difference to the list.
 - Prefer Croatian shops, then EU shops that deliver to Croatia. Zel orders; the agent never buys.
 
@@ -29,14 +29,14 @@ One row per product: the single home for its link, shop and price. The names her
 | Shelly Dimmer Gen3 | https://www.shelly.com/products/shelly-dimmer-gen3 | Shelly EU store | 29.90 | – | Ordered 2026-12-08 (15). dimmer for plain bulbs, 2 inputs; the Gen4 is sold out |
 | Shelly 1PM Mini Gen4 | https://www.shelly.com/products/shelly-1pm-mini-gen4 | Shelly EU store | 21.90 | – | Ordered 2026-12-08 (7). 1 channel, 29×34×16 mm; needs a neutral |
 | Shelly Plus RGBW PM | https://www.shelly.com/products/shelly-plus-rgbw-pm | Shelly EU store | 30.90 | – | Ordered 2026-12-08 (9). Wi-Fi dimmer for 24 V, 42×37×12 mm |
-| Mean Well LPV-60-24 | https://www.reichelt.com/hr/en/shop/product/switching_power_supply_for_led_60_w_24_v_0_25_a-100627 | reichelt HR | 12.92 | – | 24 V power supply, 60 W |
-| Mean Well LPV-20-24 | https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-20 | reichelt HR | 12 est. | – | 24 V power supply, 20 W, 118×35×26 mm |
-| Flush box with a blank white cover | – | electrician | 10 est. | – | about 16×10×7 cm; holds a power supply and a dimmer |
+| Mean Well LPV-60-24 | https://lcrshop.hr/konstantan-napon/lpv-60-24-mean-well | LCR | 17.06 | – | 24 V power supply, 60 W, 162.5 × 42.5 × 32 mm; lies at the furniture by its strip. Any brand: 24 V constant voltage, 60 W or more ([HRN044](../issues/HRN044-vimar-carbon-matt-and-24-v-supplies.md)) |
+| Mean Well LPV-20-24 | https://lcrshop.hr/konstantan-napon/lpv-20-24-mean-well | LCR | 11.00 | – | 24 V power supply, 20 W, 118×35×26 mm. Any brand: 24 V constant voltage, 20 W or more, at most about 12 cm long |
+| Flush box with a blank white cover | – | electrician | 10 est. | – | any flush box with a blank cover, at least about 15 × 8 × 5 cm inside; holds a power supply and a dimmer |
 | Shelly Wall Display X2i | https://www.shelly.com/blogs/documentation/Shelly-Wall-Display-X2i | Shelly EU store | 226.90 | – | Ordered 2026-12-08 (1). touch display, 178 × 87 × 36 mm |
 | Flush wall box for the display | – | electrician | 5 est. | – | round Ø60, at least 40 mm deep, for drywall |
 | Shelly Presence Gen4 | https://www.shelly.com/products/shelly-presence-gen4-white | Shelly EU store | 69.90 | – | Ordered 2026-12-08 (8). presence sensor, 64×41×26 mm, USB-C |
-| VIMAR 09292.C USB-C outlet | https://www.ellabo.hr/index.php?route=product/product&product_id=10140 | Ellabo | 38.95 | – | 09292.C.25.CM: USB-C, 25 W, 1 module, carbon matt; Ellabo: 15 days. Not the 09292.CM: it is USB-A |
-| VIMAR box set for the USB-C outlet | – | Ellabo | 9 est. | – | round Ø60 flush box, 2M frame 09603.1, blank module 09041.CM, plate 09662.01 (white; the plate only if the builder has none) |
+| VIMAR 09292.C USB-C outlet | https://www.ellabo.hr/index.php?route=product/product&product_id=10140 | Ellabo | 38.95 | – | white (Zel, 2026-12-16): 09292.C (5 V, 1.5 A) or 09292.C.25 (25 W); does it power the sensor? test in [HRN016](../issues/HRN016-buy-and-try-one-sample-of-each.md). Not the 09292 without C: it is USB-A |
+| VIMAR box set for the USB-C outlet | – | Ellabo | 9 est. | – | white: round Ø60 flush box, 2M frame 09603.1, blank module 09041, plate 09662.01. The sensor is stuck on the blank half |
 | USB-C cable 10 cm, angled | – | local shop | 5 est. | – | USB-C to USB-C, one plug angled, white: from the outlet to the sensor, hidden behind it |
 | Corner adapter for the Shelly Presence | https://shellyparts.de/en/products/eckadapter-fur-shelly-presence-sensor | Shellyparts.de | 8.63 | – | 45° wedge, white. Ordered 2026-12-08 (2): 4.18 € each + 8.90 € shipping for both |
 | VIMAR 09066 two push-buttons | https://www.vimar.com/en/int/catalog/product/index/code/09066.CM | Ellabo | 12 est. | – | 09066.CM: Neve Up, 1 module, carbon matt. Two push-buttons, one above the other, no symbols: every ▲ ▼ pair. The box must be 35 mm deep. Not in Ellabo's web shop (2026-12-09): ask them to order it |
@@ -44,7 +44,10 @@ One row per product: the single home for its link, shop and price. The names her
 | VIMAR 09008 push-button | https://www.ellabo.hr/index.php?route=product/product&product_id=5257 | Ellabo | 3.44 | – | 09008.CM: Neve Up, 1 module, carbon matt; Ellabo: in stock. One push-button: "all off", a fan |
 | VIMAR 09041 blank cover | https://www.ellabo.hr/index.php?route=product/product&product_id=5273 | Ellabo | 0.90 | – | 09041.CM: Neve Up, 1 module, carbon matt; Ellabo: in stock. Closes a free module of a box |
 | VIMAR 09203 narrow socket | https://www.ellabo.hr/index.php?route=product/product&product_id=5248 | Ellabo | 3.70 | – | 09203.CM: 1 module, carbon matt; Ellabo: in stock; takes a Euro plug, not a round one |
-| VIMAR double socket set, 4 modules | – | Ellabo | 20 est. | – | 2 universal sockets, 4-module box, carrier, plate |
+| VIMAR plate 2 modules, carbon matt | https://art-rasvjeta.hr/0966214-neve-up-okvir-2mj/40156/product/ | Art Rasvjeta | 2.90 | – | 09662.14; 5–7 days |
+| VIMAR plate 3 modules, carbon matt | https://art-rasvjeta.hr/0967314-neve-up-okvir-3-mj/40118/product/ | Art Rasvjeta | 2.90 | – | 09673.14; 5–7 days |
+| VIMAR plate 4 modules, carbon matt | https://art-rasvjeta.hr/0967414-neve-up-okvir-4-mj/40108/product/ | Art Rasvjeta | 5.10 | – | 09674.14; 5–7 days |
+| VIMAR double socket set, 4 modules | – | Ellabo | 20 est. | – | carbon matt: 2 earthed sockets (09208.CM Schuko or 09209.CM; ask the electrician), 4-module box, carrier, plate 09674.14 |
 | Home Assistant Green | https://www.domadoo.fr/en/home-assistant-compatible-products/7046-nabu-casa-home-assistant-green-smart-home-hub-0860011789703.html | Domadoo | 179.00 | – | the hub. Ordered 2026-12-08 (1); the shop expects stock on 2026-12-18 |
 | Ubiquiti UniFi Express 7 | https://eu.store.ui.com/eu/en/products/ux7 | Ubiquiti EU store | 246.25 | – | Wi-Fi router (Wi-Fi 7), EU version, single unit. Ordered 2026-12-08 (1). 197.00 € before VAT: 179 € + 18 € memory surcharge. Does it serve all the Shelly devices: [open decision 33](../OPEN-DECISIONS.md#d33) |
 | CAT6 cable, RJ45 socket and box | – | local shop | 25 est. | – | for the hub |
@@ -77,3 +80,6 @@ Counted here by hand; everything else is counted from the rows of `lights.md` an
 | Shelly Wall Switch 2, white | 1 | for testing (Zel, 2026-12-07) |
 | Shelly Wall Switch 4, white | 1 | for testing (Zel, 2026-12-07) |
 | VIMAR 09041 blank cover | 7 | an estimate: one for each switch box with a single button whose modules are not counted yet (living-switch-4, masbed-switch-2, tech-switch-2, kid-switch-1, kid-switch-3, guest-switch-1, guest-switch-2), if it has 2 modules. Count again when the boxes are measured (open decision 15) |
+| VIMAR plate 2 modules, carbon matt | 15 | switch boxes with 2 modules (8 of them not counted yet, [HRN015](../issues/HRN015-site-visit-list.md)); the plates of the seen sockets come after [HRN045](../issues/HRN045-seen-or-hidden-the-colour-of-each.md) |
+| VIMAR plate 3 modules, carbon matt | 2 | masbed-switch-1, the bedside box of masbed-socket-1 |
+| VIMAR plate 4 modules, carbon matt | 2 | living-switch-1, living-switch-2 |

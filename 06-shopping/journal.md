@@ -134,3 +134,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-16: sensor cable, display box
 - The sensor's USB-C cable is now 10 cm with an angled plug: the sensor is stuck on the blank half of its box ([HRN040](../issues/HRN040-presence-sensor-above-its-box-or.md)).
 - The display's flush box: round Ø60, at least 40 mm deep (from the manual, [HRN026](../issues/done/HRN026-box-type-and-depth-for-the-wall.md)).
+
+### 2026-12-16: colours, plates, shops
+- VIMAR: carbon matt where people touch, white for the sensor boxes (Zel, [HRN039](../issues/done/HRN039-colour-of-the-vimar-buttons-and.md)). Zel buys the carbon matt plates: rows per size, counted for the switch boxes; the seen sockets follow [HRN045](../issues/HRN045-seen-or-hidden-the-colour-of-each.md).
+- Shop research: [HRN044](../issues/HRN044-vimar-carbon-matt-and-24-v-supplies.md). Facts read on shop pages 2026-12-16: Art Rasvjeta lists most `.CM` parts (it was "only white" on 2026-12-09); nobody lists 09066.CM; LCR has both Mean Well supplies. The VIMAR page marks the parts the flat uses.
+- Not checked: whether the electrician wants the Schuko 09208.CM or the 09209.CM.
