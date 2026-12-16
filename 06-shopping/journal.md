@@ -130,3 +130,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-12: a link to the lamp rule
 - The README links the rule for which lamp goes on which dimmer ([smart-home.md](../05-works/smart-home.md#lamp-rule)), so it is checked before a lamp is bought.
+
+### 2026-12-16: sensor cable, display box
+- The sensor's USB-C cable is now 10 cm with an angled plug: the sensor is stuck on the blank half of its box ([HRN040](../issues/HRN040-presence-sensor-above-its-box-or.md)).
+- The display's flush box: round Ø60, at least 40 mm deep (from the manual, [HRN026](../issues/done/HRN026-box-type-and-depth-for-the-wall.md)).

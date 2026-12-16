@@ -33,11 +33,11 @@ One row per product: the single home for its link, shop and price. The names her
 | Mean Well LPV-20-24 | https://www.meanwell.com/webapp/product/search.aspx?prod=LPV-20 | reichelt HR | 12 est. | – | 24 V power supply, 20 W, 118×35×26 mm |
 | Flush box with a blank white cover | – | electrician | 10 est. | – | about 16×10×7 cm; holds a power supply and a dimmer |
 | Shelly Wall Display X2i | https://www.shelly.com/blogs/documentation/Shelly-Wall-Display-X2i | Shelly EU store | 226.90 | – | Ordered 2026-12-08 (1). touch display, 178 × 87 × 36 mm |
-| Flush wall box for the display | – | electrician | 5 est. | – | for drywall |
+| Flush wall box for the display | – | electrician | 5 est. | – | round Ø60, at least 40 mm deep, for drywall |
 | Shelly Presence Gen4 | https://www.shelly.com/products/shelly-presence-gen4-white | Shelly EU store | 69.90 | – | Ordered 2026-12-08 (8). presence sensor, 64×41×26 mm, USB-C |
 | VIMAR 09292.C USB-C outlet | https://www.ellabo.hr/index.php?route=product/product&product_id=10140 | Ellabo | 38.95 | – | 09292.C.25.CM: USB-C, 25 W, 1 module, carbon matt; Ellabo: 15 days. Not the 09292.CM: it is USB-A |
 | VIMAR box set for the USB-C outlet | – | Ellabo | 9 est. | – | round Ø60 flush box, 2M frame 09603.1, blank module 09041.CM, plate 09662.01 (white; the plate only if the builder has none) |
-| USB-C cable 0.3 m | – | local shop | 5 est. | – | USB-C to USB-C, white: from the outlet to the sensor |
+| USB-C cable 10 cm, angled | – | local shop | 5 est. | – | USB-C to USB-C, one plug angled, white: from the outlet to the sensor, hidden behind it |
 | Corner adapter for the Shelly Presence | https://shellyparts.de/en/products/eckadapter-fur-shelly-presence-sensor | Shellyparts.de | 8.63 | – | 45° wedge, white. Ordered 2026-12-08 (2): 4.18 € each + 8.90 € shipping for both |
 | VIMAR 09066 two push-buttons | https://www.vimar.com/en/int/catalog/product/index/code/09066.CM | Ellabo | 12 est. | – | 09066.CM: Neve Up, 1 module, carbon matt. Two push-buttons, one above the other, no symbols: every ▲ ▼ pair. The box must be 35 mm deep. Not in Ellabo's web shop (2026-12-09): ask them to order it |
 | VIMAR 09062 shutter push-buttons | https://www.ellabo.hr/index.php?route=product/product&product_id=5258 | Ellabo | 14.15 | – | 09062.CM: Neve Up, 1 module, carbon matt; Ellabo: 15 days. Two push-buttons with arrows that spring back; only one can be pressed at a time. One per shutter. Not the 09060: it looks the same and stays pressed |
