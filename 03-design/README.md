@@ -16,6 +16,7 @@ What Zel wants and what is decided. The current state only: the why is in [`jour
 - **Materials:** oak for all wooden pieces, all new surfaces matte. No curtains.
 - **Doors:** interior doors 80×210; the hinge is on the side away from the switch.
 - **Lights:** warm white, 2700 K. Every light is smart: one ▲▼ pair by each door steps through the scenes of the room, "all off" by the front door ([smart home](../05-works/smart-home.md)). Wall lights shine up and down. New wall lights take power from the nearest socket: no cuts in the ceiling. Night lights with a light sensor in the Living room and Hall. Which lamp and bulb: [`05-works/lights.md`](../05-works/lights.md).
+- **Switches and sockets:** VIMAR Neve Up, total look: plate and modules the same colour (Zel, 2026-12-16). **What you touch = carbon matt:** every switch, every socket people see, counter height included, also on the dark Master bedroom east wall. **What you never touch, above eye height = white:** the presence sensor boxes, the mirror outlets, high sockets. Hidden sockets stay white as they are; a box that gets new parts anyway gets carbon matt (the Technical room sockets). Thermostats, intercom and the white covers of the 24 V boxes do not change. Which socket is seen: [HRN045](../issues/HRN045-seen-or-hidden-the-colour-of-each.md).
 - **Renders** use three groups: ambient, ceiling, day.
 
 **Open:** [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md) (numbers below as "OD 1" etc.).
@@ -91,7 +92,7 @@ Every light, switch and socket of this room, with drawings: [Master bedroom page
 - **Corner seat** (quarter-round, r 50) and a clothes rail with 3 black hooks.
 - **Lights:** up/down wall light on the drywall to the Master bathroom (`masbed-wall-light-1`); at each side of the bed a Philips Wyatt, black, two GU10 heads on a 24 cm bar mounted upright (Zel, 2026-12-02), one lighting up and one down onto the nightstand; on a rare reading night the lower head turns towards the pillow (`masbed-wall-light-2`, `-3`; Zel, 2026-12-01); no floor lamp (`masbed-floor-lamp-1` and its socket `masbed-socket-5` removed, Zel, 2026-12-01); as-built ceiling lamp (`masbed-ceiling-light-1`); bed buttons (`masbed-button-1`, `-2`).
 - **Balcony window:** three panels; only the west panel opens.
-- **East wall (behind the bed) dark** (Zel, 2026-12-09); the final colour or wallpaper is not chosen (the model shows wallpaper 373733 from the current flat). Its VIMAR fronts: carbon matt plates with white buttons and sockets ([open decision 39](../OPEN-DECISIONS.md#d39), option B).
+- **East wall (behind the bed) dark** (Zel, 2026-12-09); the final colour or wallpaper is not chosen (the model shows wallpaper 373733 from the current flat). Its VIMAR fronts are carbon matt like everywhere else (Zel, 2026-12-16).
 
 **Open:** the Wyatt heads must be checked in the Art Rasvjeta showroom before buying: what to check is in the [shopping journal](../06-shopping/journal.md#facts-checked-once).
 
