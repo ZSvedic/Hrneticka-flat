@@ -139,3 +139,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - VIMAR: carbon matt where people touch, white for the sensor boxes (Zel, [HRN039](../issues/done/HRN039-colour-of-the-vimar-buttons-and.md)). Zel buys the carbon matt plates: rows per size, counted for the switch boxes; the seen sockets follow [HRN045](../issues/HRN045-seen-or-hidden-the-colour-of-each.md).
 - Shop research: [HRN044](../issues/HRN044-vimar-carbon-matt-and-24-v-supplies.md). Facts read on shop pages 2026-12-16: Art Rasvjeta lists most `.CM` parts (it was "only white" on 2026-12-09); nobody lists 09066.CM; LCR has both Mean Well supplies. The VIMAR page marks the parts the flat uses.
 - Not checked: whether the electrician wants the Schuko 09208.CM or the 09209.CM.
+
+### 2026-12-17: network, Wi-Fi for now
+- A 5-port network switch (about 20 €) replaces the CAT6 cable and network socket for the hub. Why: Zel, 2026-12-17 ([03-design](../03-design/README.md)).
