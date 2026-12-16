@@ -14,13 +14,14 @@
 ## 2. Changed since the cut-outs went up
 - [ ] **Presence sensors** (8, e.g. [kid-presence-1](rooms/kid.gen.md#kid-presence-1)): the box does not move. The sensor sits on the blank half of its plate ([HRN040](../issues/HRN040-presence-sensor-above-its-box-or.md)).
 - [ ] **Kid room desk lights** [kid-wall-light-2](rooms/kid.gen.md#kid-wall-light-2) and [kid-wall-light-3](rooms/kid.gen.md#kid-wall-light-3): 10 cm further south (desk 140 cm). Move the two cut-outs by hand, after the tape check below.
-- [ ] **Technical room network:** [tech-hub-1](rooms/tech.gen.md#tech-hub-1) at eye height is **not** drilled. Planned instead: a 2-module box with two network modules beside [tech-socket-1](rooms/tech.gen.md#tech-socket-1). Only after his answers in part 3.
+- [ ] **Network: Wi-Fi for now (Zel).** No network box in the Technical room: [tech-hub-1](rooms/tech.gen.md#tech-hub-1) is not drilled. Leave all 6 network cables as they are. Later, in the Hall cabinet: a short cable from the Iskon/HT box to the port of the heat pump's cable; the UniFi router stands on the shelf by the heat pump.
 - [ ] **The sockets that feed a wall light** now have a cut-out too: "Behind: green" = a dimmer behind it.
 
 ## 3. Ask him
 Network:
 - [ ] Is the intercom's network cable (cable 6 of the patch panel) part of the **building's** intercom, or of the flat's own network? Answer:
-- [x] Wired network: **yes in the Living room (TV + intercom), Kid room, Guest room; not the Master bedroom** (Zel). With the router in the Technical room: a second cable back to the Hall cabinet and a small switch there. Can it go through the same pipe? Answer:
+- [ ] Which patch panel number goes to which room? (Expected: Living room TV, intercom (6), Master bedroom west wall, Kid room, Guest room, heat pump.) Write them down. Answer:
+- [ ] The three cables at the intercom wall: read the print on each ("CAT", "UTP" = network). Does the heat pump have Daikin's network adapter? Answer:
 - [ ] Can the shelf sockets in the Technical room leave the washing machine's circuit (F18)? Answer:
 
 The rest:

@@ -14,7 +14,7 @@
 
 ![Plan of the Technical room](img/tech-plan.gen.svg)
 
-**14 items:** 6 new outlets and boxes (1 wait: do not drill yet) · 2 existing ones change · 6 need no work in the wall.
+**14 items:** 5 new outlets and boxes (1 wait: do not drill yet) · 2 existing ones change · 7 need no work in the wall.
 
 Numbers run clockwise from the north wall. Filled dot = new · ring = existing, changes · small dotted ring = no work in the wall · square = do not drill yet · new cable (a proposal): thin dashed line inside drywall ("knauf"), thick line with ticks wall chasing ("štemanje kanala") in concrete ("beton") · grey dash-dot line = existing wire, as the electrician says (not measured) · small square on it = the new cable starts there.
 
@@ -32,16 +32,7 @@ To the Living room: drywall ("knauf") · 275 cm long
 - **Wall:** drywall ("knauf")
 - **Front:** VIMAR double socket set, 4 modules
 - **Power:** circuit F18 = washing machine and Master bathroom socket (16 A)
-
-<a id="tech-hub-1"></a>
-### 2 · tech-hub-1 · hub
-
-- **New flush box ("nova podžbukna kutija"), a network socket only, above the shelf (Zel, 2026-12-07):** 165 cm high · 132 cm from the NE corner
-- **What it does:** the network socket of the smart-home hub, which stands on the shelf and plugs into the double socket [tech-socket-1](#tech-socket-1). Network cable from the cabinet in the Hall: the hub has no Wi-Fi
-- **Wall:** drywall ("knauf")
-- **Front:** Home Assistant Green
-- **Frame and box:** CAT6 cable, RJ45 socket and box
-- **Power:** – (no power in this box)
+- **Feeds:** [tech-hub-1](#tech-hub-1)
 
 <a id="tech-socket-2"></a>
 ### 3 · tech-socket-2 · socket
@@ -60,6 +51,10 @@ To the Living room: drywall ("knauf") · 275 cm long
 - **Dimmed by:** the device of [living-picture-light-3: 24 V box](living.gen.md#living-picture-light-3-24-v-box)
 - **Cable:** from [living-picture-light-3: 24 V box](living.gen.md#living-picture-light-3-24-v-box) · inside the hollow drywall ("knauf")
 - **Open:** [3](../../OPEN-DECISIONS.md#d3), [25](../../OPEN-DECISIONS.md#d25)
+
+**No work in the wall:**
+
+- <a id="tech-hub-1"></a>**2 · tech-hub-1:** hub, 165 cm high · 132 cm from the NE corner · [tech-socket-1](#tech-socket-1)
 
 ## South wall
 
@@ -136,7 +131,7 @@ Added up for the whole flat: [shopping list](../../06-shopping/shopping-list.gen
 
 | Part | Qty | Used in |
 |---|---|---|
-| CAT6 cable, RJ45 socket and box | 1 | [tech-hub-1](#tech-hub-1) |
+| 5-port network switch | 1 | [tech-hub-1](#tech-hub-1) |
 | [Home Assistant Green](https://www.domadoo.fr/en/home-assistant-compatible-products/7046-nabu-casa-home-assistant-green-smart-home-hub-0860011789703.html) | 1 | [tech-hub-1](#tech-hub-1) |
 | [IKEA NYMÅNE up/down, hardwired, anthracite](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/) | 1 | [tech-wall-light-1](#tech-wall-light-1) |
 | [IKEA SOLHETTA GU10](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/) | 8 | [tech-spot-1](#tech-spot-1), [-2](#tech-spot-2), [-3](#tech-spot-3), [-4](#tech-spot-4), [-5](#tech-spot-5), [-6](#tech-spot-6), [tech-wall-light-1](#tech-wall-light-1) |

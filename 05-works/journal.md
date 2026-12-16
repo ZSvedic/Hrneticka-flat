@@ -210,3 +210,5 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Wired network wanted in the Living room (TV + intercom), Kid room and Guest room, not the Master bedroom. With the router in the Technical room that needs a second cable back to the Hall cabinet; the network box itself still waits for the electrician (plan topic B).
 - Rule for the electrician: a box with a Shelly behind is 60 mm deep or more (button 35 mm + module about 20 mm + wires). The do-not-drill points are named by code, not only by the square: the pictures come last.
 
+### 2026-12-17: network, Wi-Fi for now
+- tech-hub-1: no network socket, no box; the hub stands by the UniFi on the shelf, on a 5-port switch. Why: Zel, 2026-12-17 ([03-design](../03-design/README.md)).
