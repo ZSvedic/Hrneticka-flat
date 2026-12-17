@@ -61,5 +61,5 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-17: Zel's answers and photos (HRN015, HRN041)
 - New in the [README](README.md): masbed-socket-2 (round, 2 modules, 6 deep), the bedside rocker (two-way with masbed-switch-2), the opened fuse board, the network box, the thermostat brand (Idealterm), the manifold, the back of a shutter switch.
-- The shutter switch photo is cropped: Zel's hand is cut off. It shows a green-yellow wire in a switch terminal; which box is not noted.
-- Next: the shutter switch's code (another side), a thermostat's back, a Hall ceiling spot, what the 40 A contactor switches.
+- The shutter switch has no product code (three photos). Hands in photos are fine (Zel); green-yellow reused in a switch box is normal practice here (Zel): not flagged.
+- Next: a thermostat's back, a Hall ceiling spot, what the 40 A contactor switches.

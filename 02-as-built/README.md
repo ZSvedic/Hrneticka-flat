@@ -52,7 +52,7 @@ What a wall is made of decides the work: a cable goes through the hollow of a dr
 - **Network box** (Zel, 2026-12-17, [photo](photos/Other/2026-12-17-network-box.jpg)): a patch panel with 6 network sockets in use and about 6 free places; two perforated plates for a router or the operator's box; a double socket at the bottom.
 - **Thermostats:** brand **Idealterm**, a touch screen with a weekly program (living-thermostat-1, Zel, 2026-12-17, [photo](photos/Living-room/2026-12-17-living-thermostat-1.jpg)). Model and wires: on the back, not photographed yet.
 - **Floor-heating manifold** ("razdjelnik"): Technical room, south wall, low, behind a white door (Zel, 2026-12-17, [photo](photos/Technical-room/2026-12-17-manifold-south-wall.jpg)). 11 loops, each with a flow meter and an electric valve head ("aktuator"); on the right a black PE-LINE wiring centre with numbered outputs ([photo](photos/Technical-room/2026-12-17-manifold.jpg)).
-- **The back of a shutter switch** (Zel, 2026-12-17, [photo](photos/Other/2026-12-17-shutter-switch-back.jpg)): "10AX 250V~, Made in Tunisia"; no product code on that side. Three wires go in: grey-blue, brown and **green-yellow**. Which box it came from: not noted.
+- **A shutter switch, out of its box** (Zel, 2026-12-17, photos: [back](photos/Other/2026-12-17-shutter-switch-back.jpg), [carrier](photos/Other/2026-12-17-shutter-switch-carrier.jpg), [terminals](photos/Other/2026-12-17-shutter-switch-terminals.jpg)): **no product code on it**, only "10AX 250V~, Made in Tunisia". One module on a 2-module carrier beside a blank cover, wires blue, brown, green-yellow: most likely living-switch-3. It does not matter: all 10 are replaced by VIMAR 09062 ([boxes](../05-works/boxes.md)).
 
 ## Zel's lamps and preferences
 Other decisions (Blender as the light tool, PILSKOTT lamps, picture lights, closet-light feeds) are in [`07-blender`](../07-blender/README.md), [`05-works/lights.md`](../05-works/lights.md) and [`03-design`](../03-design/README.md).
@@ -77,6 +77,6 @@ From photos IMG_2455–2488, scaled from door and window openings: ±15 along th
 | Kid room | west wall, just south of the door: thermostat (kid-thermostat-1) 139, switch (kid-switch-1) 110, socket (kid-socket-1) 39 · north wall: socket (kid-socket-2) 30, 110 from the west wall · east wall: switch (kid-switch-2, two narrow ones: shutter up/down and terrace light on/off; Zel 2026-12-02) ~100 (15 south of the terrace door), double socket (kid-socket-3) 40 under the desk · south wall: switch (kid-switch-3) 110 west of the double door |
 
 ## This folder
-- **Photos:** `photos/<room>/`, one folder per room. Many show a tape measure. New photos go in as they are (the GPS may stay; Zel, 2026-11-30). Check that a photo shows no people and no readable papers.
+- **Photos:** `photos/<room>/`, one folder per room. Many show a tape measure. New photos go in as they are (the GPS may stay; Zel, 2026-11-30). Check that a photo shows no faces and no readable papers; hands are fine (Zel, 2026-12-17).
 - **To read a photo:** make a small copy in the session scratchpad (`magick in.jpeg -auto-orient -resize 1200x1200 out.jpg`).
 - [`journal.md`](journal.md): why things are as they are (decisions, facts checked once).
