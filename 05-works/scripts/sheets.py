@@ -1,4 +1,4 @@
-# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 first page, wall sheets, real-size cut-outs), last modified by Opus 5.5 on 2026-12-17 00:10
+# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 first page, wall sheets, real-size cut-outs), last modified by Opus 5.5 on 2026-12-17 16:00
 """The print file for the walk-through: 05-works/print.gen.pdf, all A4.
 1. First page: how to use the sheets, the legend, the rules (read from 05-works/README.md, section "Rules"), a small plan of the flat,
    the list of sheets per room, and the walls where a new cable is cut into concrete (for the painter).
@@ -46,6 +46,7 @@ def todo(it):
     c = it['code']; L, B = LIGHTS.get(c), BOXES.get(c); row = L or B or {}
     t = WORK[it['st']]
     if it['st'] in ('new', 'wait'): box = bool(B and 'box' in B['Work']); t += (' box ' if box else ' outlet ') + D.hr_word('new flush box' if box else 'new outlet')
+    if it.get('later'): t = 'AFTER THE INSPECTION: ' + t
     if it['st'] == 'wait': t = 'DO NOT DRILL YET' + (f" (open decision {row['Waits']})" if not D.nothing(row.get('Waits', '–')) else '')
     return t.strip()
 def view(code): return 'seen from the ' + ROOMS[code].lower() if ROOMS[code] in D.OUTDOOR else 'seen from inside the room'
@@ -67,7 +68,9 @@ def cover(pdf, index, cutidx, chased, n_cut, n_wir):
               '3. Cut the cut-outs along the dashed lines. A box (switch, socket, sensor, display, cover) is at real size. A lamp has only a small card '
               '"mark only": its cross is where the cable comes out.',
               '4. Stick each cut-out at the height and distance written on it. The cross is the point that is measured. On an existing box: stick it on the box.',
-              '5. Mark the dashed cable lines with tape. They are a proposal: the electrician picks the real route.'): para(t)
+              '5. Mark the dashed cable lines with tape. They are a proposal: the electrician picks the real route.',
+              '6. Two phases (HRN047). Now, before the technical inspection: boxes in drywall, a few outlets in concrete, a blue wire to every switch box, '
+              'blank covers. AFTER THE INSPECTION: the rest of the concrete outlets, every Shelly, front, power supply and LED strip.'): para(t)
     head('Signs (the shape tells, also on a black-and-white print)')
     for i, (st, t) in enumerate((('new', 'new outlet or box'), ('change', 'existing box or outlet that changes'), ('same', 'no work in the wall'), ('wait', 'do not drill yet: an open decision is in the way'))):
         xx, yy = 10 + 62 * (i % 2), y - 4.6 * (i // 2); ax.add_patch(R.dot(xx + 2.5, yy, 1.9, st, lw=0.9)); ax.text(xx + 7, yy, t, fontsize=7.6, va='center')

@@ -8,7 +8,7 @@ One row per light: the single home for what each light is. Positions are in the 
 - **Step 1 … 4:** the brightness in each step of the room's up/down switch. `sensor` = on, brightness follows the daylight; `off`; `on`; or a percentage.
 - **Dimmed by:** the device that switches or dims the light. `smart bulb` or `smart lamp` = the lamp itself. `→ code` = shares the device of that light or box.
 - **Feed:** the socket or outlet the light takes power from (a code from `boxes.md`).
-- **Work:** `new outlet`, `existing outlet` or `none`. Put `wait:` in front while it must not be drilled yet.
+- **Work:** `new outlet`, `existing outlet` or `none`. Put `wait:` in front while it must not be drilled yet. A new one in concrete is marked AFTER THE INSPECTION ([HRN047](../issues/HRN047-works-in-two-phases-before-and-after.md)); put `now:` in front if the electrician does it before.
 - **Waits:** numbers of the open decisions in `OPEN-DECISIONS.md`.
 - **Render:** the light group and the lamp type for the lighting renders (both are defined in [`07-blender/groups.json`](../07-blender/groups.json)); `–` = not rendered.
 

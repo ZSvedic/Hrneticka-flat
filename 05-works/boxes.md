@@ -8,7 +8,7 @@ One row per wall box that changes or feeds something: switches, sensors, the dis
 - **Front of a switch box:** VIMAR Neve Up push-buttons ([pictures](https://zsvedic.github.io/Hrneticka-flat/06-shopping/vimar-neve-up-shelly.html)), one module each, listed left to right as seen in the room. A part in brackets is there today and stays: it is not bought. Zel buys the carbon matt plates; the builder fits them ([products](../06-shopping/products.md)).
 - **What it does:** what each button or sensor does. `–` for a plain socket.
 - **Feed:** where phase and neutral come from. For a socket: its circuit.
-- **Work:** `new box`, `existing box` or `none`. Put `wait:` in front while it must not be drilled yet.
+- **Work:** `new box`, `existing box` or `none`. Put `wait:` in front while it must not be drilled yet. A new one in concrete is marked AFTER THE INSPECTION ([HRN047](../issues/HRN047-works-in-two-phases-before-and-after.md)); put `now:` in front if the electrician does it before.
 - **Waits:** numbers of the open decisions in `OPEN-DECISIONS.md`.
 
 A line of text under a room's title is shown at the top of that room's page. Rules for every switch box: `smart-home.md`.
