@@ -63,7 +63,8 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 ## Looked at and not chosen
 - **Wall-light dimmer in a new box at the lamp, or inside the lamp's base** (HRN024 B, C; 2026-12-16): one more hole per lamp and NYMÅNE's 7 cm base may not cover it; no lamp in hand for C.
 - **Shutter module at the motor end** (2026-12-06): no new wire. Dropped because the buttons of a Shelly front are rated for 12 V DC / 18 V AC and would have sat metres from the module on 230 V wires. VIMAR buttons take 230 V: look at it again if a blue wire cannot be pulled somewhere.
-- **living-led-strip-1: power supply down by the socket**, only 24 V going up (2026-12-06): Zel chose the joint at shelf height.
+- **living-led-strip-1: power supply in the TV unit, Shelly up at the shelf** (A, 2026-12-17): only 2 wires up and better Wi-Fi; the electrician chose B, everything in the TV unit, easy to reach.
+- **living-led-strip-1: 230 V up to a joint at shelf height** (chosen 2026-12-06, dropped 2026-12-17): a cut in the concrete wall and the power supply hard to reach behind the shelf lip.
 - **Freelight Matisse 45 picture light:** colour quality (CRI) not given; it has its own dimmer on the lamp, so a Shelly could only switch it.
 - **Shelly Wall Switch fronts** (chosen 2026-12-01, dropped 2026-12-07): one size, own frames, and the 2-button front has its buttons side by side, not one above the other. Zel buys one 2-button and one 4-button front to try.
 - **Keeping the shutter switches that are in the walls** (2026-12-07): no cost, and a Shelly 2PM takes stay-put switches. Zel chose new push-buttons.
@@ -212,3 +213,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-17: network, Wi-Fi for now
 - tech-hub-1: no network socket, no box; the hub stands by the UniFi on the shelf, on a 5-port switch. Why: Zel, 2026-12-17 ([03-design](../03-design/README.md)).
+
+### 2026-12-17: TV shelf power in the TV unit
+- living-led-strip-1: power supply and Shelly RGBW PM in the TV unit, plugged into living-socket-5; a 4-wire 24 V cable (+ and one − per light: strip, pucks, picture light) up behind the wooden TV panel. No new outlet, no work in the wall: one cut-out less. Why: the electrician's idea, Zel agreed on site.
+- Site answers so far ([HRN015](../issues/HRN015-site-visit-list.md)): hall-switch-1 is 5.5 cm deep; old light-switch boxes have no neutral (the blue wire is the switched phase). Claude advised against using the green-yellow wire as neutral: pull a blue wire. **Next:** questions 4–10 from the chat when Zel is back in the flat.
