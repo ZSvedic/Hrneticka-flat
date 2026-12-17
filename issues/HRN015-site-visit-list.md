@@ -20,7 +20,7 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Technical room fan:** on which circuit, and where its wire ends (tech-switch-1).
 - **Heat pump:** read the nameplates of the indoor and the outdoor unit; is Daikin's Wi-Fi part fitted ([as-built](../02-as-built/README.md))?
 - **Fuse board:** done: two safety switches, about 10 free modules on the rails ([as-built](../02-as-built/README.md#electrics-as-built)). Still: what the 40 A contactor switches, and the breaker after F19 with no label.
-- **A shutter switch, when one is out of its box:** the back says only "10AX 250V~, Made in Tunisia". The code is on another side: a photo of the narrow sides, or the front with the rocker off. In that photo a **green-yellow wire goes into a switch terminal**: which box, and ask the electrician (green-yellow is only for earth).
+- **A shutter switch, when one is out of its box:** done: it has no code. All 10 are replaced by 09062 anyway.
 - **Exact spots** of tech-switch-2 and guest-switch-1 (read from photos so far). Bedside socket heights. The Guest room switch column by the door: its distance from the door frame (drawn in the middle of the 20 cm of wall).
 - **Terrace lamps:** the type, can they be dimmed (else a relay, not a dimmer), and in which box the module goes.
 - **Hall and Corridor spots:** they are switched at living-switch-1 too (Zel on site, 2026-12-07). In which box does the wire to the spots end? Their dimmer goes into that box (planned: hall-switch-1); in the other boxes the old switch wires are joined through.
@@ -30,6 +30,7 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Sofa:** the side table's foot needs 3 cm of free height under it.
 
 ## Thread
+- 2026-12-17 Zel: the shutter switch has no code (two more photos). Hands in photos are fine; green-yellow wires reused in switch boxes is how Croatian electricians build: not an issue.
 - 2026-12-17 Zel: answers and photos: masbed-socket-2 (2 modules, 6 cm), the back of a shutter switch, the fuse board, the network box, a thermostat, the manifold, the bedside rocker (ceiling lamp, two-way with masbed-switch-2). Facts in [as-built](../02-as-built/README.md#electrics-as-built). Left: a Hall ceiling spot (needs a ladder).
 - 2026-12-17 Claude: works now in two phases ([HRN047](HRN047-works-in-two-phases-before-and-after.md)): the live checks in the walls wait for phase 2.
 - 2026-12-17 Claude: TV shelf: power supply and Shelly in the TV unit, 24 V cable up behind the panel (the electrician, B). Still to ask on the next visit: the bedside box masbed-socket-2 (depth, modules), the back of a shutter switch, a Hall ceiling spot, the fuse board, a thermostat and the floor-heating manifold (HRN041), the bedside rocker in masbed-socket-1.
