@@ -30,4 +30,5 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Sofa:** the side table's foot needs 3 cm of free height under it.
 
 ## Thread
+- 2026-12-17 Zel on site: hall-switch-1 is 5.5 cm deep; a Shelly fits lying flat on the back of the box. In the old light-switch boxes the blue wire carries the phase to the lamp, not the neutral. The electrician wants to use the spare green-yellow wire as the neutral (Claude: not allowed, see chat). masbed-switch-2: every wire is used (two-way switch with the bedside one).
 - 2026-12-11 Claude: moved here from OPEN-DECISIONS.md, item 15.
