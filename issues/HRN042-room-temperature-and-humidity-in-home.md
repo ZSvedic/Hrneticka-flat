@@ -6,7 +6,7 @@ created: 2026-12-12
 ---
 # HRN042 Room temperature and humidity in Home Assistant
 
-Zel's brother wants each room's temperature (and humidity) in Home Assistant, to see it over time. No batteries (Zel). Today each of the 6 rooms has a cheap wall thermostat that opens and closes its floor-heating loop; brand unknown ([HRN041](HRN041-photos-the-thermostats-their-back-the.md)). The presence sensor does not help: it reports only its own inside temperature.
+Zel's brother wants each room's temperature (and humidity) in Home Assistant, to see it over time. No batteries (Zel). Today each of the 6 rooms has a cheap wall thermostat that opens and closes its floor-heating loop: brand Idealterm, model still unknown ([HRN041](HRN041-photos-the-thermostats-their-back-the.md)). The manifold has a valve head on each of its 11 loops and a wiring centre. The presence sensor does not help: it reports only its own inside temperature.
 
 ## Options
 ### A: Smart thermostat in place of each old one

@@ -10,7 +10,7 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 
 ## The list
 - **Switch boxes: number of modules and depth.** Known (photos 2026-12-07): living-switch-1 4, living-switch-2 4, masbed-switch-1 3; 2 at hall-switch-1, -2, -3, living-switch-3, tech-switch-1, kid-switch-2. Not counted: living-switch-4, masbed-switch-2, masbed-switch-3, tech-switch-2, kid-switch-1, kid-switch-3, guest-switch-1, guest-switch-2 (drawn with 2: assumed). Depth: none measured yet except four boxes. A VIMAR button needs 35 mm of depth; the Shelly module lies behind or beside it. Tight: hall-switch-3 and masbed-switch-3 (two buttons, two modules): if too shallow, the fan's module goes to the fan. Then: the plate widths in the model and the number of blank covers.
-- **Other boxes: shape, modules, depth.** masbed-socket-2 (must take a narrow socket and the bed buttons); the hair-dryer sockets in both bathrooms (a free module for the sensor's USB-C outlet?).
+- **Other boxes: shape, modules, depth.** masbed-socket-2: done (round, 2 modules, 6 cm). The hair-dryer sockets in both bathrooms (a free module for the sensor's USB-C outlet?).
 - **Neutral (blue wire):** none in the shutter switch boxes (voltmeter, 2026-12-06): a blue wire is pulled to each. Test the other switch boxes. One shows in living-switch-1.
 - **Existing wires:** find them with a detector where a new cable starts at one (living-led-strip-1, kid-wall-light-2 and -3, guest-wall-light-1), and before a new box is drilled above an existing one.
 - **Breaker test:** switch off one breaker at a time and write down what goes dead: sockets, lamps, shutters. Then the **circuits** against the plan: the Master bathroom socket and the washing machine on F18, the Guest bathroom socket and the dryer on F19; hall-switch-3 on F3. Open the board: are there two safety switches ("FID sklopka"), and which breakers stand behind each ([circuits](../05-works/smart-home.md#circuits))?
@@ -19,17 +19,18 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Living room west wall:** the round white cover near the NW corner: its distance from the corner, its height, and what it is. living-led-strip-2 starts above it (Zel, 2026-12-07).
 - **Technical room fan:** on which circuit, and where its wire ends (tech-switch-1).
 - **Heat pump:** read the nameplates of the indoor and the outdoor unit; is Daikin's Wi-Fi part fitted ([as-built](../02-as-built/README.md))?
-- **Fuse board:** free places on the rail for the energy meter ([HRN038](HRN038-energy-meter-shelly-pro-3em-what-it.md)).
-- **A shutter switch, when one is out of its box:** the code on its back (expected: 09060).
+- **Fuse board:** done: two safety switches, about 10 free modules on the rails ([as-built](../02-as-built/README.md#electrics-as-built)). Still: what the 40 A contactor switches, and the breaker after F19 with no label.
+- **A shutter switch, when one is out of its box:** the back says only "10AX 250V~, Made in Tunisia". The code is on another side: a photo of the narrow sides, or the front with the rocker off. In that photo a **green-yellow wire goes into a switch terminal**: which box, and ask the electrician (green-yellow is only for earth).
 - **Exact spots** of tech-switch-2 and guest-switch-1 (read from photos so far). Bedside socket heights. The Guest room switch column by the door: its distance from the door frame (drawn in the middle of the 20 cm of wall).
 - **Terrace lamps:** the type, can they be dimmed (else a relay, not a dimmer), and in which box the module goes.
 - **Hall and Corridor spots:** they are switched at living-switch-1 too (Zel on site, 2026-12-07). In which box does the wire to the spots end? Their dimmer goes into that box (planned: hall-switch-1); in the other boxes the old switch wires are joined through.
 - **masbed-switch-1:** the depth of the box. Three modules must fit behind the two pairs of shutter buttons and the lantern switch (about 6 cm, an estimate).
-- **Bedside rocker:** what does the rocker in masbed-socket-1 switch? Not the Balcony lantern: its switch is in masbed-switch-1.
+- **Bedside rocker:** done: the ceiling lamp, two-way with masbed-switch-2.
 - **Guest bathroom:** does a vanity 90 wide fit between the basin centre and the bath?
 - **Sofa:** the side table's foot needs 3 cm of free height under it.
 
 ## Thread
+- 2026-12-17 Zel: answers and photos: masbed-socket-2 (2 modules, 6 cm), the back of a shutter switch, the fuse board, the network box, a thermostat, the manifold, the bedside rocker (ceiling lamp, two-way with masbed-switch-2). Facts in [as-built](../02-as-built/README.md#electrics-as-built). Left: a Hall ceiling spot (needs a ladder).
 - 2026-12-17 Claude: works now in two phases ([HRN047](HRN047-works-in-two-phases-before-and-after.md)): the live checks in the walls wait for phase 2.
 - 2026-12-17 Claude: TV shelf: power supply and Shelly in the TV unit, 24 V cable up behind the panel (the electrician, B). Still to ask on the next visit: the bedside box masbed-socket-2 (depth, modules), the back of a shutter switch, a Hall ceiling spot, the fuse board, a thermostat and the floor-heating manifold (HRN041), the bedside rocker in masbed-socket-1.
 - 2026-12-17 Zel on site: hall-switch-1 is 5.5 cm deep; a Shelly fits lying flat on the back of the box. In the old light-switch boxes the blue wire carries the phase to the lamp, not the neutral. The electrician wants to use the spare green-yellow wire as the neutral (Claude: not allowed, see chat). masbed-switch-2: every wire is used (two-way switch with the bedside one).
