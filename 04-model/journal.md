@@ -73,3 +73,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-16: VIMAR fronts carbon matt
 - Every switch plate and the sockets people see: carbon matt (3B3C3E), keys included (the white keys of the Master bedroom east wall too). White stay: the sensor plates, the hidden sockets, the 24 V box covers. Which socket is seen is Claude's first guess, from the furniture in front of it: [HRN045](../issues/HRN045-seen-or-hidden-the-colour-of-each.md). Why: [03-design](../03-design/README.md) (Zel, 2026-12-16).
+
+### 2026-12-17: Kid room desk lights, Zel's site marks
+- Zel marked on the east wall: kid-wall-light-2 21 cm south of the terrace door, kid-wall-light-3 140 cm (was 34 and 124). Every object of both moved; height 175 unchanged. Zel's cards were printed before the desk change of 2026-12-16, so his numbers are the distances, not shifts.
+- No render made: the Kid room renders are stale until the evening render.
