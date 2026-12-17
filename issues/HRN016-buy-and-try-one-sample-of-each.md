@@ -18,6 +18,7 @@ One of each, before the bulk orders. What to check on each sample is below.
 - **The two Shelly test fronts** (Wall Switch 2 and 4): Zel's own try, no box uses them.
 
 ## Thread
+- 2026-12-17 Claude: no Shelly in the walls before the technical inspection ([HRN047](HRN047-works-in-two-phases-before-and-after.md)). Fit tests in an empty box without power; live tests on a test cord, or in phase 2.
 - 2026-12-16 Claude: the USB-C test now decides HRN040. The shopping list for 2026-12-17: [HRN043](HRN043-read-before-the-electrician-comes.md) part 6; shops with stock: [HRN044](HRN044-vimar-carbon-matt-and-24-v-supplies.md).
 - 2026-12-12 Claude: + the presence sensor on the VIMAR USB-C outlet.
 - 2026-12-11 Claude: moved here from OPEN-DECISIONS.md, item 16.

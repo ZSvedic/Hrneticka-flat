@@ -217,3 +217,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-17: TV shelf power in the TV unit
 - living-led-strip-1: power supply and Shelly RGBW PM in the TV unit, plugged into living-socket-5; a 4-wire 24 V cable (+ and one − per light: strip, pucks, picture light) up behind the wooden TV panel. No new outlet, no work in the wall: one cut-out less. Why: the electrician's idea, Zel agreed on site.
 - Site answers so far ([HRN015](../issues/HRN015-site-visit-list.md)): hall-switch-1 is 5.5 cm deep; old light-switch boxes have no neutral (the blue wire is the switched phase). Claude advised against using the green-yellow wire as neutral: pull a blue wire. **Next:** questions 4–10 from the chat when Zel is back in the flat.
+
+### 2026-12-17: works in two phases
+- The chief electrical engineer: the building's certificate may fail if a sampled flat shows big changes. Before Christmas only boxes (drywall), a few concrete outlets, a neutral to each switch box, blank covers; Shelly, fronts and the rest after the inspection ([HRN047](../issues/HRN047-works-in-two-phases-before-and-after.md)). **Next:** the electrician's list of what is done now; then maybe mark phase 2 on the sheets.
