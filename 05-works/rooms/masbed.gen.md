@@ -69,13 +69,13 @@ To the Living room: drywall ("knauf") · 344 cm long
 - **Existing box (3 modules; its rocker becomes the bed buttons masbed-button-1. Deep enough for the socket and a dimmer):** 62 cm high · 50 cm from the NE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
 - **What it does:** socket, and the dimmer of [masbed-wall-light-2](#masbed-wall-light-2) behind it
 - **Behind it:** 🟢 Shelly Dimmer Gen3 of masbed-wall-light-2 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
-- **Power:** circuit F17 = Master bedroom sockets (16 A)
-- **Feeds:** [masbed-wall-light-2](#masbed-wall-light-2)
+- **Power:** F17 = Master bedroom sockets (16 A). The old rocker is the two-way partner of [masbed-switch-2](#masbed-switch-2) (ceiling lamp, a lighting circuit): join its wires through, so the lamp always has power, and keep them apart from the socket's wires
+- **Feeds:** [masbed-wall-light-2](#masbed-wall-light-2), [masbed-switch-2](#masbed-switch-2)
 
 <a id="masbed-socket-2"></a>
 ### 5 · masbed-socket-2 · socket
 
-- **Existing box (about 2 modules; its round socket becomes a narrow one beside the bed buttons masbed-button-2. Deep enough for the socket and a dimmer):** 60 cm high · 81 cm from the SE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
+- **Existing box (round, 2 modules, 6 cm deep (Zel, 2026-12-17); its round socket becomes a narrow one beside the bed buttons masbed-button-2. Deep enough for the socket and a dimmer):** 60 cm high · 81 cm from the SE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
 - **What it does:** socket, and the dimmer of [masbed-wall-light-3](#masbed-wall-light-3) behind it
 - **Behind it:** 🟢 Shelly Dimmer Gen3 of masbed-wall-light-3 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F17 = Master bedroom sockets (16 A)
@@ -86,7 +86,7 @@ To the Living room: drywall ("knauf") · 344 cm long
 
 <img src="img/front-buttons.gen.svg" width="158" align="right" alt="front of masbed-button-2">
 
-- **Existing box (the box of masbed-socket-2, about 2 modules):** 60 cm high · 81 cm from the SE corner
+- **Existing box (the round box of masbed-socket-2, 2 modules, 6 cm deep (Zel, 2026-12-17)):** 60 cm high · 81 cm from the SE corner
 - **What it does:** ▲ ▼ at the south side of the bed. The narrow socket replaces the round one, so both fit
 - **Front:** VIMAR 09066 two push-buttons + VIMAR 09203 narrow socket
 - **Power:** wired to the dimmer of [masbed-wall-light-3](#masbed-wall-light-3)
@@ -128,8 +128,8 @@ To the Living room and the Hall: drywall ("knauf") · 370 cm long
 - **What it does:** ▲ brighter · ▼ darker, then off: the Master bedroom lights
 - **Front:** VIMAR 09066 two push-buttons
 - **Behind it:** 🟠 Shelly i4 Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
-- **Power:** phase and neutral from [masbed-socket-3](#masbed-socket-3) below; the old lamp wires are joined, so the ceiling lamp always has power
-- **Feeds:** [masbed-presence-1](#masbed-presence-1)
+- **Power:** phase and neutral from [masbed-socket-3](#masbed-socket-3) below; the old lamp wires are joined, so the ceiling lamp always has power. It is a two-way switch with the rocker in [masbed-socket-1](#masbed-socket-1) (Zel, 2026-12-17): join the wires through in both boxes
+- **Feeds:** [masbed-presence-1](#masbed-presence-1), [masbed-socket-1](#masbed-socket-1)
 - **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
 
 **No work in the wall:**

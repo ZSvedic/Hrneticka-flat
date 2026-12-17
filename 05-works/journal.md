@@ -220,3 +220,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-17: works in two phases
 - The chief electrical engineer: the building's certificate may fail if a sampled flat shows big changes. Before Christmas only boxes (drywall), a few concrete outlets, a neutral to each switch box, blank covers; Shelly, fronts and the rest after the inspection ([HRN047](../issues/HRN047-works-in-two-phases-before-and-after.md)). Marked on the room pages and the print file: a new outlet in concrete says AFTER THE INSPECTION (3 today: kid-wall-light-2, -3, guest-wall-light-1); `now:` in the Work column takes one back to phase 1. **Next:** the electrician's list of what he does now.
+
+### 2026-12-17: bed boxes and the fuse board
+- masbed-socket-2 is 2 modules and 6 cm deep: the narrow socket, the bed buttons and the dimmer fit as planned.
+- The rocker in masbed-socket-1 is two-way with masbed-switch-2 (ceiling lamp): its wires are joined through in both boxes, so the smart bulb always has power. Why: the bed buttons replace that rocker.
+- The open board confirms two safety switches, F1–F8 and F11–F19, one phase; there is room for the energy meter ([HRN038](../issues/HRN038-energy-meter-shelly-pro-3em-what-it.md)).
