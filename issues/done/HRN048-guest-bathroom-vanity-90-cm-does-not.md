@@ -1,8 +1,10 @@
 ---
 type: decision
-status: needs-human
+status: done
 priority: mid
+picked: A
 created: 2026-12-18
+closed: 2026-12-18
 ---
 # HRN048 Guest bathroom vanity: 90 cm does not fit centred
 
@@ -18,4 +20,6 @@ Also unknown: does the bath's edge stick out past that corner? The model draws i
 It ends at the corner and runs 52 cm north of the tap. The basin sits 7 cm off the vanity's middle. Room to the north is free (the socket is higher up, at 142 cm).
 
 ## Thread
+- 2026-12-18 Claude: resolved. 75 cm, centred on the basin (Zel). In 03-design and the model.
+- 2026-12-18 Zel: A, 75 cm centred. Done: in the design and the model.
 - 2026-12-18 Claude: filed from HRN015 after Zel's photos of the Guest bathroom east wall.
