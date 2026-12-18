@@ -54,23 +54,23 @@ To the Living room: drywall ("knauf") · 344 cm long
 - **Power:** wired to the dimmer ("dimer") of [masbed-wall-light-2](#masbed-wall-light-2)
 - **Open:** [16](../../OPEN-DECISIONS.md#d16)
 
+<a id="masbed-wall-light-2"></a>
+### 3 · masbed-wall-light-2 · bedside light, north side: bar upright, one head up, one down
+
+- **New outlet ("novi izvod"):** 158 cm high · 45 cm from the NE corner
+- **Lamp:** Philips Wyatt · 2 × IKEA SOLHETTA GU10
+- **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
+- **Cable:** from [masbed-socket-1](#masbed-socket-1) · inside the hollow drywall ("knauf")
+- **Open:** [16](../../OPEN-DECISIONS.md#d16)
+
 <a id="masbed-socket-1"></a>
-### 3 · masbed-socket-1 · socket
+### 4 · masbed-socket-1 · socket
 
 - **Existing box (3 modules; its rocker becomes the bed buttons masbed-button-1. Deep enough for the socket and a dimmer):** 52 cm high · 45 cm from the NE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
 - **What it does:** socket, and the dimmer of [masbed-wall-light-2](#masbed-wall-light-2) behind it
 - **Behind it:** 🟢 Shelly Dimmer Gen3 of masbed-wall-light-2 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** F17 = Master bedroom sockets (16 A). The old rocker is the two-way partner of [masbed-switch-2](#masbed-switch-2) (ceiling lamp, a lighting circuit): join its wires through, so the lamp always has power, and keep them apart from the socket's wires
 - **Feeds:** [masbed-wall-light-2](#masbed-wall-light-2), [masbed-switch-2](#masbed-switch-2)
-
-<a id="masbed-wall-light-2"></a>
-### 4 · masbed-wall-light-2 · bedside light, north side: bar upright, one head up, one down
-
-- **New outlet ("novi izvod"):** 158 cm high · 48 cm from the NE corner
-- **Lamp:** Philips Wyatt · 2 × IKEA SOLHETTA GU10
-- **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
-- **Cable:** from [masbed-socket-1](#masbed-socket-1) · inside the hollow drywall ("knauf")
-- **Open:** [16](../../OPEN-DECISIONS.md#d16)
 
 <a id="masbed-socket-2"></a>
 ### 5 · masbed-socket-2 · socket
@@ -95,7 +95,7 @@ To the Living room: drywall ("knauf") · 344 cm long
 <a id="masbed-wall-light-3"></a>
 ### 7 · masbed-wall-light-3 · bedside light, south side: bar upright, one head up, one down
 
-- **New outlet ("novi izvod"):** 158 cm high · 79 cm from the SE corner
+- **New outlet ("novi izvod"):** 158 cm high · 82 cm from the SE corner
 - **Lamp:** Philips Wyatt · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
 - **Cable:** from [masbed-socket-2](#masbed-socket-2) · inside the hollow drywall ("knauf")

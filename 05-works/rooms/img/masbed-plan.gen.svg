@@ -41,11 +41,11 @@ z
 " clip-path="url(#p68fb4b20f0)" style="fill: none; stroke-dasharray: 0.8,1.76; stroke-dashoffset: 0; stroke: #aaaaaa; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 418.932006 131.958007 
-L 418.931994 284.958007 
-L 229.931994 284.957993 
-L 229.932006 131.957993 
-L 418.932006 131.958007 
+    <path d="M 418.932006 129.258007 
+L 418.931994 282.258007 
+L 229.931994 282.257993 
+L 229.932006 129.257993 
+L 418.932006 129.258007 
 z
 " clip-path="url(#p68fb4b20f0)" style="fill: none; stroke-dasharray: 0.8,1.76; stroke-dashoffset: 0; stroke: #aaaaaa; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
@@ -67,7 +67,7 @@ L 175.5 429.201
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #aaaaaa" x="107.973" y="91.760078" transform="rotate(-0 107.973 91.760078)">corner seat, quarter round r</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #aaaaaa" x="324.432" y="210.343254" transform="rotate(-0 324.432 210.343254)">bed</text>
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #aaaaaa" x="324.432" y="207.643254" transform="rotate(-0 324.432 207.643254)">bed</text>
    </g>
    <g id="text_3">
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #aaaaaa" x="115.245" y="302.962254" transform="rotate(-0 115.245 302.962254)">wardrobe</text>
@@ -228,19 +228,19 @@ z
    </g>
    <g id="text_12">
     <g id="patch_14">
-     <path d="M 397.366945 114.182707 
-L 409.879055 114.182707 
-Q 412.504055 114.182707 412.504055 111.557707 
-L 412.504055 104.658293 
-Q 412.504055 102.033293 409.879055 102.033293 
-L 397.366945 102.033293 
-Q 394.741945 102.033293 394.741945 104.658293 
-L 394.741945 111.557707 
-Q 394.741945 114.182707 397.366945 114.182707 
+     <path d="M 397.366945 114.002707 
+L 409.879055 114.002707 
+Q 412.504055 114.002707 412.504055 111.377707 
+L 412.504055 104.478293 
+Q 412.504055 101.853293 409.879055 101.853293 
+L 397.366945 101.853293 
+Q 394.741945 101.853293 394.741945 104.478293 
+L 394.741945 111.377707 
+Q 394.741945 114.002707 397.366945 114.002707 
 z
 " style="fill: #1f6fd1; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
     </g>
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="403.623" y="110.283293" transform="rotate(-0 403.623 110.283293)">3–4</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="403.623" y="110.103293" transform="rotate(-0 403.623 110.103293)">3–4</text>
    </g>
    <g id="text_13">
     <g id="patch_15">
