@@ -71,3 +71,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-18: the box on the Living room west wall (HRN015)
 - The round cover near the NW corner is a 230 V cable end, measured. In the [README](README.md).
 - It is too low: the kitchen glass goes there. Zel and the electrician talked about an outlet above it, inside a wall cabinet. Waits for Zel's answer before the model changes.
+
+### 2026-12-18: phone measurements (HRN015)
+- Zel measured with the phone: the Guest room door face (19 wide; thermostat about 127, switch 92, socket 45), guest-switch-1, tech-switch-2, both bedside sockets. In the [README](README.md); the old photo estimates were up to 18 cm off.
+- Next: the switch boxes' modules and depth, with the electrician (phase 2, HRN047).
