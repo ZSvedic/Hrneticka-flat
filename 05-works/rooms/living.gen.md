@@ -182,7 +182,7 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 - **What it does:** ▲ brighter · ▼ darker, then off: the Living group (the pair nearest the door) · second ▲ ▼: free, set after moving in (Zel, 2026-12-07). Behind: the dimmers of the sofa lamp, the kitchen lamp and the dining pendant
 - **Front:** VIMAR 09066 two push-buttons + VIMAR 09066 two push-buttons + 2 × VIMAR 09041 blank cover
 - **Behind it:** 🟢 3 × Shelly Dimmer Gen3 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
-- **Power:** circuit F1 = Living room lights and shutters (10 A). Each dimmer takes the lamp wire of its old rocker; the inputs of two of them read the two pairs. The rocker of the Hall and Corridor spots: its wires are joined through
+- **Power:** circuit F1 = Living room lights and shutters (10 A). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from. Each dimmer takes the lamp wire of its old rocker; the inputs of two of them read the two pairs. The rocker of the Hall and Corridor spots: its wires are joined through
 - **Feeds:** [living-presence-1](#living-presence-1)
 - **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
 

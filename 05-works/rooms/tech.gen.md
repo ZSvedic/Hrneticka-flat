@@ -112,7 +112,7 @@ To the Corridor: drywall ("knauf") · 166 cm long
 - **What it does:** ▲ brighter · ▼ darker, then off: the Technical room lights. The dimmer behind it dims the 6 ceiling spots · single button: fan (Zel, 2026-12-07)
 - **Front:** VIMAR 09066 two push-buttons + VIMAR 09008 push-button
 - **Behind it:** 🟢 Shelly Dimmer Gen3 + 🔴 Shelly 1PM Mini Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
-- **Power:** circuit F1 = Living room lights and shutters (10 A). The 1PM Mini switches the fan, here or at the fan
+- **Power:** circuit F1 = Living room lights and shutters (10 A). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from. The 1PM Mini switches the fan, here or at the fan
 - **Feeds:** [tech-presence-1](#tech-presence-1)
 - **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
 

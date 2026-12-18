@@ -237,3 +237,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Zel measured 8 boxes: all 2 modules; 4 to 9 cm deep. 5.5 cm takes the buttons and one module (as at hall-switch-1).
 - masbed-switch-3 (5.5): the fan's 1PM Mini goes to the fan, as planned for a shallow box.
 - masbed-switch-2 (4): no module fits: [HRN049](../issues/HRN049-masbed-switch-2-is-only-4-cm-deep.md).
+
+### 2026-12-18: a neutral in every switch box
+- living-switch-1, hall-switch-1, -2, -3 and tech-switch-1 now say "pull a blue wire" too, like the shutter boxes. Why: Zel found no neutral in any switch box; their modules (Dimmer Gen3, i4, 2PM, 1PM Mini) all need one.
