@@ -47,3 +47,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-17: network, Wi-Fi for now
 - Network: Wi-Fi for now. Not chosen: a second cable back to the Hall cabinet (Zel does not want it); the router in the Hall cabinet with an extra access point (costs 100–200 € more; Wi-Fi blocked by the metal cover). Why: Zel, 2026-12-17 ([03-design](../03-design/README.md)).
+
+### 2026-12-18: kitchen backsplash
+- Dark blue glass behind the hob, oak on the west run (Zel). Why: Zel's choice; the west box behind the oak is handled in 05-works.
