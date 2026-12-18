@@ -26,10 +26,10 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Hall and Corridor spots:** they are switched at living-switch-1 too (Zel on site, 2026-12-07). In which box does the wire to the spots end? Their dimmer goes into that box (planned: hall-switch-1); in the other boxes the old switch wires are joined through.
 - **masbed-switch-1:** the depth of the box. Three modules must fit behind the two pairs of shutter buttons and the lantern switch (about 6 cm, an estimate).
 - **Bedside rocker:** done: the ceiling lamp, two-way with masbed-switch-2.
-- **Guest bathroom:** does a vanity 90 wide fit between the basin centre and the bath?
-- **Sofa:** the side table's foot needs 3 cm of free height under it.
+- **Guest bathroom:** done: the mirror outlet and the hair-dryer socket are measured ([as-built](../02-as-built/README.md)). The vanity width is [HRN048](HRN048-guest-bathroom-vanity-90-cm-does-not.md).
 
 ## Thread
+- 2026-12-18 Zel: Guest bathroom photos (mirror outlet 190, socket 142) and two box samples. Sofa item removed: the sofa and the side table are not chosen yet, nothing to measure during construction.
 - 2026-12-18 Zel: phone measurements of tech-switch-2, guest-switch-1, the bedside sockets and the Guest room door face; kitchen strip: A (outlet in the corner wall cabinet); backsplash: blue glass at the hob, oak on the west run. All in the model and the sheets.
 - 2026-12-18 Zel: photos of the west wall box (a 230 V cable end, 131 high, 27 from the north wall). Too low, behind the kitchen glass; the electrician will likely put an outlet above it, in the cabinet.
 - 2026-12-18 Zel: the recessed ceiling spots are GU10 for sure: the Hall ceiling spot check is done.
