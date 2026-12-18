@@ -142,3 +142,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-17: network, Wi-Fi for now
 - A 5-port network switch (about 20 €) replaces the CAT6 cable and network socket for the hub. Why: Zel, 2026-12-17 ([03-design](../03-design/README.md)).
+
+### 2026-12-18: the electrician's boxes
+- His round box (Ø60, 60 mm deep) and his PA155 box (154×130×70 mm, with cover) fit the display box and the 24 V boxes. Noted in [products.md](products.md); the price estimates stay.
