@@ -114,7 +114,7 @@ Every light, switch and socket of this room, with drawings: [Guest bathroom page
 
 **Decided**
 - Layout as built: door in the north wall, basin on the east wall, WC on the west, bath.
-- **Vanity:** floating, black, 90×46, clear of the bath (Zel, 2026-12-02), one oval vessel basin 60×40 (black outside, white inside) on the existing basin centre, tall mixer.
+- **Vanity:** floating, black, 75×46, centred on the existing basin centre (Zel, 2026-12-18: a 90 does not fit), one oval vessel basin 60×40 (black outside, white inside), tall mixer. The mirror is centred over it.
 - **Mirror** 70×70 with LED border, about 1,000 lm, ambient group, clear of the hair-dryer socket (`guesbath-mirror-light-1`). Its top edge just under the mirror outlet; the presence sensor sits on that outlet (Zel, 2026-12-07; `guesbath-presence-1`).
 - IP44 ceiling lamp (`guesbath-ceiling-light-1`). The door has a floor stop near the hinge.
 

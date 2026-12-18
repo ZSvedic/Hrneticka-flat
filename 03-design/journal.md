@@ -50,3 +50,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-18: kitchen backsplash
 - Dark blue glass behind the hob, oak on the west run (Zel). Why: Zel's choice; the west box behind the oak is handled in 05-works.
+
+### 2026-12-18: Guest bathroom vanity 75
+- 75 wide, centred on the basin (Zel, [HRN048](../issues/done/HRN048-guest-bathroom-vanity-90-cm-does-not.md) A). Why: only about 38 cm from the tap to the corner by the bath. Not chosen: B, a 90 moved north with the basin off its middle.
