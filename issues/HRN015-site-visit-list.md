@@ -16,12 +16,12 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Breaker test:** switch off one breaker at a time and write down what goes dead: sockets, lamps, shutters. Then the **circuits** against the plan: the Master bathroom socket and the washing machine on F18, the Guest bathroom socket and the dryer on F19; hall-switch-3 on F3. Open the board: are there two safety switches ("FID sklopka"), and which breakers stand behind each ([circuits](../05-works/smart-home.md#circuits))?
 - **LED strips:** power one roll and hold it in each place in the evening, before anything is cut ([HRN031](HRN031-the-led-strips-are-brighter-than-the.md)).
 - **Mirror outlets:** do they have their own wire at hall-switch-3 and masbed-switch-3? Does each mirror box take a VIMAR 2M frame, the USB-C outlet and a 1PM Mini behind it? Is the electrician fine with a module behind the mirror? Where exactly is the Guest bathroom outlet (read from a photo)?
-- **Living room west wall:** done: a 230 V cable end, 131 high, 27 from the north wall ([as-built](../02-as-built/README.md)). Next: an outlet above it, in the wall cabinet?
+- **Living room west wall:** done: a 230 V cable end (living-cable-end-1); it feeds the kitchen strip from a new outlet in the corner wall cabinet ([as-built](../02-as-built/README.md)).
 - **Technical room fan:** on which circuit, and where its wire ends (tech-switch-1).
 - **Heat pump:** read the nameplates of the indoor and the outdoor unit; is Daikin's Wi-Fi part fitted ([as-built](../02-as-built/README.md))?
 - **Fuse board:** done: two safety switches, about 10 free modules on the rails ([as-built](../02-as-built/README.md#electrics-as-built)). Still: what the 40 A contactor switches, and the breaker after F19 with no label.
 - **A shutter switch, when one is out of its box:** done: it has no code. All 10 are replaced by 09062 anyway.
-- **Exact spots** of tech-switch-2 and guest-switch-1 (read from photos so far). Bedside socket heights. The Guest room switch column by the door: its distance from the door frame (drawn in the middle of the 20 cm of wall).
+- **Exact spots:** done: tech-switch-2, guest-switch-1, both bedside sockets, the Guest room door face (19 wide, boxes centred) ([as-built](../02-as-built/README.md)).
 - **Terrace lamps:** the type, can they be dimmed (else a relay, not a dimmer), and in which box the module goes.
 - **Hall and Corridor spots:** they are switched at living-switch-1 too (Zel on site, 2026-12-07). In which box does the wire to the spots end? Their dimmer goes into that box (planned: hall-switch-1); in the other boxes the old switch wires are joined through.
 - **masbed-switch-1:** the depth of the box. Three modules must fit behind the two pairs of shutter buttons and the lantern switch (about 6 cm, an estimate).
@@ -30,6 +30,7 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Sofa:** the side table's foot needs 3 cm of free height under it.
 
 ## Thread
+- 2026-12-18 Zel: phone measurements of tech-switch-2, guest-switch-1, the bedside sockets and the Guest room door face; kitchen strip: A (outlet in the corner wall cabinet); backsplash: blue glass at the hob, oak on the west run. All in the model and the sheets.
 - 2026-12-18 Zel: photos of the west wall box (a 230 V cable end, 131 high, 27 from the north wall). Too low, behind the kitchen glass; the electrician will likely put an outlet above it, in the cabinet.
 - 2026-12-18 Zel: the recessed ceiling spots are GU10 for sure: the Hall ceiling spot check is done.
 - 2026-12-17 Zel: the shutter switch has no code (two more photos). Hands in photos are fine; green-yellow wires reused in switch boxes is how Croatian electricians build: not an issue.
