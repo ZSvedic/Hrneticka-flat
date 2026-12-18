@@ -13,14 +13,6 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 ## Log
 New entries go here, newest at the bottom: date, what, why, what's next.
 
-### 2026-12-04: the repo was simplified
-- Every file here is generated and says so in its name: `luxmaps.gen.png`, `lux-table.gen.md`, `mixer-data.gen.js`, `render-state.gen.json`.
-
-### 2026-12-04: check after the simplification
-- `mixer-data.gen.js` rewritten by `mix.py`: one group label changed, the pictures are the same.
-
-### 2026-12-07: set v29
-- A full set from today's model: mixer data, lux maps and lux table rewritten by `07-blender/scripts/mix.py`.
-
-### 2026-12-17: render set v32
-- Full set after the model changes of 2026-12-16 (desk 140×60 and its lights, sensors on the blank cover, carbon matt fronts). 63 renders, about 32 min.
+- **2026-12-04:** the repo was simplified: every file here is generated and says so in its name.
+- **2026-12-07:** set v29, full.
+- **2026-12-17:** set v32, full, after the model changes of 2026-12-16 (Sara's desk and its lights, sensors on the blank cover, carbon matt fronts). The model changes of 2026-12-18 are not rendered yet.

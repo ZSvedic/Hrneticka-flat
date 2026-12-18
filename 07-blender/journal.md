@@ -15,7 +15,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Comparison sheets** between two sets: dropped (Zel, 2026-12-04).
 
 ## Facts checked once
-- **Switch-over to `lights.md`:** `lights.json` was byte for byte the same before and after (534 sources).
+- **Switch-over to `lights.md`:** `lights.json` was byte for byte the same before and after.
 - **Test first:** before a full set with new kinds of objects, render three views at 16 samples, look, then delete them.
 - **Trap:** raw files from before 2026-12-04 are linked copies of each other. So `scripts/s15_blender.py` replaces the `_lux.npy` file; writing into it would also change the old copy.
 - **Units** (a test scene, 2026-11-18): a known lamp at 1 m gives 542 lux in Blender, 544 by formula.
@@ -30,15 +30,6 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 ## Log
 New entries go here, newest at the bottom: date, what, why, what's next.
 
-### 2026-12-04: the repo was simplified
-- The seven scripts moved to `scripts/`; `groups.json` and `cams.txt` stay on top.
-- `scripts/make_lights.py` reads the column "Render" of `05-works/lights.md`.
-
-### 2026-12-04: check after the simplification
-- The label of the ambient group in `groups.json` said the Technical room light has its own switch: corrected. `scripts/mix.py` rewrote the mixer data (text only, no render).
-- **The renders are older than the lamp data:** 11 light sources of today's model differ from the last set (the NYMÅNE reading lights, lamp data as bought). A new set only when Zel asks.
-- `scripts/calib.py` (the unit check) removed: it was not part of the chain (Zel, 2026-12-04). Its result stays under "Facts checked once".
-
-### 2026-12-07: render set v29, full (Zel asked)
-- Why: the model changed with Zel's site notes (one wide Master bathroom mirror, bathroom sensors above the mirrors, sensors 30 cm higher, kid-wall-light-1 higher, living-ceiling-light-1 gone: it was a junction box). The renders were also older than the lamp data.
-- 63 renders, 64 samples, no errors. The dining pendant is still drawn as the PILSKOTT: the dimmable one is not chosen.
+- **2026-12-04:** the repo was simplified: scripts in `scripts/`; `make_lights.py` reads the column "Render" of `05-works/lights.md`; `scripts/calib.py` removed (Zel), its result kept under "Facts checked once".
+- **2026-12-07:** a full set (Zel asked), after Zel's site notes and the lamp data as bought. The dining pendant is still drawn as the PILSKOTT until the dimmable one is chosen.
+- **2026-12-17:** a full set after the model changes of 2026-12-16 ([08-renders](../08-renders/journal.md)).

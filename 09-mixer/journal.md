@@ -14,5 +14,4 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 ## Log
 New entries go here, newest at the bottom: date, what, why, what's next.
 
-### 2026-12-04: the repo was simplified
-- `light-mixer.html` loads `../08-renders/mixer-data.gen.js`. Checked: 22 views, no errors.
+- **2026-12-04:** the repo was simplified: `light-mixer.html` loads `../08-renders/mixer-data.gen.js`; checked without errors.
