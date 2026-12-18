@@ -89,3 +89,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-18: Guest bathroom vanity 75, centred
 - Vanity 75 wide; vanity, basin, mixer and mirror centred on the measured tap (13 cm south of where the basin was drawn). Still to check on site: does the bath's edge stick out past the corner?
+
+### 2026-12-18: Guest bathroom bath
+- The bath's front moved 12 cm south, in line with the niche corner (Zel's photo); its depth now fills the space to the south wall as drawn (65). The real width is not measured.
