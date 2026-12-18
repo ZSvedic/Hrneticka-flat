@@ -2,7 +2,9 @@
 
 [Flat](../README.md) › [Works](README.md) › Electrician, day 1
 
-2026-12-17, 09:00: grooves and boxes first, devices later. Bring the [print file](print.gen.pdf) and this page. The reasons: [plan](../plan-electrician-visit.md).
+**Done on 2026-12-17.** Kept as a record; what is still open: [HRN015](../issues/HRN015-site-visit-list.md).
+
+2026-12-17, 09:00: grooves and boxes first, devices later. Bring the [print file](print.gen.pdf) and this page. The reasons: [plan](https://github.com/ZSvedic/Hrneticka-flat/blob/a008291c9d16e3072572944820e0b7ebcf3ce2c3/plan-electrician-visit.md) (old copy).
 
 ## 1. Say first: four rules
 - [ ] **Skip the 8 points of the pictures and the closet light for now** (pictures are chosen last; [HRN003](../issues/HRN003-paintings-not-chosen-living-room-east.md), [HRN025](../issues/HRN025-ask-the-carpenter-about-the-closet.md)): [living-picture-light-1](rooms/living.gen.md#living-picture-light-1), [-2](rooms/living.gen.md#living-picture-light-2) and [-3](rooms/living.gen.md#living-picture-light-3) with their 24 V boxes, [hall-picture-light-1](rooms/hall.gen.md#hall-picture-light-1) with its 24 V box, [tech-cable-end-1](rooms/tech.gen.md#tech-cable-end-1). On the cut-outs their number sits in a **square**. Everything else may be drilled, the wall display [living-display-1](rooms/living.gen.md#living-display-1) too.

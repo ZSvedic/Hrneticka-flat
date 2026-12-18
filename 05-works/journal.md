@@ -65,6 +65,8 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Wall display on a round Ø60 box, at least 40 mm deep** ([HRN026](../issues/done/HRN026-box-type-and-depth-for-the-wall.md)): from the display's manual (power base about 25 mm deep, L and N only).
 - **Colour** (Zel, 2026-11-27): ambient lights 2700 K; ceiling lights may be 3000 K; colour quality CRI 90 or better. Check a new bulb or lamp against it.
 
+- **`electrician-day-1.md` stays as a record, marked done; the root plan of that visit is deleted** (Zel, 2026-12-18, [HRN052](../issues/done/HRN052-repo-cleanup-two-points-for-zel.md) 2A). Why: parts were out of date and the open points live in HRN015.
+
 ## Looked at and not chosen
 - **Wall-light dimmer in a new box at the lamp, or inside the lamp's base** (HRN024 B, C; 2026-12-16): one more hole per lamp and NYMÅNE's 7 cm base may not cover it; no lamp in hand for C.
 - **Hub on a network socket by the shelf** (option A, 2026-12-07); **a second network cable back to the Hall cabinet** (2026-12-16): replaced by Wi-Fi for now (2026-12-17).
