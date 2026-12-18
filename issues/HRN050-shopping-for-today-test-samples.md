@@ -8,6 +8,8 @@ created: 2026-12-18
 
 These are only things you can use today, to test something or to decide something. Nothing for the full install: no Shelly goes into a wall before the technical inspection ([HRN047](HRN047-works-in-two-phases-before-and-after.md)). **Total: about 172 €** (26 € of it estimated), plus 2 items that have no price yet. Prices come from [products.md](../06-shopping/products.md). Tick an item when you have it. If you already bought it on 2026-12-17 ([HRN043](done/HRN043-read-before-the-electrician-comes.md) part 6), tick it too.
 
+**Colour:** the sensor boxes are white: nobody touches them, and they sit high ([rule](../03-design/README.md#whole-flat)). The push-buttons and the socket are carbon matt in the flat; for a fit test, white is fine.
+
 **Not on the list, already ordered 2026-12-08:** every Shelly type (i4, 2PM, Dimmer Gen3, 1PM Mini, RGBW PM, Presence) and the Paulmann Xana. Use one from that order.
 
 ## The list
@@ -19,8 +21,8 @@ These are only things you can use today, to test something or to decide somethin
 - [ ] [VIMAR 09066 two push-buttons](https://www.vimar.com/en/int/catalog/product/index/code/09066.CM) (white is fine) · 1 × · Ellabo · 12 € est. Fit check, no power: does it close with an i4 in an empty box? ([HRN016](HRN016-buy-and-try-one-sample-of-each.md), [HRN047](HRN047-works-in-two-phases-before-and-after.md)). Only by order at Ellabo ([HRN036](HRN036-vimar-09066-cm-ask-ellabo-to-order-it.md))
 - [ ] [VIMAR 09062 shutter push-buttons](https://www.ellabo.hr/index.php?route=product/product&product_id=5258) (white is fine) · 1 × · Ellabo · 14.15 €. Fit check with a 2PM; do the buttons spring back? ([HRN016](HRN016-buy-and-try-one-sample-of-each.md))
 - [ ] [VIMAR 09203 narrow socket](https://www.ellabo.hr/index.php?route=product/product&product_id=5248) (white is fine) · 1 × · Ellabo · 3.70 €. Does it fit beside a 09066 in the bedside box? ([HRN016](HRN016-buy-and-try-one-sample-of-each.md))
-- [ ] [VIMAR 09292.C USB-C outlet](https://www.ellabo.hr/index.php?route=product/product&product_id=10140), white · 1 × · Ellabo · 38.95 €. Does it run the presence sensor for a day? That settles [HRN040](HRN040-presence-sensor-above-its-box-or.md)
-- [ ] VIMAR box set for the USB-C outlet: frame 09603.1, blank 09041, plate 09662.01 (no link) · 1 × · Ellabo · 9 € est. The same test: the sensor stuck on the blank half ([HRN040](HRN040-presence-sensor-above-its-box-or.md))
+- [ ] **White** VIMAR USB-C outlet [09292.C](https://www.vimar.com/en/int/catalog/product/index/code/09292.C) (not `.CM`) · 1 × · Ellabo · 38.95 €. Does it run the presence sensor for a day? That settles [HRN040](HRN040-presence-sensor-above-its-box-or.md). The [Ellabo page](https://www.ellabo.hr/index.php?route=product/product&product_id=10140) gives the price; Claude could not open it to check its colour
+- [ ] **White** VIMAR box set: frame [09603.1](https://www.vimar.com/en/int/catalog/product/index/code/09603.1), blank [09041](https://www.vimar.com/en/int/catalog/product/index/code/09041) (not `.CM`), plate [09662.01](https://www.vimar.com/en/int/catalog/product/index/code/09662.01) (not `.14`) · 1 × · Ellabo · 9 € est. The same test: the sensor stuck on the blank half ([HRN040](HRN040-presence-sensor-above-its-box-or.md))
 - [ ] USB-C cable 10 cm, angled (no link) · 1 × · local shop · 5 € est. From the outlet to the sensor ([HRN040](HRN040-presence-sensor-above-its-box-or.md))
 - [ ] Wire detector · 1 × · any · **not in products.md**. Find the old wires before new cables and boxes go in ([HRN015](HRN015-site-visit-list.md)). Skip it if you already have one
 - [ ] Test cord with a plug, made by the electrician · 1 × · electrician · **not in products.md**. Live tests on the table, not in the wall ([HRN047](HRN047-works-in-two-phases-before-and-after.md))
@@ -31,4 +33,5 @@ These are only things you can use today, to test something or to decide somethin
 - **Phone first:** Art Rasvjeta says orders from 20.12. take longer ([HRN044](HRN044-vimar-carbon-matt-and-24-v-supplies.md)). Ellabo: ask for the 09066 at the counter.
 
 ## Thread
+- 2026-12-18 Zel: the USB-C outlet and its box set must be white. Claude: the codes were already the white ones; now marked **White** and linked to the white codes on vimar.com.
 - 2026-12-18 Claude: filed on Zel's request. The list holds test samples only, with prices from products.md. Claude does not buy anything.
