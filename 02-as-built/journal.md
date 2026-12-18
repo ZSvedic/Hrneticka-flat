@@ -75,3 +75,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-18: phone measurements (HRN015)
 - Zel measured with the phone: the Guest room door face (19 wide; thermostat about 127, switch 92, socket 45), guest-switch-1, tech-switch-2, both bedside sockets. In the [README](README.md); the old photo estimates were up to 18 cm off.
 - Next: the switch boxes' modules and depth, with the electrician (phase 2, HRN047).
+
+### 2026-12-18: Guest bathroom east wall (HRN015)
+- Mirror outlet 190, 38 from the corner by the bath, above the basin's tap; hair-dryer socket 142, 49 from the north wall. In the [README](README.md).
+- Next: the vanity width ([HRN048](../issues/HRN048-guest-bathroom-vanity-90-cm-does-not.md)).
