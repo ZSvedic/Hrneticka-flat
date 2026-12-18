@@ -79,3 +79,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-18: Guest bathroom east wall (HRN015)
 - Mirror outlet 190, 38 from the corner by the bath, above the basin's tap; hair-dryer socket 142, 49 from the north wall. In the [README](README.md).
 - Next: the vanity width ([HRN048](../issues/HRN048-guest-bathroom-vanity-90-cm-does-not.md)).
+
+### 2026-12-18: heat pump nameplate, bath edge (HRN015)
+- Indoor unit EHVX08S18EJ6V, Wi-Fi built in. The X means reversible by Daikin's naming; the shop page said EHVH. The QR code on the Wi-Fi label is blurred in the public photo.
+- The bath's front is in line with the niche corner.
+- Next: the outdoor unit's nameplate.
