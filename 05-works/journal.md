@@ -229,3 +229,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-18: kitchen strip fed from the west wall box
 - living-led-strip-2: power supply and dimmer in the corner wall cabinet, fed by the existing cable living-cable-end-1, not living-socket-7 (Zel, A). Why: the box sits behind the backsplash; this uses its cable and keeps the supply out of sight. Not chosen: B, the strip stays on living-socket-7.
 - Room pages and sheets regenerated after Zel's phone measurements (Guest room, Technical room, Master bedroom).
+
+### 2026-12-18: terrace lamps
+- terrace-wall-light-1, -2: most likely GU10 (Zel's photo), so each gets a dimmable SOLHETTA GU10 and the Shelly Dimmer stays. Not chosen: a plain relay (only if the lamp has no GU10).

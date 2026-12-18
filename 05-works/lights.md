@@ -106,8 +106,8 @@ One step: on. The up/down pairs are at living-switch-2 (Living room) and kid-swi
 
 | Code | What | Product | Lamps | Bulbs | Step 1 on | Dimmed by | Feed | Work | Waits | Render |
 |---|---|---|---|---|---|---|---|---|---|---|
-| terrace-wall-light-1 | lamp on the outside wall, already there | (installed) outside wall lamp, type not known | 1 | – | 100 % | Shelly Dimmer Gen3 | circuit F1 (check); in which box the dimmer goes: check on site. If the lamps cannot be dimmed: a plain relay instead | none | 15 | other terrace |
-| terrace-wall-light-2 | lamp on the outside wall, already there | (installed) outside wall lamp, type not known | 1 | – | 100 % | → terrace-wall-light-1 | circuit F1 (check) | none | 15 | other terrace |
+| terrace-wall-light-1 | lamp on the outside wall, already there: a black down-light, closed, most likely a GU10 inside (Zel, 2026-12-18; open it to check before buying the bulb) | (installed) outside wall lamp, down-light | 1 | 1 × IKEA SOLHETTA GU10 | 100 % | Shelly Dimmer Gen3 | circuit F1 (check); in which box the dimmer goes: check on site. A dimmable GU10 bulb makes it dimmable | none | 15 | other terrace |
+| terrace-wall-light-2 | lamp on the outside wall, already there: a black down-light, closed, most likely a GU10 inside (Zel, 2026-12-18; open it to check before buying the bulb) | (installed) outside wall lamp, down-light | 1 | 1 × IKEA SOLHETTA GU10 | 100 % | → terrace-wall-light-1 | circuit F1 (check) | none | 15 | other terrace |
 
 ## Balcony
 One step: on. Its switch is the third one in masbed-switch-1 (Master bedroom): the VIMAR switch stays.
