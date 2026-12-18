@@ -82,3 +82,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Moved every object of masbed-socket-1, -2 (with the bed-button markers), guest-switch-1, guest-switch-2, guest-socket-2, guest-thermostat-1, tech-switch-2 to the measured spots ([as-built](../02-as-built/README.md)).
 - New as-built item living-cable-end-1 (west wall box); living-led-strip-2's outlet moved into the corner wall cabinet above it. North backsplash: dark blue glass.
 - The bed set (bed, nightstands, both Wyatt wall lights with their outlets, the two pictures, the rug) moved 3 cm north, centred between the measured bedside sockets again (Zel). Each wall light is now right above its socket.
+
+### 2026-12-18: Guest bathroom mirror outlet and socket
+- Mirror outlet with the presence sensor and guesbath-socket-1 moved to Zel's measurements. The mirror went 10 cm lower (115–185), so the sensor plate stays visible above it, as in the Master bathroom.
+- Not yet: the vanity and basin. The model's basin centre is 13 cm north of the tap Zel measured, and the bath may stick out past the corner ([HRN048](../issues/HRN048-guest-bathroom-vanity-90-cm-does-not.md)).
