@@ -124,7 +124,7 @@ To the Living room and the Hall: drywall ("knauf") · 370 cm long
 
 <img src="img/front-vimar-p.gen.svg" width="106" align="right" alt="front of masbed-switch-2">
 
-- **Existing box (modules and depth not measured):** 110 cm high · 18 cm east of the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
+- **Existing box (2 modules, only 4 cm deep (Zel, 2026-12-18; a Hall box sits behind it): no room for the module behind the buttons, see [HRN049](../issues/HRN049-masbed-switch-2-is-only-4-cm-deep.md)):** 110 cm high · 18 cm east of the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
 - **What it does:** ▲ brighter · ▼ darker, then off: the Master bedroom lights
 - **Front:** VIMAR 09066 two push-buttons
 - **Behind it:** 🟠 Shelly i4 Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
@@ -165,11 +165,11 @@ To the Hall and the Master bathroom: drywall ("knauf") · 344 cm long
 
 <img src="img/front-vimar-pb.gen.svg" width="106" align="right" alt="front of masbed-switch-3">
 
-- **Existing box (must have 2 modules; depth not measured. Tight: two buttons and two modules):** 110 cm high · 13 cm south of the door · photo [IMG_2469](../../02-as-built/photos/Master-bedroom/IMG_2469.jpeg)
+- **Existing box (2 modules, 5.5 cm deep (Zel, 2026-12-18): room for one module behind the buttons, so the fan's 1PM Mini sits at the fan):** 110 cm high · 13 cm south of the door · photo [IMG_2469](../../02-as-built/photos/Master-bedroom/IMG_2469.jpeg)
 - **What it does:** ▲ ▼: Master bathroom lights · single button: fan
 - **Front:** VIMAR 09066 two push-buttons + VIMAR 09008 push-button
 - **Behind it:** ⚫ Shelly 2PM Gen4 + 🔴 Shelly 1PM Mini Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
-- **Power:** circuit F3 = bathroom lights and fans (10 A). The 2PM switches the ceiling lamp (channel 1; channel 2 free) and reads ▲ ▼; the 1PM Mini switches the fan, here or at the fan. The mirror wire is joined to the phase, so the mirror outlet always has power
+- **Power:** circuit F3 = bathroom lights and fans (10 A). The 2PM switches the ceiling lamp (channel 1; channel 2 free) and reads ▲ ▼; the 1PM Mini switches the fan and sits at the fan (this box is too shallow for two modules). The mirror wire is joined to the phase, so the mirror outlet always has power
 - **Feeds:** [masbath-presence-1](masbath.gen.md#masbath-presence-1)
 - **Open:** [15](../../OPEN-DECISIONS.md#d15)
 

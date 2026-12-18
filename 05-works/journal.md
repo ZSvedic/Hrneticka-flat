@@ -232,3 +232,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-18: terrace lamps
 - terrace-wall-light-1, -2: most likely GU10 (Zel's photo), so each gets a dimmable SOLHETTA GU10 and the Shelly Dimmer stays. Not chosen: a plain relay (only if the lamp has no GU10).
+
+### 2026-12-18: switch box depths
+- Zel measured 8 boxes: all 2 modules; 4 to 9 cm deep. 5.5 cm takes the buttons and one module (as at hall-switch-1).
+- masbed-switch-3 (5.5): the fan's 1PM Mini goes to the fan, as planned for a shallow box.
+- masbed-switch-2 (4): no module fits: [HRN049](../issues/HRN049-masbed-switch-2-is-only-4-cm-deep.md).

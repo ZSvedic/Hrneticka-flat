@@ -69,7 +69,7 @@ To the Kid room: drywall ("knauf") · 275 cm long
 
 <img src="img/front-vimar-s.gen.svg" width="106" align="right" alt="front of tech-switch-2">
 
-- **Existing box (modules and depth not measured):** 102 cm high · 13 cm from the SE corner · photo [IMG_2031](../../02-as-built/photos/Technical-room/IMG_2031.jpeg)
+- **Existing box (2 modules, 5.5 cm deep (Zel, 2026-12-18)):** 102 cm high · 13 cm from the SE corner · photo [IMG_2031](../../02-as-built/photos/Technical-room/IMG_2031.jpeg)
 - **What it does:** ▲ ▼: shutter of the terrace door
 - **Front:** VIMAR 09062 shutter push-buttons ("tipkala")
 - **Behind it:** ⚫ Shelly 2PM Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)

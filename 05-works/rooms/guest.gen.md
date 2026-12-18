@@ -43,7 +43,7 @@ To the Corridor: drywall ("knauf") · 112 cm long
 
 <img src="img/front-vimar-p.gen.svg" width="106" align="right" alt="front of guest-switch-2">
 
-- **Existing box (modules and depth not measured):** 92 cm high · 10 cm west of the door · photo [IMG_2461](../../02-as-built/photos/Guest-room/IMG_2461.jpeg), [IMG_2462](../../02-as-built/photos/Guest-room/IMG_2462.jpeg)
+- **Existing box (2 modules, 5.5 cm deep (Zel, 2026-12-18)):** 92 cm high · 10 cm west of the door · photo [IMG_2461](../../02-as-built/photos/Guest-room/IMG_2461.jpeg), [IMG_2462](../../02-as-built/photos/Guest-room/IMG_2462.jpeg)
 - **What it does:** ▲ brighter · ▼ darker, then off: the Guest room lights
 - **Front:** VIMAR 09066 two push-buttons ("tipkala")
 - **Behind it:** 🟠 Shelly i4 Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
@@ -91,7 +91,7 @@ Outside wall: concrete ("beton") · 312 cm long
 
 <img src="img/front-vimar-s.gen.svg" width="106" align="right" alt="front of guest-switch-1">
 
-- **Existing box (modules and depth not measured):** 110 cm high · 24 cm west of the window · photo [IMG_2460](../../02-as-built/photos/Guest-room/IMG_2460.jpeg), [IMG_1963](../../02-as-built/photos/Guest-room/IMG_1963.jpeg)
+- **Existing box (2 modules, 8.5 cm deep (Zel, 2026-12-18)):** 110 cm high · 24 cm west of the window · photo [IMG_2460](../../02-as-built/photos/Guest-room/IMG_2460.jpeg), [IMG_1963](../../02-as-built/photos/Guest-room/IMG_1963.jpeg)
 - **What it does:** ▲ ▼: shutter of the window
 - **Front:** VIMAR 09062 shutter push-buttons
 - **Behind it:** ⚫ Shelly 2PM Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)

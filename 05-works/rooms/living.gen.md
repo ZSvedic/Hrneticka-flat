@@ -74,7 +74,7 @@ Outside wall: concrete ("beton") · 468 cm long
 
 <img src="img/front-vimar-s.gen.svg" width="106" align="right" alt="front of living-switch-4">
 
-- **Existing box (modules and depth not measured):** 109 cm high · 30 cm south of the window · photo [IMG_2481](../../02-as-built/photos/Living-room/IMG_2481.jpeg)
+- **Existing box (2 modules, 9 cm deep (Zel, 2026-12-18)):** 109 cm high · 30 cm south of the window · photo [IMG_2481](../../02-as-built/photos/Living-room/IMG_2481.jpeg)
 - **What it does:** ▲ ▼: shutter of the window beside it
 - **Front:** VIMAR 09062 shutter push-buttons
 - **Behind it:** ⚫ Shelly 2PM Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
