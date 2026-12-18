@@ -48,7 +48,7 @@ Part of the Living group, with the same four steps. Its switches are in the Hall
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | corridor-spot-1 | ceiling spot | (as built) recessed spot | 1 | 1 × IKEA SOLHETTA GU10 | off | off | off | 100 % | → hall-switch-1 | existing ceiling outlet | none | – | corrspots gu10 |
 | corridor-spot-2 | ceiling spot | (as built) recessed spot | 1 | 1 × IKEA SOLHETTA GU10 | off | off | off | 100 % | → hall-switch-1 | existing ceiling outlet | none | – | corrspots gu10 |
-| corridor-led-strip-1 | shelf niche: light profiles under the 4 shelves and the niche ceiling | One Light COB strip 7844/EW | 1 | – | sensor | sensor | sensor | 100 % | Shelly Plus RGBW PM; Mean Well LPV-60-24 | guest-socket-2 | new outlet | – | niche profile |
+| corridor-led-strip-1 | shelf niche: light profiles under the 4 upper shelves (of 5) and the niche ceiling | One Light COB strip 7844/EW | 1 | – | sensor | sensor | sensor | 100 % | Shelly Plus RGBW PM; Mean Well LPV-60-24 | guest-socket-2 | new outlet | – | niche profile |
 
 ## Master bedroom
 | Code | What | Product | Lamps | Bulbs | Step 1 ambient | Step 2 full | Dimmed by | Feed | Work | Waits | Render |
