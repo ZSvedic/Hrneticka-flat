@@ -32,4 +32,4 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **2026-12-12:** the terrace glass moved to the terrace side of the upstand ([as-built](../02-as-built/README.md)).
 - **2026-12-16:** Sara's desk 140×60 with its lights; presence sensors on the blank cover ([HRN040](../issues/HRN040-presence-sensor-above-its-box-or.md)); fronts carbon matt ([HRN045](../issues/HRN045-seen-or-hidden-the-colour-of-each.md)).
 - **2026-12-17:** the Kid room desk lights to Zel's site marks.
-- **2026-12-18:** Zel's phone measurements in the model; living-cable-end-1 and the kitchen strip outlet; the bed set centred again; the Guest bathroom mirror outlet, socket, vanity 75 and bath edge. The real bath width is not measured. **Next:** the tech-hub-1 marker ([HRN050](../issues/HRN050-laptop-tech-hub-1-marker-room-pages.md)).
+- **2026-12-18:** Zel's phone measurements in the model; living-cable-end-1 and the kitchen strip outlet; the bed set centred again; the Guest bathroom mirror outlet, socket, vanity 75 and bath edge. The real bath width is not measured. **Next:** the tech-hub-1 marker ([HRN051](../issues/HRN051-laptop-tech-hub-1-marker-room-pages.md)).
