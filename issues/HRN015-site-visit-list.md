@@ -18,7 +18,7 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Mirror outlets:** do they have their own wire at hall-switch-3 and masbed-switch-3? Does each mirror box take a VIMAR 2M frame, the USB-C outlet and a 1PM Mini behind it? Is the electrician fine with a module behind the mirror? Where exactly is the Guest bathroom outlet (read from a photo)?
 - **Living room west wall:** done: a 230 V cable end (living-cable-end-1); it feeds the kitchen strip from a new outlet in the corner wall cabinet ([as-built](../02-as-built/README.md)).
 - **Technical room fan:** on which circuit, and where its wire ends (tech-switch-1).
-- **Heat pump:** indoor done: EHVX08S18EJ6V, Wi-Fi built in ([as-built](../02-as-built/README.md)). Left: the outdoor unit's nameplate.
+- **Heat pump:** done: EHVX08S18EJ6V, Wi-Fi built in, heats only; two AC units cool ([as-built](../02-as-built/README.md)).
 - **Fuse board:** done: two safety switches, about 10 free modules on the rails ([as-built](../02-as-built/README.md#electrics-as-built)). **After the inspection** ([HRN047](HRN047-works-in-two-phases-before-and-after.md)): what the 40 A contactor switches and the breaker after F19 with no label. Read them from the board's schematic, which comes with the cover in about 2 months.
 - **A shutter switch, when one is out of its box:** done: it has no code. All 10 are replaced by 09062 anyway.
 - **Exact spots:** done: tech-switch-2, guest-switch-1, both bedside sockets, the Guest room door face (19 wide, boxes centred) ([as-built](../02-as-built/README.md)).
@@ -28,6 +28,7 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Guest bathroom:** done: the mirror outlet and the hair-dryer socket are measured ([as-built](../02-as-built/README.md)). The vanity width is [HRN048](HRN048-guest-bathroom-vanity-90-cm-does-not.md).
 
 ## Thread
+- 2026-12-18 Zel: the heat pump does not cool; two AC units do. Outdoor nameplate not needed.
 - 2026-12-18 Zel: the hair-dryer socket item was out of date; removed.
 - 2026-12-18 Zel: masbed-socket-3 is 5.5 cm; masbed-switch-2 sits in a plasterboard wall with a cavity behind (photo).
 - 2026-12-18 Zel: depth of the last 5 switch boxes; HRN049 picked A.
