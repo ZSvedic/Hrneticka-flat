@@ -86,3 +86,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-18: Guest bathroom mirror outlet and socket
 - Mirror outlet with the presence sensor and guesbath-socket-1 moved to Zel's measurements. The mirror went 10 cm lower (115–185), so the sensor plate stays visible above it, as in the Master bathroom.
 - Not yet: the vanity and basin. The model's basin centre is 13 cm north of the tap Zel measured, and the bath may stick out past the corner ([HRN048](../issues/HRN048-guest-bathroom-vanity-90-cm-does-not.md)).
+
+### 2026-12-18: Guest bathroom vanity 75, centred
+- Vanity 75 wide; vanity, basin, mixer and mirror centred on the measured tap (13 cm south of where the basin was drawn). Still to check on site: does the bath's edge stick out past the corner?
