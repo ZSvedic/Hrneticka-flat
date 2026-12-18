@@ -55,7 +55,7 @@ To the Terrace: concrete ("beton") · 386 cm long
 
 <img src="img/front-vimar-sp.gen.svg" width="106" align="right" alt="front of kid-switch-2">
 
-- **Existing box (two narrow switches today (2 modules); depth not measured):** 100 cm high · 15 cm south of the terrace door · photo [IMG_2466](../../02-as-built/photos/Kid-room/IMG_2466.jpeg), [IMG_2463](../../02-as-built/photos/Kid-room/IMG_2463.jpeg)
+- **Existing box (two narrow switches today (2 modules), 8.5 cm deep (Zel, 2026-12-18)):** 100 cm high · 15 cm south of the terrace door · photo [IMG_2466](../../02-as-built/photos/Kid-room/IMG_2466.jpeg), [IMG_2463](../../02-as-built/photos/Kid-room/IMG_2463.jpeg)
 - **What it does:** ▲ ▼: shutter of the east terrace door · ▲ ▼: Terrace lights
 - **Front:** VIMAR 09062 shutter push-buttons ("tipkala") + VIMAR 09066 two push-buttons
 - **Behind it:** ⚫ Shelly 2PM Gen4 + 🟠 Shelly i4 Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)

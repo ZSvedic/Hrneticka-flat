@@ -240,3 +240,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-18: a neutral in every switch box
 - living-switch-1, hall-switch-1, -2, -3 and tech-switch-1 now say "pull a blue wire" too, like the shutter boxes. Why: Zel found no neutral in any switch box; their modules (Dimmer Gen3, i4, 2PM, 1PM Mini) all need one.
+
+### 2026-12-18: the last switch box depths
+- hall-switch-2, kid-switch-2: 8.5 cm, fine. hall-switch-3, tech-switch-1: 5.5 cm, so their fan modules go to the fans.
+- masbed-switch-1: 5 cm in plasterboard, three modules: swap for a deeper plasterboard box (easy in plasterboard).
+- masbed-switch-2: its i4 moves to masbed-socket-3 below (Zel picked A in HRN049).

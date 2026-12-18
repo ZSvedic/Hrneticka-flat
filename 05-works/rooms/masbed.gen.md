@@ -36,7 +36,7 @@ To the Living room: drywall ("knauf") · 344 cm long
 
 <img src="img/front-vimar-ssr.gen.svg" width="145" align="right" alt="front of masbed-switch-1">
 
-- **Existing box (3 modules; depth not measured: must take three modules behind the buttons (about 6 cm, an estimate)):** 109 cm high · 14 cm from the NE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
+- **Existing box (3 modules, round box in the plasterboard, 5 cm deep (Zel, 2026-12-18): too shallow for three modules. Swap it for a deeper plasterboard box ("kutija za knauf", 3 modules, at least 6 cm)):** 109 cm high · 14 cm from the NE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
 - **What it does:** shutter ▲ ▼ · shutter ▲ ▼ · switch: Balcony lantern on, off
 - **Front:** 2 × VIMAR 09062 shutter push-buttons ("tipkala") + (the VIMAR switch of the Balcony lantern stays)
 - **Behind it:** ⚫ 2 × Shelly 2PM Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
@@ -124,18 +124,17 @@ To the Living room and the Hall: drywall ("knauf") · 370 cm long
 
 <img src="img/front-vimar-p.gen.svg" width="106" align="right" alt="front of masbed-switch-2">
 
-- **Existing box (2 modules, only 4 cm deep (Zel, 2026-12-18; a Hall box sits behind it): no room for the module behind the buttons, see [HRN049](../issues/HRN049-masbed-switch-2-is-only-4-cm-deep.md)):** 110 cm high · 18 cm east of the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
+- **Existing box (2 modules, only 4 cm deep (Zel, 2026-12-18; a Hall box sits behind it): no module here, it sits in masbed-socket-3 below ([HRN049](../issues/done/HRN049-masbed-switch-2-is-only-4-cm-deep.md))):** 110 cm high · 18 cm east of the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
 - **What it does:** ▲ brighter · ▼ darker, then off: the Master bedroom lights
 - **Front:** VIMAR 09066 two push-buttons
-- **Behind it:** 🟠 Shelly i4 Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
-- **Power:** phase and neutral from [masbed-socket-3](#masbed-socket-3) below; the old lamp wires are joined, so the ceiling lamp always has power. It is a two-way switch with the rocker in [masbed-socket-1](#masbed-socket-1) (Zel, 2026-12-17): join the wires through in both boxes
-- **Feeds:** [masbed-presence-1](#masbed-presence-1), [masbed-socket-1](#masbed-socket-1)
+- **Power:** no module here: two thin wires from the buttons down the pipe to the i4 in [masbed-socket-3](#masbed-socket-3); the old lamp wires are joined, so the ceiling lamp always has power. It is a two-way switch with the rocker in [masbed-socket-1](#masbed-socket-1) (Zel, 2026-12-17): join the wires through in both boxes
+- **Feeds:** [masbed-presence-1](#masbed-presence-1), [masbed-socket-1](#masbed-socket-1), [-3](#masbed-socket-3), [-3](#masbed-socket-3)
 - **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
 
 **No work in the wall:**
 
 - <a id="masbed-thermostat-1"></a>**9 · masbed-thermostat-1:** thermostat, 140 cm high · 18 cm east of the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
-- <a id="masbed-socket-3"></a>**11 · masbed-socket-3:** socket, 30 cm high · 18 cm east of the door · circuit F17 = Master bedroom sockets (16 A) · feeds [hall-socket-1](hall.gen.md#hall-socket-1), [masbed-switch-2](#masbed-switch-2) · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
+- <a id="masbed-socket-3"></a>**11 · masbed-socket-3:** socket, 30 cm high · 18 cm east of the door · F17 = Master bedroom sockets (16 A). The i4 behind the socket reads the buttons of [masbed-switch-2](#masbed-switch-2) above ([HRN049](../issues/done/HRN049-[masbed-switch-2](#masbed-switch-2)-is-only-4-cm-deep.md)) · feeds [hall-socket-1](hall.gen.md#hall-socket-1), [masbed-switch-2](#masbed-switch-2) · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
 
 ## West wall
 
@@ -205,7 +204,7 @@ Added up for the whole flat: [shopping list](../../06-shopping/shopping-list.gen
 | [Shelly Dimmer Gen3](https://www.shelly.com/products/shelly-dimmer-gen3) | 3 | [masbed-wall-light-1](#masbed-wall-light-1), [-2](#masbed-wall-light-2), [-3](#masbed-wall-light-3) |
 | [Shelly Plus RGBW PM](https://www.shelly.com/products/shelly-plus-rgbw-pm) | 1 | [masbed-led-strip-1](#masbed-led-strip-1) |
 | [Shelly Presence Gen4](https://www.shelly.com/products/shelly-presence-gen4-white) | 1 | [masbed-presence-1](#masbed-presence-1) |
-| [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4) | 1 | [masbed-switch-2](#masbed-switch-2) |
+| [Shelly i4 Gen4](https://www.shelly.com/products/shelly-i4-gen4) | 1 | [masbed-socket-3](#masbed-socket-3) |
 | USB-C cable 10 cm, angled | 1 | [masbed-presence-1](#masbed-presence-1) |
 | [VIMAR 09008 push-button](https://www.ellabo.hr/index.php?route=product/product&product_id=5257) | 1 | [masbed-switch-3](#masbed-switch-3) |
 | [VIMAR 09062 shutter push-buttons](https://www.ellabo.hr/index.php?route=product/product&product_id=5258) | 2 | [masbed-switch-1](#masbed-switch-1) |

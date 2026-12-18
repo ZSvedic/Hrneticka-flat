@@ -108,11 +108,11 @@ To the Corridor: drywall ("knauf") · 166 cm long
 
 <img src="img/front-vimar-pb.gen.svg" width="106" align="right" alt="front of tech-switch-1">
 
-- **Existing box (square, 2 modules (Zel, 2026-12-07); depth not measured. Tight: two buttons and two modules):** 110 cm high · 15 cm north of the door · photo [IMG_2459](../../02-as-built/photos/Technical-room/IMG_2459.jpeg)
+- **Existing box (square, 2 modules, 5.5 cm deep (Zel, 2026-12-18): room for one module behind the buttons, so the fan's 1PM Mini sits at the fan):** 110 cm high · 15 cm north of the door · photo [IMG_2459](../../02-as-built/photos/Technical-room/IMG_2459.jpeg)
 - **What it does:** ▲ brighter · ▼ darker, then off: the Technical room lights. The dimmer behind it dims the 6 ceiling spots · single button: fan (Zel, 2026-12-07)
 - **Front:** VIMAR 09066 two push-buttons + VIMAR 09008 push-button
 - **Behind it:** 🟢 Shelly Dimmer Gen3 + 🔴 Shelly 1PM Mini Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
-- **Power:** circuit F1 = Living room lights and shutters (10 A). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from. The 1PM Mini switches the fan, here or at the fan
+- **Power:** circuit F1 = Living room lights and shutters (10 A). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from. The 1PM Mini switches the fan and sits at the fan (this box is too shallow for two modules)
 - **Feeds:** [tech-presence-1](#tech-presence-1)
 - **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
 
