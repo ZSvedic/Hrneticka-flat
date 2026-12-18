@@ -11,7 +11,7 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 ## The list
 - **Switch boxes: depth.** Done (Zel, 2026-12-18): every box has its modules counted; depth measured for living-switch-4, masbed-switch-2 (4 cm: [HRN049](HRN049-masbed-switch-2-is-only-4-cm-deep.md)), masbed-switch-3 (5.5: the fan's module goes to the fan), tech-switch-2, kid-switch-1, kid-switch-3, guest-switch-1, guest-switch-2, hall-switch-1 ([boxes](../05-works/boxes.md)). Depth still missing: hall-switch-2, hall-switch-3, masbed-switch-1, tech-switch-1, kid-switch-2. A VIMAR button takes about 35 mm; a Shelly module lies flat behind it in a 5.5 cm box.
 - **Other boxes: shape, modules, depth.** masbed-socket-2: done (round, 2 modules, 6 cm). The hair-dryer sockets in both bathrooms (a free module for the sensor's USB-C outlet?).
-- **Neutral (blue wire):** none in the shutter switch boxes (voltmeter, 2026-12-06): a blue wire is pulled to each. Test the other switch boxes. One shows in living-switch-1.
+- **Neutral (blue wire):** done: no switch box has one (Zel). The electrician adds it to every box that gets a module ([boxes](../05-works/boxes.md)).
 - **Existing wires:** find them with a detector where a new cable starts at one (living-led-strip-1, kid-wall-light-2 and -3, guest-wall-light-1), and before a new box is drilled above an existing one.
 - **Breaker test:** switch off one breaker at a time and write down what goes dead: sockets, lamps, shutters. Then the **circuits** against the plan: the Master bathroom socket and the washing machine on F18, the Guest bathroom socket and the dryer on F19; hall-switch-3 on F3. Open the board: are there two safety switches ("FID sklopka"), and which breakers stand behind each ([circuits](../05-works/smart-home.md#circuits))?
 - **LED strips:** power one roll and hold it in each place in the evening, before anything is cut ([HRN031](HRN031-the-led-strips-are-brighter-than-the.md)).
@@ -29,6 +29,7 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Guest bathroom:** done: the mirror outlet and the hair-dryer socket are measured ([as-built](../02-as-built/README.md)). The vanity width is [HRN048](HRN048-guest-bathroom-vanity-90-cm-does-not.md).
 
 ## Thread
+- 2026-12-18 Zel: no switch box has a neutral, no need to test again. Every switch row in boxes.md now says the electrician adds one.
 - 2026-12-18 Zel: modules and depth of 8 switch boxes (photos in as-built). masbed-switch-2 only 4 cm: HRN049.
 - 2026-12-18 Zel: the fuse board questions wait until after the inspection: nothing electrical changes before it, and the board's schematic comes with its cover in about 2 months.
 - 2026-12-18 Zel: photo of a terrace lamp: a closed down-light, most likely GU10.
