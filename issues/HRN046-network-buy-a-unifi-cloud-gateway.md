@@ -8,6 +8,8 @@ created: 2026-12-17
 
 Not urgent: the internet comes much later. The fiber and the patch panel (6 room cables) are in the Hall cabinet, but Wi-Fi is needed in the middle of the flat. The [UniFi Express 7](https://techspecs.ui.com/unifi/cloud-gateways/ux7?s=eu) has only 1 port in and 1 out. Who is the router, and where? Related: [HRN033](HRN033-wi-fi-router-does-it-serve-about-55.md) (about 55 Shelly devices on Wi-Fi).
 
+**Today** (Zel, 2026-12-17, [03-design](../03-design/README.md#technical-room)): Wi-Fi for now; the Express 7 routes on the Technical room shelf, and the 6 room cables stay unplugged. This issue is for later, if Wi-Fi is weak or a room needs its cable.
+
 Only one device ever routes. The operator's optical box ("ONT") alone is enough; ask Iskon/HT for the login details (username, password or VLAN), or for bridge mode if they only give a combined router.
 
 ## Options

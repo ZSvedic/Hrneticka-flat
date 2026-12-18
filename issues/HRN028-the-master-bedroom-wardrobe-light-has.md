@@ -10,7 +10,7 @@ The light inside the Master bedroom wardrobe is bought (a Shelly 1PM Mini) but i
 
 ## Options
 ### A: Give it the code `masbed-cable-end-1`
-One more point for the electrician (58).
+One more point for the electrician.
 
 ### B: Leave it as a note
 

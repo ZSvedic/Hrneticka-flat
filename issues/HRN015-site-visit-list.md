@@ -9,25 +9,20 @@ created: 2026-12-11
 What Zel and the electrician check in the flat, with the power off. The list is below.
 
 ## The list
-- **Switch boxes: depth.** Done (Zel, 2026-12-18), all in [boxes](../05-works/boxes.md). Two boxes too shallow: masbed-switch-2 (4 cm, its module goes to masbed-socket-3: [HRN049](done/HRN049-masbed-switch-2-is-only-4-cm-deep.md)) and masbed-switch-1 (5 cm in plasterboard, three modules: swap for a deeper box). At 5.5 cm the fan modules of masbed-switch-3, hall-switch-3 and tech-switch-1 go to the fans. masbed-socket-3: 5.5 cm.
-- **Other boxes: shape, modules, depth.** masbed-socket-2: done (round, 2 modules, 6 cm). Done: the bathroom sensors sit in the mirror outlet boxes, not the hair-dryer sockets (an old line).
-- **Neutral (blue wire):** done: no switch box has one (Zel). The electrician adds it to every box that gets a module ([boxes](../05-works/boxes.md)).
+Done items are gone from here: their answers are in [as-built](../02-as-built/README.md) and [boxes](../05-works/boxes.md); the thread keeps the history.
+
 - **Existing wires:** find them with a detector where a new cable starts at one (living-led-strip-1, kid-wall-light-2 and -3, guest-wall-light-1), and before a new box is drilled above an existing one.
-- **Breaker test:** switch off one breaker at a time and write down what goes dead: sockets, lamps, shutters. Then the **circuits** against the plan: the Master bathroom socket and the washing machine on F18, the Guest bathroom socket and the dryer on F19; hall-switch-3 on F3. Open the board: are there two safety switches ("FID sklopka"), and which breakers stand behind each ([circuits](../05-works/smart-home.md#circuits))?
+- **Breaker test:** switch off one breaker at a time and write down what goes dead: sockets, lamps, shutters. Then the **circuits** against the plan: the Master bathroom socket and the washing machine on F18, the Guest bathroom socket and the dryer on F19; hall-switch-3 on F3 ([circuits](../05-works/smart-home.md#circuits)).
 - **LED strips:** power one roll and hold it in each place in the evening, before anything is cut ([HRN031](HRN031-the-led-strips-are-brighter-than-the.md)).
-- **Mirror outlets:** do they have their own wire at hall-switch-3 and masbed-switch-3? Does each mirror box take a VIMAR 2M frame, the USB-C outlet and a 1PM Mini behind it? Is the electrician fine with a module behind the mirror? Where exactly is the Guest bathroom outlet (read from a photo)?
-- **Living room west wall:** done: a 230 V cable end (living-cable-end-1); it feeds the kitchen strip from a new outlet in the corner wall cabinet ([as-built](../02-as-built/README.md)).
-- **Technical room fan:** on which circuit, and where its wire ends (tech-switch-1).
-- **Heat pump:** done: EHVX08S18EJ6V, Wi-Fi built in, heats only; two AC units cool ([as-built](../02-as-built/README.md)).
-- **Fuse board:** done: two safety switches, about 10 free modules on the rails ([as-built](../02-as-built/README.md#electrics-as-built)). **After the inspection** ([HRN047](HRN047-works-in-two-phases-before-and-after.md)): what the 40 A contactor switches and the breaker after F19 with no label. Read them from the board's schematic, which comes with the cover in about 2 months.
-- **A shutter switch, when one is out of its box:** done: it has no code. All 10 are replaced by 09062 anyway.
-- **Exact spots:** done: tech-switch-2, guest-switch-1, both bedside sockets, the Guest room door face (19 wide, boxes centred) ([as-built](../02-as-built/README.md)).
-- **Terrace lamps:** a closed black down-light, most likely GU10 (photo): dimmable with a dimmable GU10. Left: open one to confirm the bulb, and in which box the dimmer goes.
-- **Hall and Corridor spots:** they are switched at living-switch-1 too (Zel on site, 2026-12-07). In which box does the wire to the spots end? Their dimmer goes into that box (planned: hall-switch-1); in the other boxes the old switch wires are joined through.
-- **Bedside rocker:** done: the ceiling lamp, two-way with masbed-switch-2.
-- **Guest bathroom:** done: the mirror outlet and the hair-dryer socket are measured ([as-built](../02-as-built/README.md)). The vanity width is [HRN048](HRN048-guest-bathroom-vanity-90-cm-does-not.md).
+- **Mirror outlets:** do they have their own wire at hall-switch-3 and masbed-switch-3? Does each mirror box take a VIMAR 2-module frame, the USB-C outlet and a 1PM Mini behind it? Is the electrician fine with a module behind the mirror?
+- **Fans:** the bathroom fans and the Technical room fan get their 1PM Mini at the fan, because hall-switch-3, masbed-switch-3 and tech-switch-1 are too shallow ([boxes](../05-works/boxes.md)). Is there room at each fan? Where does each fan's wire end, and on which circuit is the Technical room fan?
+- **kid-socket-3:** deep enough for the socket and two dimmers ([boxes](../05-works/boxes.md))?
+- **Fuse board, after the inspection** ([HRN047](HRN047-works-in-two-phases-before-and-after.md)): what the 40 A contactor switches and the breaker after F19 with no label. Read them from the board's schematic, which comes with the cover in about 2 months.
+- **Terrace lamps:** open one to confirm the GU10 bulb, and decide in which box the dimmer goes.
+- **Hall and Corridor spots:** in which box does the wire to the spots end? Their dimmer goes into that box (planned: hall-switch-1); in the other boxes the old switch wires are joined through.
 
 ## Thread
+- 2026-12-18 Claude: cleanup: the done items left the list (answers in as-built and boxes); the fan and kid-socket-3 checks added from boxes.md.
 - 2026-12-18 Zel: the heat pump does not cool; two AC units do. Outdoor nameplate not needed.
 - 2026-12-18 Zel: the hair-dryer socket item was out of date; removed.
 - 2026-12-18 Zel: masbed-socket-3 is 5.5 cm; masbed-switch-2 sits in a plasterboard wall with a cavity behind (photo).

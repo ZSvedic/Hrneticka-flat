@@ -8,7 +8,7 @@ closed: 2026-12-18
 ---
 # HRN048 Guest bathroom vanity: 90 cm does not fit centred
 
-From the basin's tap to the corner by the bath there are only about 38 cm ([photo](../02-as-built/photos/Other/2026-12-18-guesbath-mirror-outlet.jpg)). A 90 cm vanity centred on the basin needs 45 cm, so it would run 7 cm past the corner. Pick a width.
+From the basin's tap to the corner by the bath there are only about 38 cm ([photo](../../02-as-built/photos/Other/2026-12-18-guesbath-mirror-outlet.jpg)). A 90 cm vanity centred on the basin needs 45 cm, so it would run 7 cm past the corner. Pick a width.
 
 Also unknown: does the bath's edge stick out past that corner? The model draws it about 12 cm further north. If it does, measure from the tap to the bath's edge: that is the real limit.
 

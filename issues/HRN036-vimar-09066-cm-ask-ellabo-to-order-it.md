@@ -13,7 +13,7 @@ Also ask: where a box has one button and a free module, does the button sit besi
 ## Ask the dealer
 - [ ] Show a 09066.CM and a 09062.CM. Can you order 14 × 09066.CM, and by when? Price?
 - [ ] Is there any two-key push-button 2 modules wide? (expected: no; the wide single key is [09008.2.CM](https://www.vimar.com/en/int/catalog/product/index/code/09008.2.CM))
-- [ ] Carbon matt plates in stock for 2, 3, 4 and 7 modules, and the "1 central module" plate [09661](https://www.vimar.com/en/int/catalog/product/index/code/09661.14)? Is "total look" only carbon matt and white?
+- [ ] Carbon matt plates in stock for 2, 3, 4 and 7 modules, and the "1 central module" plate [09661](https://www.vimar.com/en/int/catalog/product/index/code/09661.14)? Is "total look" only carbon matt and white? (VIMAR's catalogue says yes: [HRN044](HRN044-vimar-carbon-matt-and-24-v-supplies.md).)
 
 If no 09066.CM can be had in time: a new decision issue.
 

@@ -34,6 +34,8 @@ Item 31 of the old list is `HRN031`: a number never changes. A settled issue mov
 | <a id="d46"></a>[HRN046](issues/HRN046-network-buy-a-unifi-cloud-gateway.md) | Network: buy a UniFi Cloud Gateway Ultra for the Hall cabinet, or not? (low) | decision |
 | <a id="d47"></a>[HRN047](issues/HRN047-works-in-two-phases-before-and-after.md) | Works in two phases: before and after the technical inspection | feature |
 | <a id="d50"></a>[HRN050](issues/HRN050-shopping-for-today-test-samples.md) | Shopping for today: test samples | feature |
+| <a id="d51"></a>[HRN051](issues/HRN051-laptop-tech-hub-1-marker-room-pages.md) | Laptop: tech-hub-1 marker, room pages, print file | feature |
+| <a id="d52"></a>[HRN052](issues/HRN052-repo-cleanup-two-points-for-zel.md) | Repo cleanup: two points for Zel (door sizes; the day-1 pages) | decision |
 
 ## Who waits
-- **Electrician:** the works start this week (Zel, 2026-12-06). 64 points on the room pages; some wait (a red square: do not drill yet) until [HRN003](#d3) and [HRN025](#d25) are settled. Day 1 (2026-12-17): [what to say, ask and photograph](05-works/electrician-day-1.md). The walk-through with the [print file](05-works/print.gen.pdf); the screws of each module: [wiring](05-works/wiring.md).
+- **Electrician:** the works start this week (Zel, 2026-12-06). The points are on the room pages; some wait (a red square: do not drill yet) until [HRN003](#d3) and [HRN025](#d25) are settled. Day 1 (2026-12-17): [what to say, ask and photograph](05-works/electrician-day-1.md). The walk-through with the [print file](05-works/print.gen.pdf); the screws of each module: [wiring](05-works/wiring.md).

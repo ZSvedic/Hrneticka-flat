@@ -16,7 +16,8 @@ In a painted channel on the ceiling.
 Breaks the no-cut rule.
 
 ### C: Move the table
-All the way leaves about 67 cm between the north chairs and the kitchen worktop; half way, about 90 cm ([05-works journal](../05-works/journal.md)).
+All the way leaves about 67 cm between the north chairs and the kitchen worktop; half way, about 90 cm.
 
 ## Thread
+- 2026-12-18 Claude: cleanup: the numbers of option C live here only (they were also in the 05-works journal).
 - 2026-12-11 Claude: moved here from OPEN-DECISIONS.md, item 1.

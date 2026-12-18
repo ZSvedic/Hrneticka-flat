@@ -7,7 +7,7 @@ closed: 2026-12-16
 ---
 # HRN039 Colour of the VIMAR buttons and plates
 
-Decide with the wall colours, which are far off (Zel, 2026-12-09). Also for the white VIMAR parts that stay today: the sockets, the blank cover in living-switch-3, the Balcony lantern switch in masbed-switch-1. Where: [products.md](../06-shopping/products.md) · [Design](../03-design/README.md).
+Decide with the wall colours, which are far off (Zel, 2026-12-09). Also for the white VIMAR parts that stay today: the sockets, the blank cover in living-switch-3, the Balcony lantern switch in masbed-switch-1. Where: [products.md](../../06-shopping/products.md) · [Design](../../03-design/README.md).
 
 ## Options
 ### A: All buttons and plates carbon matt
