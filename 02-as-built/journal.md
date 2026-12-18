@@ -84,3 +84,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - Indoor unit EHVX08S18EJ6V, Wi-Fi built in. The X means reversible by Daikin's naming; the shop page said EHVH. The QR code on the Wi-Fi label is blurred in the public photo.
 - The bath's front is in line with the niche corner.
 - Next: the outdoor unit's nameplate.
+
+### 2026-12-18: terrace lamps
+- Black closed down-lights, most likely GU10 (Zel's photo). Not opened yet.
