@@ -93,3 +93,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-18: no neutral in any switch box
 - Zel: none of the switch boxes has a neutral; the old note that living-switch-1 likely had one is replaced.
+
+### 2026-12-18: the heat pump does not cool
+- Zel: it heats only; two AC units cool the flat. Replaces the guess from the model name (EHVX = reversible).
