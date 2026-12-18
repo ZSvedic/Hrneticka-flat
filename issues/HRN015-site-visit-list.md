@@ -22,13 +22,14 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Fuse board:** done: two safety switches, about 10 free modules on the rails ([as-built](../02-as-built/README.md#electrics-as-built)). Still: what the 40 A contactor switches, and the breaker after F19 with no label.
 - **A shutter switch, when one is out of its box:** done: it has no code. All 10 are replaced by 09062 anyway.
 - **Exact spots:** done: tech-switch-2, guest-switch-1, both bedside sockets, the Guest room door face (19 wide, boxes centred) ([as-built](../02-as-built/README.md)).
-- **Terrace lamps:** the type, can they be dimmed (else a relay, not a dimmer), and in which box the module goes.
+- **Terrace lamps:** a closed black down-light, most likely GU10 (photo): dimmable with a dimmable GU10. Left: open one to confirm the bulb, and in which box the dimmer goes.
 - **Hall and Corridor spots:** they are switched at living-switch-1 too (Zel on site, 2026-12-07). In which box does the wire to the spots end? Their dimmer goes into that box (planned: hall-switch-1); in the other boxes the old switch wires are joined through.
 - **masbed-switch-1:** the depth of the box. Three modules must fit behind the two pairs of shutter buttons and the lantern switch (about 6 cm, an estimate).
 - **Bedside rocker:** done: the ceiling lamp, two-way with masbed-switch-2.
 - **Guest bathroom:** done: the mirror outlet and the hair-dryer socket are measured ([as-built](../02-as-built/README.md)). The vanity width is [HRN048](HRN048-guest-bathroom-vanity-90-cm-does-not.md).
 
 ## Thread
+- 2026-12-18 Zel: photo of a terrace lamp: a closed down-light, most likely GU10.
 - 2026-12-18 Zel: heat pump nameplate (EHVX08S18EJ6V) and Wi-Fi label; the bath's front is in line with the corner by the basin.
 - 2026-12-18 Zel: Guest bathroom photos (mirror outlet 190, socket 142) and two box samples. Sofa item removed: the sofa and the side table are not chosen yet, nothing to measure during construction.
 - 2026-12-18 Zel: phone measurements of tech-switch-2, guest-switch-1, the bedside sockets and the Guest room door face; kitchen strip: A (outlet in the corner wall cabinet); backsplash: blue glass at the hob, oak on the west run. All in the model and the sheets.
