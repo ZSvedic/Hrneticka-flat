@@ -9,7 +9,7 @@ created: 2026-12-11
 What Zel and the electrician check in the flat, with the power off. The list is below.
 
 ## The list
-- **Switch boxes: number of modules and depth.** Known (photos 2026-12-07): living-switch-1 4, living-switch-2 4, masbed-switch-1 3; 2 at hall-switch-1, -2, -3, living-switch-3, tech-switch-1, kid-switch-2. Not counted: living-switch-4, masbed-switch-2, masbed-switch-3, tech-switch-2, kid-switch-1, kid-switch-3, guest-switch-1, guest-switch-2 (drawn with 2: assumed). Depth: none measured yet except four boxes. A VIMAR button needs 35 mm of depth; the Shelly module lies behind or beside it. Tight: hall-switch-3 and masbed-switch-3 (two buttons, two modules): if too shallow, the fan's module goes to the fan. Then: the plate widths in the model and the number of blank covers.
+- **Switch boxes: depth.** Done (Zel, 2026-12-18): every box has its modules counted; depth measured for living-switch-4, masbed-switch-2 (4 cm: [HRN049](HRN049-masbed-switch-2-is-only-4-cm-deep.md)), masbed-switch-3 (5.5: the fan's module goes to the fan), tech-switch-2, kid-switch-1, kid-switch-3, guest-switch-1, guest-switch-2, hall-switch-1 ([boxes](../05-works/boxes.md)). Depth still missing: hall-switch-2, hall-switch-3, masbed-switch-1, tech-switch-1, kid-switch-2. A VIMAR button takes about 35 mm; a Shelly module lies flat behind it in a 5.5 cm box.
 - **Other boxes: shape, modules, depth.** masbed-socket-2: done (round, 2 modules, 6 cm). The hair-dryer sockets in both bathrooms (a free module for the sensor's USB-C outlet?).
 - **Neutral (blue wire):** none in the shutter switch boxes (voltmeter, 2026-12-06): a blue wire is pulled to each. Test the other switch boxes. One shows in living-switch-1.
 - **Existing wires:** find them with a detector where a new cable starts at one (living-led-strip-1, kid-wall-light-2 and -3, guest-wall-light-1), and before a new box is drilled above an existing one.
@@ -29,6 +29,7 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Guest bathroom:** done: the mirror outlet and the hair-dryer socket are measured ([as-built](../02-as-built/README.md)). The vanity width is [HRN048](HRN048-guest-bathroom-vanity-90-cm-does-not.md).
 
 ## Thread
+- 2026-12-18 Zel: modules and depth of 8 switch boxes (photos in as-built). masbed-switch-2 only 4 cm: HRN049.
 - 2026-12-18 Zel: the fuse board questions wait until after the inspection: nothing electrical changes before it, and the board's schematic comes with its cover in about 2 months.
 - 2026-12-18 Zel: photo of a terrace lamp: a closed down-light, most likely GU10.
 - 2026-12-18 Zel: heat pump nameplate (EHVX08S18EJ6V) and Wi-Fi label; the bath's front is in line with the corner by the basin.
