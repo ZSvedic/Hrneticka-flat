@@ -12,12 +12,12 @@ One row per product: the single home for its link, shop and price. The names her
 |---|---|---|---|---|---|
 | IKEA NYMÅNE up/down, hardwired, anthracite | https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/ | IKEA Zagreb | 12.99 | – | 2 × GU10, 15 × Ø7 cm |
 | IKEA NYMÅNE up/down, hardwired, white | https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-bijela-60397861/ | IKEA Zagreb | 12.99 | – | 2 × GU10, 15 × Ø7 cm |
-| Philips Wyatt | https://art-rasvjeta.hr/wyatt-philips-led-reflektor-spot-2xgu10-crni/41232/product/ | Art Rasvjeta | 49.00 | – | black, 2 × GU10, bar 24 cm. Buy in person after checking the heads (open decision 16) |
+| Philips Wyatt | https://art-rasvjeta.hr/wyatt-philips-led-reflektor-spot-2xgu10-crni/41232/product/ | Art Rasvjeta | 49.00 | – | black, 2 × GU10, bar 24 cm. Buy in person after checking the heads ([HRN016](../issues/HRN016-buy-and-try-one-sample-of-each.md)) |
 | Paulmann Xana 95575 | https://www.lumories.hr/p/paulmann-assistance-xana-led-svjetlo-za-slike-dodatak-10002116.html | Lumories | 46.73 | – | picture light, 35 cm, 24 V, 420 lm, 2700 K; delivery 10–15 days. Ordered 2026-12-08 (1): the sample |
 | IKEA MITTLED LED spot | https://www.ikea.com/hr/hr/p/mittled-led-reflektor-prigusivo-bijela-00528662/ | IKEA Zagreb | 9.99 | – | 150 lm, 2700 K; wired to the 24 V dimmer, not IKEA's driver |
 | IKEA BARLAST ceiling light | https://www.ikea.com/hr/hr/p/barlast-led-stropna-zidna-lampa-bijela-00525908/ | IKEA Zagreb | 5.99 | – | IP44, 900 lm, 2700 K |
-| REA LED mirror 70×70 TOP | https://www.mall.hr/ogledala/rea-ogledalo-led-70x70cm-top-100169672243 | mall.hr | 109.00 | – | Guest bathroom. Check before buying (open decision 17) |
-| One Light COB strip 7844/EW | https://art-rasvjeta.hr/led-traka-24vdc-8wm-cob-led-680lmm-2700k-ip20-8mm-5m-cri90/4907/product/ | Art Rasvjeta | 43.90 | 2 rolls | a 5 m roll, 24 V, 8 W/m, 680 lm/m, CRI 90. 9.9 m needed: nothing spare (open decision 27) |
+| REA LED mirror 70×70 TOP | https://www.mall.hr/ogledala/rea-ogledalo-led-70x70cm-top-100169672243 | mall.hr | 109.00 | – | Guest bathroom. Check before buying ([HRN017](../issues/HRN017-mirrors-check-before-buying.md)) |
+| One Light COB strip 7844/EW | https://art-rasvjeta.hr/led-traka-24vdc-8wm-cob-led-680lmm-2700k-ip20-8mm-5m-cri90/4907/product/ | Art Rasvjeta | 43.90 | 2 rolls | a 5 m roll, 24 V, 8 W/m, 680 lm/m, CRI 90. 9.9 m needed: nothing spare ([HRN027](../issues/HRN027-led-strips-nothing-spare.md)) |
 | One Light COB strip 7843E/EW | https://art-rasvjeta.hr/led-traka-cob-24vdc-10wm-400ledm-790lmm-2700k-ip20-5mm-cri90/30022/product/ | Art Rasvjeta | 30.40 | 1 roll | a 5 m roll, 24 V, 10 W/m, 790 lm/m, CRI 90 |
 | IKEA SOLHETTA GU10 | https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/ | IKEA Zagreb | 2.49 | – | 345 lm, 2.5 W, 2700 K, dimmable, not smart |
 | IKEA SOLHETTA E27 1055 lm | https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-e27-1055-lm-prigusivo-kuglasto-opalno-bijela-30591464/ | IKEA Zagreb | 4.99 | – | 1,055 lm, 2700 K, dimmable, not smart, opal globe 95 mm (2026-12-07). Behind a Shelly Dimmer Gen3 |
@@ -49,7 +49,7 @@ One row per product: the single home for its link, shop and price. The names her
 | VIMAR plate 4 modules, carbon matt | https://art-rasvjeta.hr/0967414-neve-up-okvir-4-mj/40108/product/ | Art Rasvjeta | 5.10 | – | 09674.14; 5–7 days |
 | VIMAR double socket set, 4 modules | – | Ellabo | 20 est. | – | carbon matt: 2 earthed sockets (09208.CM Schuko or 09209.CM; ask the electrician), 4-module box, carrier, plate 09674.14 |
 | Home Assistant Green | https://www.domadoo.fr/en/home-assistant-compatible-products/7046-nabu-casa-home-assistant-green-smart-home-hub-0860011789703.html | Domadoo | 179.00 | – | the hub. Ordered 2026-12-08 (1); the shop expects stock on 2026-12-18 |
-| Ubiquiti UniFi Express 7 | https://eu.store.ui.com/eu/en/products/ux7 | Ubiquiti EU store | 246.25 | – | Wi-Fi router (Wi-Fi 7), EU version, single unit. Ordered 2026-12-08 (1). 197.00 € before VAT: 179 € + 18 € memory surcharge. Does it serve all the Shelly devices: [open decision 33](../OPEN-DECISIONS.md#d33) |
+| Ubiquiti UniFi Express 7 | https://eu.store.ui.com/eu/en/products/ux7 | Ubiquiti EU store | 246.25 | – | Wi-Fi router (Wi-Fi 7), EU version, single unit. Ordered 2026-12-08 (1). 197.00 € before VAT: 179 € + 18 € memory surcharge. Does it serve all the Shelly devices: [HRN033](../issues/HRN033-wi-fi-router-does-it-serve-about-55.md) |
 | 5-port network switch | – | local shop | 20 est. | – | unmanaged, 5 ports; beside the UniFi: the hub and the heat pump plug in |
 | Home Assistant Connect ZBT-2 | https://www.domadoo.fr/en/8542-nabu-casa-home-assistant-connect-zbt-2-adaptateur-usb-zigbee-ou-matter-thread-0860011789741.html | Domadoo | 45.00 | – | Zigbee stick with a 1 m USB cable; backup only. Ordered 2026-12-08 (1) with the hub; delivery for both: 18.90 € |
 | Blue wire 1.5 mm², 30 m | – | local shop | 15 est. | – | for the neutral in the switch boxes |
@@ -59,7 +59,7 @@ One row per product: the single home for its link, shop and price. The names her
 | Philips Hue outdoor sensor | https://art-rasvjeta.hr/outdoor-philips-hue-vanjski-senzor-pokreta/5771/product/ | Art Rasvjeta | 65.00 | – | light and motion sensor: the scenes follow the daylight |
 | IKEA MÖRKRÄDD night light, pack of 2 | https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/ | IKEA Zagreb | 4.99 | – | plug-in, own light sensor; not smart |
 | Shelly Flood Gen4 | https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4 | Shelly EU store | 34.90 | – | Ordered 2026-12-08 (1). water leak sensor |
-| Shelly Pro 3EM v2 | https://www.shelly.com/products/shelly-pro-3em-v2 | Shelly EU store | 157.90 | – | energy meter for the fuse board, on the rail, with three 120 A clamps (Zel's brother, 2026-12-08). Not ordered: [open decision 38](../OPEN-DECISIONS.md#d38) |
+| Shelly Pro 3EM v2 | https://www.shelly.com/products/shelly-pro-3em-v2 | Shelly EU store | 157.90 | – | energy meter for the fuse board, on the rail, with three 120 A clamps (Zel's brother, 2026-12-08). Not ordered: [HRN038](../issues/HRN038-energy-meter-shelly-pro-3em-what-it.md) |
 
 ## Not tied to one box or light
 Counted here by hand; everything else is counted from the rows of `lights.md` and `boxes.md`.
@@ -79,7 +79,7 @@ Counted here by hand; everything else is counted from the rows of `lights.md` an
 | Shelly 1PM Mini Gen4 | 1 | the light inside the Master bedroom wardrobe (door switch; fed from masbed-socket-4) |
 | Shelly Wall Switch 2, white | 1 | for testing (Zel, 2026-12-07) |
 | Shelly Wall Switch 4, white | 1 | for testing (Zel, 2026-12-07) |
-| VIMAR 09041 blank cover | 7 | an estimate: one for each switch box with a single button whose modules are not counted yet (living-switch-4, masbed-switch-2, tech-switch-2, kid-switch-1, kid-switch-3, guest-switch-1, guest-switch-2), if it has 2 modules. Count again when the boxes are measured (open decision 15) |
-| VIMAR plate 2 modules, carbon matt | 15 | switch boxes with 2 modules (8 of them not counted yet, [HRN015](../issues/HRN015-site-visit-list.md)); the plates of the seen sockets come after [HRN045](../issues/HRN045-seen-or-hidden-the-colour-of-each.md) |
+| VIMAR 09041 blank cover | 7 | the free module of the 2-module switch boxes with one button (living-switch-4, masbed-switch-2, tech-switch-2, kid-switch-1, kid-switch-3, guest-switch-1, guest-switch-2; measured, Zel 2026-12-18) |
+| VIMAR plate 2 modules, carbon matt | 15 | the 14 switch boxes with 2 modules and the bedside box of masbed-socket-2; the plates of the seen sockets come after [HRN045](../issues/HRN045-seen-or-hidden-the-colour-of-each.md) |
 | VIMAR plate 3 modules, carbon matt | 2 | masbed-switch-1, the bedside box of masbed-socket-1 |
 | VIMAR plate 4 modules, carbon matt | 2 | living-switch-1, living-switch-2 |
