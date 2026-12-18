@@ -60,6 +60,7 @@ One row per product: the single home for its link, shop and price. The names her
 | IKEA MÖRKRÄDD night light, pack of 2 | https://www.ikea.com/hr/hr/p/moerkraedd-led-nocno-svjetlo-sa-senzorom-bijela-70349860/ | IKEA Zagreb | 4.99 | – | plug-in, own light sensor; not smart |
 | Shelly Flood Gen4 | https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4 | Shelly EU store | 34.90 | – | Ordered 2026-12-08 (1). water leak sensor |
 | Shelly Pro 3EM v2 | https://www.shelly.com/products/shelly-pro-3em-v2 | Shelly EU store | 157.90 | – | energy meter for the fuse board, on the rail, with three 120 A clamps (Zel's brother, 2026-12-08). Not ordered: [HRN038](../issues/HRN038-energy-meter-shelly-pro-3em-what-it.md) |
+| Benriner mandoline | – | online | 35 est. | – | Japanese mandoline slicer, with replaceable blades; use the guard |
 
 ## Not tied to one box or light
 Counted here by hand; everything else is counted from the rows of `lights.md` and `boxes.md`.
@@ -83,3 +84,4 @@ Counted here by hand; everything else is counted from the rows of `lights.md` an
 | VIMAR plate 2 modules, carbon matt | 15 | the 14 switch boxes with 2 modules and the bedside box of masbed-socket-2; the plates of the seen sockets come after [HRN045](../issues/HRN045-seen-or-hidden-the-colour-of-each.md) |
 | VIMAR plate 3 modules, carbon matt | 2 | masbed-switch-1, the bedside box of masbed-socket-1 |
 | VIMAR plate 4 modules, carbon matt | 2 | living-switch-1, living-switch-2 |
+| Benriner mandoline | 1 | the kitchen (Zel, 2026-12-18) |
