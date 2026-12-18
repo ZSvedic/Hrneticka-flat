@@ -1,8 +1,9 @@
 ---
 type: feature
-status: needs-human
+status: done
 priority: high
 created: 2026-12-16
+closed: 2026-12-18
 ---
 # HRN043 Read before the electrician comes
 
@@ -106,6 +107,7 @@ White parts are fine for the tests: carbon matt is mostly not on the shelf. Call
 Bring: phone with the Shelly app and its hotspot · voltmeter · wire detector · tape measure.
 
 ## Thread
+- 2026-12-18 Claude: resolved. Out of date: written for the electrician's visit on 2026-12-17, which has happened.
 - 2026-12-17 Zel: network is Wi-Fi for now; UniFi in the Technical room on the heat pump's cable, a 5-port switch for the hub and the heat pump.
 - 2026-12-16 Zel: red square does not work (black-and-white print, pictures chosen last); box depth?; what is a feeding socket?; reprint?; network yes in Living, Kid, Guest rooms; the front door switch cuts the ceiling circuits. Claude: part 2 and 3 rewritten.
 - 2026-12-16 Claude: HRN026 settled (display box); the page for tomorrow: [Electrician, day 1](https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/electrician-day-1.md).

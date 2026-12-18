@@ -29,7 +29,6 @@ Item 31 of the old list is `HRN031`: a number never changes. A settled issue mov
 | <a id="d40"></a>[HRN040](issues/HRN040-presence-sensor-above-its-box-or.md) | Presence sensor: above its box or stuck on it | decision |
 | <a id="d41"></a>[HRN041](issues/HRN041-photos-the-thermostats-their-back-the.md) | Photos: the thermostats, their back, the floor-heating manifold | feature |
 | <a id="d42"></a>[HRN042](issues/HRN042-room-temperature-and-humidity-in-home.md) | Room temperature and humidity in Home Assistant | decision |
-| <a id="d43"></a>[HRN043](issues/HRN043-read-before-the-electrician-comes.md) | Read before the electrician comes | feature |
 | <a id="d44"></a>[HRN044](issues/HRN044-vimar-carbon-matt-and-24-v-supplies.md) | VIMAR carbon matt and 24 V supplies: who has stock | feature |
 | <a id="d45"></a>[HRN045](issues/HRN045-seen-or-hidden-the-colour-of-each.md) | Seen or hidden: the colour of each socket | feature |
 | <a id="d46"></a>[HRN046](issues/HRN046-network-buy-a-unifi-cloud-gateway.md) | Network: buy a UniFi Cloud Gateway Ultra for the Hall cabinet, or not? (low) | decision |
