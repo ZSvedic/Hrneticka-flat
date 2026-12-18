@@ -9,7 +9,7 @@ created: 2026-12-11
 What Zel and the electrician check in the flat, with the power off. The list is below.
 
 ## The list
-- **Switch boxes: depth.** Done (Zel, 2026-12-18), all in [boxes](../05-works/boxes.md). Two boxes too shallow: masbed-switch-2 (4 cm, its module goes to masbed-socket-3: [HRN049](done/HRN049-masbed-switch-2-is-only-4-cm-deep.md)) and masbed-switch-1 (5 cm in plasterboard, three modules: swap for a deeper box). At 5.5 cm the fan modules of masbed-switch-3, hall-switch-3 and tech-switch-1 go to the fans. Left: the depth of masbed-socket-3.
+- **Switch boxes: depth.** Done (Zel, 2026-12-18), all in [boxes](../05-works/boxes.md). Two boxes too shallow: masbed-switch-2 (4 cm, its module goes to masbed-socket-3: [HRN049](done/HRN049-masbed-switch-2-is-only-4-cm-deep.md)) and masbed-switch-1 (5 cm in plasterboard, three modules: swap for a deeper box). At 5.5 cm the fan modules of masbed-switch-3, hall-switch-3 and tech-switch-1 go to the fans. masbed-socket-3: 5.5 cm.
 - **Other boxes: shape, modules, depth.** masbed-socket-2: done (round, 2 modules, 6 cm). The hair-dryer sockets in both bathrooms (a free module for the sensor's USB-C outlet?).
 - **Neutral (blue wire):** done: no switch box has one (Zel). The electrician adds it to every box that gets a module ([boxes](../05-works/boxes.md)).
 - **Existing wires:** find them with a detector where a new cable starts at one (living-led-strip-1, kid-wall-light-2 and -3, guest-wall-light-1), and before a new box is drilled above an existing one.
@@ -24,11 +24,11 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Exact spots:** done: tech-switch-2, guest-switch-1, both bedside sockets, the Guest room door face (19 wide, boxes centred) ([as-built](../02-as-built/README.md)).
 - **Terrace lamps:** a closed black down-light, most likely GU10 (photo): dimmable with a dimmable GU10. Left: open one to confirm the bulb, and in which box the dimmer goes.
 - **Hall and Corridor spots:** they are switched at living-switch-1 too (Zel on site, 2026-12-07). In which box does the wire to the spots end? Their dimmer goes into that box (planned: hall-switch-1); in the other boxes the old switch wires are joined through.
-- **masbed-switch-1:** the depth of the box. Three modules must fit behind the two pairs of shutter buttons and the lantern switch (about 6 cm, an estimate).
 - **Bedside rocker:** done: the ceiling lamp, two-way with masbed-switch-2.
 - **Guest bathroom:** done: the mirror outlet and the hair-dryer socket are measured ([as-built](../02-as-built/README.md)). The vanity width is [HRN048](HRN048-guest-bathroom-vanity-90-cm-does-not.md).
 
 ## Thread
+- 2026-12-18 Zel: masbed-socket-3 is 5.5 cm; masbed-switch-2 sits in a plasterboard wall with a cavity behind (photo).
 - 2026-12-18 Zel: depth of the last 5 switch boxes; HRN049 picked A.
 - 2026-12-18 Zel: no switch box has a neutral, no need to test again. Every switch row in boxes.md now says the electrician adds one.
 - 2026-12-18 Zel: modules and depth of 8 switch boxes (photos in as-built). masbed-switch-2 only 4 cm: HRN049.
