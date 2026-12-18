@@ -63,3 +63,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - New in the [README](README.md): masbed-socket-2 (round, 2 modules, 6 deep), the bedside rocker (two-way with masbed-switch-2), the opened fuse board, the network box, the thermostat brand (Idealterm), the manifold, the back of a shutter switch.
 - The shutter switch has no product code (three photos). Hands in photos are fine (Zel); green-yellow reused in a switch box is normal practice here (Zel): not flagged.
 - Next: a thermostat's back, a Hall ceiling spot, what the 40 A contactor switches.
+
+### 2026-12-18: the ceiling spots are GU10 (HRN015)
+- Zel confirms GU10 in the recessed spots; no ladder check needed. In the [README](README.md).
+- Next: a thermostat's back, what the 40 A contactor switches.

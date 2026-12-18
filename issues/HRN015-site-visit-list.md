@@ -30,6 +30,7 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Sofa:** the side table's foot needs 3 cm of free height under it.
 
 ## Thread
+- 2026-12-18 Zel: the recessed ceiling spots are GU10 for sure: the Hall ceiling spot check is done.
 - 2026-12-17 Zel: the shutter switch has no code (two more photos). Hands in photos are fine; green-yellow wires reused in switch boxes is how Croatian electricians build: not an issue.
 - 2026-12-17 Zel: answers and photos: masbed-socket-2 (2 modules, 6 cm), the back of a shutter switch, the fuse board, the network box, a thermostat, the manifold, the bedside rocker (ceiling lamp, two-way with masbed-switch-2). Facts in [as-built](../02-as-built/README.md#electrics-as-built). Left: a Hall ceiling spot (needs a ladder).
 - 2026-12-17 Claude: works now in two phases ([HRN047](HRN047-works-in-two-phases-before-and-after.md)): the live checks in the walls wait for phase 2.
