@@ -18,7 +18,7 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Mirror outlets:** do they have their own wire at hall-switch-3 and masbed-switch-3? Does each mirror box take a VIMAR 2M frame, the USB-C outlet and a 1PM Mini behind it? Is the electrician fine with a module behind the mirror? Where exactly is the Guest bathroom outlet (read from a photo)?
 - **Living room west wall:** done: a 230 V cable end (living-cable-end-1); it feeds the kitchen strip from a new outlet in the corner wall cabinet ([as-built](../02-as-built/README.md)).
 - **Technical room fan:** on which circuit, and where its wire ends (tech-switch-1).
-- **Heat pump:** read the nameplates of the indoor and the outdoor unit; is Daikin's Wi-Fi part fitted ([as-built](../02-as-built/README.md))?
+- **Heat pump:** indoor done: EHVX08S18EJ6V, Wi-Fi built in ([as-built](../02-as-built/README.md)). Left: the outdoor unit's nameplate.
 - **Fuse board:** done: two safety switches, about 10 free modules on the rails ([as-built](../02-as-built/README.md#electrics-as-built)). Still: what the 40 A contactor switches, and the breaker after F19 with no label.
 - **A shutter switch, when one is out of its box:** done: it has no code. All 10 are replaced by 09062 anyway.
 - **Exact spots:** done: tech-switch-2, guest-switch-1, both bedside sockets, the Guest room door face (19 wide, boxes centred) ([as-built](../02-as-built/README.md)).
@@ -29,6 +29,7 @@ What Zel and the electrician check in the flat, with the power off. The list is 
 - **Guest bathroom:** done: the mirror outlet and the hair-dryer socket are measured ([as-built](../02-as-built/README.md)). The vanity width is [HRN048](HRN048-guest-bathroom-vanity-90-cm-does-not.md).
 
 ## Thread
+- 2026-12-18 Zel: heat pump nameplate (EHVX08S18EJ6V) and Wi-Fi label; the bath's front is in line with the corner by the basin.
 - 2026-12-18 Zel: Guest bathroom photos (mirror outlet 190, socket 142) and two box samples. Sofa item removed: the sofa and the side table are not chosen yet, nothing to measure during construction.
 - 2026-12-18 Zel: phone measurements of tech-switch-2, guest-switch-1, the bedside sockets and the Guest room door face; kitchen strip: A (outlet in the corner wall cabinet); backsplash: blue glass at the hob, oak on the west run. All in the model and the sheets.
 - 2026-12-18 Zel: photos of the west wall box (a 230 V cable end, 131 high, 27 from the north wall). Too low, behind the kitchen glass; the electrician will likely put an outlet above it, in the cabinet.
