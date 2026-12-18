@@ -12,44 +12,31 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Balcony: normal table and chairs** (2026-10-21). Why: bar-height furniture was planned so that a seated person sees Sljeme over a parapet of 120; it measures 100.
 - **Master bedroom bed centred between the bedside sockets** (Zel, 2026-11-26). Why: before, the south socket was behind the bed frame.
 - **Hall → Living room door opens into the Living room, hinge south** (Claude, 2026-11-25). Why: the open leaf keeps the Hall artwork and the Corridor entrance clear.
+- **Master bathroom: one wide mirror instead of two** (Zel, 2026-12-07). Why: the second mirror had no wire, and the sensor gets the outlet of the first.
+- **Dining pendant: a plain dimmable one, not the owned PILSKOTT** (Zel, 2026-12-07, option B). Why: it is dimmed in living-switch-1 like the other ceiling lamps; the PILSKOTT dims itself, so on a dimmer it flickers.
+- **Sara's desk 140×60** (Zel, 2026-12-16). Why: her desk today is about 154 wide; 140 still leaves room for the beanbag in the corner.
+- **Switches and sockets: touch = carbon matt, never touch = white** (Zel, 2026-12-16, [HRN039](../issues/done/HRN039-colour-of-the-vimar-buttons-and.md)). VIMAR's catalogue has total look only in white and carbon matt ([HRN044](../issues/HRN044-vimar-carbon-matt-and-24-v-supplies.md)).
+- **Network: Wi-Fi for now** (Zel, 2026-12-17). Why: no new cable, no network box; the Technical room is central, the Hall cabinet's metal cover blocks Wi-Fi.
+- **Kitchen backsplash: dark blue glass behind the hob, oak on the west run** (Zel, 2026-12-18).
+- **Guest bathroom vanity 75, centred on the basin** (Zel, 2026-12-18, [HRN048](../issues/done/HRN048-guest-bathroom-vanity-90-cm-does-not.md) A). Why: a 90 does not fit between the tap and the corner by the bath.
 
 ## Looked at and not chosen
 - **Paulmann Galeria** (picture light): 2 to 4 times too bright, not dimmable.
 - **Astro Renoir** (picture light): about 3,290 € for the set.
 - **Nowodvorski Eye Spot** (bedside): fits, turns 315°, tilts 85°, but ships in 6 to 7 weeks. The fallback if the Wyatt heads fail the shop check.
 - **Other bedside lights:** Lindby Agit (battery or USB), TK Lighting Vox (USB, bare globe), Klee (own dimmer, 418 € a pair), Top Light Pak! 80 (about 750 € a pair).
+- **The PILSKOTT over the dining table behind a relay that stays on** (2026-12-07, option A).
+- **Sara's desk 150 or 160** (2026-12-16): 150 touches the beanbag, 160 leaves no room.
+- **White buttons on the dark Master bedroom wall; everything white** (HRN039 B, C; 2026-12-16).
+- **Network: a second cable back to the Hall cabinet** (Zel does not want it); **the router in the Hall cabinet with an extra access point** (100–200 € more; the metal cover blocks Wi-Fi) (2026-12-17).
+- **Guest bathroom: a 90 vanity moved north, the basin off its middle** (HRN048 B, 2026-12-18).
 
 ## Log
 New entries go here, newest at the bottom: date, what, why, what's next.
 
-### 2026-12-04: the repo was simplified
-- The main document and the README are now one [`README.md`](README.md), with a link to each room page.
-- The pictures of furniture and floors moved here: `images/`.
-
-### 2026-12-04: check after the simplification
-- README: the kitchen strip is 790 lm/m as bought; the niche has five light profiles; the Technical room wall light has no switch of its own (step 1 of the room switch); two paths became links.
-- Six pictures in `images/` that nothing linked to are removed (the door, four parquet photos, the Kid room side table; Zel, 2026-12-04). They stay in the git history.
-
-### 2026-12-07: site notes on the cut-outs
-- Master bathroom: one wide mirror instead of two (Zel). Why: the second mirror had no wire, and the sensor gets the outlet of the first.
-- Technical room: two double sockets; the closet light on 24 V from the Living room's picture-light box behind the wall.
-- Kid room: the reading light at the height of the desk lights (Zel: it was too low).
-
-### 2026-12-07: the dining pendant
-- A plain dimmable pendant, not chosen yet, instead of the owned PILSKOTT (Zel, option B). Why: the pendant is dimmed in living-switch-1 like the other ceiling lamps, and the PILSKOTT dims itself, so on a dimmer it flickers. Not chosen: A the PILSKOTT behind a relay that stays on.
-
-### 2026-12-16: Sara's desk 140×60
-- Was 120×50. Her desk today is about 154 wide (photo). Free wall about 243 cm from the terrace door frame to the south wall, beanbag Ø75 in the corner. Not chosen: 150 (touches the beanbag), 160 (no room left). 140 leaves 14–20 cm.
-- Model: desk, pinboard, chair and both desk lights 10 cm south. Zel checks with a tape on site first.
-
-### 2026-12-16: colour of switches and sockets
-- Rule in the [README](README.md#whole-flat): touch = carbon matt, never touch = white. Closes [HRN039](../issues/done/HRN039-colour-of-the-vimar-buttons-and.md). Not chosen: white buttons on the dark Master bedroom wall (HRN039 B); all white. Not checked: that VIMAR sells only white and carbon matt as total look (ask the dealer, [HRN036](../issues/HRN036-vimar-09066-cm-ask-ellabo-to-order-it.md)).
-
-### 2026-12-17: network, Wi-Fi for now
-- Network: Wi-Fi for now. Not chosen: a second cable back to the Hall cabinet (Zel does not want it); the router in the Hall cabinet with an extra access point (costs 100–200 € more; Wi-Fi blocked by the metal cover). Why: Zel, 2026-12-17 ([03-design](../03-design/README.md)).
-
-### 2026-12-18: kitchen backsplash
-- Dark blue glass behind the hob, oak on the west run (Zel). Why: Zel's choice; the west box behind the oak is handled in 05-works.
-
-### 2026-12-18: Guest bathroom vanity 75
-- 75 wide, centred on the basin (Zel, [HRN048](../issues/done/HRN048-guest-bathroom-vanity-90-cm-does-not.md) A). Why: only about 38 cm from the tap to the corner by the bath. Not chosen: B, a 90 moved north with the basin off its middle.
+- **2026-12-04:** the repo was simplified: one README with a section per room; furniture pictures in `images/`.
+- **2026-12-07:** Zel's site notes: one wide mirror in the Master bathroom, two double sockets and a 24 V closet light in the Technical room, the Kid room reading light at the height of the desk lights; a plain dimmable dining pendant.
+- **2026-12-16:** Sara's desk 140×60; the colour rule for switches and sockets.
+- **2026-12-17:** network: Wi-Fi for now.
+- **2026-12-18:** kitchen backsplash; Guest bathroom vanity 75.
+- **2026-12-18:** cleanup: the open points link their issues (HRN…); ceiling heights, the terrace railing and the balcony parapet link to as-built instead of repeating them.

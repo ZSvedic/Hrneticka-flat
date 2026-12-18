@@ -11,7 +11,7 @@ What Zel wants and what is decided. The current state only: the why is in [`jour
 - Keep the look of the current flat: grey, wood and cream.
 
 **Decided**
-- **Walls:** warm off-white #F0EFE6. Ceilings #F7F6F2 (ceiling height 280). Outside render #E6E1D8.
+- **Walls:** warm off-white #F0EFE6. Ceilings #F7F6F2 (heights: [as-built](../02-as-built/README.md)). Outside render #E6E1D8.
 - **Floors:** Pozga Arctic oak parquet in the living spaces and bedrooms; grey ceramic tiles in the technical room. Both bathrooms (as built): beige stone-look tiles, floor to ceiling.
 - **Materials:** oak for all wooden pieces, all new surfaces matte. No curtains.
 - **Doors:** interior doors 80×210; the hinge is on the side away from the switch.
@@ -19,7 +19,7 @@ What Zel wants and what is decided. The current state only: the why is in [`jour
 - **Switches and sockets:** VIMAR Neve Up, total look: plate and modules the same colour (Zel, 2026-12-16). **What you touch = carbon matt:** every switch, every socket people see, counter height included, also on the dark Master bedroom east wall. **What you never touch, above eye height = white:** the presence sensor boxes, the mirror outlets, high sockets. Hidden sockets stay white as they are; a box that gets new parts anyway gets carbon matt (the Technical room sockets). Thermostats, intercom and the white covers of the 24 V boxes do not change. Which socket is seen: [HRN045](../issues/HRN045-seen-or-hidden-the-colour-of-each.md).
 - **Renders** use three groups: ambient, ceiling, day.
 
-**Open:** [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md) (numbers below as "OD 1" etc.).
+**Open:** each room names its issues below; all of them: [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md).
 
 ## Living room (with kitchen and dining)
 
@@ -44,8 +44,8 @@ Every light, switch and socket of this room, with drawings: [Living room page](.
 - **Night light:** IKEA MÖRKRÄDD (light sensor) in the socket below the intercom, which becomes a double socket (`living-socket-1`).
 
 **Open**
-- OD 1: the pendant's ceiling outlet is 60 cm off the table centre (move the outlet or the table).
-- OD 3: the east painting.
+- [HRN001](../issues/HRN001-the-pendant-is-not-over-the-dining.md): the pendant's ceiling outlet is off the table centre (move the outlet or the table).
+- [HRN003](../issues/HRN003-paintings-not-chosen-living-room-east.md): the east painting.
 
 ## Hall
 
@@ -64,7 +64,7 @@ Every light, switch and socket of this room, with drawings: [Hall page](../05-wo
 - Ceiling: five as-built recessed spots (`hall-spot-1` to `-5`).
 - **Night light:** IKEA MÖRKRÄDD (light sensor) in a new double socket on the north wall at the T, below the artwork (`hall-socket-1`, fed from the Master bedroom socket behind the wall).
 
-**Open:** OD 3 (the artwork).
+**Open:** [HRN003](../issues/HRN003-paintings-not-chosen-living-room-east.md) (the artwork).
 
 ## Corridor
 
@@ -87,14 +87,14 @@ Every light, switch and socket of this room, with drawings: [Master bedroom page
 - No BESTA cabinet (no space). Standard-size nightstands.
 
 **Decided**
-- **Bed** 160×200, centred between the two bedside sockets; two wall-mounted black nightstands 45×35: a drawer box and, above an open gap, a top shelf at 55 cm, just below the bedside sockets (like [this one](images/Zidni-nocni-ormaric.jpeg); Zel, 2026-12-01). Accent wall behind the bed: Zel's teal-grey feather wallpaper "373733" with his two Desenio prints; a 60×80 print on the south wall. Rug 200×280.
+- **Bed** 160×200, centred between the two bedside sockets; two wall-mounted black nightstands 45×35: a drawer box and, above an open gap, a top shelf just below the bedside sockets (like [this one](images/Zidni-nocni-ormaric.jpeg); Zel, 2026-12-01). Accent wall behind the bed: Zel's teal-grey feather wallpaper "373733" with his two Desenio prints; a 60×80 print on the south wall. Rug 200×280.
 - **Wardrobe** 160×65 with sliding doors (it leaves the master bathroom light switch free). Interior light that switches on with the door, fed from the double socket behind the wardrobe. On top: a raised lip hiding an LED up-light 160 aimed at the wall, 300 lm/m (`masbed-led-strip-1`).
 - **Corner seat** (quarter-round, r 50) and a clothes rail with 3 black hooks.
 - **Lights:** up/down wall light on the drywall to the Master bathroom (`masbed-wall-light-1`); at each side of the bed a Philips Wyatt, black, two GU10 heads on a 24 cm bar mounted upright (Zel, 2026-12-02), one lighting up and one down onto the nightstand; on a rare reading night the lower head turns towards the pillow (`masbed-wall-light-2`, `-3`; Zel, 2026-12-01); no floor lamp (`masbed-floor-lamp-1` and its socket `masbed-socket-5` removed, Zel, 2026-12-01); as-built ceiling lamp (`masbed-ceiling-light-1`); bed buttons (`masbed-button-1`, `-2`).
 - **Balcony window:** three panels; only the west panel opens.
 - **East wall (behind the bed) dark** (Zel, 2026-12-09); the final colour or wallpaper is not chosen (the model shows wallpaper 373733 from the current flat). Its VIMAR fronts are carbon matt like everywhere else (Zel, 2026-12-16).
 
-**Open:** the Wyatt heads must be checked in the Art Rasvjeta showroom before buying: what to check is in the [shopping journal](../06-shopping/journal.md#facts-checked-once).
+**Open:** the Wyatt heads are checked in the Art Rasvjeta showroom before buying ([HRN016](../issues/HRN016-buy-and-try-one-sample-of-each.md)).
 
 ## Master bathroom
 
@@ -106,7 +106,7 @@ Every light, switch and socket of this room, with drawings: [Master bathroom pag
 - **Mirror:** one wide mirror with LED border over both basins, product not chosen (Zel, 2026-12-07). Its top edge just under the mirror outlet; the presence sensor sits on that outlet, above the mirror (`masbath-mirror-light-1`, `masbath-presence-1`).
 - IP44 ceiling lamp (`masbath-ceiling-light-1`).
 
-**Open:** OD 17 (which wide mirror).
+**Open:** [HRN017](../issues/HRN017-mirrors-check-before-buying.md) (which wide mirror).
 
 ## Guest bathroom
 
@@ -118,7 +118,7 @@ Every light, switch and socket of this room, with drawings: [Guest bathroom page
 - **Mirror** 70×70 with LED border, about 1,000 lm, ambient group, clear of the hair-dryer socket (`guesbath-mirror-light-1`). Its top edge just under the mirror outlet; the presence sensor sits on that outlet (Zel, 2026-12-07; `guesbath-presence-1`).
 - IP44 ceiling lamp (`guesbath-ceiling-light-1`). The door has a floor stop near the hinge.
 
-**Open:** OD 17 (mirror check).
+**Open:** [HRN017](../issues/HRN017-mirrors-check-before-buying.md) (mirror check).
 
 ## Technical room
 
@@ -132,10 +132,10 @@ Every light, switch and socket of this room, with drawings: [Technical room page
 - Two double sockets for the machines (Zel, 2026-12-07; `tech-socket-1`, `-2`).
 - **Lights:** up/down wall light, step 1 of the room switch (`tech-wall-light-1`); six as-built recessed spots (`tech-spot-1` to `-6`).
 
-- **Network: Wi-Fi for now (Zel, 2026-12-17).** The UniFi router stands on the shelf in the Technical room, its Wi-Fi serves the flat. The internet comes in on the heat pump's existing network cable from the Hall cabinet. A small switch beside it feeds the hub (`tech-hub-1`) and the heat pump. The 6 room cables stay as they are: they are plugged in only if Wi-Fi turns out weak in a room. Why: no new cable, no network box, and the Technical room is more central than the Hall cabinet, whose metal cover blocks Wi-Fi.
+- **Network: Wi-Fi for now (Zel, 2026-12-17).** The UniFi router stands on the shelf in the Technical room, its Wi-Fi serves the flat. The internet comes in on the heat pump's existing network cable from the Hall cabinet. A small switch beside it feeds the hub (`tech-hub-1`) and the heat pump. The 6 room cables stay as they are: they are plugged in only if Wi-Fi turns out weak in a room. Why: no new cable, no network box, and the Technical room is more central than the Hall cabinet, whose metal cover blocks Wi-Fi. Later, if Wi-Fi is weak: [HRN046](../issues/HRN046-network-buy-a-unifi-cloud-gateway.md).
 - **Smart-home hub** on the shelf, plugged into a double socket; a water leak sensor (Zel, 2026-12-02).
 
-**Open:** the carpenter agrees to a 24 V closet light, at most 5 W ([open decision 25](../OPEN-DECISIONS.md#d25)).
+**Open:** the carpenter agrees to a 24 V closet light, at most 5 W ([HRN025](../issues/HRN025-ask-the-carpenter-about-the-closet.md)).
 
 ## Kid room (Sara, 17)
 
@@ -175,18 +175,18 @@ Every light, switch and socket of this room, with drawings: [Terrace page](../05
 - Used all year: large outdoor furniture, maybe a barbecue and an outdoor sink.
 - Small evergreen trees in good planters (Pinus nigra, small olives).
 - A box for cushions.
-- Shade: A fixed pergola with open slats, or B retractable sails with rain and wind sensors. Note: rain often comes with wind, so a sail that retracts in wind won't protect from stormy rain.
+- Shade over the terrace.
 
 **Decided (in the model)**
 - Along the house: BBQ, outdoor sink (water from the technical room; there is a tap), two installed wall lights (`terrace-wall-light-1`, `-2`).
 - **Dining:** table 180×90 for 5. **Lounge:** outdoor sofa 220×100 with cushions, oval table, lounge chair and sunbed on a 200×300 rug. Cushion box 130×50 at the south end of the sofa.
 - **Trees:** Pinus nigra and olive trees in Corten planters 60×60×60.
 - **Shade:** two triangular sails that roll onto a diagonal beam, plus one post. Retract the north-west sail while grilling.
-- Railing as built: upstand plus glass, top 117.
+- Railing as built ([as-built](../02-as-built/README.md#shell-confirmed-by-zel)).
 
-**Open** (`OPEN-DECISIONS.md` 19, 20)
-- Floor: A wood decking ("navy" style), B tiles 60×60, C artificial grass (robot-vacuum friendly). Same choice for the Balcony.
-- Pergola or sails: mounting on the building likely needs co-owner approval.
+**Open**
+- Floor, the same for the Balcony: [HRN019](../issues/HRN019-terrace-and-balcony-floor.md).
+- Shade, pergola or sails (the model shows sails): [HRN020](../issues/HRN020-terrace-shade.md).
 
 ## Balcony
 
@@ -195,7 +195,7 @@ Every light, switch and socket of this room, with drawings: [Balcony page](../05
 **Wishes:** mainly summer: coffee and the view north to Sljeme.
 
 **Decided**
-- Parapet 100 above the tiles (measured); table with 2 chairs, a sunbed, two olive trees in planters.
+- Parapet as built ([as-built](../02-as-built/README.md#shell-confirmed-by-zel)); table with 2 chairs, a sunbed, two olive trees in planters.
 - Outdoor wall lantern (`balcony-wall-light-1`).
 
-**Open:** floor, same as the Terrace.
+**Open:** floor, the same as the Terrace ([HRN019](../issues/HRN019-terrace-and-balcony-floor.md)).
