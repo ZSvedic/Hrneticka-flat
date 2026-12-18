@@ -17,6 +17,7 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Sara's desk 140×60** (Zel, 2026-12-16). Why: her desk today is about 154 wide; 140 still leaves room for the beanbag in the corner.
 - **Switches and sockets: touch = carbon matt, never touch = white** (Zel, 2026-12-16, [HRN039](../issues/done/HRN039-colour-of-the-vimar-buttons-and.md)). VIMAR's catalogue has total look only in white and carbon matt ([HRN044](../issues/HRN044-vimar-carbon-matt-and-24-v-supplies.md)).
 - **Network: Wi-Fi for now** (Zel, 2026-12-17). Why: no new cable, no network box; the Technical room is central, the Hall cabinet's metal cover blocks Wi-Fi.
+- **Doors stay as built** (Zel, 2026-12-18, [HRN052](../issues/done/HRN052-repo-cleanup-two-points-for-zel.md) 1A). Why: the measured doors differ from the old 80×210 line.
 - **Kitchen backsplash: dark blue glass behind the hob, oak on the west run** (Zel, 2026-12-18).
 - **Guest bathroom vanity 75, centred on the basin** (Zel, 2026-12-18, [HRN048](../issues/done/HRN048-guest-bathroom-vanity-90-cm-does-not.md) A). Why: a 90 does not fit between the tap and the corner by the bath.
 
