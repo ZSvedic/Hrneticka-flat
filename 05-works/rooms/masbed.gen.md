@@ -41,18 +41,18 @@ To the Living room: drywall ("knauf") · 344 cm long
 - **Front:** 2 × VIMAR 09062 shutter push-buttons ("tipkala") + (the VIMAR switch of the Balcony lantern stays)
 - **Behind it:** ⚫ 2 × Shelly 2PM Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A). No neutral ("nula") in this box: pull a blue wire down the pipe, from the box its brown wire comes from; it goes to all three modules. One 2PM behind each pair of shutter buttons. The third module is the Balcony lantern's, behind the lantern switch
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 <a id="masbed-button-1"></a>
 ### 2 · masbed-button-1 · bed buttons
 
 <img src="img/front-buttons.gen.svg" width="158" align="right" alt="front of masbed-button-1">
 
-- **Existing box (the 3-module box of masbed-socket-1):** 52 cm high · 41 cm from the NE corner
+- **Existing box (the 3-module box of [masbed-socket-1](#masbed-socket-1)):** 52 cm high · 41 cm from the NE corner
 - **What it does:** ▲ ▼ at the north side of the bed. Replaces the rocker in this box
 - **Front:** VIMAR 09066 two push-buttons
 - **Power:** wired to the dimmer ("dimer") of [masbed-wall-light-2](#masbed-wall-light-2)
-- **Open:** [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 <a id="masbed-wall-light-2"></a>
 ### 3 · masbed-wall-light-2 · bedside light, north side: bar upright, one head up, one down
@@ -61,12 +61,12 @@ To the Living room: drywall ("knauf") · 344 cm long
 - **Lamp:** Philips Wyatt · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
 - **Cable:** from [masbed-socket-1](#masbed-socket-1) · inside the hollow drywall ("knauf")
-- **Open:** [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 <a id="masbed-socket-1"></a>
 ### 4 · masbed-socket-1 · socket
 
-- **Existing box (3 modules; its rocker becomes the bed buttons masbed-button-1. Deep enough for the socket and a dimmer):** 52 cm high · 45 cm from the NE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
+- **Existing box (3 modules; its rocker becomes the bed buttons [masbed-button-1](#masbed-button-1). Deep enough for the socket and a dimmer):** 52 cm high · 45 cm from the NE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
 - **What it does:** socket, and the dimmer of [masbed-wall-light-2](#masbed-wall-light-2) behind it
 - **Behind it:** 🟢 Shelly Dimmer Gen3 of masbed-wall-light-2 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** F17 = Master bedroom sockets (16 A). The old rocker is the two-way partner of [masbed-switch-2](#masbed-switch-2) (ceiling lamp, a lighting circuit): join its wires through, so the lamp always has power, and keep them apart from the socket's wires
@@ -75,7 +75,7 @@ To the Living room: drywall ("knauf") · 344 cm long
 <a id="masbed-socket-2"></a>
 ### 5 · masbed-socket-2 · socket
 
-- **Existing box (round, 2 modules, 6 cm deep (Zel, 2026-12-17); its round socket becomes a narrow one beside the bed buttons masbed-button-2. Deep enough for the socket and a dimmer):** 57 cm high · 82 cm from the SE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
+- **Existing box (round, 2 modules, 6 cm deep (Zel, 2026-12-17); its round socket becomes a narrow one beside the bed buttons [masbed-button-2](#masbed-button-2). Deep enough for the socket and a dimmer):** 57 cm high · 82 cm from the SE corner · photo [IMG_2467](../../02-as-built/photos/Master-bedroom/IMG_2467.jpeg)
 - **What it does:** socket, and the dimmer of [masbed-wall-light-3](#masbed-wall-light-3) behind it
 - **Behind it:** 🟢 Shelly Dimmer Gen3 of masbed-wall-light-3 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F17 = Master bedroom sockets (16 A)
@@ -86,11 +86,11 @@ To the Living room: drywall ("knauf") · 344 cm long
 
 <img src="img/front-buttons.gen.svg" width="158" align="right" alt="front of masbed-button-2">
 
-- **Existing box (the round box of masbed-socket-2, 2 modules, 6 cm deep (Zel, 2026-12-17)):** 57 cm high · 82 cm from the SE corner
+- **Existing box (the round box of [masbed-socket-2](#masbed-socket-2), 2 modules, 6 cm deep (Zel, 2026-12-17)):** 57 cm high · 82 cm from the SE corner
 - **What it does:** ▲ ▼ at the south side of the bed. The narrow socket replaces the round one, so both fit
 - **Front:** VIMAR 09066 two push-buttons + VIMAR 09203 narrow socket
 - **Power:** wired to the dimmer of [masbed-wall-light-3](#masbed-wall-light-3)
-- **Open:** [15](../../OPEN-DECISIONS.md#d15), [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md), [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 <a id="masbed-wall-light-3"></a>
 ### 7 · masbed-wall-light-3 · bedside light, south side: bar upright, one head up, one down
@@ -99,7 +99,7 @@ To the Living room: drywall ("knauf") · 344 cm long
 - **Lamp:** Philips Wyatt · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
 - **Cable:** from [masbed-socket-2](#masbed-socket-2) · inside the hollow drywall ("knauf")
-- **Open:** [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 ## South wall
 
@@ -124,17 +124,17 @@ To the Living room and the Hall: drywall ("knauf") · 370 cm long
 
 <img src="img/front-vimar-p.gen.svg" width="106" align="right" alt="front of masbed-switch-2">
 
-- **Existing box (2 modules, only 4 cm deep (Zel, 2026-12-18; a Hall box sits behind it): no module here, it sits in masbed-socket-3 below ([HRN049](../issues/done/HRN049-masbed-switch-2-is-only-4-cm-deep.md))):** 110 cm high · 18 cm east of the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
+- **Existing box (2 modules, only 4 cm deep (Zel, 2026-12-18; a Hall box sits behind it): no module here, it sits in [masbed-socket-3](#masbed-socket-3) below ([HRN049](../../issues/done/HRN049-masbed-switch-2-is-only-4-cm-deep.md))):** 110 cm high · 18 cm east of the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
 - **What it does:** ▲ brighter · ▼ darker, then off: the Master bedroom lights
 - **Front:** VIMAR 09066 two push-buttons
 - **Power:** no module here: two thin wires from the buttons down the pipe to the i4 in [masbed-socket-3](#masbed-socket-3); the old lamp wires are joined, so the ceiling lamp always has power. It is a two-way switch with the rocker in [masbed-socket-1](#masbed-socket-1) (Zel, 2026-12-17): join the wires through in both boxes
 - **Feeds:** [masbed-presence-1](#masbed-presence-1), [masbed-socket-1](#masbed-socket-1), [-3](#masbed-socket-3), [-3](#masbed-socket-3)
-- **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN006](../../issues/HRN006-constant-power-to-the-smart-lights-at.md), [HRN015](../../issues/HRN015-site-visit-list.md)
 
 **No work in the wall:**
 
 - <a id="masbed-thermostat-1"></a>**9 · masbed-thermostat-1:** thermostat, 140 cm high · 18 cm east of the door · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
-- <a id="masbed-socket-3"></a>**11 · masbed-socket-3:** socket, 30 cm high · 18 cm east of the door · F17 = Master bedroom sockets (16 A). The i4 behind the socket reads the buttons of [masbed-switch-2](#masbed-switch-2) above ([HRN049](../issues/done/HRN049-[masbed-switch-2](#masbed-switch-2)-is-only-4-cm-deep.md)) · feeds [hall-socket-1](hall.gen.md#hall-socket-1), [masbed-switch-2](#masbed-switch-2) · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
+- <a id="masbed-socket-3"></a>**11 · masbed-socket-3:** socket, 30 cm high · 18 cm east of the door · F17 = Master bedroom sockets (16 A). The i4 behind the socket reads the buttons of [masbed-switch-2](#masbed-switch-2) above ([HRN049](../../issues/done/HRN049-masbed-switch-2-is-only-4-cm-deep.md)) · feeds [hall-socket-1](hall.gen.md#hall-socket-1), [masbed-switch-2](#masbed-switch-2) · photo [IMG_2468](../../02-as-built/photos/Master-bedroom/IMG_2468.jpeg)
 
 ## West wall
 
@@ -170,7 +170,7 @@ To the Hall and the Master bathroom: drywall ("knauf") · 344 cm long
 - **Behind it:** ⚫ Shelly 2PM Gen4 + 🔴 Shelly 1PM Mini Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F3 = bathroom lights and fans (10 A). The 2PM switches the ceiling lamp (channel 1; channel 2 free) and reads ▲ ▼; the 1PM Mini switches the fan and sits at the fan (this box is too shallow for two modules). The mirror wire is joined to the phase, so the mirror outlet always has power
 - **Feeds:** [masbath-presence-1](masbath.gen.md#masbath-presence-1)
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 <a id="masbed-wall-light-1"></a>
 ### 15 · masbed-wall-light-1 · up/down light north of the Master bathroom door
@@ -179,7 +179,7 @@ To the Hall and the Master bathroom: drywall ("knauf") · 344 cm long
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, anthracite · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
 - **Cable:** from [masbed-socket-4](#masbed-socket-4) · inside the hollow drywall ("knauf")
-- **Open:** [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 **Nothing on:** the north wall.
 

@@ -49,7 +49,7 @@ To the Corridor: drywall ("knauf") · 112 cm long
 - **Behind it:** 🟠 Shelly i4 Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** phase and neutral from [guest-socket-2](#guest-socket-2) below; the old lamp wires are joined, so the ceiling lamp always has power
 - **Feeds:** [guest-presence-1](#guest-presence-1)
-- **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN006](../../issues/HRN006-constant-power-to-the-smart-lights-at.md), [HRN015](../../issues/HRN015-site-visit-list.md)
 
 **No work in the wall:**
 
@@ -69,7 +69,7 @@ To the Kid room: drywall ("knauf") · 277 cm long
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, anthracite · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
 - **Cable:** from [guest-socket-1](#guest-socket-1) · inside the hollow drywall ("knauf")
-- **Open:** [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 <a id="guest-socket-1"></a>
 ### 6 · guest-socket-1 · socket
@@ -96,7 +96,7 @@ Outside wall: concrete ("beton") · 312 cm long
 - **Front:** VIMAR 09062 shutter push-buttons
 - **Behind it:** ⚫ Shelly 2PM Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 ## West wall
 
@@ -111,7 +111,7 @@ Outside wall: concrete ("beton") · 337 cm long
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, anthracite · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
 - **Cable:** from the existing wire above [guest-socket-3](#guest-socket-3), 86 cm sideways at the height of the outlet · wall chasing ("štemanje kanala") in concrete ("beton") · the joint: [rules](../README.md#rules)
-- **Open:** [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 <a id="guest-socket-3"></a>
 ### 9 · guest-socket-3 · socket

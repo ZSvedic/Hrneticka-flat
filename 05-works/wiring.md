@@ -78,7 +78,7 @@ For the ceiling spots, the Living room ceiling lamps and the wall lights with GU
 - [Shelly Dimmer Gen3: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-dimmer-gen3)
 
 ## Bathroom lights: Shelly 2PM Gen4
-In the switch box outside each bathroom door. The same module as for a shutter; it switches the ceiling lamp. The mirror has its own module, at the mirror.
+In the switch box outside each bathroom door. The same module as for a shutter; it switches the ceiling lamp. The mirror has its own module, at the mirror. The fan's module sits at the fan.
 
 | Terminal | Wire | Goes to |
 |---|---|---|
@@ -97,7 +97,7 @@ In the switch box outside each bathroom door. The same module as for a shutter; 
 - [Shelly 2PM Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-2pm-gen4)
 
 ## Bathroom fan: Shelly 1PM Mini Gen4
-In the same box as the bathroom lights module, or at the fan: the electrician picks.
+At the fan: the switch boxes outside the bathrooms (hall-switch-3, masbed-switch-3) are too shallow for a second module ([`boxes.md`](boxes.md)).
 
 | Terminal | Wire | Goes to |
 |---|---|---|
@@ -108,7 +108,7 @@ In the same box as the bathroom lights module, or at the fan: the electrician pi
 
 ![Wiring of the fan module](img/wiring-bathroom-fan-shelly-1pm-mini-gen4.gen.svg)
 
-- **Technical room fan** (in tech-switch-1, beside the dimmer of the spots): the same wiring.
+- **Technical room fan** (at the fan: tech-switch-1 holds only the dimmer of the spots): the same wiring.
 - **Balcony lantern** (in masbed-switch-1): the same wiring. O = the lantern's wire, SW = the wire from the VIMAR lantern switch, which stays. Setting (Zel): the input as a stay-put switch, so each flip changes the light.
 - [Shelly 1PM Mini Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-1pm-mini-gen4)
 
@@ -126,7 +126,7 @@ In the mirror outlet box of each bathroom, above the mirror, behind the USB-C ou
 
 - The USB-C outlet (VIMAR 09292.C) takes phase and neutral from the same wires.
 - Setting (Zel): profile "Switch". Home Assistant turns the mirror on with step 1.
-- Check with the electrician: the box has room for the module, and a module behind the mirror is fine for him.
+- Check with the electrician: [HRN015](../issues/HRN015-site-visit-list.md).
 - [Shelly 1PM Mini Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-1pm-mini-gen4)
 
 ## LED strips and picture lights: Shelly Plus RGBW PM
@@ -151,5 +151,5 @@ In the mirror outlet box of each bathroom, above the mirror, behind the USB-C ou
 
 ## No drawing needed
 - **Presence sensor:** its USB-C outlet (VIMAR 09292.C) takes phase and neutral from the box named in [`boxes.md`](boxes.md). The sensor plugs into the outlet. In the bathrooms: see "Mirror" above.
-- **Wall display:** after its manual ([decision 26](../OPEN-DECISIONS.md#d26)).
+- **Wall display:** after its manual ([HRN026](../issues/done/HRN026-box-type-and-depth-for-the-wall.md)).
 - **Bed buttons (VIMAR 09066):** two plain push-buttons ("tipkala"), to S1 and S2 of the lamp's dimmer.

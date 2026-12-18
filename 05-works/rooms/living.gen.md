@@ -43,7 +43,7 @@ To the Balcony: concrete ("beton") · 851 cm long
 - **Front:** VIMAR 09062 shutter push-buttons ("tipkala") + (VIMAR blank cover)
 - **Behind it:** ⚫ Shelly 2PM Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F1 = Living room lights and shutters (10 A). No neutral ("nula") in this box: pull a blue wire down the pipe, from the box its brown wire comes from
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 <a id="living-picture-light-1"></a>
 ### 3 · living-picture-light-1 · light over the bicycle picture
@@ -52,7 +52,7 @@ To the Balcony: concrete ("beton") · 851 cm long
 - **Lamp:** Paulmann Xana 95575
 - **Dimmed by:** the device of [living-led-strip-1](#living-led-strip-1)
 - **Cable:** from [living-led-strip-1](#living-led-strip-1) · wall chasing ("štemanje kanala") in concrete ("beton")
-- **Open:** [3](../../OPEN-DECISIONS.md#d3), [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN003](../../issues/HRN003-paintings-not-chosen-living-room-east.md), [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 **No work in the wall:**
 
@@ -79,7 +79,7 @@ Outside wall: concrete ("beton") · 468 cm long
 - **Front:** VIMAR 09062 shutter push-buttons
 - **Behind it:** ⚫ Shelly 2PM Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F1 = Living room lights and shutters (10 A). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 <a id="living-picture-light-2-24-v-box"></a>
 ### 11 · living-picture-light-2: 24 V box · 24 V box
@@ -93,7 +93,7 @@ Outside wall: concrete ("beton") · 468 cm long
 - **Behind it:** Mean Well LPV-20-24 + 🟡 Shelly Plus RGBW PM · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** from [living-socket-6](#living-socket-6)
 - **Feeds:** [living-picture-light-2](#living-picture-light-2)
-- **Open:** [3](../../OPEN-DECISIONS.md#d3)
+- **Open:** [HRN003](../../issues/HRN003-paintings-not-chosen-living-room-east.md)
 
 <a id="living-picture-light-2"></a>
 ### 12 · living-picture-light-2 · light over the painting (not chosen), two bars
@@ -102,7 +102,7 @@ Outside wall: concrete ("beton") · 468 cm long
 - **Lamp:** Paulmann Xana 95575 × 2
 - **Dimmed by:** the device of [living-picture-light-2: 24 V box](#living-picture-light-2-24-v-box)
 - **Cable:** from [living-picture-light-2: 24 V box](#living-picture-light-2-24-v-box) · wall chasing ("štemanje kanala") in concrete ("beton")
-- **Open:** [3](../../OPEN-DECISIONS.md#d3), [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN003](../../issues/HRN003-paintings-not-chosen-living-room-east.md), [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 **No work in the wall:**
 
@@ -124,7 +124,7 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 - **Front:** 2 × VIMAR 09062 shutter push-buttons + VIMAR 09066 two push-buttons + VIMAR 09041 blank cover
 - **Behind it:** ⚫ 2 × Shelly 2PM Gen4 + 🟠 Shelly i4 Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F1 = Living room lights and shutters (10 A). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 <a id="living-picture-light-3"></a>
 ### 15 · living-picture-light-3 · light over the Canadair picture (two bars; cable channel on the wall from the outlet)
@@ -133,7 +133,7 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 - **Lamp:** Paulmann Xana 95575 × 2
 - **Dimmed by:** the device of [living-picture-light-3: 24 V box](#living-picture-light-3-24-v-box)
 - **Cable:** from [living-picture-light-3: 24 V box](#living-picture-light-3-24-v-box) · inside the hollow drywall ("knauf")
-- **Open:** [3](../../OPEN-DECISIONS.md#d3), [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN003](../../issues/HRN003-paintings-not-chosen-living-room-east.md), [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 <a id="living-display-1"></a>
 ### 16 · living-display-1 · wall display
@@ -159,7 +159,7 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 - **Behind it:** Mean Well LPV-20-24 + 🟡 Shelly Plus RGBW PM · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** from [living-socket-1](#living-socket-1)
 - **Feeds:** [living-picture-light-3](#living-picture-light-3), [tech-cable-end-1](tech.gen.md#tech-cable-end-1)
-- **Open:** [3](../../OPEN-DECISIONS.md#d3)
+- **Open:** [HRN003](../../issues/HRN003-paintings-not-chosen-living-room-east.md)
 
 <a id="living-presence-1"></a>
 ### 18 · living-presence-1 · presence sensor
@@ -184,7 +184,7 @@ To the Terrace: concrete ("beton") · to the Technical room: drywall ("knauf") �
 - **Behind it:** 🟢 3 × Shelly Dimmer Gen3 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F1 = Living room lights and shutters (10 A). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from. Each dimmer takes the lamp wire of its old rocker; the inputs of two of them read the two pairs. The rocker of the Hall and Corridor spots: its wires are joined through
 - **Feeds:** [living-presence-1](#living-presence-1)
-- **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN006](../../issues/HRN006-constant-power-to-the-smart-lights-at.md), [HRN015](../../issues/HRN015-site-visit-list.md)
 
 <a id="living-socket-1"></a>
 ### 21 · living-socket-1 · socket
@@ -223,7 +223,7 @@ To the Master bedroom: drywall ("knauf") · 354 cm long
 - **What it does:** feeds the kitchen LED strip: take the cable up into the corner wall cabinet, to the outlet of [living-led-strip-2](#living-led-strip-2). No joint stays hidden behind the backsplash
 - **Power:** circuit not known: breaker test
 - **Feeds:** [living-led-strip-2](#living-led-strip-2)
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 **No work in the wall:**
 
@@ -236,7 +236,7 @@ To the Master bedroom: drywall ("knauf") · 354 cm long
 ## Ceiling
 
 - <a id="living-ceiling-light-3"></a>**28 · living-ceiling-light-3:** ceiling lamp by the kitchen, 121 cm from the west wall, 182 cm from the north wall · (not chosen) ceiling fitting · 1 × IKEA SOLHETTA E27 1055 lm · dimmed at [living-switch-1](#living-switch-1) · existing ceiling outlet
-- <a id="living-pendant-1"></a>**29 · living-pendant-1:** dining pendant, dimmable (Zel, 2026-12-07); the owned PILSKOTT is not used here, 295 cm from the west wall, 231 cm from the north wall · (not chosen) dimmable pendant · dimmed at [living-switch-1](#living-switch-1) · existing ceiling outlet · open: [1](../../OPEN-DECISIONS.md#d1)
+- <a id="living-pendant-1"></a>**29 · living-pendant-1:** dining pendant, dimmable (Zel, 2026-12-07); the owned PILSKOTT is not used here, 295 cm from the west wall, 231 cm from the north wall · (not chosen) dimmable pendant · dimmed at [living-switch-1](#living-switch-1) · existing ceiling outlet · open: [HRN001](../../issues/HRN001-the-pendant-is-not-over-the-dining.md)
 - <a id="living-ceiling-light-2"></a>**30 · living-ceiling-light-2:** ceiling lamp over the sofa, 684 cm from the west wall, 230 cm from the north wall · (not chosen) ceiling fitting · 1 × IKEA SOLHETTA E27 1055 lm · dimmed at [living-switch-1](#living-switch-1) · existing ceiling outlet
 
 ## In the room

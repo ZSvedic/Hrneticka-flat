@@ -60,7 +60,7 @@ To the Terrace: concrete ("beton") · 386 cm long
 - **Front:** VIMAR 09062 shutter push-buttons ("tipkala") + VIMAR 09066 two push-buttons
 - **Behind it:** ⚫ Shelly 2PM Gen4 + 🟠 Shelly i4 Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** shutter: circuit F2 = lights and shutters of the Hall and the rooms (10 A); Terrace light: circuit F1 = Living room lights and shutters (10 A) (check). No neutral ("nula") in this box: pull a blue wire down the pipe, from the box its brown wire comes from. Two circuits may meet in this box: keep their neutrals apart
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 <a id="kid-wall-light-2"></a>
 ### 4 · kid-wall-light-2 · desk light, north of the desk
@@ -69,7 +69,7 @@ To the Terrace: concrete ("beton") · 386 cm long
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, white · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
 - **Cable:** from the existing wire above [kid-socket-3](#kid-socket-3), 89 cm sideways at the height of the outlet · wall chasing ("štemanje kanala") in concrete ("beton") · the joint: [rules](../README.md#rules)
-- **Open:** [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 <a id="kid-socket-3"></a>
 ### 5 · kid-socket-3 · socket
@@ -87,7 +87,7 @@ To the Terrace: concrete ("beton") · 386 cm long
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, white · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
 - **Cable:** from the existing wire above [kid-socket-3](#kid-socket-3), 30 cm sideways at the height of the outlet · wall chasing ("štemanje kanala") in concrete ("beton") · the joint: [rules](../README.md#rules)
-- **Open:** [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 ## South wall
 
@@ -105,7 +105,7 @@ To the Terrace: concrete ("beton") · 275 cm long
 - **Front:** VIMAR 09062 shutter push-buttons
 - **Behind it:** ⚫ Shelly 2PM Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 ## West wall
 
@@ -120,7 +120,7 @@ To the Guest room and the Corridor: drywall ("knauf") · 386 cm long
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, white · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
 - **Cable:** from [kid-socket-1](#kid-socket-1) · inside the hollow drywall ("knauf")
-- **Open:** [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 <a id="kid-presence-1"></a>
 ### 10 · kid-presence-1 · presence sensor
@@ -145,7 +145,7 @@ To the Guest room and the Corridor: drywall ("knauf") · 386 cm long
 - **Behind it:** 🟠 Shelly i4 Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** phase and neutral from [kid-socket-1](#kid-socket-1) below; the old lamp wires are joined, so the ceiling lamps always have power
 - **Feeds:** [kid-presence-1](#kid-presence-1)
-- **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN006](../../issues/HRN006-constant-power-to-the-smart-lights-at.md), [HRN015](../../issues/HRN015-site-visit-list.md)
 
 <a id="kid-socket-1"></a>
 ### 12 · kid-socket-1 · socket

@@ -52,7 +52,7 @@ To the Living room: drywall ("knauf") · 275 cm long
 - **Lamp:** (carpenter) closet light
 - **Dimmed by:** the device of [living-picture-light-3: 24 V box](living.gen.md#living-picture-light-3-24-v-box)
 - **Cable:** from [living-picture-light-3: 24 V box](living.gen.md#living-picture-light-3-24-v-box) · inside the hollow drywall ("knauf")
-- **Open:** [3](../../OPEN-DECISIONS.md#d3), [25](../../OPEN-DECISIONS.md#d25)
+- **Open:** [HRN003](../../issues/HRN003-paintings-not-chosen-living-room-east.md), [HRN025](../../issues/HRN025-ask-the-carpenter-about-the-closet.md)
 
 **No work in the wall:**
 
@@ -74,7 +74,7 @@ To the Kid room: drywall ("knauf") · 275 cm long
 - **Front:** VIMAR 09062 shutter push-buttons ("tipkala")
 - **Behind it:** ⚫ Shelly 2PM Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A). No neutral ("nula") in this box: pull a blue wire down the pipe, from the box its brown wire comes from
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 <a id="tech-wall-light-1"></a>
 ### 6 · tech-wall-light-1 · up/down light on the south wall
@@ -83,7 +83,7 @@ To the Kid room: drywall ("knauf") · 275 cm long
 - **Lamp:** IKEA NYMÅNE up/down, hardwired, anthracite · 2 × IKEA SOLHETTA GU10
 - **Dimmed by:** Shelly Dimmer Gen3 · [which wire into which screw](../wiring.md)
 - **Cable:** from [kid-socket-2](kid.gen.md#kid-socket-2) · inside the hollow drywall ("knauf")
-- **Open:** [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 ## West wall
 
@@ -114,7 +114,7 @@ To the Corridor: drywall ("knauf") · 166 cm long
 - **Behind it:** 🟢 Shelly Dimmer Gen3 + 🔴 Shelly 1PM Mini Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F1 = Living room lights and shutters (10 A). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from. The 1PM Mini switches the fan and sits at the fan (this box is too shallow for two modules)
 - **Feeds:** [tech-presence-1](#tech-presence-1)
-- **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN006](../../issues/HRN006-constant-power-to-the-smart-lights-at.md), [HRN015](../../issues/HRN015-site-visit-list.md)
 
 **Nothing on:** the east wall.
 

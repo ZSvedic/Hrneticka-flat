@@ -48,12 +48,12 @@ To the Master bedroom: drywall ("knauf") · 314 cm long
 
 <img src="img/front-vimar-px.gen.svg" width="106" align="right" alt="front of hall-switch-1">
 
-- **Existing box (2 modules (Zel, 2026-12-07); depth not measured):** 110 cm high · 10 cm east of the door · photo [IMG_2473](../../02-as-built/photos/Other/IMG_2473.jpeg), [IMG_2019](../../02-as-built/photos/Other/IMG_2019.jpeg)
+- **Existing box (2 modules (Zel, 2026-12-07), 5.5 cm deep (Zel, 2026-12-17): room for the buttons and one module):** 110 cm high · 10 cm east of the door · photo [IMG_2473](../../02-as-built/photos/Other/IMG_2473.jpeg), [IMG_2019](../../02-as-built/photos/Other/IMG_2019.jpeg)
 - **What it does:** ▲ ▼: the Living group. The dimmer behind it dims the 7 ceiling spots of the Hall and Corridor
 - **Front:** VIMAR 09066 two push-buttons ("tipkala") + VIMAR 09041 blank cover
 - **Behind it:** 🟢 Shelly Dimmer Gen3 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A). No neutral ("nula") in this box: pull a blue wire down the pipe, from the box its brown wire comes from
-- **Open:** [6](../../OPEN-DECISIONS.md#d6), [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN006](../../issues/HRN006-constant-power-to-the-smart-lights-at.md), [HRN015](../../issues/HRN015-site-visit-list.md)
 
 <a id="hall-picture-light-1"></a>
 ### 3 · hall-picture-light-1 · light over the artwork (not chosen)
@@ -62,7 +62,7 @@ To the Master bedroom: drywall ("knauf") · 314 cm long
 - **Lamp:** Paulmann Xana 95575
 - **Dimmed by:** the device of [hall-picture-light-1: 24 V box](#hall-picture-light-1-24-v-box)
 - **Cable:** from [hall-picture-light-1: 24 V box](#hall-picture-light-1-24-v-box) · inside the hollow drywall ("knauf")
-- **Open:** [3](../../OPEN-DECISIONS.md#d3), [16](../../OPEN-DECISIONS.md#d16)
+- **Open:** [HRN003](../../issues/HRN003-paintings-not-chosen-living-room-east.md), [HRN016](../../issues/HRN016-buy-and-try-one-sample-of-each.md)
 
 <a id="hall-picture-light-1-24-v-box"></a>
 ### 4 · hall-picture-light-1: 24 V box · 24 V box
@@ -76,7 +76,7 @@ To the Master bedroom: drywall ("knauf") · 314 cm long
 - **Behind it:** Mean Well LPV-20-24 + 🟡 Shelly Plus RGBW PM · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** from [hall-socket-1](#hall-socket-1)
 - **Feeds:** [hall-picture-light-1](#hall-picture-light-1)
-- **Open:** [3](../../OPEN-DECISIONS.md#d3)
+- **Open:** [HRN003](../../issues/HRN003-paintings-not-chosen-living-room-east.md)
 
 <a id="hall-socket-1"></a>
 ### 5 · hall-socket-1 · socket
@@ -117,7 +117,7 @@ To the Guest bathroom: drywall ("knauf") · outside wall: concrete ("beton") · 
 - **Behind it:** ⚫ Shelly 2PM Gen4 + 🔴 Shelly 1PM Mini Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F3 = bathroom lights and fans (10 A) (check). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from. The 2PM switches the ceiling lamp (channel 1; channel 2 free) and reads ▲ ▼; the 1PM Mini switches the fan and sits at the fan (this box is too shallow for two modules). The mirror wire is joined to the phase ("faza"), so the mirror outlet always has power
 - **Feeds:** [guesbath-presence-1](guesbath.gen.md#guesbath-presence-1)
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 ## West wall
 
@@ -135,7 +135,7 @@ Outside wall: concrete ("beton") · 161 cm long
 - **Front:** VIMAR 09008 push-button + VIMAR 09066 two push-buttons
 - **Behind it:** 🟠 Shelly i4 Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** circuit F2 = lights and shutters of the Hall and the rooms (10 A). No neutral in this box: pull a blue wire down the pipe, from the box its brown wire comes from. Today it cuts the ceiling circuits (Zel, 2026-12-16): its old wires are joined through, so the lamps always have power
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 **No work in the wall:**
 

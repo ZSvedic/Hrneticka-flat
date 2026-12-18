@@ -43,7 +43,7 @@ To the Corridor: drywall ("knauf") · 158 cm long
 - **Lamp:** REA LED mirror 70×70 TOP
 - **Dimmed by:** the device of [guesbath-presence-1](#guesbath-presence-1)
 - **Feed:** existing mirror outlet (round white cover over the basin), always on
-- **Open:** [15](../../OPEN-DECISIONS.md#d15), [17](../../OPEN-DECISIONS.md#d17)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md), [HRN017](../../issues/HRN017-mirrors-check-before-buying.md)
 
 <a id="guesbath-presence-1"></a>
 ### 4 · guesbath-presence-1 · presence sensor
@@ -56,11 +56,11 @@ To the Corridor: drywall ("knauf") · 158 cm long
 - **Frame and box:** VIMAR box set for the USB-C outlet
 - **Behind it:** 🔴 Shelly 1PM Mini Gen4 · [which module is which](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) · [which wire into which screw](../wiring.md)
 - **Power:** the mirror wire, always on from [hall-switch-3](hall.gen.md#hall-switch-3) (circuit F3 = bathroom lights and fans (10 A))
-- **Open:** [15](../../OPEN-DECISIONS.md#d15)
+- **Open:** [HRN015](../../issues/HRN015-site-visit-list.md)
 
 **No work in the wall:**
 
-- <a id="guesbath-socket-1"></a>**2 · guesbath-socket-1:** hair-dryer socket with flap, 142 cm high · 49 cm from the NE corner · F19 = dryer and Guest bathroom socket (16 A) on the plan (check) · open: [15](../../OPEN-DECISIONS.md#d15)
+- <a id="guesbath-socket-1"></a>**2 · guesbath-socket-1:** hair-dryer socket with flap, 142 cm high · 49 cm from the NE corner · F19 = dryer and Guest bathroom socket (16 A) on the plan (check) · open: [HRN015](../../issues/HRN015-site-visit-list.md)
 
 **Nothing on:** the east wall, to the Corridor (2); the south wall, to the Corridor; the south wall, to the Guest room; the west wall.
 

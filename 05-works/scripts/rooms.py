@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# One-time file, converts the model (.sh3d) and the tables lights.md and boxes.md into one page per room with drawings, last modified by Opus 5.5 on 2026-12-17 16:00
+# One-time file, converts the model (.sh3d) and the tables lights.md and boxes.md into one page per room with drawings, last modified by Opus 5.5 on 2026-12-18 18:00
 """Room pages: flat -> room -> wall (north, east, south, west) -> box or light -> parts.
 Reads  through data.py: 04-model/Hrneticka.sh3d (every position and size), 05-works/lights.md, 05-works/boxes.md (what each light and box is),
        05-works/smart-home.md (circuits), 05-works/README.md (table "Terms"), 06-shopping/products.md (product links), 02-as-built/README.md (table "Walls").
@@ -33,9 +33,18 @@ CONTROLS = ('switch', 'button', 'display', 'presence')          # the boxes a pe
 
 def link(code, here):
     r = D.room_code(code); return f"[{code}]({'' if r == here else r + '.gen.md'}#{aid(code)})"
+MDLINK = re.compile(r'\[[^\]]*\]\(([^)\s]+)\)')
 def linkify(text, here):
-    """Every item code in a text becomes a link to its place on its room page."""
-    return re.sub(D.CODE, lambda m: link(m.group(0), here) if m.group(0) in ITEMS else m.group(0), text)
+    """Every item code in a text becomes a link to its place on its room page. A Markdown link already in the text
+    (written in 05-works/, one folder up) keeps its words, and a relative target gets one more '../'."""
+    out, pos = [], 0
+    for m in MDLINK.finditer(text):
+        out.append(re.sub(D.CODE, lambda c: link(c.group(0), here) if c.group(0) in ITEMS else c.group(0), text[pos:m.start()]))
+        u = m.group(1)
+        out.append(m.group(0) if u.startswith(('http', '#', 'mailto')) else m.group(0)[:m.start(1) - m.start()] + '../' + u + ')')
+        pos = m.end()
+    out.append(re.sub(D.CODE, lambda c: link(c.group(0), here) if c.group(0) in ITEMS else c.group(0), text[pos:]))
+    return ''.join(out)
 def short(codes, here):
     """kid-wall-light-2, kid-wall-light-3 -> kid-wall-light-2, -3 (each a link)."""
     out, last = [], None
@@ -43,7 +52,11 @@ def short(codes, here):
         base, num = c.rsplit('-', 1) if not c.endswith('box') else (c, '')
         r = D.room_code(c); out.append(f"[{'-' + num if base == last else c}]({'' if r == here else r + '.gen.md'}#{aid(c)})"); last = base
     return ', '.join(out)
-def waits(cell): return '' if nothing(cell) else ', '.join(f'[{n.strip()}](../../OPEN-DECISIONS.md#d{n.strip()})' for n in cell.split(','))
+def issue(n):
+    """Issue number -> its file, open or done, as a link from a room page."""
+    hit = glob.glob(os.path.join(D.ROOT, 'issues', f'HRN{int(n):03d}-*.md')) + glob.glob(os.path.join(D.ROOT, 'issues', 'done', f'HRN{int(n):03d}-*.md'))
+    return os.path.relpath(hit[0], OUT) if hit else f'../../OPEN-DECISIONS.md#d{n}'
+def waits(cell): return '' if nothing(cell) else ', '.join(f'[HRN{int(n):03d}]({issue(n.strip())})' for n in cell.split(','))
 def level(v): return {'sensor': 'on, brightness follows the daylight'}.get(v, v)
 def the(names): names = [f'the {n}' for n in names]; return ', '.join(names[:-1]) + (' and ' if len(names) > 1 else '') + names[-1]
 
@@ -438,6 +451,7 @@ def page(code):
             k = front_kind(c); img = []
             if k: src, wpx = front_svg(k); img = [f'<img src="{src}" width="{wpx}" align="right" alt="front of {c}">', '']
             head, _, more = B['Box'].partition(', ') if not B['Box'].startswith(('new:', 'existing:')) else B['Box'].partition(': ')
+            more = linkify(more, code)
             box = f"{stop}{hr('new flush box').capitalize()}" + (f', {more}' if more else '') if 'new' in B['Work'] else 'Existing box' + (f' ({more})' if more else '')
             o += [f'<a id="{aid(c)}"></a>', f"### {it['num']} · {c} · {KIND.get(it['kind'], it['kind'])}", ''] + img + [f'- **{box}:** {where(it)}{photos(it)}']
             if not nothing(B['What it does']): o.append(f"- **What it does:** {linkify(B['What it does'], code)}")

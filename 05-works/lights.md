@@ -9,7 +9,7 @@ One row per light: the single home for what each light is. Positions are in the 
 - **Dimmed by:** the device that switches or dims the light. `smart bulb` or `smart lamp` = the lamp itself. `→ code` = shares the device of that light or box.
 - **Feed:** the socket or outlet the light takes power from (a code from `boxes.md`).
 - **Work:** `new outlet`, `existing outlet` or `none`. Put `wait:` in front while it must not be drilled yet. A new one in concrete is marked AFTER THE INSPECTION ([HRN047](../issues/HRN047-works-in-two-phases-before-and-after.md)); put `now:` in front if the electrician does it before.
-- **Waits:** numbers of the open decisions in `OPEN-DECISIONS.md`.
+- **Waits:** the numbers of the open issues it waits for (3 = [HRN003](../issues/HRN003-paintings-not-chosen-living-room-east.md)); the list: [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md).
 - **Render:** the light group and the lamp type for the lighting renders (both are defined in [`07-blender/groups.json`](../07-blender/groups.json)); `–` = not rendered.
 
 A line of text under a room's title is shown at the top of that room's page.

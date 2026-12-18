@@ -26,7 +26,7 @@ The outside wall of the Living room: concrete ("beton") · 550 cm long
 
 **No work in the wall:**
 
-- <a id="terrace-wall-light-1"></a>**1 · terrace-wall-light-1:** lamp on the outside wall, already there: a black down-light, closed, most likely a GU10 inside (Zel, 2026-12-18; open it to check before buying the bulb), 283 cm high · 273 cm from the NW corner · (installed) outside wall lamp, down-light · 1 × IKEA SOLHETTA GU10 · Shelly Dimmer Gen3 · circuit F1 = Living room lights and shutters (10 A) (check); in which box the dimmer ("dimer") goes: check on site. A dimmable GU10 bulb makes it dimmable · open: [15](../../OPEN-DECISIONS.md#d15)
+- <a id="terrace-wall-light-1"></a>**1 · terrace-wall-light-1:** lamp on the outside wall, already there: a black down-light, closed, most likely a GU10 inside (Zel, 2026-12-18; open it to check before buying the bulb), 283 cm high · 273 cm from the NW corner · (installed) outside wall lamp, down-light · 1 × IKEA SOLHETTA GU10 · Shelly Dimmer Gen3 · circuit F1 = Living room lights and shutters (10 A) (check); in which box the dimmer ("dimer") goes: check on site. A dimmable GU10 bulb makes it dimmable · open: [HRN015](../../issues/HRN015-site-visit-list.md)
 
 ## West wall
 
@@ -36,7 +36,7 @@ The outside wall of the Kid room and the Technical room: concrete ("beton") · 5
 
 **No work in the wall:**
 
-- <a id="terrace-wall-light-2"></a>**2 · terrace-wall-light-2:** lamp on the outside wall, already there: a black down-light, closed, most likely a GU10 inside (Zel, 2026-12-18; open it to check before buying the bulb), 283 cm high · 30 cm south of the terrace door · (installed) outside wall lamp, down-light · 1 × IKEA SOLHETTA GU10 · dimmed at [terrace-wall-light-1](#terrace-wall-light-1) · circuit F1 = Living room lights and shutters (10 A) (check) · open: [15](../../OPEN-DECISIONS.md#d15)
+- <a id="terrace-wall-light-2"></a>**2 · terrace-wall-light-2:** lamp on the outside wall, already there: a black down-light, closed, most likely a GU10 inside (Zel, 2026-12-18; open it to check before buying the bulb), 283 cm high · 30 cm south of the terrace door · (installed) outside wall lamp, down-light · 1 × IKEA SOLHETTA GU10 · dimmed at [terrace-wall-light-1](#terrace-wall-light-1) · circuit F1 = Living room lights and shutters (10 A) (check) · open: [HRN015](../../issues/HRN015-site-visit-list.md)
 
 **Nothing on:** the north wall, to the Kid room.
 

@@ -10,7 +10,7 @@ What gets drilled, wired and made smart. Start with a room: its page shows how t
 |---|---|
 | [`rooms/`](rooms/) | **A page per room**, with drawings. Generated: never edit |
 | [`print.gen.pdf`](print.gen.pdf) | **The print file**, A4: a sheet per wall, then cut-outs to stick on the wall: every new or changed switch, socket, sensor and box at real size, and a small card for each lamp outlet. After the first page: which Shelly module sits in which box, by room, with coloured dots; each cut-out also shows "Behind:" and the VIMAR part numbers. Last: the wiring of the modules. Generated |
-| [`print-again.gen.pdf`](print-again.gen.pdf) | **Only what changed with Zel's site notes of 2026-12-07:** sensors higher, the bathroom mirrors, the Technical room, hall-switch-3. The first page, 15 wall sheets, 23 cut-outs, the wiring pages. 30 pages. Throw away the old card of masbath-mirror-light-2: that mirror is gone. Whoever printed before the VIMAR change: print the whole file. Generated |
+| [`print-again.gen.pdf`](print-again.gen.pdf) | **Only what changed with Zel's site notes of 2026-12-07.** Out of date since: print the whole [`print.gen.pdf`](print.gen.pdf) instead. Generated |
 | [`lights.md`](lights.md) | **One row per light:** product, bulbs, brightness per step, dimmer, feed, work |
 | [`boxes.md`](boxes.md) | **One row per box** (switch, socket, sensor, display): front, what it does, what is behind it, feed, work |
 | [`smart-home.md`](smart-home.md) | How the control works: groups, steps, rules, circuits, open points |
@@ -23,11 +23,10 @@ What gets drilled, wired and made smart. Start with a room: its page shows how t
 Positions are only in the model ([`04-model`](../04-model/README.md)). Products, links and prices are only in [`06-shopping/products.md`](../06-shopping/products.md). What waits for Zel: [`OPEN-DECISIONS.md`](../OPEN-DECISIONS.md).
 
 ## Rules
-- A new wall light takes its power from the nearest socket, or from that socket's wire in the wall: no new cable from the fuse board, no cutting into the concrete ceiling (Zel, 2026-11-29 and 2026-12-06).
-- A wire runs straight up to the ceiling from every existing box (the electrician; not measured). Find it with a detector before drilling near it.
+- How the switches, the neutral and the new wall lights are wired: [smart home](smart-home.md#how-it-is-built).
+- A wire runs straight up to the ceiling from every existing box ([as-built](../02-as-built/README.md#electrics-as-built)). Find it with a detector before drilling near it.
 - Where a new cable starts at an existing wire, the electrician picks the joint: a small box with a lid ("razvodna kutija"), or a second cable pulled up the same pipe from the box below.
-- Switches are VIMAR Neve Up push-buttons, one module each ([VIMAR page](https://zsvedic.github.io/Hrneticka-flat/06-shopping/vimar-neve-up-shelly.html)). The Shelly module sits behind them. Carbon matt where people touch them, white above eye height ([rule](../03-design/README.md#whole-flat)); Zel buys the plates, the builder fits them. Which module is which: [Shelly modules](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html).
-- A neutral wire (blue) in every switch box. A shutter switch box has none: a blue wire is pulled down its pipe, from the box its brown wire comes from.
+- Colours of the VIMAR fronts: [rule](../03-design/README.md#whole-flat); Zel buys the plates, the builder fits them. Which module is which: [Shelly modules](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html).
 - A square on a drawing (red) = do not drill yet: an open decision is in the way.
 - Cable lines on the drawings are a proposal: the electrician picks the real route.
 - Heights and distances come from the model, to the centre of the box.
@@ -61,6 +60,6 @@ Trade terms on the room pages, with the word a worker in Zagreb uses. `scripts/r
 - **Cut-outs** (portrait): cut along the dashed line. The number is the dot on the wall sheet. The cross is the point the height and the distance refer to.
 - Only boxes are at real size: switches, sockets, bed buttons, presence sensors, the display, the 24 V box covers. A lamp gets a small card that marks its outlet.
 - **Black and white works:** the shape of a dot says its state (filled = new, ring = existing that changes, square = do not drill yet, small dotted ring = no work). A cable inside drywall is a thin dashed line; a cable cut into concrete is a thick line with ticks. An existing wire is a grey dash-dot line.
-- **Printed an earlier file?** [`print-again.gen.pdf`](print-again.gen.pdf) holds only the pages that changed since. A changed cut-out replaces the old one with the same number. Made with `scripts/sheets.py --again <list>`; the list of what changed is typed by hand.
+- **Printed an earlier file?** Print the whole file again: [`print-again.gen.pdf`](print-again.gen.pdf) is out of date ([HRN050](../issues/HRN050-laptop-tech-hub-1-marker-room-pages.md)). Such a file is made with `scripts/sheets.py --again <list>`; a changed cut-out replaces the old one with the same number.
 - **Module pages** (portrait), after the first page: which Shelly module sits in which box, by room. The dot colour is the colour of the module's box ([Shelly page](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html)).
 - **Wiring pages** (portrait), last: the rules and a drawing per module from [`wiring.md`](wiring.md).
