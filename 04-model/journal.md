@@ -81,4 +81,4 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-18: Zel's phone measurements, kitchen strip outlet
 - Moved every object of masbed-socket-1, -2 (with the bed-button markers), guest-switch-1, guest-switch-2, guest-socket-2, guest-thermostat-1, tech-switch-2 to the measured spots ([as-built](../02-as-built/README.md)).
 - New as-built item living-cable-end-1 (west wall box); living-led-strip-2's outlet moved into the corner wall cabinet above it. North backsplash: dark blue glass.
-- Not moved: the bed and the two Wyatt wall lights. The bed is now 3 cm off the middle between the bedside sockets: ask Zel before moving it.
+- The bed set (bed, nightstands, both Wyatt wall lights with their outlets, the two pictures, the rug) moved 3 cm north, centred between the measured bedside sockets again (Zel). Each wall light is now right above its socket.
