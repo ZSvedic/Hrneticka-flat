@@ -87,3 +87,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-18: terrace lamps
 - Black closed down-lights, most likely GU10 (Zel's photo). Not opened yet.
+
+### 2026-12-18: switch box depth photos
+- Eight photos with the tape in the box, by code, in `photos/` (the numbers are in 05-works/boxes.md).
