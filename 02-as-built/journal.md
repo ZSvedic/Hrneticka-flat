@@ -90,3 +90,6 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 
 ### 2026-12-18: switch box depth photos
 - Eight photos with the tape in the box, by code, in `photos/` (the numbers are in 05-works/boxes.md).
+
+### 2026-12-18: no neutral in any switch box
+- Zel: none of the switch boxes has a neutral; the old note that living-switch-1 likely had one is replaced.
