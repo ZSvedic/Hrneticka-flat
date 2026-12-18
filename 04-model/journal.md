@@ -77,3 +77,8 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 ### 2026-12-17: Kid room desk lights, Zel's site marks
 - Zel marked on the east wall: kid-wall-light-2 21 cm south of the terrace door, kid-wall-light-3 140 cm (was 34 and 124). Every object of both moved; height 175 unchanged. Zel's cards were printed before the desk change of 2026-12-16, so his numbers are the distances, not shifts.
 - No render made: the Kid room renders are stale until the evening render.
+
+### 2026-12-18: Zel's phone measurements, kitchen strip outlet
+- Moved every object of masbed-socket-1, -2 (with the bed-button markers), guest-switch-1, guest-switch-2, guest-socket-2, guest-thermostat-1, tech-switch-2 to the measured spots ([as-built](../02-as-built/README.md)).
+- New as-built item living-cable-end-1 (west wall box); living-led-strip-2's outlet moved into the corner wall cabinet above it. North backsplash: dark blue glass.
+- Not moved: the bed and the two Wyatt wall lights. The bed is now 3 cm off the middle between the bedside sockets: ask Zel before moving it.
