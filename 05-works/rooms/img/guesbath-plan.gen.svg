@@ -34,11 +34,11 @@ z
 " clip-path="url(#pf270548e0b)" style="fill: #fbfaf7; stroke: #333333; stroke-width: 3.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 239.435998 268.209004 
-L 87.335998 268.208996 
-L 87.336002 198.458996 
-L 239.436002 198.459004 
-L 239.435998 268.209004 
+    <path d="M 239.435999 267.885004 
+L 87.335999 267.884996 
+L 87.336001 209.384996 
+L 239.436001 209.385004 
+L 239.435999 267.885004 
 z
 " clip-path="url(#pf270548e0b)" style="fill: none; stroke-dasharray: 0.8,1.76; stroke-dashoffset: 0; stroke: #aaaaaa; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
@@ -48,7 +48,7 @@ L 175.5 320.085
 " clip-path="url(#pf270548e0b)" style="fill: none; stroke: #000000; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #aaaaaa" x="163.386" y="235.219254" transform="rotate(-0 163.386 235.219254)">fitted bath</text>
+    <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #aaaaaa" x="163.386" y="240.520254" transform="rotate(-0 163.386 240.520254)">fitted bath</text>
    </g>
    <g id="line2d_2">
     <path d="M 148.5 67.5 
