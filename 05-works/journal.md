@@ -225,3 +225,7 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - masbed-socket-2 is 2 modules and 6 cm deep: the narrow socket, the bed buttons and the dimmer fit as planned.
 - The rocker in masbed-socket-1 is two-way with masbed-switch-2 (ceiling lamp): its wires are joined through in both boxes, so the smart bulb always has power. Why: the bed buttons replace that rocker.
 - The open board confirms two safety switches, F1–F8 and F11–F19, one phase; there is room for the energy meter ([HRN038](../issues/HRN038-energy-meter-shelly-pro-3em-what-it.md)).
+
+### 2026-12-18: kitchen strip fed from the west wall box
+- living-led-strip-2: power supply and dimmer in the corner wall cabinet, fed by the existing cable living-cable-end-1, not living-socket-7 (Zel, A). Why: the box sits behind the backsplash; this uses its cable and keeps the supply out of sight. Not chosen: B, the strip stays on living-socket-7.
+- Room pages and sheets regenerated after Zel's phone measurements (Guest room, Technical room, Master bedroom).

@@ -28,6 +28,7 @@ One up/down pair steps the Living group: the Living room, Hall and Corridor toge
 | living-socket-5 | existing | – | – | – | – | F15 on the plan (check) | none | – |
 | living-socket-6 | existing, round, about 8 cm deep | – | – | – | – | F15 | none | – |
 | living-socket-7 | existing | – | – | – | – | F14 | none | – |
+| living-cable-end-1 | existing round box, a 230 V cable (brown, blue, green-yellow) in a terminal block. It sits behind the future oak backsplash | – | feeds the kitchen LED strip: take the cable up into the corner wall cabinet, to the outlet of living-led-strip-2. No joint stays hidden behind the backsplash | – | – | circuit not known: breaker test | existing box | 15 |
 | living-picture-light-2: 24 V box | new, about 16×10×7 cm, next to the socket | – | holds the 24 V power supply and the dimmer of living-picture-light-2 | Mean Well LPV-20-24; Shelly Plus RGBW PM | Flush box with a blank white cover | from living-socket-6 | wait: new box | 3 |
 | living-picture-light-3: 24 V box | new, about 16×10×7 cm, next to the socket | – | holds the 24 V power supply and the dimmer. Channel 1: living-picture-light-3. Channel 2: the closet light of the Technical room behind the wall (tech-cable-end-1), at most 5 W | Mean Well LPV-20-24; Shelly Plus RGBW PM | Flush box with a blank white cover | from living-socket-1 | wait: new box | 3 |
 

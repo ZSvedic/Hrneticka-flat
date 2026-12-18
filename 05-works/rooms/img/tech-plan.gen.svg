@@ -148,15 +148,15 @@ z
 " clip-path="url(#p4cf55a0e9b)" style="fill: #fde2e0; stroke: #d12a1f; stroke-width: 2.38; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
-    <path d="M 318.582 191.358 
-C 321.207511 191.358 323.725841 192.401126 325.582357 194.257643 
-C 327.438874 196.114159 328.482 198.632489 328.482 201.258 
-C 328.482 203.883511 327.438874 206.401841 325.582357 208.258357 
-C 323.725841 210.114874 321.207511 211.158 318.582 211.158 
-C 315.956489 211.158 313.438159 210.114874 311.581643 208.258357 
-C 309.725126 206.401841 308.682 203.883511 308.682 201.258 
-C 308.682 198.632489 309.725126 196.114159 311.581643 194.257643 
-C 313.438159 192.401126 315.956489 191.358 318.582 191.358 
+    <path d="M 321.282 191.358 
+C 323.907511 191.358 326.425841 192.401126 328.282357 194.257643 
+C 330.138874 196.114159 331.182 198.632489 331.182 201.258 
+C 331.182 203.883511 330.138874 206.401841 328.282357 208.258357 
+C 326.425841 210.114874 323.907511 211.158 321.282 211.158 
+C 318.656489 211.158 316.138159 210.114874 314.281643 208.258357 
+C 312.425126 206.401841 311.382 203.883511 311.382 201.258 
+C 311.382 198.632489 312.425126 196.114159 314.281643 194.257643 
+C 316.138159 192.401126 318.656489 191.358 321.282 191.358 
 z
 " clip-path="url(#p4cf55a0e9b)" style="fill: #ffffff; stroke: #1f6fd1; stroke-width: 2.52; stroke-linejoin: miter"/>
    </g>
@@ -274,23 +274,23 @@ z
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #a01810" x="317.682" y="84.615293" transform="rotate(-0 317.682 84.615293)">4</text>
    </g>
    <g id="text_14">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="318.582" y="203.073293" transform="rotate(-0 318.582 203.073293)">5</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="321.282" y="203.073293" transform="rotate(-0 321.282 203.073293)">5</text>
    </g>
    <g id="text_15">
     <g id="patch_19">
-     <path d="M 303.579656 184.383 
-L 333.584344 184.383 
-Q 334.709344 184.383 334.709344 183.258 
-L 334.709344 176.358586 
-Q 334.709344 175.233586 333.584344 175.233586 
-L 303.579656 175.233586 
-Q 302.454656 175.233586 302.454656 176.358586 
-L 302.454656 183.258 
-Q 302.454656 184.383 303.579656 184.383 
+     <path d="M 306.279656 184.383 
+L 336.284344 184.383 
+Q 337.409344 184.383 337.409344 183.258 
+L 337.409344 176.358586 
+Q 337.409344 175.233586 336.284344 175.233586 
+L 306.279656 175.233586 
+Q 305.154656 175.233586 305.154656 176.358586 
+L 305.154656 183.258 
+Q 305.154656 184.383 306.279656 184.383 
 z
 " style="fill: #ffffff; opacity: 0.85"/>
     </g>
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="318.582" y="181.983586" transform="rotate(-0 318.582 181.983586)">switch-2</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f6fd1" x="321.282" y="181.983586" transform="rotate(-0 321.282 181.983586)">switch-2</text>
    </g>
    <g id="text_16">
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="193.482" y="203.073293" transform="rotate(-0 193.482 203.073293)">6</text>
