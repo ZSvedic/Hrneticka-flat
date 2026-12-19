@@ -32,5 +32,6 @@ The live tests of [HRN016](HRN016-buy-and-try-one-sample-of-each.md) (Shelly + V
 - **Live:** on the table, on a test cord with a plug, made by the electrician. Or wait for phase 2.
 
 ## Thread
+- 2026-12-19 Claude: done now, in concrete: kid-wall-light-2, kid-wall-light-3, living-picture-light-1, living-picture-light-2 and its 24 V box, the TV shelf chase; marked `now:` ([HRN053](HRN053-measure-the-new-chases-and-boxes.md)). guest-wall-light-1 still waits.
 - 2026-12-17 Claude: marked on the room pages and the print file: the 3 new outlets in concrete (kid-wall-light-2, kid-wall-light-3, guest-wall-light-1) say AFTER THE INSPECTION. When the electrician picks one for now, Claude marks it `now:`.
 - 2026-12-17 Claude: filed from Zel's call with the electrician and the chief engineer.
