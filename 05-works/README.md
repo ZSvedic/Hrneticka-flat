@@ -26,6 +26,7 @@ Positions are only in the model ([`04-model`](../04-model/README.md)). Products,
 - How the switches, the neutral and the new wall lights are wired: [smart home](smart-home.md#how-it-is-built).
 - A wire runs straight up to the ceiling from every existing box ([as-built](../02-as-built/README.md#electrics-as-built)). Find it with a detector before drilling near it.
 - Where a new cable starts at an existing wire, the electrician picks the joint: a small box with a lid ("razvodna kutija"), or a second cable pulled up the same pipe from the box below.
+- **The electrician's way** (2026-12-19, [as built](../02-as-built/README.md#electrics-as-built)): in concrete he cuts a new chase rather than pull a cable through an old pipe ("bužir"), and sets a new round 60 mm box beside a socket rather than enlarge it.
 - Colours of the VIMAR fronts: [rule](../03-design/README.md#whole-flat); Zel buys the plates, the builder fits them. Which module is which: [Shelly modules](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html).
 - A square on a drawing (red) = do not drill yet: an open decision is in the way.
 - Cable lines on the drawings are a proposal: the electrician picks the real route.
