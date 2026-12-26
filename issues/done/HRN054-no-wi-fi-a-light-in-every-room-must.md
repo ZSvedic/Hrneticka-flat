@@ -1,17 +1,18 @@
 ---
 type: decision
-status: needs-human
+status: done
 priority: high
 created: 2026-12-26
+closed: 2026-12-26
 ---
 # HRN054 No Wi-Fi: a light in every room must still work
 
-Zel's brother is right: with no Wi-Fi, no light in the Kid room, the Guest room and the Terrace can be switched on. No setting can fix that: the wiring must change. The other rooms need only a setting and a small script. **Ask the electrician now: from where does the blue wire (neutral, "nula") come to kid-switch-1 and guest-switch-2?** It was planned for before Christmas ([HRN047](HRN047-works-in-two-phases-before-and-after.md)); A needs it from the ceiling lamp's circuit.
+Zel's brother is right: with no Wi-Fi, no light in the Kid room, the Guest room and the Terrace can be switched on. No setting can fix that: the wiring must change. The other rooms need only a setting and a small script. **Ask the electrician now: from where does the blue wire (neutral, "nula") come to kid-switch-1 and guest-switch-2?** It was planned for before Christmas ([HRN047](../HRN047-works-in-two-phases-before-and-after.md)); A needs it from the ceiling lamp's circuit.
 
 **The rule:** a button works without Wi-Fi only if it is wired to the same Shelly module as the lamp. A Shelly i4 only reports the press over Wi-Fi: it has no lamp on it.
 
 ## What happens with no Wi-Fi
-Read from [`boxes.md`](../05-works/boxes.md), [`lights.md`](../05-works/lights.md) and [`wiring.md`](../05-works/wiring.md); not tried on real modules yet.
+Read from [`boxes.md`](../../05-works/boxes.md), [`lights.md`](../../05-works/lights.md) and [`wiring.md`](../../05-works/wiring.md); not tried on real modules yet.
 
 | Room | Plan today | With A |
 |---|---|---|
@@ -53,10 +54,11 @@ No wiring change. A remote talks to the smart bulbs through the DIRIGERA. It wor
 Kid room, Guest room, Terrace, Living room and both bathrooms have no light until the Wi-Fi is back.
 
 ## Test before the modules go into the walls
-- [ ] One Dimmer Gen3 with a button and the script on the test cord ([HRN016](HRN016-buy-and-try-one-sample-of-each.md)): switch the router off. Does the button work within about a minute? Switch it on: does it go back to normal?
+- [ ] One Dimmer Gen3 with a button and the script on the test cord ([HRN016](../HRN016-buy-and-try-one-sample-of-each.md)): switch the router off. Does the button work within about a minute? Switch it on: does it go back to normal?
 
 ## Sources
 Shelly's documentation: what a button does on its own ([dimmer](https://shelly-api-docs.shelly.cloud/gen2/ComponentsAndServices/Light), [relay](https://shelly-api-docs.shelly.cloud/gen2/ComponentsAndServices/Switch), [shutter](https://shelly-api-docs.shelly.cloud/gen2/ComponentsAndServices/Cover)), and the [i4](https://shelly-api-docs.shelly.cloud/gen2/Devices/Gen4/ShellyI4G4): four inputs, no output.
 
 ## Thread
+- 2026-12-26 Claude: resolved. A: dimmers in kid-switch-1, guest-switch-2 and living-switch-2, plus the no-Wi-Fi script (Zel). Now in 05-works/smart-home.md
 - 2026-12-26 Claude: filed after Zel's talk with Zel's brother. The plan is not changed yet: after the pick, boxes.md, lights.md, wiring.md and the room pages follow.

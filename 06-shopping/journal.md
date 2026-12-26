@@ -68,3 +68,4 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **2026-12-17:** a 5-port switch instead of the hub's network socket.
 - **2026-12-18:** the electrician's boxes fit the display box and the 24 V boxes. Cleanup: the blank covers and 2-module plates are measured now; issue links instead of old decision numbers.
 - **2026-12-18:** USB-C outlet: the white 7.5 W 09292.C, not the 25 W 09292.C.25 (Zel; Shelly warns against fast chargers). No Zagreb shop showed it in stock; the 38.95 € price is not checked for the 7.5 W.
+- **2026-12-26:** 17 Dimmer Gen3 instead of 15, 3 i4 instead of 6, plain E27 bulbs instead of 3 smart ones ([HRN054](../issues/done/HRN054-no-wi-fi-a-light-in-every-room-must.md)). **Next:** Zel orders 2 dimmers.

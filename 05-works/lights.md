@@ -86,8 +86,8 @@ Part of the Living group, with the same four steps. Its switches are in the Hall
 ## Kid room
 | Code | What | Product | Lamps | Bulbs | Step 1 ambient | Step 2 full | Dimmed by | Feed | Work | Waits | Render |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| kid-ceiling-light-1 | ceiling lamp | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | off | 100 % | smart bulb | existing ceiling outlet | none | – | ceiling ceiling |
-| kid-ceiling-light-2 | ceiling lamp | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | off | 100 % | smart bulb | existing ceiling outlet | none | – | ceiling ceiling |
+| kid-ceiling-light-1 | ceiling lamp | (not chosen) ceiling fitting | 1 | 1 × IKEA SOLHETTA E27 1055 lm | off | 100 % | → kid-switch-1 | existing ceiling outlet | none | – | ceiling ceiling |
+| kid-ceiling-light-2 | ceiling lamp | (not chosen) ceiling fitting | 1 | 1 × IKEA SOLHETTA E27 1055 lm | off | 100 % | → kid-switch-1 | existing ceiling outlet | none | – | ceiling ceiling |
 | kid-wall-light-1 | reading light at the bed head | IKEA NYMÅNE up/down, hardwired, white | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | kid-socket-1 | new outlet | 16 | wall gu10 |
 | kid-wall-light-2 | desk light, north of the desk | IKEA NYMÅNE up/down, hardwired, white | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | kid-socket-3 | now: new outlet | 16 | wall gu10 |
 | kid-wall-light-3 | desk light, south of the desk | IKEA NYMÅNE up/down, hardwired, white | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | kid-socket-3 | now: new outlet | 16 | wall gu10 |
@@ -96,7 +96,7 @@ Part of the Living group, with the same four steps. Its switches are in the Hall
 ## Guest room
 | Code | What | Product | Lamps | Bulbs | Step 1 ambient | Step 2 full | Dimmed by | Feed | Work | Waits | Render |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| guest-ceiling-light-1 | ceiling lamp | (not chosen) ceiling fitting | 1 | 1 × IKEA KAJPLATS E27 | off | 100 % | smart bulb | existing ceiling outlet | none | – | ceiling ceiling |
+| guest-ceiling-light-1 | ceiling lamp | (not chosen) ceiling fitting | 1 | 1 × IKEA SOLHETTA E27 1055 lm | off | 100 % | → guest-switch-2 | existing ceiling outlet | none | – | ceiling ceiling |
 | guest-wall-light-1 | reading light over the sofa bed | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | guest-socket-3 | new outlet | 16 | wall gu10 |
 | guest-wall-light-2 | up/down light between the door and the desk | IKEA NYMÅNE up/down, hardwired, anthracite | 1 | 2 × IKEA SOLHETTA GU10 | sensor | 100 % | Shelly Dimmer Gen3 | guest-socket-1 | new outlet | 16 | wall gu10 |
 | guest-table-lamp-1 | table lamp, only in the model | (model only) | 1 | – | – | – | – | – | none | – | other desk |
@@ -106,8 +106,8 @@ One step: on. The up/down pairs are at living-switch-2 (Living room) and kid-swi
 
 | Code | What | Product | Lamps | Bulbs | Step 1 on | Dimmed by | Feed | Work | Waits | Render |
 |---|---|---|---|---|---|---|---|---|---|---|
-| terrace-wall-light-1 | lamp on the outside wall, already there: a black down-light, closed, most likely a GU10 inside (Zel, 2026-12-18; open it to check before buying the bulb) | (installed) outside wall lamp, down-light | 1 | 1 × IKEA SOLHETTA GU10 | 100 % | Shelly Dimmer Gen3 | circuit F1 (check); in which box the dimmer goes: check on site. A dimmable GU10 bulb makes it dimmable | none | 15 | other terrace |
-| terrace-wall-light-2 | lamp on the outside wall, already there: a black down-light, closed, most likely a GU10 inside (Zel, 2026-12-18; open it to check before buying the bulb) | (installed) outside wall lamp, down-light | 1 | 1 × IKEA SOLHETTA GU10 | 100 % | → terrace-wall-light-1 | circuit F1 (check) | none | 15 | other terrace |
+| terrace-wall-light-1 | lamp on the outside wall, already there: a black down-light, closed, most likely a GU10 inside (Zel, 2026-12-18; open it to check before buying the bulb) | (installed) outside wall lamp, down-light | 1 | 1 × IKEA SOLHETTA GU10 | 100 % | → living-switch-2 | circuit F1 (check that its wire ends in living-switch-2). A dimmable GU10 bulb makes it dimmable | none | 15 | other terrace |
+| terrace-wall-light-2 | lamp on the outside wall, already there: a black down-light, closed, most likely a GU10 inside (Zel, 2026-12-18; open it to check before buying the bulb) | (installed) outside wall lamp, down-light | 1 | 1 × IKEA SOLHETTA GU10 | 100 % | → living-switch-2 | circuit F1 (check) | none | 15 | other terrace |
 
 ## Balcony
 One step: on. Its switch is the third one in masbed-switch-1 (Master bedroom): the VIMAR switch stays.

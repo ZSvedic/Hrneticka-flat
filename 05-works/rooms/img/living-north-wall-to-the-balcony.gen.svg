@@ -489,12 +489,17 @@ z
 " clip-path="url(#pce69d00695)" style="fill: #ffffff; stroke: #1f6fd1; stroke-width: 2.52; stroke-linejoin: miter"/>
    </g>
    <g id="patch_16">
-    <path d="M 635.9067 88.98714 
-L 654.68898 88.98714 
-L 654.68898 70.20486 
-L 635.9067 70.20486 
+    <path d="M 645.29784 89.694 
+C 647.975861 89.694 650.544558 88.630011 652.438204 86.736364 
+C 654.331851 84.842718 655.39584 82.274021 655.39584 79.596 
+C 655.39584 76.917979 654.331851 74.349282 652.438204 72.455636 
+C 650.544558 70.561989 647.975861 69.498 645.29784 69.498 
+C 642.619819 69.498 640.051122 70.561989 638.157476 72.455636 
+C 636.263829 74.349282 635.19984 76.917979 635.19984 79.596 
+C 635.19984 82.274021 636.263829 84.842718 638.157476 86.736364 
+C 640.051122 88.630011 642.619819 89.694 645.29784 89.694 
 z
-" clip-path="url(#pce69d00695)" style="fill: #fde2e0; stroke: #d12a1f; stroke-width: 2.38; stroke-linejoin: miter"/>
+" clip-path="url(#pce69d00695)" style="fill: #1f6fd1; stroke: #1f6fd1; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_17">
     <path d="M 726.55704 154.40436 
@@ -574,7 +579,7 @@ z
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="639.83304" y="237.584454" transform="rotate(-0 639.83304 237.584454)">switch · 110</text>
    </g>
    <g id="text_25">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #a01810" x="645.29784" y="82.246493" transform="rotate(-0 645.29784 82.246493)">3</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="645.29784" y="82.246493" transform="rotate(-0 645.29784 82.246493)">3</text>
    </g>
    <g id="text_26">
     <text style="font-size: 6.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="659.55384" y="81.789638" transform="rotate(-0 659.55384 81.789638)">picture light · 241</text>

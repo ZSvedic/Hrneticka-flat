@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No Wi-Fi: what still works</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 24px; color: #222; max-width: 900px; line-height: 1.4; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  h2 { font-size: 17px; margin: 28px 0 6px; }
+  p.note { margin: 0 0 12px; color: #555; font-size: 14px; }
+  p.state { background: #fff6e0; border-left: 4px solid #e0a020; padding: 8px 12px; font-size: 14px; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; font-size: 14px; width: 100%; }
+  td, th { border: 1px solid #ddd; padding: 6px 10px; text-align: left; vertical-align: top; }
+  th { background: #f4f4f4; }
+  .code { color: #666; font-size: 12px; }
+  li { margin-bottom: 6px; }
+  .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; border: 1px solid #555; vertical-align: -1px; margin-right: 4px; }
+  .black { background: #222; } .green { background: #3c9a3c; } .red { background: #c0302a; } .orange { background: #f08a1c; }
+  footer { margin-top: 32px; font-size: 12px; color: #777; }
+</style>
+</head>
+<body>
+<h1>No Wi-Fi: what still works</h1>
+<p class="note">Hrnetička flat. In every room at least one light works from a wall button, and all shutters work.</p>
+<p class="state"><b>This is the plan of 2026-12-26.</b> No Shelly is in the walls yet, and nothing here is tested yet.</p>
+
+<h2>1. The rule</h2>
+<p>A button works without Wi-Fi only if it is wired to <b>the same Shelly module as the lamp</b>. A <a href="https://shelly-api-docs.shelly.cloud/gen2/Devices/Gen4/ShellyI4G4">Shelly i4</a> has no output: it only reports the press over Wi-Fi.</p>
+
+<h2>2. Room by room</h2>
+<div class="scroll"><table>
+<tr><th>Room</th><th>Works without Wi-Fi</th><th>Pressed where, which module</th><th>Does not work</th></tr>
+<tr><td>Living room</td><td>✅ sofa ceiling lamp, kitchen ceiling lamp</td><td>by the Hall door: the pair nearest the door = sofa, the other = kitchen<br><span class="dot green"></span>Dimmer Gen3 <span class="code">living-switch-1</span></td><td>dining pendant, LED strips, picture lights, smart floor lamp</td></tr>
+<tr><td>Hall and Corridor</td><td>✅ 7 ceiling spots</td><td>only further inside the Hall, 3.5 m from the front door<br><span class="dot green"></span>Dimmer Gen3 <span class="code">hall-switch-1</span></td><td>the buttons by the front door (<span class="dot orange"></span>i4 <span class="code">hall-switch-2</span>), LED strips, picture light</td></tr>
+<tr><td>Master bedroom</td><td>✅ two bedside lights</td><td>only at the bed<br><span class="dot green"></span>Dimmer Gen3 <span class="code">masbed-button-1, -2</span></td><td>the buttons by the door (<span class="dot orange"></span>i4 <span class="code">masbed-switch-2</span>), ceiling lamp (smart bulb), wall light, LED strip</td></tr>
+<tr><td>Master bathroom</td><td>✅ ceiling lamp, fan</td><td>outside the door<br><span class="dot black"></span>2PM Gen4, <span class="dot red"></span>1PM Mini <span class="code">masbed-switch-3</span></td><td>mirror light</td></tr>
+<tr><td>Guest bathroom</td><td>✅ ceiling lamp, fan</td><td>outside the door<br><span class="dot black"></span>2PM Gen4, <span class="dot red"></span>1PM Mini <span class="code">hall-switch-3</span></td><td>mirror light</td></tr>
+<tr><td>Technical room</td><td>✅ 6 ceiling spots, fan</td><td>by the door<br><span class="dot green"></span>Dimmer Gen3, <span class="dot red"></span>1PM Mini <span class="code">tech-switch-1</span></td><td>wall light</td></tr>
+<tr><td><b>Kid room</b> (changed)</td><td>✅ two ceiling lamps</td><td>by the door<br><span class="dot green"></span>Dimmer Gen3 <span class="code">kid-switch-1</span></td><td>wall lights, LED strip</td></tr>
+<tr><td><b>Guest room</b> (changed)</td><td>✅ ceiling lamp</td><td>by the door<br><span class="dot green"></span>Dimmer Gen3 <span class="code">guest-switch-2</span></td><td>wall lights</td></tr>
+<tr><td><b>Terrace</b> (changed)</td><td>✅ both wall lamps</td><td>only from the Living room, by the terrace door<br><span class="dot green"></span>Dimmer Gen3 <span class="code">living-switch-2</span></td><td>the Terrace buttons in the Kid room (<span class="dot orange"></span>i4 <span class="code">kid-switch-2</span>)</td></tr>
+<tr><td>Balcony</td><td>✅ lantern</td><td>its old switch, in the Master bedroom<br><span class="dot red"></span>1PM Mini <span class="code">masbed-switch-1</span></td><td>–</td></tr>
+<tr><td>Shutters</td><td>✅ all 10</td><td>their own buttons<br><span class="dot black"></span>2PM Gen4, one per shutter</td><td>moving on their own (sunrise, nobody home)</td></tr>
+</table></div>
+<p class="note" style="margin-top:8px">Also not working: "all off", presence sensors, phones, the wall display. A light that has no working button stays as it was: on stays on.</p>
+<p class="note"><b>Changed:</b> until 2026-12-26 these three had an i4, so no light worked there without Wi-Fi.</p>
+
+<h2>3. How the backup works</h2>
+<ol>
+<li><b>With Wi-Fi:</b> the button only sends a signal (Shelly setting "detached"). Home Assistant decides which lights go on, and how bright.</li>
+<li><b>A small script</b> on each module with a button and a lamp asks every 30 seconds: does Home Assistant answer?</li>
+<li><b>No answer twice</b> (about 1 minute): the button switches the lamp on its own module. On a dimmer: a short press = on or off, hold = brighter or darker (<a href="https://shelly-api-docs.shelly.cloud/gen2/ComponentsAndServices/Light">Shelly's "dual_dim"</a>).</li>
+<li><b>Home Assistant answers again:</b> back to normal.</li>
+</ol>
+<p class="note">Without the script, "detached" does nothing when the Wi-Fi is down: this backup is not automatic. Shutters, fans and the Balcony lantern need no script. Others already use such a script: <a href="https://gist.github.com/athena15/d729664ebda43e10ff4e168292aaf4c7">example</a>.</p>
+
+<h2>4. What can fail</h2>
+<div class="scroll"><table>
+<tr><th>What fails</th><th>What happens</th></tr>
+<tr><td>Only the internet</td><td>Lights and buttons work as always: everything talks inside the flat</td></tr>
+<tr><td>Wi-Fi or the router (one device)</td><td>The table above</td></tr>
+<tr><td>Home Assistant (the hub)</td><td>The table above</td></tr>
+</table></div>
+
+<h2>5. Please check</h2>
+<ol>
+<li><b>Blue wire (neutral, "nula")</b> in <span class="code">kid-switch-1</span> and <span class="code">guest-switch-2</span>: it must come from the ceiling lamp's circuit, not from the socket below. How is it pulled now?</li>
+<li><b>Terrace lamps:</b> does their wire end in <span class="code">living-switch-2</span>? If not, the dimmer goes into the box where it ends.</li>
+<li><b>Hall and Corridor spots:</b> does their wire end in <span class="code">hall-switch-1</span>?</li>
+<li><b>The script</b> on one dimmer, on the table: switch the router off. Does the button work within about a minute?</li>
+<li>Is it fine that the buttons by the front door and by the Master bedroom door do nothing without Wi-Fi? A plug-in night light in the Hall needs no Wi-Fi.</li>
+</ol>
+
+<footer>Hrnetička flat · <a href="https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/smart-home.md">Smart home</a> · <a href="https://github.com/ZSvedic/Hrneticka-flat/blob/main/05-works/wiring.md">which wire into which screw</a> · <a href="shelly-modules.html">the Shelly modules by colour</a> · <a href="https://github.com/ZSvedic/Hrneticka-flat/blob/main/issues/done/HRN054-no-wi-fi-a-light-in-every-room-must.md">why (HRN054)</a> · 2026-12-26</footer>
+</body>
+</html>

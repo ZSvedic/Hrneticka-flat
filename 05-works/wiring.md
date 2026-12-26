@@ -40,7 +40,7 @@ One module per shutter ("roleta") motor, behind its shutter push-buttons (VIMAR 
 - [Shelly 2PM Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-2pm-gen4)
 
 ## Button reader: Shelly i4 Gen4
-Where the lamps are smart themselves. The module only reports the press; it switches nothing.
+In masbed-socket-3, hall-switch-2 and kid-switch-2. The module only reports the press over Wi-Fi; it switches nothing, so without Wi-Fi its buttons do nothing.
 
 | Terminal | Wire | Goes to |
 |---|---|---|
@@ -59,7 +59,7 @@ Where the lamps are smart themselves. The module only reports the press; it swit
 - [Shelly i4 Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-i4-gen4)
 
 ## Dimmer for plain bulbs: Shelly Dimmer Gen3
-For the ceiling spots, the Living room ceiling lamps and the wall lights with GU10 bulbs.
+For the ceiling spots, the ceiling lamps of the Living room, Kid room and Guest room, the Terrace lamps, and the wall lights with GU10 bulbs.
 
 | Terminal | Wire | Goes to |
 |---|---|---|
@@ -74,7 +74,9 @@ For the ceiling spots, the Living room ceiling lamps and the wall lights with GU
 
 - A dimmer ("dimer") of a wall light has no buttons of its own: S1 and S2 stay free. It sits behind the socket that feeds the lamp (column "Feed" of [`lights.md`](lights.md)): phase and neutral from that socket, O → the new wire up to the lamp. kid-socket-3 holds two (Zel, 2026-12-16, [HRN024](../issues/done/HRN024-where-each-wall-light-dimmer-sits.md)).
 - The bed buttons in the Master bedroom go to S1 and S2 of their lamp's dimmer.
-- **living-switch-1:** three dimmers. O of each = the wire of its old rocker: the sofa lamp, the kitchen lamp, the dining pendant. S1 and S2 of the first = the Living group pair; of the second = the free pair; of the third: free. Setting (Zel): buttons "detached".
+- **living-switch-1:** three dimmers. O of each = the wire of its old rocker: the sofa lamp, the kitchen lamp, the dining pendant. S1 and S2 of the first = the Living group pair; of the second = the free pair; of the third: free.
+- **living-switch-2:** O = the wire of the two Terrace lamps, S1 and S2 = the Terrace pair. **kid-switch-1, guest-switch-2:** O = the wire of the ceiling lamps, S1 and S2 = the pair in that box.
+- Setting (Zel), every dimmer with buttons: "detached", plus the [no-Wi-Fi script](smart-home.md#no-wi-fi).
 - [Shelly Dimmer Gen3: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-dimmer-gen3)
 
 ## Bathroom lights: Shelly 2PM Gen4
@@ -93,7 +95,7 @@ In the switch box outside each bathroom door. The same module as for a shutter; 
 ![Wiring of the bathroom lights module](img/wiring-bathroom-lights-shelly-2pm-gen4.gen.svg)
 
 - The wire that went from the old switch to the mirror: join it to the phase with a connector, so the mirror outlet always has power.
-- Setting (Zel): profile "Switch", buttons "detached": Home Assistant makes the two steps.
+- Setting (Zel): profile "Switch", buttons "detached": Home Assistant makes the two steps. Plus the [no-Wi-Fi script](smart-home.md#no-wi-fi): without Wi-Fi the buttons switch the ceiling lamp.
 - [Shelly 2PM Gen4: wiring diagrams](https://www.shelly.com/blogs/documentation/shelly-2pm-gen4)
 
 ## Bathroom fan: Shelly 1PM Mini Gen4

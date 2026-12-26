@@ -18,10 +18,12 @@ Done items are gone from here: their answers are in [as-built](../02-as-built/RE
 - **Fans:** the bathroom fans and the Technical room fan get their 1PM Mini at the fan, because hall-switch-3, masbed-switch-3 and tech-switch-1 are too shallow ([boxes](../05-works/boxes.md)). Is there room at each fan? Where does each fan's wire end, and on which circuit is the Technical room fan?
 - **kid-socket-3:** deep enough for the socket and two dimmers ([boxes](../05-works/boxes.md))?
 - **Fuse board, after the inspection** ([HRN047](HRN047-works-in-two-phases-before-and-after.md)): what the 40 A contactor switches and the breaker after F19 with no label. Read them from the board's schematic, which comes with the cover in about 2 months.
-- **Terrace lamps:** open one to confirm the GU10 bulb, and decide in which box the dimmer goes.
+- **Blue wire (neutral), ask now:** in kid-switch-1 and guest-switch-2 it must come from the ceiling lamp's circuit, not from the socket below ([HRN054](done/HRN054-no-wi-fi-a-light-in-every-room-must.md)). Already pulled from the socket? Pull another one, or a bypass at the lamp.
+- **Terrace lamps:** open one to confirm the GU10 bulb. Does their wire end in living-switch-2? The dimmer goes there; if not, where the wire ends.
 - **Hall and Corridor spots:** in which box does the wire to the spots end? Their dimmer goes into that box (planned: hall-switch-1); in the other boxes the old switch wires are joined through.
 
 ## Thread
+- 2026-12-26 Claude: + the blue wire and the Terrace wire, from HRN054.
 - 2026-12-18 Claude: cleanup: the done items left the list (answers in as-built and boxes); the fan and kid-socket-3 checks added from boxes.md.
 - 2026-12-18 Zel: the heat pump does not cool; two AC units do. Outdoor nameplate not needed.
 - 2026-12-18 Zel: the hair-dryer socket item was out of date; removed.

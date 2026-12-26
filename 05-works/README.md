@@ -16,6 +16,7 @@ What gets drilled, wired and made smart. Start with a room: its page shows how t
 | [`smart-home.md`](smart-home.md) | How the control works: groups, steps, rules, circuits, open points |
 | [`electrician-day-1.md`](electrician-day-1.md) | **Electrician, day 1** (2026-12-17): the rules to say, what changed, the questions, the photos |
 | [`shelly-modules.html`](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html) | **The five Shelly modules:** colour, what each does, which goes behind which front |
+| [`no-wifi.html`](https://zsvedic.github.io/Hrneticka-flat/05-works/no-wifi.html) | **No Wi-Fi: what still works,** room by room, and how the backup works |
 | [`wiring.md`](wiring.md) | **Which wire goes into which screw** of each Shelly module, with a drawing per module. For the electrician |
 | `scripts/` | The agent's tools: `data.py` reads the tables and the model, `rooms.py` writes the room pages, `sheets.py` the print file, `wiring.py` the wiring drawings in `img/` |
 | [`journal.md`](journal.md) | Why things are as they are: decisions, options not chosen, facts checked once |
