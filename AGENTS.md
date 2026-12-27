@@ -35,7 +35,7 @@ The readers are Zel, his brother, the electrician and the painter. Each has abou
 - **Links everywhere:** the repo is read on GitHub.
 - **The name says the kind of file:** `scripts/` = tools only the agent touches; `.gen.` before the extension = generated, never edited by hand; everything else is hand-written.
 - **English only.** After a trade term a worker reads or hears, the word workers use in Croatian, in quotes: `wall chasing ("štemanje kanala")`. Not for everyday words. Never a second, Croatian version of a document.
-- **Two deliveries from the same data:** pages on GitHub, and one print file (a sheet per wall, cut-outs at real size).
+- **Two deliveries from the same data:** pages on GitHub, and one print file (a sheet per wall).
 - **Modules stay numbered by phase.** One agent works in one module.
 
 ## The one rule: positions live only in the model
@@ -66,7 +66,7 @@ A decision is written once, in its current state, in the file that owns it. The 
 ## Change a light or a box (checklist)
 1. **Where:** move or add it in the model. One item is several objects with the same code: the pieces (`<code> – …`), the light sources (`<code>: up` …), the invisible marker `<code>: outlet` for a new outlet, and for a box the visible `<code> – front: …`. Move all of them. Then the plan PNG ([`04-model/README.md`](04-model/README.md)).
 2. **Why:** [`03-design/README.md`](03-design/README.md), if Zel's wish or the decision for the room changes.
-3. **What:** its row in [`05-works/lights.md`](05-works/lights.md) or [`05-works/boxes.md`](05-works/boxes.md). A new product also needs a row in [`06-shopping/products.md`](06-shopping/products.md).
+3. **What:** its row in [`05-works/lights.md`](05-works/lights.md) or [`05-works/boxes.md`](05-works/boxes.md) (there also "Now" and "Later", the short texts of the print file). A new product also needs a row in [`06-shopping/products.md`](06-shopping/products.md).
 4. **Generate:** `<venv>/bin/python 05-works/scripts/rooms.py`, then `<venv>/bin/python 05-works/scripts/sheets.py` and `python3 06-shopping/scripts/shopping.py`. Fix every WARNING. Check the printed counts (points for the electrician, GU10 bulbs, total €) against what you meant to change.
 5. **Renders only if Zel asks:** a full render takes about 32 min. `make_lights.py` reads the column "Render" of `lights.md`; a new lamp type needs its data in `07-blender/groups.json`.
 6. **Commit:** the pre-commit hook rebuilds `04-model/Home.gen.xml`.

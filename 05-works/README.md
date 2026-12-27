@@ -9,8 +9,7 @@ What gets drilled, wired and made smart. Start with a room: its page shows how t
 | File | What |
 |---|---|
 | [`rooms/`](rooms/) | **A page per room**, with drawings. Generated: never edit |
-| [`print.gen.pdf`](print.gen.pdf) | **The print file**, A4: a sheet per wall, then cut-outs to stick on the wall: every new or changed switch, socket, sensor and box at real size, and a small card for each lamp outlet. After the first page: which Shelly module sits in which box, by room, with coloured dots; each cut-out also shows "Behind:" and the VIMAR part numbers. Last: the wiring of the modules. Generated |
-| [`print-again.gen.pdf`](print-again.gen.pdf) | **Only what changed with Zel's site notes of 2026-12-07.** Out of date since: print the whole [`print.gen.pdf`](print.gen.pdf) instead. Generated |
+| [`print.gen.pdf`](print.gen.pdf) | **The print file**, A4: a first page, one sheet per wall with work on it, one wiring page. Generated |
 | [`lights.md`](lights.md) | **One row per light:** product, bulbs, brightness per step, dimmer, feed, work |
 | [`boxes.md`](boxes.md) | **One row per box** (switch, socket, sensor, display): front, what it does, what is behind it, feed, work |
 | [`smart-home.md`](smart-home.md) | How the control works: groups, steps, rules, circuits, open points |
@@ -57,11 +56,11 @@ Trade terms on the room pages, with the word a worker in Zagreb uses. `scripts/r
 | dimmer | dimer |
 
 ## Print file
-- Print [`print.gen.pdf`](print.gen.pdf) on A4 at **100 %** (not "fit to page"). Every page has a 100 mm bar: measure it.
-- **Wall sheets** (landscape): the wall seen from inside the room, the scale is written on the sheet, and a table with heights and distances.
-- **Cut-outs** (portrait): cut along the dashed line. The number is the dot on the wall sheet. The cross is the point the height and the distance refer to.
-- Only boxes are at real size: switches, sockets, bed buttons, presence sensors, the display, the 24 V box covers. A lamp gets a small card that marks its outlet.
-- **Black and white works:** the shape of a dot says its state (filled = new, ring = existing that changes, square = do not drill yet, small dotted ring = no work). A cable inside drywall is a thin dashed line; a cable cut into concrete is a thick line with ticks. An existing wire is a grey dash-dot line.
-- **Printed an earlier file?** Print the whole file again: [`print-again.gen.pdf`](print-again.gen.pdf) is out of date ([HRN051](../issues/HRN051-laptop-tech-hub-1-marker-room-pages.md)). Such a file is made with `scripts/sheets.py --again <list>`; a changed cut-out replaces the old one with the same number.
-- **Module pages** (portrait), after the first page: which Shelly module sits in which box, by room. The dot colour is the colour of the module's box ([Shelly page](https://zsvedic.github.io/Hrneticka-flat/05-works/shelly-modules.html)).
-- **Wiring pages** (portrait), last: the rules and a drawing per module from [`wiring.md`](wiring.md).
+Print [`print.gen.pdf`](print.gen.pdf) on A4, landscape, and stick each sheet on its wall. The top 15 mm are free for the tape.
+
+- **A wall sheet:** the wall with a number and a height at each point; below it, one row per point: where · now · later · the module behind · what works without Wi-Fi.
+- **Now** = before the inspection, **Later** = after it ([HRN047](../issues/HRN047-works-in-two-phases-before-and-after.md)). These texts are the columns "Now" and "Later" of [`boxes.md`](boxes.md); a light's row is made from [`lights.md`](lights.md).
+- **A wall with no work** has no sheet. Its name is on the first page.
+- **Black and white works:** filled dot = new, ring = existing that changes, red square = do not drill yet, grey = no work. Dashed line = new cable in drywall, thick line with ticks = cut into concrete.
+- **Last page:** the wires of each Shelly module, from the column "Short" in [`wiring.md`](wiring.md).
+- **Something changed?** Print only that wall's page: page = sheet number + 1.

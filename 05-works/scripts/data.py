@@ -1,4 +1,4 @@
-# One-time file, converts the hand tables (lights.md, boxes.md, products.md) and the model (.sh3d) to Python data for the other scripts, last modified by Fable 5.2 on 2026-12-04 18:50
+# One-time file, converts the hand tables (lights.md, boxes.md, products.md) and the model (.sh3d) to Python data for the other scripts, last modified by Opus 5.6 on 2026-12-27 17:00
 """The shared reader. No libraries needed (system python3 works).
 Hand tables: 05-works/lights.md, 05-works/boxes.md (one row per light, per box), 06-shopping/products.md (one row per product),
              05-works/smart-home.md (table of circuits), 05-works/README.md (table "Terms"), 02-as-built/README.md (table "Walls": site checks).
@@ -136,7 +136,7 @@ for e in root.iter():
     if e.tag not in ('pieceOfFurniture', 'light') or not e.get('x'): continue
     m = re.match(r'([a-z]+(?:-[a-z]+)+-\d+)(: outlet|: 24 V box| – as built: | – front| – bracket|: | – )?(.*)', e.get('name', ''))
     if not m: continue
-    if e.tag == 'pieceOfFurniture' and m.group(2) in (' – front', ' – ', ': 24 V box') and not m.group(3).startswith('arm'):   # what shows on the wall, for the cut-outs
+    if e.tag == 'pieceOfFurniture' and m.group(2) in (' – front', ' – ', ': 24 V box') and not m.group(3).startswith('arm'):   # what shows on the wall, and how big
         SHAPES.setdefault(m.group(1) + (': 24 V box' if '24 V box' in e.get('name') else ''), []).append(dict(
             front=m.group(2) == ' – front', x=float(e.get('x')), y=float(e.get('y')), w=float(e.get('width')), d=float(e.get('depth')), ang=float(e.get('angle') or 0),
             h=float(e.get('height')), el=float(e.get('elevation') or 0), name=m.group(3).lstrip(': ')))

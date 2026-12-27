@@ -28,6 +28,10 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - **Living group = Living room + Hall + Corridor** (Zel, 2026-12-01, option A). The Hall and Corridor are one open space with no door; the Living room is behind a door.
 - **Plates** (Zel, 2026-12-16): Zel buys every carbon matt plate (switches, seen sockets); the builder fits them after the second painting (end of December). Why: the builder's plates are white.
 
+**Print file**
+- **One sheet per wall, no cut-outs** (Zel, 2026-12-27, [HRN055](../issues/done/HRN055-print-file-one-dense-sheet-per-wall.md)). Why: 65 cut-outs took too long to cut and tape, and the text needed reading glasses. Now the text is 10 pt or more, in a narrow font, and the top is free for the tape. Two stages, Now and Later, because the works have two phases (HRN047).
+- **Short texts are written by hand** in the columns "Now" and "Later" of [`boxes.md`](boxes.md): cutting the long cells by script lost the point.
+
 **Devices**
 - **No consultants** (Zel, 2026-12-06): the firms he asked had no time. Zel and Claude choose and set up the devices; the electrician wires from [`wiring.md`](wiring.md).
 - **Hub in the Technical room** (Zel, 2026-12-02), not in the Corridor. Why: the drywalls around it let the radio signal through. It stands on the shelf and plugs into a double socket (Zel, 2026-12-07), on a small network switch beside the UniFi router: no network socket, no box (Wi-Fi for now, Zel, 2026-12-17, [03-design](../03-design/README.md#technical-room)). Why a cable to the hub: Home Assistant Green has no Wi-Fi.
@@ -126,9 +130,8 @@ Why things are the way they are in this folder. The full journal up to 2026-12-0
 - `scripts/data.py` reads the model file itself (`Home.gen.xml` can be stale until a commit). Run alone, it checks the tables against the model.
 - It finds tables by heading and column name ("Terms" in `README.md`, "Short name" in `smart-home.md`, "Walls" in `02-as-built/README.md`): do not rename them.
 - `scripts/wiring.py` finds a module by the table column "Terminal" in [`wiring.md`](wiring.md), and the rules by the heading "Rules". A section title is "what: product".
-- `scripts/rooms.py`: an existing box is an "as built" item of the model. `tap()` decides where a new cable starts at an existing wire. `front_kind()` reads the modules of a switch plate from the column "Front" of `boxes.md`, left to right, by the part numbers in `MODS`; `sheets.py` draws the same modules on the cut-out.
-- `scripts/sheets.py --again <list>` writes `print-again.gen.pdf`: only the listed cut-outs and pages. The list is typed by hand; the script does not find what changed. The file is not rebuilt by a normal run: after the next change of the print file, write it again or delete it.
-- `scripts/sheets.py`: the plate of the two bed-button boxes is not in the model (drawn 120 × 80 mm). Zel accepted the assumed size (2026-12-04); check it against the real plate.
+- `scripts/rooms.py`: an existing box is an "as built" item of the model. `tap()` decides where a new cable starts at an existing wire. `front_kind()` reads the modules of a switch plate from the column "Front" of `boxes.md`, left to right, by the part numbers in `MODS`; `sheets.py` draws the same modules in the row of the box.
+- `scripts/sheets.py` warns when: a text does not fit, a label covers a point, the modules in "Later" and "Behind" differ, the modules on the sheets and in the shopping list differ, or a point with work is on no sheet.
 
 ## Log
 New entries go here, newest at the bottom: date, what, why, what's next.
@@ -144,3 +147,4 @@ New entries go here, newest at the bottom: date, what, why, what's next.
 - **2026-12-18:** cleanup: the fan modules sit at the fan in [`wiring.md`](wiring.md) too; links to issues instead of old decision numbers; the rules in the README link to [`smart-home.md`](smart-home.md). **Next:** the room pages and the print file on the laptop ([HRN051](../issues/HRN051-laptop-tech-hub-1-marker-room-pages.md)).
 - **2026-12-19:** the electrician cut the chases for living-picture-light-1, -2 (with its 24 V box), the TV shelf and kid-wall-light-2, -3 now, in phase 1: marked `now:`; the picture lights no longer wait for HRN003. He sets a new round 60 mm box beside a socket instead of enlarging it. **Next:** Zel measures ([HRN053](../issues/HRN053-measure-the-new-chases-and-boxes.md)), then the model and the drawings.
 - **2026-12-26:** no Wi-Fi: dimmers instead of the i4 in kid-switch-1, guest-switch-2 and living-switch-2; plain bulbs in the Kid room and Guest room (HRN054). Pages and print file rebuilt. **Next:** the electrician's two answers ([HRN015](../issues/HRN015-site-visit-list.md)); write and test the script ([HRN016](../issues/HRN016-buy-and-try-one-sample-of-each.md)).
+- **2026-12-27:** the print file made again: 27 pages instead of 53, a dense sheet per wall, one first page, one wiring page (HRN055). `print-again.gen.pdf` deleted. masbed-socket-3 is now "existing box": the i4 goes behind it, so the electrician has 66 points, not 65. **Next:** [HRN053](../issues/HRN053-measure-the-new-chases-and-boxes.md) moves some points; then run the scripts again.

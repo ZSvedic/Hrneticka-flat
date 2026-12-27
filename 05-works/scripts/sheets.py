@@ -1,316 +1,421 @@
-# One-time file, converts the model and the rows of lights.md and boxes.md to the print file (A4 first page, wall sheets, real-size cut-outs), last modified by Opus 5.5 on 2026-12-17 16:00
-"""The print file for the walk-through: 05-works/print.gen.pdf, all A4.
-1. First page: how to use the sheets, the legend, the rules (read from 05-works/README.md, section "Rules"), a small plan of the flat,
-   the list of sheets per room, and the walls where a new cable is cut into concrete (for the painter).
-2. Wall sheets (landscape): one per wall that has something on it. The same drawing as on the room page, at a scale written on the sheet,
-   and a table: number, what, code, height, distance along the wall, what to do.
-3. Cut-out sheets (portrait), with a dashed cut border. Only boxes are at real size (Zel, 2026-12-04): switches, sockets, bed buttons,
-   presence sensors, the display, 24 V box covers. A lamp gets a small card that marks its outlet ("mark only").
-   The number on a cut-out is the number of the dot on the wall sheet. The black cross is the point the height and distance refer to.
-4. Wiring pages (portrait), last: which Shelly module sits in which box (from boxes.md and lights.md), the rules and one drawing per module
-   (from wiring.md, drawn by wiring.py).
-Every page has a 100 mm bar: measure it after printing (print at 100 %, not "fit to page").
-Sizes come from the model (the pieces "<code> – front: …"). On a switch plate the modules are drawn from the column "Front" of boxes.md.
-Usage (repo root): <venv>/bin/python 05-works/scripts/sheets.py [room code …]     (needs matplotlib; no room = all rooms; run rooms.py first)
-Only what changed, for someone who printed an earlier file: <venv>/bin/python 05-works/scripts/sheets.py --again <list>
-   writes 05-works/print-again.gen.pdf. The list, with commas: item codes (their cut-outs), "first" (the first page), "wall-3" (wall sheet 3), "wiring".
-   The pages are the same as in the full file; only the changed cut-outs are put together on sheets of their own."""
-import sys, os, re, math, glob, datetime, textwrap
+# One-time file, converts the model and the rows of lights.md, boxes.md and wiring.md to the print file (first page, a sheet per wall, one wiring page), last modified by Opus 5.6 on 2026-12-27 16:00
+"""The print file: 05-works/print.gen.pdf, all A4 landscape (Zel, 2026-12-27, HRN055: no cut-outs, big text, everything about a wall on its sheet).
+1. First page: how to use it, the modules, the walls cut into concrete, the list of sheets with a small plan.
+2. Wall sheets: one per wall that has work on it. The wall with a number and a height at every point, and one row per point:
+   where · now (box and wires) · later (front, buttons) · the module behind · what works without Wi-Fi.
+   Boxes: the columns "Now" and "Later" of boxes.md. Lights: made from their row in lights.md. A point with no work is only a grey mark.
+3. Wiring: one page, a card per Shelly module, from the column "Short" of the tables in wiring.md, and its rules.
+The top 15 mm of a page stay empty for the tape. No text is under 10 pt, except the date line and the names on the small plan.
+Warnings: a text that does not fit, a label that covers another one, and modules in "Later" that differ from "Behind".
+Usage (repo root): <venv>/bin/python 05-works/scripts/sheets.py     (needs matplotlib; run rooms.py first)"""
+import os, re, glob, itertools, collections, datetime
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+plt.rcParams['figure.max_open_warning'] = 0
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.patches import Rectangle, Circle, Polygon
 import data as D, rooms as R, wiring as Wr
 from data import ROOMS, KIND, LIGHTS, BOXES
 
-MM = 1 / 25.4; NATIVE = 10 / (0.0165 * 25.4)                 # the room pages draw a wall at about 1:23.9
+MM = 1 / 25.4; W, H, X0, X1, TOP = 297, 210, 10, 287, 17
+NAR = ['Arial Narrow', 'Helvetica Neue', 'Arial', 'DejaVu Sans']; SAN = ['Arial', 'Helvetica', 'DejaVu Sans']
 _stamps = [m.group(1) for f in glob.glob(os.path.join(D.W5, 'rooms', '*.gen.md')) for m in [re.search(r'Generated on (\d{4}-\d\d-\d\d)', open(f, encoding='utf-8').read())] if m]
 TODAY = max(_stamps) if _stamps else datetime.date.today().isoformat()      # the date of the newest room page: the file changes only when a room changes
-WORK = {'new': 'NEW', 'wait': 'DO NOT DRILL YET', 'change': 'existing, changes', 'same': 'no work in the wall'}
+BLUE, RED, OKC, NOC = '#1f6fd1', '#c0281e', '#1c7a35', '#a01810'
+MOD = {'2PM': '#222222', 'Dimmer': '#3c9a3c', '1PM Mini': '#c0302a', 'i4': '#f08a1c', 'RGBW': '#f2d21b', '24 V supply': '#bbbbbb'}
+FULL = {'2PM': 'Shelly 2PM Gen4', 'Dimmer': 'Shelly Dimmer Gen3', '1PM Mini': 'Shelly 1PM Mini Gen4', 'i4': 'Shelly i4 Gen4', 'RGBW': 'Shelly Plus RGBW PM', '24 V supply': 'Mean Well LPV'}
+C = dict(no=X0 + 4, where=X0 + 10, box=X0 + 73, front=X0 + 138, line=X0 + 165, mod=X0 + 209, wifi=X0 + 241); LH = 4.95
+WARN = []; NUM = {}; SHOWN = collections.Counter()                          # NUM: code -> (number on its wall, sheet, room)
+def warn(t): WARN.append(t); print('WARNING:', t)
 
-def sheet(pdf, land):
-    """An empty A4 page with an axes in millimetres from the bottom left corner."""
-    W, H = (297, 210) if land else (210, 297)
-    fig = plt.figure(figsize=(W * MM, H * MM), facecolor='white'); ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, W); ax.set_ylim(0, H); ax.axis('off')
-    x0 = W - 110
-    ax.plot([x0, x0 + 100], [8, 8], color='k', lw=0.8)
-    for i in range(11): ax.plot([x0 + 10 * i] * 2, [8, 10.5 if i % 5 == 0 else 9.5], color='k', lw=0.6)
-    ax.text(x0 - 2, 8, 'Check: this bar is 100 mm. If not, print again at 100 %.', fontsize=6, ha='right', va='center', color='#444')
-    return fig, ax, W, H
-
-def what(it):
-    c = it['code']; L, B = LIGHTS.get(c), BOXES.get(c); k = KIND.get(it['kind'], it['kind'])
-    t = (L['Product'] + (f" × {L['Lamps']}" if L['Lamps'] != '1' else '')) if L else (' + '.join(D.parts(B['Front'])) or B['Box']) if B else it['what'] or ''
-    return k if t.lower() in ('', k.lower()) else f'{k}: {t}'
-def todo(it):
-    c = it['code']; L, B = LIGHTS.get(c), BOXES.get(c); row = L or B or {}
-    t = WORK[it['st']]
-    if it['st'] in ('new', 'wait'): box = bool(B and 'box' in B['Work']); t += (' box ' if box else ' outlet ') + D.hr_word('new flush box' if box else 'new outlet')
-    if it.get('later'): t = 'AFTER THE INSPECTION: ' + t
-    if it['st'] == 'wait': t = 'DO NOT DRILL YET' + (f" (open decision {row['Waits']})" if not D.nothing(row.get('Waits', '–')) else '')
-    return t.strip()
-def view(code): return 'seen from the ' + ROOMS[code].lower() if ROOMS[code] in D.OUTDOOR else 'seen from inside the room'
-
-def cover(pdf, index, cutidx, chased, n_cut, n_wir):
-    """The first page. index: room code -> its wall sheet numbers; cutidx: room code -> its cut-out sheet numbers; chased: (room, wall, codes)."""
-    fig, ax, W, H = sheet(pdf, True)
-    ax.text(10, 198, 'Hrnetička flat: wall sheets and cut-outs', fontsize=17, fontweight='bold', va='center')
-    ax.text(W - 10, 198, f'for the walk-through · {TODAY}', fontsize=8, ha='right', va='center', color='#555')
-    y = 187
-    def head(t):
-        nonlocal y; y -= 2.5; ax.text(10, y, t, fontsize=10, fontweight='bold', va='center'); y -= 6
-    def para(t, x=10, width=118, fs=7.6):
-        nonlocal y
-        for i, ln in enumerate(textwrap.wrap(t, width)): ax.text(x + (2.6 if i else 0), y, ln, fontsize=fs, va='center', color='#111'); y -= 4.1
-    head('How to use')
-    for t in ('1. Print at 100 % (not "fit to page"). Measure the 100 mm bar at the bottom of a page.',
-              '2. Stick each wall sheet on its wall. A number on it is one dot: a light, a switch, a socket, a sensor.',
-              '3. Cut the cut-outs along the dashed lines. A box (switch, socket, sensor, display, cover) is at real size. A lamp has only a small card '
-              '"mark only": its cross is where the cable comes out.',
-              '4. Stick each cut-out at the height and distance written on it. The cross is the point that is measured. On an existing box: stick it on the box.',
-              '5. Mark the dashed cable lines with tape. They are a proposal: the electrician picks the real route.',
-              '6. Two phases (HRN047). Now, before the technical inspection: boxes in drywall, a few outlets in concrete, a blue wire to every switch box, '
-              'blank covers. AFTER THE INSPECTION: the rest of the concrete outlets, every Shelly, front, power supply and LED strip.'): para(t)
-    head('Signs (the shape tells, also on a black-and-white print)')
-    for i, (st, t) in enumerate((('new', 'new outlet or box'), ('change', 'existing box or outlet that changes'), ('same', 'no work in the wall'), ('wait', 'do not drill yet: an open decision is in the way'))):
-        xx, yy = 10 + 62 * (i % 2), y - 4.6 * (i // 2); ax.add_patch(R.dot(xx + 2.5, yy, 1.9, st, lw=0.9)); ax.text(xx + 7, yy, t, fontsize=7.6, va='center')
-    y -= 9.2
-    for m in ('drywall', 'concrete'):
-        R.cable(ax, [10.3, 15.2], [y, y], m, k=0.28); ax.add_patch(Rectangle((72, y - 1.5), 9, 3, fc=R.MATBAND[m], ec='#777', lw=0.4, hatch=R.MATHATCH.get(m)))
-        ax.text(17, y, 'new cable ' + ('inside ' + D.hr(m) if m == 'drywall' else 'cut into ' + D.hr(m)), fontsize=7.6, va='center')
-        ax.text(83, y, f'band under the ceiling: {m}', fontsize=7.6, va='center'); y -= 4.6
-    ax.plot([10.3, 15.2], [y, y], **R.WIRE); ax.text(17, y, 'existing wire (the electrician; not measured)', fontsize=7.6, va='center')
-    ax.plot([72, 81], [y, y], **R.WIRE); ax.add_patch(Rectangle((75.3, y - 1.2), 2.4, 2.4, fc='white', ec='#222', lw=0.9, zorder=4)); ax.text(83, y, 'a new cable starts at that wire', fontsize=7.6, va='center'); y -= 4.6
-    head('Rules')
-    rules = re.search(r'^## Rules\n(.*?)(?=^## )', open(os.path.join(D.W5, 'README.md'), encoding='utf-8').read(), re.S | re.M)
-    for l in (rules.group(1).splitlines() if rules else []):
-        if l.startswith('- '): para('• ' + re.sub(r'\[([^\]]*)\]\([^)]*\)|[`*]', lambda m: m.group(1) or '', l[2:]))
-    n = D.counts()
-    para(f"• {sum(n.values())} points for the electrician: {n['new']} new, {n['wait']} wait (square), {n['change']} existing that change.")
-    head(f"Walls with a new cable cut into concrete {D.hr_word('wall chasing')}: repair before painting")
-    for room, wall, codes in chased: para(f"• {room}, {wall[0].lower() + wall[1:]}: {', '.join(codes)}")
-    if not chased: para('• none')
-    # right half: the sheets per room, and a small plan
-    x = 160; yy = 187 - 2.5; ax.text(x, yy, 'Sheets', fontsize=10, fontweight='bold', va='center'); yy -= 6
-    rng = lambda ns: (str(ns[0]) if len(ns) == 1 else f'{ns[0]}–{ns[-1]}' if ns == list(range(ns[0], ns[-1] + 1)) else ', '.join(map(str, ns))) if ns else '–'
-    for a, t in ((x, 'Room'), (x + 42, 'Wall sheets'), (x + 72, 'Cut-out sheets')): ax.text(a, yy, t, fontsize=7.6, fontweight='bold', va='center')
-    ax.plot([x, x + 110], [yy - 2.3, yy - 2.3], color='#888', lw=0.5); yy -= 4.6
-    for code in index:
-        for a, t in ((x, ROOMS[code]), (x + 42, rng(index[code])), (x + 72, rng(cutidx.get(code, [])))): ax.text(a, yy, t, fontsize=7.6, va='center')
-        yy -= 4.3
-    ax.text(x, yy - 1, f'Walls of a room: north, east, south, west. Then {n_cut} cut-out sheets. The last {n_wir} pages: wiring of the Shelly modules.', fontsize=6.6, va='center', color='#444')
-    polys = [(name, D.POLY[name]) for name in ROOMS.values()]; xs = [p[0] for n, pl in polys for p in pl]; ys = [p[1] for n, pl in polys for p in pl]
-    k = min(112 / (max(xs) - min(xs)), (yy - 28) / (max(ys) - min(ys))); px = lambda q: (x + (q[0] - min(xs)) * k, yy - 8 - (q[1] - min(ys)) * k)
-    for name, pl in polys:
-        out = name in D.OUTDOOR
-        ax.add_patch(Polygon([px(q) for q in pl], closed=True, fc='#fbfaf7' if not out else 'none', ec='#333' if not out else '#999', lw=0.9 if not out else 0.6, ls='-' if not out else (0, (4, 2))))
-        cx, cy = px((sum(q[0] for q in pl) / len(pl), sum(q[1] for q in pl) / len(pl))); bw = (max(q[0] for q in pl) - min(q[0] for q in pl)) * k
-        if name == 'Hall': cx, cy = px(((min(q[0] for q in pl) + max(q[0] for q in pl)) / 2, (max(q[1] for q in pl) + min(q[1] for q in pl)) / 2 + 20))
-        ax.text(cx, cy, name.replace(' room', '\nroom').replace(' bedroom', '\nbedroom').replace(' bathroom', '\nbath') if bw < 30 else name, fontsize=5.6, ha='center', va='center', color='#333', rotation=90 if name == 'Corridor' else 0)
-    ax.annotate('N', xy=(x + 106, yy - 8), xytext=(x + 106, yy - 20), ha='center', fontsize=8, fontweight='bold', arrowprops=dict(arrowstyle='-|>', color='k', lw=0.8))
-    pdf.savefig(fig); plt.close(fig)
-
-def wall_sheet(pdf, code, w, its, n):
-    Wc, Hc, top = R.wall_size(w, its); rows = len(its)
-    N = next(s for s in (10, 15, 20, 25, 30, 35, 40, 50, 60) if Wc * 10 / s <= 277 and Hc * 10 / s + rows * 4.6 + 12 <= 168)
-    fig, ax, W, H = sheet(pdf, True)
-    ax.text(10, 198, f"{ROOMS[code]} · {w['title']}", fontsize=15, fontweight='bold', va='center')
-    ax.text(W - 10, 198, f'wall sheet {n} · Hrnetička flat · {TODAY}', fontsize=7, ha='right', va='center', color='#555')
-    ax.text(10, 191.5, f"{w['behind']} · {round(w['L'])} cm long · {view(code)} · scale 1:{N} (1 cm on paper = {N} cm on the wall)", fontsize=8, va='center', color='#333')
-    wd, hd = Wc * 10 / N, Hc * 10 / N
-    R.draw_wall(fig.add_axes([10 / W, (187 - hd) / H, wd / W, hd / H]), code, w, its, k=NATIVE / N)
-    y = 187 - hd - 5; cols = (10, 19, 126, 172, 186, 229)
-    for x, t in zip(cols, ('No.', 'What', 'Code', 'Height', 'Along the wall', 'Do')): ax.text(x, y, t, fontsize=7.5, fontweight='bold', va='center')
-    ax.plot([10, W - 10], [y - 2.4, y - 2.4], color='#888', lw=0.5)
-    for it in its:
-        y -= 4.6; tc = R.COL[it['st']][2]
-        ax.add_patch(R.dot(13, y, 1.9, it['st'], lw=0.8)); ax.text(13, y - 0.1, str(it['num']), fontsize=6, fontweight='bold', color=tc, ha='center', va='center', zorder=6)
-        t = what(it)
-        for x, s in zip(cols[1:], (t[:76] + ('…' if len(t) > 76 else ''), it['code'], f"{it['h']} cm", R.reference(w, R.along(w, it)), todo(it))):
-            stop = it['st'] == 'wait' and x == cols[-1]; ax.text(x, y, s, fontsize=7.5, va='center', color='#a01810' if stop else '#111', fontweight='bold' if stop else 'normal')
-    for i, ln in enumerate(textwrap.wrap(R.LEGEND + ' · heights to the centre', 215)): ax.text(10, 16 - 2.6 * i, ln, fontsize=5.6, va='center', color='#444')
-    pdf.savefig(fig); plt.close(fig)
-
-def shape(it):
-    """Real-size outline of an item, in mm around its reference point: the pieces from the model, (x0, y0, x1, y1, pieces). None = a lamp, too big, or not in the model."""
-    c = it['code']
-    if c in LIGHTS: return None                                                                # a lamp: only its outlet is marked
-    ps = D.SHAPES.get(c, [])
-    if not ps and it['kind'] == 'button':                                                      # bed buttons go into the box of a socket: its plate
-        m = re.search(D.CODE, BOXES[c]['Box']); ps = D.SHAPES.get(m.group(0), []) if m else []
-    ps = [p for p in ps if p['front']] or ps
-    w = it.get('wall'); out = []
-    for p in ps:
-        ex = abs(p['w'] * math.cos(p['ang'])) + abs(p['d'] * math.sin(p['ang'])); ey = abs(p['w'] * math.sin(p['ang'])) + abs(p['d'] * math.cos(p['ang']))
-        hor = not w or w['ax'] == 'h'; ext = ex if hor else ey
-        du = (R.u(w, R.along(w, p)) - R.u(w, R.along(w, it))) if w else p['x'] - it['x']
-        out.append(((du - ext / 2) * 10, (p['el'] - it['h']) * 10, ext * 10, p['h'] * 10, p.get('name', '')))
-    if not out: return None
-    x0, y0 = min(o[0] for o in out), min(o[1] for o in out); x1, y1 = max(o[0] + o[2] for o in out), max(o[1] + o[3] for o in out)
-    if x1 - x0 > 180 or y1 - y0 > 250 or (x1 - x0 < 30 and y1 - y0 < 30): return None
-    return x0, y0, x1, y1, out
-
-def card(it, code):
-    """(width, height, draw(ax, x, y)) of one cut-out in mm; x, y = its bottom left corner on the sheet."""
-    sh = shape(it); c = it['code']; tc = R.COL[it['st']][2]; B = BOXES.get(c)
-    if sh: x0, y0, x1, y1, pieces = sh
-    else: x0, y0, x1, y1, pieces = -40, -32, 40, 32, []                                         # an outlet card: the cross marks where the cable comes out
-    tall = y1 - y0 > 120                                                                        # a tall cut-out (sensor above its outlet): the text goes beside it
-    if not tall: x0, x1 = min(x0, -35), max(x1, 35)                                             # room for the text
-    W0, H = x1 - x0, y1 - y0; W = W0 + (62 if tall else 0); tw = 62 - 6 if tall else W0 - 17
-    where = f"{it['h']} cm high" + (f" · {R.reference(it['wall'], R.along(it['wall'], it))}" if it.get('wall') else '')
-    lines = [(f"{ROOMS[code]} · {it['place'][0].lower() + it['place'][1:]}", 6.5, 'bold'), (c, 6.5, 'bold'), (what(it), 6, 'normal')]
-    if B and it['kind'] in ('switch', 'button') and not D.nothing(B['What it does']): lines.append((B['What it does'], 6, 'normal'))
-    lines += [('cross = ' + ('centre' if sh else 'the outlet') + f': {where}', 6, 'normal'), (todo(it) + ('. Stick it on the existing box' if sh and it['st'] == 'change' else ''), 6.5, 'bold')]
-    if not sh: lines.insert(0, ('MARK ONLY, not at real size', 6, 'bold'))
-    def draw(ax, X, Y):
-        ox, oy = X - x0, Y - y0                                                                  # the reference point on the sheet
-        for px, py, pw, ph, name in pieces:
-            ax.add_patch(Rectangle((ox + px, oy + py), pw, ph, fc='none', ec='#bbb', lw=0.6))
-            if len(pieces) > 1 and 'Presence' in name: ax.text(ox + px + pw / 2, oy + py + 13, 'sensor\nstuck here', fontsize=5, ha='center', va='center', color='#666')
-            elif len(pieces) > 1 and R.front_kind(c) != 'presence': ax.text(ox + px + pw / 2, oy + py + 3, name[:24], fontsize=5, ha='center', va='center', color='#888')
-        if R.front_kind(c) == 'presence' and sh:                                                # HRN040 B: USB-C beside the blank half the sensor is stuck on
-            for i, t in enumerate(('USB-C', 'blank')):
-                mx = ox + (i - 0.5) * 22.5; ax.add_patch(Rectangle((mx - 10.75, oy - 22), 21.5, 44, fc='none', ec='#aaa', lw=0.6))
-                ax.text(mx, oy - 15, t, fontsize=5.5, ha='center', va='center', color='#555', rotation=90)
-        ax.add_patch(Rectangle((X, Y), W, H, fc='none', ec='#111', lw=0.9, ls=(0, (4, 2.5)), zorder=7))                 # the cut line, on top
-        k = R.front_kind(c)
-        if k and k.startswith('vimar-') and sh:                                                 # the modules of the plate, side by side around the centre
-            for i, m in enumerate(k[6:]):
-                mx = ox + (i - (len(k) - 7) / 2) * 22.5; R.module(ax, m, mx, oy, ec='#aaa', ink='#bbb', fc='none', lw=0.6)
-                ax.text(mx, oy - 28, R.MODLABEL[m], fontsize=4.8, ha='center', va='center', color='#555')        # the VIMAR part number
-        ax.plot([ox - 6, ox + 6], [oy, oy], color='k', lw=0.6); ax.plot([ox, ox], [oy - 6, oy + 6], color='k', lw=0.6)
-        tx = X + W0 + 3 if tall else X + 15; cx = tx + 5 if tall else X + 7.5
-        if B:                                                                                    # "Behind": the Shelly modules, by colour
-            bh = R.behind(c); bx = tx; by = Y + 3.5
-            ax.text(bx, by, 'Behind:' + ('' if bh else ' nothing'), fontsize=6, fontweight='bold', va='center', zorder=6)
-            bx += 10.5
-            for k, col, hx, em, n in bh:
-                for _ in range(n):
-                    ax.add_patch(Circle((bx, by), 1.6, fc=hx, ec='#333', lw=0.4, zorder=8)); bx += 4
-                ax.text(bx - 1, by, k, fontsize=5.5, va='center', zorder=6); bx += len(k) * 1.25 + 3
-        ax.add_patch(R.dot(cx, Y + H - 7.5, 5, it['st'], lw=1, z=8)); ax.text(cx, Y + H - 7.6, str(it['num']), fontsize=10, fontweight='bold', color=tc, ha='center', va='center', zorder=9)
-        ty = Y + H - (16 if tall else 5.2)
-        for t, fs, wt in lines:
-            for ln in textwrap.wrap(t, max(12, int(tw / (fs * 0.21)))):
-                if ty < Y + (7.5 if B else 2.5): break
-                ax.text(tx, ty, ln, fontsize=fs, fontweight=wt, va='center', color='#a01810' if t.startswith('DO NOT') else '#111', zorder=6, fontfamily='DejaVu Sans' if '▲' in ln or '▼' in ln else None,
-                        bbox=dict(boxstyle='square,pad=0.08', fc='white', ec='none', alpha=0.85)); ty -= fs * 0.44
-            ty -= 0.5
-    return W, H, draw
-
-def layout(cards):
-    """Cards in the order given, in rows from the top; a new sheet when one is full. -> (sheet number, x, y of the bottom left corner) per card."""
-    out = []; n, x, y, rowh = 1, 10, 283, 0
-    for W, H, draw in cards:
-        if x + W > 200: x, y, rowh = 10, y - rowh - 5, 0
-        if y - H < 14: n, x, y, rowh = n + 1, 10, 283, 0
-        out.append((n, x, y - H)); x += W + 5; rowh = max(rowh, H)
+# ---- text and signs ------------------------------------------------------------------------------------------------------------
+def page():
+    fig = plt.figure(figsize=(W * MM, H * MM), dpi=72, facecolor='white'); ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, W); ax.set_ylim(H, 0); ax.axis('off')
+    return fig, ax
+def t(ax, x, y, s, fs=11.5, wt='normal', c='#111', ha='left', f=NAR, **k): return ax.text(x, y, s, fontsize=fs, fontweight=wt, color=c, ha=ha, va='center', fontfamily=f, **k)
+_fig, _ax = page(); _fig.set_dpi(720); _ren = _fig.canvas.get_renderer(); _wd = {}
+def wd(s, fs=11.5, wt='normal', f=NAR):
+    """Width of a text in mm."""
+    k = (s, fs, wt, f[0])
+    if k not in _wd: q = t(_ax, 0, 0, s, fs, wt, f=f); _wd[k] = q.get_window_extent(_ren).width / 720 * 25.4; q.remove()
+    return _wd[k]
+def wrap(s, room, fs=11.5, wt='normal'):
+    out = ['']
+    for w in s.split(' '):
+        n = (out[-1] + ' ' + w).strip()
+        if wd(n, fs, wt) <= room or not out[-1]: out[-1] = n
+        else: out.append(w)
+    for l in out:
+        if wd(l, fs, wt) > room + 0.3: warn(f'too wide: "{l}"')
     return out
-def cut_sheets(pdf, cards, places, head='Cut-outs', note='boxes at real size · "mark only" = an outlet mark · cut along the dashed lines · the number is the dot on the wall sheet'):
-    fig = ax = None; cur = 0
-    for (W, H, draw), (n, x, y) in zip(cards, places):
-        if n != cur:
-            if fig is not None: pdf.savefig(fig); plt.close(fig)
-            fig, ax, _, _ = sheet(pdf, False); cur = n
-            ax.text(10, 289, f'{head} · sheet {n}', fontsize=11, fontweight='bold', va='center')
-            ax.text(200, 289, f'{note} · {TODAY}', fontsize=5.8, ha='right', va='center', color='#444')
-        draw(ax, x, y)
-    if fig is not None: pdf.savefig(fig); plt.close(fig)
+def mark(ax, x, y, ok, s=0.95):
+    """Tick or cross, drawn: it reads in black and white."""
+    if ok: ax.plot([x - 1.7 * s, x - 0.5 * s, x + 1.9 * s], [y, y + 1.4 * s, y - 1.6 * s], color=OKC, lw=2.2, solid_capstyle='round')
+    else:
+        for a in (1, -1): ax.plot([x - 1.4 * s, x + 1.4 * s], [y - 1.4 * s * a, y + 1.4 * s * a], color=NOC, lw=2.0, solid_capstyle='round')
+def dot(ax, x, y, it, r=3.9, fs=12.5, z=8):
+    ax.add_patch(R.dot(x, y, r, it['st'], lw=1.3, z=z)); t(ax, x, y + 0.1, str(it['num']), fs, 'bold', R.COL[it['st']][2], 'center', SAN, zorder=z + 1)
+def moddot(ax, x, y, m): ax.add_patch(Circle((x + 1.6, y), 1.7, fc=MOD[m], ec='#333', lw=0.5))
+def ref(code, n):
+    """A code in a text -> its number on this sheet, or with the sheet it is on. A light on the ceiling keeps its code."""
+    if code not in NUM: return code
+    k, s = NUM[code]; return str(k) if s == n else f'{k} on sheet {s}' if s else code
+def refm(s, n):
+    """The same in the column 'Behind it': short."""
+    return re.sub(rf'(, in| of) ({D.CODE})', lambda m: f'{m.group(1)} {NUM[m.group(2)][0]}' if NUM[m.group(2)][1] == n else f', sheet {NUM[m.group(2)][1]}', s)
+def refs(s, n): return re.sub(D.CODE, lambda m: ref(m.group(0), n), s)
 
-def wiring_sheets(pdf, only='drawings'):
-    """Pages as figures. only='table': which module sits in which box, by room (after the first page). only='drawings': the rules and one drawing per module (last)."""
-    figs = []; fig = ax = None; y = 0
-    def page():
-        nonlocal fig, ax, y
-        fig, ax, _, _ = sheet(pdf, False); figs.append(fig); y = 283
-        ax.text(10, 289, (f'Which Shelly module sits in which box · page {len(figs)}' if only == 'table' else f'Wiring of the Shelly modules · page {len(figs)}'), fontsize=11, fontweight='bold', va='center')
-        ax.text(200, 289, f'from 05-works/wiring.md · the leaflet in the box wins · {TODAY}', fontsize=5.8, ha='right', va='center', color='#444')
-    def head(t):
-        nonlocal y; y -= 3; ax.text(10, y, t, fontsize=9.5, fontweight='bold', va='center', fontfamily=Wr.FONT); y -= 5.5
-    page()
-    if only == 'drawings':
-        head('Rules')
-        for r in Wr.RULES:
-            for i, ln in enumerate(textwrap.wrap('• ' + r, 125)): ax.text(10 + (2.6 if i else 0), y, ln, fontsize=7.4, va='center'); y -= 4
-        for sec in Wr.SECTIONS:
-            W, H = Wr.size(sec); intro = textwrap.wrap(Wr.plain(sec[1]), 130)
-            if y - (H + 10 + 3.6 * len(intro)) < 14: page()
-            head(sec[0].split(': ')[0])
-            for ln in intro: ax.text(10, y, ln, fontsize=7, va='center', color='#333', fontfamily=Wr.FONT); y -= 3.6
-            Wr.draw(ax, sec, 10, y); y -= H + 3
-        return figs
-    ax.text(10, y, 'Colour of the box: black = 2PM (shutter) · green = Dimmer · red = 1PM Mini · orange = i4 (buttons only) · yellow = RGBW (24 V). Screws: the last pages.', fontsize=7, va='center', color='#333'); y -= 5
-    cols = (10, 66, 122)
-    for x, t in zip(cols, ('Box or light', 'Module', 'Power from')): ax.text(x, y, t, fontsize=7.2, fontweight='bold', va='center')
-    ax.plot([10, 200], [y - 2.3, y - 2.3], color='#888', lw=0.5); y -= 4.6
-    rows = [(c, D.parts(B['Behind']), D.circ(B['Feed'])) for c, B in BOXES.items() if D.parts(B['Behind'])]
-    shown = {p[1:].split(': ', 1)[0].strip() for B in BOXES.values() for p in D.parts(B['Behind']) if p.startswith('→')}      # wall-light dimmers: listed at their socket
-    rows += [(c, [p for p in D.parts(L['Dimmed by']) if D.bought(p)], 'from ' + L['Feed']) for c, L in LIGHTS.items() if c not in shown and any(D.bought(p) for p in D.parts(L['Dimmed by']))]
-    order = list(ROOMS); rows.sort(key=lambda r: order.index(D.room_code(r[0])) if D.room_code(r[0]) in order else 99)
-    room = None
-    for c, mods, feed in rows:
-        if D.room_code(c) != room:
-            room = D.room_code(c)
-            if y < 30: page(); y -= 4
-            head(ROOMS.get(room, room))
-        show = [f"{p.split(': ', 1)[1]} (of {p[1:].split(': ', 1)[0].strip()})" if p.startswith('→') else p for p in mods]
-        a, b = textwrap.wrap(' + '.join(show), 44), textwrap.wrap(feed, 66); h = max(len(a), len(b)) * 3.2 + 1.2
-        if y - h < 16: page(); y -= 4
-        ax.text(cols[0], y, c, fontsize=6.6, va='center', fontweight='bold')
-        dx = cols[1] - 2.5
-        for p in reversed(mods):
-            n, p2 = D.qty(p.split(': ', 1)[-1])
-            hx = next((h for k, _, h, _ in R.SHELLY if k in p2), None)
-            for _ in range(n if hx else 0): ax.add_patch(Circle((dx, y), 1.3, fc=hx, ec='#333', lw=0.3)); dx -= 3.2
-        for col, lines in ((cols[1], a), (cols[2], b)):
-            for i, ln in enumerate(lines): ax.text(col, y - 3.2 * i, ln, fontsize=6.6, va='center', fontfamily=Wr.FONT if '▲' in ln or '▼' in ln else None)
-        y -= h
-    return figs
+# ---- what a row says -----------------------------------------------------------------------------------------------------------
+def working(code):
+    """Does a wall light work from a button without Wi-Fi? Only if buttons are wired to its own dimmer."""
+    return any(B['Feed'] == f'wired to the dimmer of {code}' for B in BOXES.values())
+def short_mod(p): return next((k for k, v in FULL.items() if v in p), None)
+def row(it, w, its):
+    """(name, code line, now [(text, bold)], front picture, later [(button, text, module, module text, wifi)])."""
+    c = it['code']; L, B = LIGHTS.get(c), BOXES.get(c); st = it['st']; later = []
+    stop = 'DO NOT DRILL YET'
+    if st == 'wait':
+        ws = [x.strip() for x in (L or B)['Waits'].split(',') if x.strip() not in ('', '–', '16')]; stop += f" (HRN{int(ws[0]):03d})" if ws else ''
+    if B:
+        now = [x.strip() for x in B['Now'].split(';')] if not D.nothing(B['Now']) else []
+        if not now: warn(f'{c}: no text in the column "Now" of boxes.md'); now = ['–']
+        if st == 'wait': now.insert(0, stop)
+        k = R.front_kind(c) or ''; pic = k[6:] if k.startswith('vimar-') else 'p' + 'r' * ('09203' in B['Front']) if it['kind'] == 'button' else {'presence': 'usb', 'display': 'display', 'cover': 'cover'}.get(k, 'cover' if it['kind'] == 'box' else 'cable' if it['kind'] == 'cable-end' else 'socket2' if 'double' in B['Box'] + B['Front'] else 'socket')
+        nb = 0; got = collections.Counter()
+        for l in [x.strip() for x in B['Later'].split(';')] if not D.nothing(B['Later']) else []:
+            txt, m, wifi = [x.strip() for x in l.split(' = ')]; m = '' if D.nothing(m) else m; key = next((q for q in MOD if m.startswith(q)), None)
+            if m and not key: warn(f'{c}: module "{m}" in "Later" is not known')
+            if key and ', in ' not in m: got[key] += 1
+            b = ''
+            if set(pic) <= set('spxbr') and pic and not txt.startswith(('no button', 'Narrow')) and 'spb'.find(pic[min(nb, len(pic) - 1)]) >= 0 or txt.startswith('Balcony'): nb += 1; b = str(nb)
+            later.append((b, txt, key, m, wifi))
+        if nb == 1: later = [('', *l[1:]) for l in later]                      # one button needs no number
+        want = collections.Counter()
+        for p in D.parts(B['Behind']):
+            n, q = D.qty(p.split(': ', 1)[-1] if p.startswith('→') else p); want[short_mod(q)] += n
+        for l, r in LIGHTS.items():                                          # a light's module that sits in this box (the Balcony lantern)
+            if r['Feed'].startswith(c + ' ') and 'sits in that box' in r['Feed']: want[short_mod(r['Dimmed by'])] += 1
+        if got != want: warn(f'{c}: "Later" has {dict(got)}, "Behind" has {dict(want)}')
+        SHOWN.update(got)
+        return KIND.get(it['kind'], it['kind']), now, pic, later
+    fd, d = L['Feed'], L['Dimmed by']; tgt = d[1:].strip() if d.startswith('→') else None; thin = '24 V box' in fd or 'RGBW' in LIGHTS.get(fd, {}).get('Dimmed by', '')
+    tp = R.tap(w, it, its)
+    now = [{'new': 'AFTER THE INSPECTION: new outlet' if it.get('later') else 'NEW outlet', 'wait': stop, 'change': 'Existing outlet', 'same': 'No work in the wall'}[st]]
+    if tp: now += [f'Cable from the wire above {tp[0]["code"]}, {tp[1]} cm away']
+    elif st == 'same': now += [f'Power from {fd}'] if fd in D.ITEMS else []
+    elif st == 'change': now += [f'Cable from {tgt}, always on until then']
+    else: now += [f"{'Thin 24 V cable' if thin else 'Cable'} from {fd}"]
+    if st == 'change': now[-1] = f'Its cable starts at {tgt}'
+    what = re.split(r'[,:;(.]', L['What'])[0].strip(); what = what[0].upper() + what[1:]
+    prod = '' if L['Product'].startswith('(') else re.split(r',', L['Product'])[0].replace(' 95575', '').replace(' 7844/EW', '').replace(' 7843E/EW', '') + (f" × {L['Lamps']}" if L['Lamps'] != '1' else '')
+    own = [short_mod(p) for p in D.parts(d)] if not tgt else []; ok = 'yes' if working(c) else 'no'
+    boxed = next((b for b, B2 in BOXES.items() if any(p.startswith(f'→ {c}:') for p in D.parts(B2['Behind']))), None)
+    if boxed: mods = [(own[0], f'{own[0]}, in {boxed}')]
+    elif tgt:
+        src = [short_mod(p) for p in D.parts(BOXES[tgt]['Behind'] if tgt in BOXES else LIGHTS[tgt]['Dimmed by'])]; m = next(x for x in src if x != '24 V supply'); mods = [(m, f'{m}, in {tgt}' if tgt in BOXES else f'{m} of {tgt}')]
+    else: mods = [(m, m) for m in own]; SHOWN.update(own)
+    lines = wrap(what, C['mod'] - C['line'] - 1.5) + ([prod] if prod else [])
+    for i in range(max(len(lines), len(mods))):
+        m = mods[i] if i < len(mods) else (None, ''); later.append(('', lines[i] if i < len(lines) else '', m[0], m[1], ok if i == 0 else '–'))
+    pic = {'picture-light': 'lamp', 'wall-light': 'updown', 'led-strip': 'strip', 'mirror-light': 'mirror'}.get(it['kind'], 'cable')
+    return KIND.get(it['kind'], it['kind']), now, pic, later
+def shown(it):
+    """Does a point get a row? Everything with work, and every point with a module of its own."""
+    L, B = LIGHTS.get(it['code']), BOXES.get(it['code'])
+    return it['st'] != 'same' or bool(B and D.parts(B['Behind'])) or bool(L and it['kind'] == 'led-strip' and not L['Dimmed by'].startswith('→'))
 
-def write(codes=None, path=None, again=None):
-    """The print file. again = a set of item codes, 'first', 'wall-<n>' and 'wiring': only those pages, with the cut-outs of the codes put together."""
-    path = path or os.path.join(D.W5, 'print-again.gen.pdf' if again else 'print.gen.pdf'); n = 0; cards, owner, ccode, sheets, index, chased = [], [], [], [], {}, []
-    for code in (codes or list(ROOMS)):
+def front(ax, k, x, yc, ht):
+    """A small picture of the front."""
+    box = lambda a, b, w, h, fc='white', **q: ax.add_patch(Rectangle((a, b), w, h, fc=fc, ec='#333', lw=0.9, **q)); s = ht / 45
+    if k and set(k) <= set('spxbr'):
+        n = len(k); s = min(s, 25 / (23 * n))
+        for i, m in enumerate(k):
+            cx = x + (i + 0.5) * 23 * s; box(cx - 10.75 * s, yc - 22 * s, 21.5 * s, 44 * s, '#eee' if m == 'x' else 'white')
+            if m in 'sp':
+                ax.plot([cx - 10.75 * s, cx + 10.75 * s], [yc, yc], color='#333', lw=0.6)
+                for g in (1, -1):
+                    ax.add_patch(Polygon([(cx - 5.5 * s, yc - 8 * s * g), (cx + 5.5 * s, yc - 8 * s * g), (cx, yc - 17 * s * g)], fc='#222'))
+                    if m == 's': ax.add_patch(Rectangle((cx - 1.8 * s, yc - 8 * s if g > 0 else yc + 3 * s), 3.6 * s, 5 * s, fc='#222'))
+            elif m == 'b': ax.add_patch(Circle((cx, yc), 3.2 * s, fc='#222'))
+            elif m == 'r':                                                    # the narrow socket, or the switch that stays
+                for g in (-1, 1): ax.add_patch(Circle((cx, yc + 6 * s * g), 2.2 * s, fc='#222'))
+    elif k == 'display': box(x, yc - ht * .4, ht * 1.65, ht * .8, '#333')
+    elif k == 'cover': box(x, yc - ht * .4, ht * 1.3, ht * .8); t(ax, x + ht * .65, yc, '24 V', 10, ha='center')
+    elif k == 'usb': box(x, yc - ht / 2, ht * .5, ht); box(x + ht * .16, yc - ht * .1, ht * .18, ht * .2, '#222'); box(x + ht * .5, yc - ht * .68, ht * .9, ht * 1.36, '#ddd')
+    elif k in ('socket', 'socket2'):
+        for i in range(1 + (k == 'socket2')):
+            cx = x + ht * (.5 + 1.05 * i); box(cx - ht / 2, yc - ht / 2, ht, ht); ax.add_patch(Circle((cx, yc), ht * .36, fc='none', ec='#222', lw=0.8))
+            for g in (-1, 1): ax.add_patch(Circle((cx + g * ht * .14, yc), ht * .045, fc='#222'))
+    elif k == 'lamp': box(x, yc - ht * .1, ht * 1.9, ht * .2, '#fff3c0')
+    elif k == 'strip': box(x, yc - ht * .06, ht * 2.6, ht * .12, '#fff3c0')
+    elif k == 'mirror': box(x, yc - ht / 2, ht, ht, '#eef4fa'); box(x + ht * .12, yc - ht * .38, ht * .76, ht * .1, '#fff3c0')
+    elif k == 'updown':
+        for g in (1, -1): ax.add_patch(Polygon([(x + ht * .3, yc - ht * .15 * g), (x + ht * .7, yc - ht * .15 * g), (x + ht, yc - ht * .62 * g), (x, yc - ht * .62 * g)], fc='#fff3c0', ec='#999', lw=0.5))
+        box(x + ht * .3, yc - ht * .22, ht * .4, ht * .44, '#444')
+    elif k == 'cable': ax.plot([x, x + ht * .5, x + ht], [yc, yc - ht * .2, yc], color='#222', lw=2); ax.plot([x + ht, x + ht * 1.25], [yc, yc], color='#b5651d', lw=1.4)
+
+# ---- the wall drawing ----------------------------------------------------------------------------------------------------------
+SIZE = {'switch': (14.2, 8.2), 'socket': (8.2, 8.2), 'box': (16, 10), 'display': (17.8, 8.7), 'picture-light': (6, 4), 'led-strip': (12, 4), 'shelf-light': (5, 4), 'mirror-light': (8, 8)}
+WORD = {'presence': 'sensor', 'display': 'display', 'picture-light': 'light', 'wall-light': 'light', 'mirror-light': 'mirror', 'cable-end': 'cable', 'button': 'bed buttons', 'shelf-light': 'LED puck'}
+def routes(w, its):
+    """New cables on this wall: (list of u, list of heights, material, item, starts at an existing wire?)."""
+    out = []; here = {i['code']: (R.u(w, R.along(w, i)), i['h']) for i in its}
+    for it in its:
+        if it['st'] not in ('new', 'wait'): continue
+        uu, hh = here[it['code']]; fc = R.feed_code(it['code']); mat = R.mat_at(w, R.along(w, it)); tp = R.tap(w, it, its)
+        if tp: out.append(([here[fc][0], uu], [hh, hh], mat, it, True)); continue
+        if fc not in here: continue
+        us, sh = here[fc]
+        block = [o for o in w['ops'] if o['el'] <= sh and min(us, uu) < R.u(w, (o['a'] + o['b']) / 2) < max(us, uu)]
+        yy = min(max(o['el'] + o['h'] for o in block) + 15, R.CEIL - 12) if block else sh
+        near = lambda x: sum(abs(p[0] - x) < 9 and min(sh, hh) + 5 < p[1] < max(sh, hh) - 5 for p in here.values())
+        if abs(us - uu) < 9 and near(uu):                                     # another point in between: the cable passes beside it
+            shut = lambda x: any(min(R.u(w, o['a']), R.u(w, o['b'])) < x < max(R.u(w, o['a']), R.u(w, o['b'])) for o in w['ops'])
+            d = min((13, -13, 7, -7), key=lambda d: (not 0 < uu + d < w['L'] or shut(uu + d), near(uu + d))); g = 9 if hh > sh else -9
+            out.append(([us, us + d, us + d, uu], [sh, sh + g, hh - g, hh], mat, it, False))
+        elif it['kind'] == 'display' and sh < hh: out.append(([us, us, uu, uu], [sh, sh - 16, sh - 16, hh], mat, it, False))   # under the 24 V box beside the socket
+        else: out.append(([us, us, uu, uu], [sh, yy, yy, hh], mat, it, False))
+    return out
+def overlap(a, b): return max(0, min(a[2], b[2]) - max(a[0], b[0])) * max(0, min(a[3], b[3]) - max(a[1], b[1]))
+def crosses(p, q, r):
+    """Length share of the segment p-q inside the rectangle r (sampled)."""
+    n = max(24, int(max(abs(q[0] - p[0]), abs(q[1] - p[1])) / 2)); return sum(r[0] < p[0] + (q[0] - p[0]) * i / n < r[2] and r[1] < p[1] + (q[1] - p[1]) * i / n < r[3] for i in range(n + 1)) / (n + 1)
+def place(todo, plates, lines, words, bound):
+    """Where each label goes: tried around its point, the set with the least covering wins (coordinate descent, no chance in it)."""
+    cand = []
+    for x, y, wl, dotted in todo:
+        cs = []
+        for dx, dy, sd in itertools.product((5.5, 8, 11, 15, 20, 26, 33, 41), (0, 4, -4, 8, -8, 12, -12, 17, -17, 23, -23, 30, -30), (1, -1)):
+            cx = x + sd * dx if dotted else x + sd * (dx - 3); r = (cx - 4.4, y + dy - 4.4, cx + wl, y + dy + 4.4) if sd > 0 else (cx - wl, y + dy - 4.4, cx + 4.4, y + dy + 4.4)
+            if not dotted: r = (cx, y + dy - 2.4, cx + wl, y + dy + 2.4) if sd > 0 else (cx - wl, y + dy - 2.4, cx, y + dy + 2.4)
+            c = 0.5 * dx + 0.75 * abs(dy) + (1e4 if r[0] < bound[0] or r[2] > bound[2] or r[1] < bound[1] or r[3] > bound[3] else 0)
+            c += sum(20 * overlap(r, p) for p in plates) + sum(4 * overlap(r, p) for p in words) + sum(max(k * crosses(p, q, r), 0.3 * k * (crosses(p, q, r) > 0)) for p, q, k in lines)
+            c += sum(60 * (crosses((x, y), (cx, y + dy), p) > 0) for p in plates if not (p[0] <= x <= p[2] and p[1] <= y <= p[3]))
+            cs.append((c, r, cx, y + dy, sd))
+        cand.append(sorted(cs, key=lambda q: q[0])[:90])
+    pick = [c[0] for c in cand]
+    def pair(i, a, j, b): return 30 * overlap(a[1], b[1]) + 60 * (crosses(todo[i][:2], (a[2], a[3]), b[1]) > 0) + 60 * (crosses(todo[j][:2], (b[2], b[3]), a[1]) > 0)
+    best = None
+    for start in range(6):
+        pick = [c[min(start * (1 + i % 3), len(c) - 1)] for i, c in enumerate(cand)]
+        for _ in range(12):
+            old = list(pick)
+            for i in range(len(cand)): pick[i] = min(cand[i], key=lambda a: a[0] + sum(pair(i, a, j, pick[j]) for j in range(len(cand)) if j != i))
+            if pick == old: break
+        tot = sum(p[0] for p in pick) + sum(pair(i, pick[i], j, pick[j]) for i in range(len(pick)) for j in range(i))
+        if best is None or tot < best[0]: best = (tot, list(pick))
+    return best[1]
+
+def wall_sheet(code, w, its, n, last):
+    fig, ax = page(); name = f"{ROOMS[code]} · {w['title']}"; rows = [(it, *row(it, w, its)) for it in its if shown(it)]
+    # ---- the head
+    out = ROOMS[code] in D.OUTDOOR; sub = f'Seen from {"the " + ROOMS[code].lower() if out else "inside"}. Sizes in cm, to the centre. Codes start with "{code}-".'; room = X1 - X0 - wd(f'Sheet {n}', 14, 'bold', SAN) - 10 - wd(sub, 10.5)
+    fs = next((f for f in (20, 19, 18, 17, 16, 15, 14, 13) if wd(name, f, 'bold', SAN) <= room), 13)
+    t(ax, X0, TOP + 3, name, fs, 'bold', f=SAN); t(ax, X0 + wd(name, fs, 'bold', SAN) + 5, TOP + 3.4, sub, 10.5, c='#333'); t(ax, X1, TOP + 3, f'Sheet {n}', 14, 'bold', ha='right', f=SAN)
+    # ---- the rows, measured first: the drawing takes what is left
+    body = []
+    for it, kind, now, pic, later in rows:
+        nl = [(l, i == 0) for i, s in enumerate(now) for l in wrap(refs(s, n), C['front'] - C['box'] - 2, wt='bold' if i == 0 else 'normal')]
+        ll = []
+        for b, s, m, mt, wifi in later:
+            for i, l in enumerate(wrap(refs(s, n), C['mod'] - C['line'] - (4 if b else 0) - 1.5)): ll.append((b if i == 0 else None, l, m if i == 0 else None, refm(mt, n) if i == 0 else '', wifi if i == 0 else '–', bool(b)))
+        body.append((it, kind, nl, pic, ll, max(2, len(nl), len(ll))))
+    tall = sum(b[5] * LH + 1.7 for b in body); CE = max([R.CEIL] + [i['h'] + 20 for i in its if i['h'] > R.CEIL - 12]); WY = TOP + 10.5; free = 202.5 - tall - 11 - WY; wide = X1 - 44 - X0
+    N = next((s for s in (20, 25, 30, 35, 40, 45, 50, 60, 70) if w['L'] * 10 / s <= wide - (0 if w['L'] > 330 else 62) + (6 if w['L'] > 850 else 0) and CE * 10 / s <= free), None)
+    if not N: warn(f'sheet {n}: the rows leave no room for the drawing'); N = 80
+    K = 10 / N; WL = w['L'] * K; WX = X0 + 0.5 if WL > wide - 62 else X0 + (wide - WL) / 2; px = lambda q: WX + q * K; py = lambda h: WY + (CE - h) * K; BAND = 5
+    ax.add_patch(Rectangle((px(0), WY), WL, CE * K, fc='#faf8f4', ec='#333', lw=1.3))
+    for a, b, m in w['mats']: ax.add_patch(Rectangle((px(a), WY), (b - a) * K, BAND, fc=R.MATBAND[m], ec='#777', lw=0.5, hatch=R.MATHATCH.get(m)))
+    words = []; ops = []
+    for o in w['ops']:
+        a, b = sorted((R.u(w, max(o['a'], w['a'])), R.u(w, min(o['b'], w['b'])))); top = min(o['el'] + o['h'], CE); ops.append((a, b)); mid = px((a + b) / 2)
+        ax.add_patch(Rectangle((px(a), py(top)), (b - a) * K, (top - o['el']) * K, fc='#e3edf6', ec='#7a9cc0', lw=1)); rot = 90 if (b - a) * K < wd(o['kind'], 11) + 2 else 0
+        yy = py(o['el'] + (top - o['el']) / 2); t(ax, mid, yy, o['kind'], 11, c='#557', ha='center', rotation=rot); q = wd(o['kind'], 11) / 2; words.append((mid - q, yy - 2.4, mid + q, yy + 2.4) if not rot else (mid - 2.4, yy - q, mid + 2.4, yy + q))
+        if o['shutter'] and CE - top > 8:
+            ax.add_patch(Rectangle((px(a), WY), (b - a) * K, (CE - top) * K, fc='#e9e9e9', ec='#999', lw=0.7, hatch='////')); q = max(2.7, (CE - top) * K / 2)
+            t(ax, mid, WY + q, 'shutter', 10.5, c='#444', ha='center', bbox=dict(boxstyle='square,pad=0.1', fc='white', ec='none'))
+    for a, b, m in w['mats']:                                                 # the word goes in the widest free stretch of the band; on a narrow wall beside it
+        cuts = [a] + [v for o in sorted(ops) for v in (min(max(o[0], a), b), min(max(o[1], a), b))] + [b]; f = max(zip(cuts[::2], cuts[1::2]), key=lambda g: g[1] - g[0]); s = D.hr(m)
+        bb = dict(boxstyle='square,pad=0.12', fc=R.MATBAND[m], ec='none')
+        if (f[1] - f[0]) * K > wd(s, 10.5, 'bold') + 1: t(ax, px((f[0] + f[1]) / 2), WY + BAND / 2, s, 10.5, 'bold', '#222', 'center', bbox=bb, zorder=5)
+        elif len(w['mats']) == 1: t(ax, px(w['L']) + 2, WY + BAND / 2, s, 10.5, 'bold', '#222', bbox=bb); words.append((px(w['L']) + 2, WY, px(w['L']) + 2 + wd(s, 10.5, 'bold'), WY + 5))
+        else: warn(f'sheet {n}: no room for the word {m}')
+    U = lambda i: R.u(w, R.along(w, i)); lines = []; seen = set()
+    for x, h in R.wires(w, its): ax.plot([px(x)] * 2, [py(h), WY + BAND], zorder=2, **R.WIRE); lines.append(((px(x), py(h)), (px(x), WY + BAND), 25)); seen.add('wire')
+    for us, hs, mat, it, tapped in routes(w, its):
+        xs, ys = [px(q) for q in us], [py(q) for q in hs]; seen.add(mat)
+        if mat == 'concrete': R.cable(ax, xs, ys, mat, k=0.32)
+        else: ax.plot(xs, ys, color=RED if it['st'] == 'wait' else BLUE, lw=1.8, ls=(0, (4, 2)), zorder=3)
+        if tapped: ax.add_patch(Rectangle((xs[0] - 1.2, ys[0] - 1.2), 2.4, 2.4, fc='white', ec='#222', lw=1.1, zorder=4)); seen.add('tap')
+        lines += [(p, q, 55) for p, q in zip(zip(xs, ys), list(zip(xs, ys))[1:])]
+    for q in [0, w['L']] + [v for o in ops for v in o]: lines.append(((px(q), WY), (px(q), py(0)), 130))      # a label does not stand on an edge
+    # ---- the points: a plate at true size, and a numbered dot beside it on a thin line
+    plates, todo, spot = [], [], {}
+    for it in its:
+        a, b = SIZE.get(it['kind'], (8.2, 8.2)); x, y = px(U(it)), py(it['h'])
+        if it['kind'] == 'socket' and re.search('double|4 modules', (BOXES.get(it['code']) or {}).get('Box', '') + (BOXES.get(it['code']) or {}).get('Front', '')): a = 14.2
+        a, b = max(a * K, 1.6), max(b * K, 1.4); st = it['st']; twin = spot.get((round(x), round(y)))
+        if not twin: ax.add_patch(Rectangle((x - a / 2, y - b / 2), a, b, fc={'same': '#ddd', 'wait': '#f6b8b2', 'new': BLUE}.get(st, 'white'), ec={'same': '#777', 'wait': RED}.get(st, BLUE), lw=1.2, zorder=5)); plates.append((x - a / 2, y - b / 2, x + a / 2, y + b / 2))
+        spot[(round(x), round(y))] = it; wo = WORD.get(it['kind'], KIND.get(it['kind'], it['kind'])); big = shown(it); wo += '' if big else f" ({it['num']})"      # its number: a cable may start there
+        todo.append((x, y, (5 + wd(wo, 11) + 2 + wd(str(it['h']), 13, 'bold', SAN)) if big else wd(wo, 10.5) + 0.5, big, it, wo))
+    bound = (X0 - 1, WY + BAND + 0.3, X1 - 45, py(0) + 0.5); done = place([q[:4] for q in todo], plates, lines, words, bound); bg = dict(boxstyle='square,pad=0.08', fc='#faf8f4', ec='none')
+    for (x, y, wl, big, it, wo), (_, r, cx, cy, sd) in zip(todo, done):
+        ha = 'left' if sd > 0 else 'right'; inside = px(0) < r[0] and r[2] < px(w['L']) and not any(px(a) < r[2] and r[0] < px(b) for a, b in ops); bb = bg if inside else None
+        if big or abs(cy - y) > 3 or abs(cx - x) > 6: ax.plot([x, cx], [y, cy], color='#333' if big else '#999', lw=0.8, zorder=4)
+        if not big: t(ax, cx + 0.3 * sd, cy, wo, 10.5, c='#555', ha=ha, bbox=bb, zorder=6); continue
+        dot(ax, cx, cy, it); t(ax, cx + 5 * sd, cy, wo, 11, ha=ha, zorder=7, bbox=bb); t(ax, cx + (7 + wd(wo, 11)) * sd, cy, str(it['h']), 13, 'bold', ha=ha, f=SAN, zorder=7, bbox=bb)
+    for i, j in itertools.combinations(range(len(done)), 2):
+        if overlap(done[i][1], done[j][1]) > 1: warn(f"sheet {n}: the labels of {todo[i][4]['code']} and {todo[j][4]['code']} overlap")
+    for q, p in zip(todo, done):
+        if p[0] >= 1e4: warn(f"sheet {n}: no room for the label of {q[4]['code']}")
+        for pl in plates:
+            if overlap(p[1], pl) > 1.5: warn(f"sheet {n}: the label of {q[4]['code']} covers a point")
+    for m in range(0, int(w['L']) + 1, 100): ax.plot([px(m)] * 2, [py(0), py(0) + 1.2], color='#555', lw=0.8); t(ax, px(m), py(0) + 3.2, f'{m // 100} m', 10, c='#555', ha='center')
+    # ---- the signs used on this sheet, on the right
+    x = X1 - 42; y = WY + 2.5; t(ax, x, y, 'Signs', 11.5, 'bold'); sts = {i['st'] for i in its if shown(i)}; step = min(6.2, (CE * K - 4) / 11)
+    for st, s in (('new', 'new'), ('change', 'existing, changes'), ('wait', 'do not drill yet')):
+        if st in sts: y += step; ax.add_patch(R.dot(x + 2.2, y, 2.1, st, lw=1)); t(ax, x + 6, y, s, 11)
+    if any(not shown(i) for i in its) or 'same' in sts: y += step; ax.add_patch(Rectangle((x + 0.6, y - 1.5), 3, 3, fc='#ddd', ec='#777')); t(ax, x + 6, y, 'no work', 11)
+    if 'drywall' in seen: y += step; ax.plot([x, x + 4.6], [y, y], color=BLUE, lw=1.8, ls=(0, (2.5, 1.3))); t(ax, x + 6, y, 'new cable', 11)
+    if 'concrete' in seen: y += step; R.cable(ax, [x, x + 4.6], [y, y], 'concrete', k=0.32); t(ax, x + 6, y, 'new cable, cut in', 11)
+    if 'wire' in seen: y += step; ax.plot([x, x + 4.6], [y, y], **R.WIRE); t(ax, x + 6, y, 'existing wire', 11)
+    if 'tap' in seen: y += step; ax.add_patch(Rectangle((x + 1.1, y - 1.2), 2.4, 2.4, fc='white', ec='#222', lw=1.1)); t(ax, x + 6, y, 'joint with that wire', 11)
+    y += step; mark(ax, x + 2.2, y, 1); t(ax, x + 6, y, 'works without Wi-Fi', 11); y += step; mark(ax, x + 2.2, y, 0); t(ax, x + 6, y, 'needs Wi-Fi', 11)
+    if y > py(0) + 4: warn(f'sheet {n}: the signs run into the table')
+    # ---- one row per point
+    y = py(0) + 8.4
+    for a, s in ((C['where'], 'Where'), (C['box'], 'Now: box and wires'), (C['front'], 'Later: front and buttons, left to right'), (C['mod'], 'Behind it'), (C['wifi'], 'Without Wi-Fi')): t(ax, a, y, s, 11, 'bold', '#333')
+    y += 2.7; ax.plot([X0, X1], [y, y], color='#333', lw=1)
+    for it, kind, nl, pic, ll, m in body:
+        rh = m * LH + 1.7; yc = y + rh / 2; at = lambda j, k: yc + (j - (k - 1) / 2) * LH
+        if it['st'] == 'wait': ax.add_patch(Rectangle((X0, y), X1 - X0, rh, fc='#fdeeec', ec='none', zorder=0))
+        dot(ax, C['no'], yc, it); nm = kind.upper().replace('LED STRIP', 'LED STRIP'); t(ax, C['where'], at(0, 2), nm, 11.5, 'bold'); sc = it['code'].split('-', 1)[1].replace(': 24 V box', '')
+        if it['kind'] == 'box': sc = 'of ' + ref(it['code'].split(':')[0], n)
+        t(ax, C['where'] + wd(nm, 11.5, 'bold') + 1.8, at(0, 2), sc, 11, c='#444'); num, rest = R.reference(w, R.along(w, it)).split(' cm ', 1); a = C['where']
+        for s, fs, wt, f in ((str(it['h']), 13, 'bold', SAN), ('high', 11, 'normal', NAR), (num, 13, 'bold', SAN), (rest, 11, 'normal', NAR)):
+            t(ax, a, at(1, 2), s, fs, wt, f=f); a += wd(s, fs, wt, f) + (2.6 if s == 'high' else 1.2)
+        if a > C['box'] + 0.5: warn(f"sheet {n}: \"Where\" of {it['code']} is too wide")
+        for j, (s, bold) in enumerate(nl): t(ax, C['box'], at(j, len(nl)), s, 11.5, 'bold' if bold else 'normal', '#111' if not bold else NOC if it['st'] == 'wait' or it.get('later') else BLUE if it['st'] == 'new' else '#111')
+        front(ax, pic, C['front'], yc, 11.2 if pic and set(pic) <= set('spxbr') else 8)
+        for j, (b, s, mod, mt, wifi, ind) in enumerate(ll):
+            yy = at(j, len(ll))
+            if b: t(ax, C['line'], yy, b, 11.5, 'bold', f=SAN)
+            t(ax, C['line'] + (4 if ind else 0), yy, s)
+            if mod:
+                moddot(ax, C['mod'], yy, mod); t(ax, C['mod'] + 4.4, yy, mt)
+                if C['mod'] + 4.4 + wd(mt) > C['wifi'] - 0.5: warn(f"sheet {n}: \"Behind it\" of {it['code']} is too wide: {mt}")
+            if not D.nothing(wifi):
+                mark(ax, C['wifi'] + 2, yy, wifi != 'no')
+                if wifi not in ('yes', 'no'):
+                    t(ax, C['wifi'] + 6, yy, wifi)
+                    if C['wifi'] + 6 + wd(wifi) > X1 + 0.5: warn(f"sheet {n}: too wide: {wifi}")
+        y += rh; ax.plot([X0, X1], [y, y], color='#999', lw=0.6)
+    if y > 203: warn(f'sheet {n}: the table ends at {y:.0f} mm')
+    foot(ax, 'New cable lines are a proposal: the electrician picks the real route.' if seen & {'drywall', 'concrete'} else ''); return fig
+def foot(ax, s=''): t(ax, X0, 205.8, s, 10, c='#333'); t(ax, X1, 205.8, f'Hrnetička flat · {TODAY}', 9, c='#666', ha='right')
+
+# ---- first page ------------------------------------------------------------------------------------------------------------------
+USE = ('Stick each sheet on its wall. A number in the drawing = the row below it.',
+       '**Now** (before the inspection): only the boxes and wires. Every new box gets a blank cover.',
+       '**Later** (after the inspection): fronts, Shelly modules, power supplies, lights.',
+       '**Red square:** do not drill yet.',
+       'A wire runs straight up from every existing box. Find it with a detector before you drill.',
+       'New cable in concrete: a new channel, not the old pipe. Beside a socket: a new round box.')
+MODS = (('2PM', 'shutters / bathroom lights'), ('Dimmer', 'lamps that dim'), ('1PM Mini', 'fans, Balcony lantern / mirrors'), ('i4', 'only reads buttons'), ('RGBW', 'LED strips, picture lights (24 V)'), ('24 V supply', 'power for the RGBW'))
+def rich(ax, x, y, s, room, fs=12):
+    """A line with **bold** words, wrapped. -> the next y."""
+    lines = [[]]; cx = 0
+    for i, part in enumerate(s.split('**')):
+        for wrd in part.split():
+            wt = 'bold' if i % 2 else 'normal'; q = wd(wrd + ' x', fs, wt) - wd('x', fs, wt)
+            if cx + wd(wrd, fs, wt) > room: lines.append([]); cx = 0
+            if lines[-1] and lines[-1][-1][1] == wt: lines[-1][-1][0] += ' ' + wrd
+            else: lines[-1].append([wrd, wt])
+            cx += q
+    for k, l in enumerate(lines):
+        cx = x; y += fs * 0.45 * (k > 0)
+        for run, wt in l: t(ax, cx, y, run, fs, wt); cx += wd(run + ' x', fs, wt) - wd('x', fs, wt)
+    return y + fs * 0.45 + 1.5
+def cover(index, chased, none):
+    fig, ax = page(); t(ax, X0, TOP + 3, 'Hrnetička flat: one sheet per wall', 20, 'bold', f=SAN); y = TOP + 15; A = 128
+    def head(s, x=X0): nonlocal y; t(ax, x, y, s, 14, 'bold', f=SAN); y += 7.5
+    head('How to use')
+    for i, s in enumerate(USE, 1): t(ax, X0, y, str(i), 12, 'bold', f=SAN); y = rich(ax, X0 + 6, y, s, A - 6)
+    y += 4; head('Modules behind the fronts')
+    for m, s in MODS: moddot(ax, X0, y, m); t(ax, X0 + 6, y, m, 12, 'bold'); t(ax, X0 + 30, y, s, 12); t(ax, X0 + A - 8, y, f'{SHOWN[m]} ×', 12, ha='right'); y += 6.2
+    y += 4; head('Cut into concrete: repair before painting')
+    for s, wall, later in chased: t(ax, X0, y, f'Sheet {s}', 12, 'bold'); t(ax, X0 + 17, y, wall + (' (after the inspection)' if later else ''), 12); y += 6.2
+    if y > 203: warn('first page: too long on the left')
+    x = 152; y = TOP + 15; head('Sheets', x); cols = 2; items = [(ROOMS[c], f'{v[0]}–{v[-1]}' if len(v) > 1 else str(v[0])) for c, v in index.items() if v] + [('Wiring', 'last page')]; half = (len(items) + 1) // 2
+    for i, (r, s) in enumerate(items): xx = x + 68 * (i // half); yy = y + 6.2 * (i % half); t(ax, xx, yy, r, 12); t(ax, xx + 38, yy, s, 12, 'bold')
+    y += 6.2 * half + 1; n = D.counts()
+    y = rich(ax, x, y, f"**{sum(n.values())} points:** {n['new']} new, {n['change']} existing that change, {n['wait']} do not drill yet.", X1 - x)
+    if none: y = rich(ax, x, y - 1, 'No sheet = no work: ' + ', '.join(none) + '.', X1 - x)
+    polys = [(nm, D.POLY[nm]) for nm in ROOMS.values()]; xs = [p[0] for _, pl in polys for p in pl]; ys = [p[1] for _, pl in polys for p in pl]; y += 2
+    k = min((X1 - x - 10) / (max(xs) - min(xs)), (203 - y) / (max(ys) - min(ys))); at = lambda q: (x + (q[0] - min(xs)) * k, y + (q[1] - min(ys)) * k)
+    code = {v: c for c, v in ROOMS.items()}
+    for nm, pl in polys:
+        o = nm in D.OUTDOOR; ax.add_patch(Polygon([at(q) for q in pl], closed=True, fc='none' if o else '#fbfaf7', ec='#999' if o else '#333', lw=0.7 if o else 1.1, ls=(0, (4, 2)) if o else '-')); a = [q[0] for q in pl]; b = [q[1] for q in pl]
+        v = index.get(code[nm]); cx, cy = at(((min(a) + max(a)) / 2, (min(b) + max(b)) / 2)); small = nm.replace('Master bedroom', 'Bedroom').replace('Master bathroom', 'M. bath').replace('Guest bathroom', 'G. bath').replace('Technical room', 'Tech').replace(' room', '')
+        if nm == 'Terrace': cx, cy = at((min(a) + (max(a) - min(a)) * 0.62, min(b) + 170))
+        if nm == 'Hall':
+            q = index[code[nm]]; a0, b0 = at((min(a), max(b))); t(ax, a0 + 9, b0 - 4.5, 'Hall', 9, c='#333'); t(ax, a0 + 15, b0 - 4.5, f'{q[0]}–{q[-1]}', 10, 'bold', BLUE, f=SAN); continue
+        rot = 90 if nm == 'Corridor' else 0; t(ax, cx - (0.2 if rot else 0), cy - (0 if rot else 1.8 if v else 0), small, 9, c='#333', ha='center', rotation=rot)
+        if v: t(ax, cx + (3.2 if rot else 0), cy + (0 if rot else 2.2), f'{v[0]}–{v[-1]}' if len(v) > 1 else str(v[0]), 10, 'bold', BLUE, 'center', SAN, rotation=rot)
+    ax.annotate('N', xy=(X1 - 4, y), xytext=(X1 - 4, y + 13), ha='center', fontsize=11, fontweight='bold', arrowprops=dict(arrowstyle='-|>', color='k', lw=1))
+    foot(ax); return fig
+
+# ---- wiring: one page ------------------------------------------------------------------------------------------------------------
+def wiring_page():
+    """A card per module. Two uses of one module (shutter, bathroom lights) share a card: their words stand side by side where they differ."""
+    fig, ax = page(); t(ax, X0, TOP + 3, 'Wiring: which wire into which screw', 20, 'bold', f=SAN); t(ax, X1, TOP + 3.4, 'A leaflet comes with each module. If it differs, the leaflet wins.', 11, c='#333', ha='right')
+    cards = {}
+    for title, _, rows in Wr.SECTIONS:
+        m = short_mod(title); g = cards.setdefault(m, collections.OrderedDict()); use = title.split(': ')[0]
+        for r in rows: q = g.setdefault(r['Terminal'], [r['Wire'], [], []]); q[1].append(Wr.plain(r['Short'])); q[2].append(use); q[0] = r['Wire'] if D.nothing(q[0]) else q[0]
+    CW, GAP = 89, 5; heads = dict(MODS); order = [m for m, _ in MODS if m in cards]; tops = [TOP + 11, TOP + 11 + 90]
+    for i, m in enumerate(order):
+        x, y = X0 + (CW + GAP) * (i % 3), tops[i // 3]; g = cards[m]; ax.add_patch(Rectangle((x, y), CW, 85, fc='none', ec='#999', lw=0.8)); moddot(ax, x + 2.5, y + 5, m)
+        t(ax, x + 8, y + 5, m, 14, 'bold', f=SAN); t(ax, x + 10 + wd(m, 14, 'bold', SAN), y + 5.3, heads[m], 11, c='#333'); y += 13.5; stp = min(9.4, 72 / len(g))
+        for term, (wire, texts, uses) in g.items():
+            wire = Wr.plain(wire); txt = list(dict.fromkeys(texts)); s = ' / '.join(txt); freeb = set(txt) == {'free'}; term = term.replace(', second screw', ' (2nd)').replace(' to ', '–')
+            ax.add_patch(Rectangle((x + 2.5, y - 2.8), 15, 5.6, fc='#f2f2f2', ec='#222', lw=0.9)); t(ax, x + 10, y, term, 10.5, 'bold', ha='center', f=SAN if '⊥' not in term else ['DejaVu Sans'])
+            col = next((c for q, c in Wr.WIRECOL.items() if re.search(rf'\b{q}\b', wire)), '#555'); th = 'button' in wire or 'thin' in wire
+            if not freeb: ax.plot([x + 17.5, x + 26], [y, y], color=col, lw=1.6 if th else 3, ls=(0, (3, 1.2)) if th else '-', solid_capstyle='butt')
+            pre = next((q for q in ('brown', 'blue', 'red', 'black') if re.search(rf'\b{q}\b', wire)), ''); s = (pre + ': ' if pre else '') + s; ls = wrap(s, CW - 30, 11.5)
+            for j, l in enumerate(ls): t(ax, x + 28 if not freeb else x + 20, y + (j - (len(ls) - 1) / 2) * 4.2, l, 11.5, c='#111' if not freeb else '#777')
+            y += stp
+    x, y = X0 + (CW + GAP) * 2, tops[1]; ax.add_patch(Rectangle((x, y), CW, 85, fc='#fdf6e3', ec='#999', lw=0.8)); t(ax, x + 3, y + 5, 'Rules', 14, 'bold', f=SAN); y += 13
+    for r in Wr.RULES:
+        t(ax, x + 3, y, '•', 11.5)
+        for l in wrap(r, CW - 9, 11.5): t(ax, x + 6, y, l, 11.5); y += 4.3
+        y += 1.1
+    if y > tops[1] + 86: warn(f'wiring page: the rules end at {y - tops[1]:.0f} of 85 mm')
+    foot(ax); return fig
+
+def write():
+    path = os.path.join(D.W5, 'print.gen.pdf'); sheets, index, chased, none, n = [], {}, [], [], 0
+    for code in ROOMS:
         walls, real, items = R.room_items(code)
+        for it in items: NUM[it['code']] = (it['num'], 0)
         for w in real:
-            its = [it for it in items if it['place'] == w['title']]
-            if not its: continue
+            its = [it for it in items if it['place'] == w['title']]; idle = its and not any(shown(i) for i in its)
+            if idle: none.append(f"{ROOMS[code]} {R.SIDE[w['side']]}")
+            if not its or idle: continue
             n += 1; sheets.append((code, w, its, n)); index.setdefault(code, []).append(n)
-            cut = [it['code'] for it in its if it['st'] in ('new', 'wait') and R.mat_at(w, R.along(w, it)) == 'concrete' and (it['code'] in LIGHTS or R.feed_code(it['code']))]
-            if cut: chased.append((ROOMS[code], w['title'], cut))
-        index.setdefault(code, [])
-        for it in items:
-            if it['st'] != 'same': cards.append(card(it, code)); owner.append(code); ccode.append(it['code'])
-    places = layout(cards); cutidx = {}
-    for code, (m, x, y) in zip(owner, places):
-        if m not in cutidx.setdefault(code, []): cutidx[code].append(m)
-    m = max((p[0] for p in places), default=0)
-    if again:
-        bad = again - set(ccode) - {'first', 'wiring'} - {f'wall-{s[3]}' for s in sheets}
-        if bad: sys.exit('--again: no cut-out or page for ' + ', '.join(sorted(bad)))
-        sel = [c for c, k in zip(cards, ccode) if k in again]; nw = sum(s[3] and f'wall-{s[3]}' in again for s in sheets)
-        with PdfPages(path, metadata={'Title': 'Hrnetička flat: pages to print again', 'CreationDate': None, 'ModDate': None, 'Creator': None, 'Producer': None}) as pdf:
-            wir = wiring_sheets(pdf)
-            if 'first' in again: cover(pdf, index, cutidx, chased, m, len(wir))
-            for s in sheets:
-                if f'wall-{s[3]}' in again: wall_sheet(pdf, *s)
-            cut_sheets(pdf, sel, layout(sel), head='Changed cut-outs', note='print again: each replaces the old cut-out with the same number · cut along the dashed lines')
-            for f in wir:
-                if 'wiring' in again: pdf.savefig(f)
-                plt.close(f)
-        print(f"{int('first' in again)} first page + {nw} wall sheets + {max((p[0] for p in layout(sel)), default=0)} sheets with {len(sel)} changed cut-outs + {len(wir) if 'wiring' in again else 0} wiring pages -> {os.path.relpath(path, D.ROOT)}")
-        return
-    with PdfPages(path, metadata={'Title': 'Hrnetička flat: wall sheets and cut-outs', 'CreationDate': None, 'ModDate': None, 'Creator': None, 'Producer': None}) as pdf:
-        wir = wiring_sheets(pdf); tab = wiring_sheets(pdf, 'table')
-        cover(pdf, index, cutidx, chased, m, len(wir))
-        for f in tab: pdf.savefig(f); plt.close(f)
-        for s in sheets: wall_sheet(pdf, *s)
-        cut_sheets(pdf, cards, places)
-        for f in wir: pdf.savefig(f); plt.close(f)
+            for it in its: NUM[it['code']] = (it['num'], n)
+            cut = [it for it in its if it['st'] in ('new', 'wait') and R.mat_at(w, R.along(w, it)) == 'concrete' and (it['code'] in LIGHTS or R.feed_code(it['code']))]
+            if cut: chased.append((n, f"{ROOMS[code]}, {R.SIDE[w['side']]} wall", all(i.get('later') for i in cut)))
+    figs = [wall_sheet(*s, n) for s in sheets]; wir = wiring_page()
+    want = collections.Counter()                                              # every module of the shopping list must stand on exactly one sheet
+    for p, rows in D.needs().items():
+        if short_mod(p): want[short_mod(p)] += sum(k for _, k in rows)
+    if want != SHOWN: warn(f'modules on the sheets {dict(SHOWN)}, in the tables {dict(want)}')
+    miss = [c for c in list(LIGHTS) + list(BOXES) if D.work(c) != 'same' and not NUM.get(c, (0, 0))[1]]
+    if miss: warn('points with work on no sheet: ' + ', '.join(miss))
+    with PdfPages(path, metadata={'Title': 'Hrnetička flat: one sheet per wall', 'CreationDate': None, 'ModDate': None, 'Creator': None, 'Producer': None}) as pdf:
+        for f in [cover(index, chased, none)] + figs + [wir]: pdf.savefig(f); plt.close(f)
     Wr.write()
-    print(f'1 first page + {len(tab)} module pages + {n} wall sheets + {m} cut-out sheets ({len(cards)} cut-outs) + {len(wir)} wiring pages -> {os.path.relpath(path, D.ROOT)}')
+    print(f"1 first page + {n} wall sheets + 1 wiring page -> {os.path.relpath(path, D.ROOT)} · {len(WARN)} warnings · modules: {dict(SHOWN)}")
 
-if __name__ == '__main__':
-    if sys.argv[1:2] == ['--again']: write(again={t.strip() for t in ','.join(sys.argv[2:]).split(',') if t.strip()})
-    else: write(sys.argv[1:] or None)
+if __name__ == '__main__': plt.rcParams['pdf.fonttype'] = 42; write()
