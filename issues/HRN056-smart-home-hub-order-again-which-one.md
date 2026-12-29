@@ -6,7 +6,7 @@ created: 2026-12-29
 ---
 # HRN056 Smart-home hub: order again, which one
 
-Domadoo could not deliver the Home Assistant Green and the ZBT-2 stick; the order is refunded in full (2026-12-29). Prices and stock below: the shops' pages, 2026-12-29, with VAT. The [shopping list](../06-shopping/shopping-list.gen.md) has A until Zel picks. **Recommendation: A.** Ask the shop first if it is really on the shelf.
+Domadoo could not deliver the Home Assistant Green and the ZBT-2 stick; the order is refunded in full (2026-12-29). Prices and stock below: the shops' pages, 2026-12-29, with VAT. The [shopping list](../06-shopping/shopping-list.gen.md) has A until Zel picks. **Recommendation: B**, since Zel wants English voice commands without the cloud (2026-12-29). Without voice: A; ask that shop first if it is really on the shelf.
 
 ## Options
 ### A: Home Assistant Green from nettop.gr (Greece)
@@ -18,7 +18,17 @@ Domadoo could not deliver the Home Assistant Green and the ZBT-2 stick; the orde
 ### C: Used mini PC, HP EliteDesk 800 G3 Mini, from Infoshop
 [200 €, in stock](https://www.infoshop.hr/shop/rabljena-racunala/hp-elitedesk/hp-elitedesk-800-g3-mini-pc-intel-core-i5-6500-8gb-ddr4-128gb-sata-ssd/) (sale until 2026-12-31, then 225 €). As B, but older: i5-6500T, 8 GB, 128 GB SSD. Fast enough.
 
-With B or C the Zigbee stick is bought separately, like now.
+### D: New mini PC, Lenovo V100q Tiny
+[From 400 €](https://www.nabava.net/pc-gotova-racunala/lenovo-stolno-racunalo-13ge001bcr-cijena-intel-n100-8gb-ram-512gb-ssd-967099171). Intel N100, 8 GB, 512 GB SSD. About 5–9 W ([other N100 PCs](https://minilabhq.com/posts/n100-mini-pc-power-consumption/)): saves under 10 € of power a year against B, costs 150 € more.
+
+With B, C or D the Zigbee stick is bought separately, like now.
+
+## Setting up a mini PC (B, C, D)
+- **After a power cut:** in the start-up menu (BIOS) set "AC Recovery" to "Power On"; on the Dell it is [off by default](https://www.dell.com/support/manuals/en-us/optiplex-3080-micro/optiplex3080_micro_specs/power-management?guid=guid-ead7b30e-2bf2-4cfd-8a1a-0afe8edf3884&lang=en-us). Test: pull the plug.
+- **Sleep:** none; Home Assistant's own system replaces Windows and stays awake.
+- **Network:** the Dell has a [1 Gbit port](https://cdn.shopify.com/s/files/1/0079/1317/7151/files/optiplex-3080-spec-sheet.pdf). Bluetooth and Wi-Fi are extras on it, not needed: the Shelly modules can [pass Bluetooth on](https://www.home-assistant.io/integrations/bluetooth/).
+- **Voice:** English is fast in the [speech app](https://github.com/home-assistant/addons/blob/master/whisper/DOCS.md) (0.35 s a command on a Raspberry Pi 5). Croatian is not: it needs a much stronger computer.
 
 ## Thread
+- 2026-12-29 Zel: leans to a mini PC: low power, no sleep problems, strong enough for English voice. Claude: D and the set-up list added, recommendation now B.
 - 2026-12-29 Claude: filed. Domadoo refund checked; shops searched ([what was not chosen](../06-shopping/journal.md#looked-at-and-not-chosen)).
