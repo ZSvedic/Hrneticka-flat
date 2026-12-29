@@ -19,7 +19,7 @@ How the lights, switches and shutters of the flat are controlled: Zel's decision
 What is on at each step, and what every button does: the room pages.
 
 ## How it is built
-- **Hub:** Home Assistant Green in the Technical room. **Matter and Wi-Fi first;** a Zigbee stick is only a backup. The owned IKEA lamps stay on the DIRIGERA, which passes them on over Matter.
+- **Hub:** a mini PC with Home Assistant in the Technical room (Zel, 2026-12-29; which one: [HRN056](../issues/HRN056-smart-home-hub-order-again-which-one.md)). **Matter and Wi-Fi first;** a Zigbee stick is only a backup. The owned IKEA lamps stay on the DIRIGERA, which passes them on over Matter.
 - **Every light is smart:** a smart lamp or bulb on constant power, or a plain lamp behind a smart dimmer. GU10 lamps, and the ceiling lamps of the Living room, Kid room and Guest room: plain dimmable bulbs with a Shelly Dimmer Gen3.
 - <a id="lamp-rule"></a>**Which lamp goes on which dimmer** (rule for buying a lamp; Zel, 2026-12-12):
   - **24 V dimmer** (Shelly Plus RGBW PM): the lamp takes 24 V straight in and has **no transformer of its own** ("napajanje"). The transformer is the Mean Well in the 24 V box. Like Paulmann Xana and the LED strips.

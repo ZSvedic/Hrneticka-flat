@@ -2,11 +2,12 @@
 type: decision
 status: needs-human
 priority: mid
+picked: B
 created: 2026-12-29
 ---
 # HRN056 Smart-home hub: order again, which one
 
-Domadoo could not deliver the Home Assistant Green and the ZBT-2 stick; the order is refunded in full (2026-12-29). Prices and stock below: the shops' pages, 2026-12-29, with VAT. The [shopping list](../06-shopping/shopping-list.gen.md) has A until Zel picks. **Recommendation: B**, since Zel wants English voice commands without the cloud (2026-12-29). Without voice: A; ask that shop first if it is really on the shelf.
+Domadoo could not deliver the Home Assistant Green and the ZBT-2 stick; the order is refunded in full (2026-12-29). Prices and stock below: the shops' pages, 2026-12-29, with VAT. **Zel's choice: B, the used Dell. Backup: D, the new Lenovo.** Why: English voice commands without the cloud. **Waits for:** Zel's brother; then Zel orders. The [shopping list](../06-shopping/shopping-list.gen.md) has the Dell.
 
 ## Options
 ### A: Home Assistant Green from nettop.gr (Greece)
@@ -30,5 +31,6 @@ With B, C or D the Zigbee stick is bought separately, like now.
 - **Voice:** English is fast in the [speech app](https://github.com/home-assistant/addons/blob/master/whisper/DOCS.md) (0.35 s a command on a Raspberry Pi 5). Croatian is not: it needs a much stronger computer.
 
 ## Thread
+- 2026-12-29 Zel: B, backup D. I will ask my brother what he thinks.
 - 2026-12-29 Zel: leans to a mini PC: low power, no sleep problems, strong enough for English voice. Claude: D and the set-up list added, recommendation now B.
 - 2026-12-29 Claude: filed. Domadoo refund checked; shops searched ([what was not chosen](../06-shopping/journal.md#looked-at-and-not-chosen)).

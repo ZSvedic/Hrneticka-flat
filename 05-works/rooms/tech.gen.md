@@ -134,7 +134,7 @@ Added up for the whole flat: [shopping list](../../06-shopping/shopping-list.gen
 | Part | Qty | Used in |
 |---|---|---|
 | 5-port network switch | 1 | [tech-hub-1](#tech-hub-1) |
-| [Home Assistant Green](https://nettop.gr/index.php/en/smart-home/home-assistant/home-assistant-green.html) | 1 | [tech-hub-1](#tech-hub-1) |
+| [Dell OptiPlex 3080 Micro, used](https://www.infoshop.hr/shop/rabljena-racunala/mini-pc/dell-optiplex-3080-mini-pc-intel-core-i3-10100t-8gb-ddr4-128gb-ssd-nvme/) | 1 | [tech-hub-1](#tech-hub-1) |
 | [IKEA NYMÅNE up/down, hardwired, anthracite](https://www.ikea.com/hr/hr/p/nymane-zidna-lampa-gore-dolje-umrezena-antracit-20415211/) | 1 | [tech-wall-light-1](#tech-wall-light-1) |
 | [IKEA SOLHETTA GU10](https://www.ikea.com/hr/hr/p/solhetta-led-zarulja-gu10-345-lm-prigusivo-20584096/) | 8 | [tech-spot-1](#tech-spot-1), [-2](#tech-spot-2), [-3](#tech-spot-3), [-4](#tech-spot-4), [-5](#tech-spot-5), [-6](#tech-spot-6), [tech-wall-light-1](#tech-wall-light-1) |
 | [Shelly 1PM Mini Gen4](https://www.shelly.com/products/shelly-1pm-mini-gen4) | 1 | [tech-switch-1](#tech-switch-1) |
